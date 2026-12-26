@@ -511,6 +511,17 @@ _disc_all = ["Mathematics","Portuguese","English","Chemistry","Physics","History
 # static HTML never claims 0 / "no articles" when articles exist. In a
 # discipline repo the other disciplines are not local: neutral loading text.
 _today_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+# Latest links wait 60s after published_at: the article page may still be
+# propagating on GitHub Pages, and linking earlier shows a 404.
+_sb_cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(seconds=60)
+def _sb_old_enough(a):
+    try:
+        _t = datetime.datetime.fromisoformat(str(a.get("published_at", "")).replace("Z", "+00:00"))
+    except ValueError:
+        return True
+    if _t.tzinfo is None:
+        _t = _t.replace(tzinfo=datetime.timezone.utc)
+    return _t <= _sb_cutoff
 if _is_central and _all_arts:
     def _sb_span(d):
         ts=sorted(str(a.get('published_at',''))[11:16] for a in _all_arts if a.get('discipline')==d and str(a.get('published_at',''))[:10]==_today_utc)
@@ -525,7 +536,7 @@ if _is_central and _all_arts:
         f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
         f' — {html.escape(a.get("discipline",""))}'
         + (f' · {html.escape(_long_date(a))}' if _long_date(a) else "") + "</li>"
-        for a in _all_arts[:10])
+        for a in [x for x in _all_arts if _sb_old_enough(x)][:10]) or "<li>Loading articles…</li>"
 else:
     _sb_rows = "".join(f"<tr><td>{d}</td><td>—</td><td>—</td></tr>" for d in _disc_all)
     _sb_today = "0"; _sb_span_all = "—"
@@ -578,7 +589,7 @@ async function load(){{
   }}).join("");
   document.getElementById("today-total").textContent=tt;
   var allSp=Object.values(spans).flat().sort();document.getElementById("span-total").textContent=allSp.length?allSp[0]+"–"+allSp[allSp.length-1]:"—";
-  var latest=latestAll.sort(function(a,b){{return String(b.published_at||"").localeCompare(String(a.published_at||""))}}).slice(0,10);
+  var latest=latestAll.filter(function(a){{var t=Date.parse(a.published_at||"");return isNaN(t)||t<=Date.now()-60000}}).sort(function(a,b){{return String(b.published_at||"").localeCompare(String(a.published_at||""))}}).slice(0,10);
   document.getElementById("latest").innerHTML=latest.length?latest.map(function(a){{
     var when=a.published_long||a.published_at||"";
     return '<li><a href="'+esc(a.base||"")+'articles/'+encodeURIComponent(a.slug||"")+'/">'+esc(a.title)+'</a> — '+esc(a.discipline)+(when?' · '+esc(when):"")+'</li>';

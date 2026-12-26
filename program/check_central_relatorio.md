@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:59:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:05:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23136
+- catalogo_total: 23154
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:59:43 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19294
+- restantes: 19306
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19294
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19306
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:59:43 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS fraser-redistribution-and-recognition-at-a-benefits-advice-desk
-- titulo: Fraser redistribution and recognition at a benefits advice desk
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fraser-redistribution-and-recognition-at-a-benefits-advice-desk/
+### PASS tibetan-plateau-thermokarst-lakes-near-nagqu-grasslands
+- titulo: Tibetan plateau thermokarst lakes near Nagqu grasslands
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/tibetan-plateau-thermokarst-lakes-near-nagqu-grasslands/
 - erro: nenhum
 
-### PASS foot-and-the-virtues-in-a-community-garden-tended-by-neighbours
-- titulo: Foot and the virtues in a community garden tended by neighbours
+### PASS bergson-duration-inside-a-darkroom-where-prints-develop-slowly
+- titulo: Bergson duration inside a darkroom where prints develop slowly
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/foot-and-the-virtues-in-a-community-garden-tended-by-neighbours/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/bergson-duration-inside-a-darkroom-where-prints-develop-slowly/
 - erro: nenhum
 
-### PASS anderson-relational-equality-in-a-school-admissions-lottery-office
-- titulo: Anderson relational equality in a school admissions lottery office
+### PASS marx-alienation-on-an-assembly-line-packing-toy-trains
+- titulo: Marx alienation on an assembly line packing toy trains
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anderson-relational-equality-in-a-school-admissions-lottery-office/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/marx-alienation-on-an-assembly-line-packing-toy-trains/
 - erro: nenhum
 
-### PASS gettier-luck-in-the-notebook-of-a-birdwatcher-claiming-a-rarity
-- titulo: Gettier luck in the notebook of a birdwatcher claiming a rarity
+### PASS hegel-recognition-between-rival-chess-coaches-at-a-junior-tournament
+- titulo: Hegel recognition between rival chess coaches at a junior tournament
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gettier-luck-in-the-notebook-of-a-birdwatcher-claiming-a-rarity/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/hegel-recognition-between-rival-chess-coaches-at-a-junior-tournament/
 - erro: nenhum
 
-### PASS frege-on-sense-and-reference-beside-twin-signposts-at-a-crossroads
-- titulo: Frege on sense and reference beside twin signposts at a crossroads
+### PASS wollstonecraft-claims-schooling-for-girls-in-a-mill-town-classroom
+- titulo: Wollstonecraft claims schooling for girls in a mill town classroom
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/frege-on-sense-and-reference-beside-twin-signposts-at-a-crossroads/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-claims-schooling-for-girls-in-a-mill-town-classroom/
 - erro: nenhum
 
-### PASS russell-on-denoting-phrases-beside-a-station-clerk-sorting-umbrellas
-- titulo: Russell on denoting phrases beside a station clerk sorting umbrellas
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/russell-on-denoting-phrases-beside-a-station-clerk-sorting-umbrellas/
+### PASS irrawaddy-delta-cyclone-surge-and-embankment-height-near-pyapon
+- titulo: Irrawaddy delta cyclone surge and embankment height near Pyapon
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/irrawaddy-delta-cyclone-surge-and-embankment-height-near-pyapon/
 - erro: nenhum

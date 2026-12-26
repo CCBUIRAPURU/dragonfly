@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:29:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:36:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23330
+- catalogo_total: 23353
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 6
-- falharam: 19
-- restantes: 19398
+- passaram: 5
+- falharam: 20
+- restantes: 19415
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19398
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19415
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,39 @@ Data/hora: 2026-12-26 19:29:38 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets
-- titulo: Kanem Bornu cavalry remounts and Lake Chad shore markets
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets/
-- erro: nenhum
-
-### PASS seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor
-- titulo: Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors
+### FAIL fibre-optic-cable-light-bending-total-internal-reflection-critical-angle
+- titulo: How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor/
-- erro: nenhum
+- url: https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/
+- erro: malformed DOI: 10.1049/e
+- erro: malformed DOI: 10.1049/e
 
-### PASS timurid-charitable-libraries-and-samarkand-paper-workshops
-- titulo: Timurid charitable libraries and Samarkand paper workshops
+### PASS tokugawa-post-station-horse-levies-and-procession-lodging-lists
+- titulo: Tokugawa post station horse levies and procession lodging lists
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/timurid-charitable-libraries-and-samarkand-paper-workshops/
+- url: https://andradepsa.github.io/dragonfly-history/articles/tokugawa-post-station-horse-levies-and-procession-lodging-lists/
 - erro: nenhum
 
-### PASS venetian-arsenal-timber-requisition-in-dalmatian-forests
-- titulo: Venetian arsenal timber requisition in Dalmatian forests
+### PASS joseon-county-schools-and-magistrate-examination-registers
+- titulo: Joseon county schools and magistrate examination registers
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/venetian-arsenal-timber-requisition-in-dalmatian-forests/
+- url: https://andradepsa.github.io/dragonfly-history/articles/joseon-county-schools-and-magistrate-examination-registers/
 - erro: nenhum
 
-### PASS turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation
-- titulo: Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation/
-- erro: nenhum
-
-### PASS ming-military-colony-grain-farms-and-garrison-ration-accounts
-- titulo: Ming military colony grain farms and garrison ration accounts
+### PASS pagan-temple-brick-kilns-and-merit-making-land-donations
+- titulo: Pagan temple brick kilns and merit making land donations
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ming-military-colony-grain-farms-and-garrison-ration-accounts/
+- url: https://andradepsa.github.io/dragonfly-history/articles/pagan-temple-brick-kilns-and-merit-making-land-donations/
+- erro: nenhum
+
+### PASS khmer-baray-reservoirs-and-angkor-corvee-labour-rosters
+- titulo: Khmer baray reservoirs and Angkor corvee labour rosters
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/khmer-baray-reservoirs-and-angkor-corvee-labour-rosters/
+- erro: nenhum
+
+### PASS transformer-humming-twice-mains-frequency-magnetostriction-core-laminations
+- titulo: Why a transformer hums at twice the mains frequency: magnetostriction, Maxwell forces and the vibrating laminated core
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/transformer-humming-twice-mains-frequency-magnetostriction-core-laminations/
 - erro: nenhum

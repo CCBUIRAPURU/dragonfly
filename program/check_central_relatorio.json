@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 19:29:38 -03",
+  "gerado_em": "2026-12-26 19:36:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23330,
+    "catalogo_total": 23353,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 6,
-    "falharam": 19,
-    "restantes": 19398
+    "passaram": 5,
+    "falharam": 20,
+    "restantes": 19415
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19398",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19415",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,26 +365,11 @@
       ]
     },
     {
-      "slug": "kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets",
-      "title": "Kanem Bornu cavalry remounts and Lake Chad shore markets",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor",
-      "title": "Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors",
+      "slug": "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle",
+      "title": "How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor/",
-      "status": "PASS",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/",
+      "status": "FAIL",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -392,13 +377,16 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "malformed DOI: 10.1049/e",
+        "malformed DOI: 10.1049/e"
+      ]
     },
     {
-      "slug": "timurid-charitable-libraries-and-samarkand-paper-workshops",
-      "title": "Timurid charitable libraries and Samarkand paper workshops",
+      "slug": "tokugawa-post-station-horse-levies-and-procession-lodging-lists",
+      "title": "Tokugawa post station horse levies and procession lodging lists",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/timurid-charitable-libraries-and-samarkand-paper-workshops/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tokugawa-post-station-horse-levies-and-procession-lodging-lists/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "venetian-arsenal-timber-requisition-in-dalmatian-forests",
-      "title": "Venetian arsenal timber requisition in Dalmatian forests",
+      "slug": "joseon-county-schools-and-magistrate-examination-registers",
+      "title": "Joseon county schools and magistrate examination registers",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-arsenal-timber-requisition-in-dalmatian-forests/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/joseon-county-schools-and-magistrate-examination-registers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,25 +413,40 @@
       "erros": []
     },
     {
-      "slug": "turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation",
-      "title": "Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ming-military-colony-grain-farms-and-garrison-ration-accounts",
-      "title": "Ming military colony grain farms and garrison ration accounts",
+      "slug": "pagan-temple-brick-kilns-and-merit-making-land-donations",
+      "title": "Pagan temple brick kilns and merit making land donations",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ming-military-colony-grain-farms-and-garrison-ration-accounts/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pagan-temple-brick-kilns-and-merit-making-land-donations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "khmer-baray-reservoirs-and-angkor-corvee-labour-rosters",
+      "title": "Khmer baray reservoirs and Angkor corvee labour rosters",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/khmer-baray-reservoirs-and-angkor-corvee-labour-rosters/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "transformer-humming-twice-mains-frequency-magnetostriction-core-laminations",
+      "title": "Why a transformer hums at twice the mains frequency: magnetostriction, Maxwell forces and the vibrating laminated core",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/transformer-humming-twice-mains-frequency-magnetostriction-core-laminations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

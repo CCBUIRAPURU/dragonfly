@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:57:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:05:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22874
+- catalogo_total: 22875
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:57:44 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19148
+- restantes: 19141
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19148
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19141
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:57:44 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS royal-missi-inspections-and-demesne-accounts-in-frankish-estates
-- titulo: Royal missi inspections and demesne accounts in Frankish estates
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/royal-missi-inspections-and-demesne-accounts-in-frankish-estates/
+### PASS interval-tree-scheduling-for-telescope-dome-slots-shared-by-amateur-astronomy-clubs
+- titulo: Interval tree scheduling for telescope dome slots shared by amateur astronomy clubs
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/interval-tree-scheduling-for-telescope-dome-slots-shared-by-amateur-astronomy-clubs/
 - erro: nenhum
 
-### PASS storm-drain-crews-culverts-flooded-streets-brazil-1880-1970
-- titulo: When the Street Becomes a River: Storm Drain Crews, Culverts and Flooded Districts in Brazil, 1880-1970
+### PASS water-meter-readers-billing-disputes-brazilian-cities-1900-1970
+- titulo: Reading the Dial: Water Meter Readers, Household Bills and Disputed Consumption in Brazilian Cities, 1900-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/storm-drain-crews-culverts-flooded-streets-brazil-1880-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/water-meter-readers-billing-disputes-brazilian-cities-1900-1970/
 - erro: nenhum
 
-### PASS electric-streetlight-maintenance-crews-brazilian-cities-1900-1970
-- titulo: Changing the Bulbs of Modernity: Electric Streetlight Maintenance Crews in Brazilian Cities, 1900-1970
+### PASS universal-postal-union-berne-single-postal-territory-1874-1914
+- titulo: Diplomacy by Delivery: The Universal Postal Union, Berne and the Single Postal Territory, 1874-1914
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/electric-streetlight-maintenance-crews-brazilian-cities-1900-1970/
+- url: https://andradepsa.github.io/dragonfly-history/articles/universal-postal-union-berne-single-postal-territory-1874-1914/
 - erro: nenhum
 
-### PASS public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960
-- titulo: Soap, Steam and Supervision: Public Bathhouse Attendants and Municipal Washhouses in Brazil, 1880-1960
+### PASS international-meteorological-organization-weather-telegraph-codes-1873-1939
+- titulo: Diplomacy by Observation: The International Meteorological Organization, Weather Codes and Telegraphy, 1873-1939
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/international-meteorological-organization-weather-telegraph-codes-1873-1939/
 - erro: nenhum
 
-### PASS paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960
-- titulo: Setting Stone, Rolling Asphalt: Paving Gangs and Municipal Roads in Brazilian Cities, 1850-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960/
+### PASS korsgaard-on-self-constitution-beside-a-monk-keeping-a-dawn-rule
+- titulo: Korsgaard on self constitution beside a monk keeping a dawn rule
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/korsgaard-on-self-constitution-beside-a-monk-keeping-a-dawn-rule/
 - erro: nenhum
 
-### PASS gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960
-- titulo: Hands That Open the Earth: Gravediggers, Exhumations and Ossuaries in Brazilian Municipal Cemeteries, 1850-1960
+### PASS haffkine-plague-vaccine-bombay-colonial-medicine-1896-1902
+- titulo: Diplomacy by Inoculation: Haffkine Plague Vaccine, Bombay and Colonial Medicine, 1896-1902
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/haffkine-plague-vaccine-bombay-colonial-medicine-1896-1902/
 - erro: nenhum
 
-### PASS electric-tram-substation-attendants-power-brazil-1892-1965
-- titulo: The Hum Behind the Tram: Substation Attendants, Rotary Converters and Urban Power in Brazil, 1892-1965
+### PASS carte-du-ciel-astrographic-catalogue-observatory-cooperation-1887-1914
+- titulo: Dividing the Sky: The Carte du Ciel, Astrographic Catalogue and Observatory Cooperation, 1887-1914
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/electric-tram-substation-attendants-power-brazil-1892-1965/
+- url: https://andradepsa.github.io/dragonfly-history/articles/carte-du-ciel-astrographic-catalogue-observatory-cooperation-1887-1914/
 - erro: nenhum
 
-### PASS sewer-inspectors-manhole-flushing-crews-brazil-1889-1960
-- titulo: Below the Pavement: Sewer Inspectors, Manhole Crews and Flushing Gangs in Brazilian Cities, 1889-1960
+### PASS league-nations-health-organisation-rajchman-standardisation-1921-1939
+- titulo: Diplomacy by Standardisation: The League of Nations Health Organisation, Rajchman and Epidemic Intelligence, 1921-1939
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sewer-inspectors-manhole-flushing-crews-brazil-1889-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/league-nations-health-organisation-rajchman-standardisation-1921-1939/
 - erro: nenhum

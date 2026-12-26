@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:49:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:55:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22747
+- catalogo_total: 22752
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:49:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19109
+- restantes: 19106
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19109
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19106
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:49:47 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS baruch-plan-1946-international-control-atomic-energy-veto
-- titulo: The Baruch Plan of 1946: International Control of Atomic Energy and the Veto
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/baruch-plan-1946-international-control-atomic-energy-veto/
+### PASS house-clearance-english-probate-sensitivity-valuation-waste-notes
+- titulo: House Clearance English: Probate Sensitivity, Valuation Talk and Waste Transfer Notes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/house-clearance-english-probate-sensitivity-valuation-waste-notes/
 - erro: nenhum
 
-### PASS haber-bosch-ammonia-synthesis-1909-1913-nitrogen-food-explosives
-- titulo: Haber-Bosch Ammonia Synthesis, 1909-1913: Nitrogen, Food and Explosives
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/haber-bosch-ammonia-synthesis-1909-1913-nitrogen-food-explosives/
-- erro: nenhum
-
-### PASS treaty-tlatelolco-1967-latin-america-nuclear-weapon-free-zone
-- titulo: The Treaty of Tlatelolco in 1967: Latin America as a Nuclear-Weapon-Free Zone
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-tlatelolco-1967-latin-america-nuclear-weapon-free-zone/
-- erro: nenhum
-
-### PASS para-mim-and-the-pronoun-choice-signalling-a-personal-view
-- titulo: Para mim and the pronoun choice signalling a personal view
+### PASS o-fato-e-que-and-the-fact-opener-that-prepares-an-unwelcome-truth
+- titulo: O fato e que and the fact opener that prepares an unwelcome truth
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/para-mim-and-the-pronoun-choice-signalling-a-personal-view/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/o-fato-e-que-and-the-fact-opener-that-prepares-an-unwelcome-truth/
 - erro: nenhum
 
-### PASS geneva-accords-1954-vietnam-partition-elections-dien-bien-phu
-- titulo: The Geneva Accords of 1954: Vietnam Partition, Promised Elections and Dien Bien Phu
+### PASS romanov-census-revisions-and-serf-households-in-tver-province
+- titulo: Romanov census revisions and serf households in Tver province
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/geneva-accords-1954-vietnam-partition-elections-dien-bien-phu/
+- url: https://andradepsa.github.io/dragonfly-history/articles/romanov-census-revisions-and-serf-households-in-tver-province/
 - erro: nenhum
 
-### PASS o-pessoal-and-the-collective-noun-that-gathers-a-group-warmly
-- titulo: O pessoal and the collective noun that gathers a group warmly
+### PASS por-causa-de-and-the-reason-marker-spoken-plainly-after-a-setback
+- titulo: Por causa de and the reason marker spoken plainly after a setback
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/o-pessoal-and-the-collective-noun-that-gathers-a-group-warmly/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-causa-de-and-the-reason-marker-spoken-plainly-after-a-setback/
 - erro: nenhum
 
-### PASS tanto-quanto-and-the-equal-measure-compared-without-a-winner
-- titulo: Tanto quanto and the equal measure compared without a winner
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tanto-quanto-and-the-equal-measure-compared-without-a-winner/
+### PASS pruning-dead-rose-stems-back-to-healthy-wood
+- titulo: Pruning dead rose stems back to healthy wood
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-dead-rose-stems-back-to-healthy-wood/
 - erro: nenhum
 
-### PASS attention-head-pruning-for-on-device-bird-call-classification-in-wetland-reserves
-- titulo: Attention head pruning for on device bird call sorting in wetland reserves
+### PASS vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors
+- titulo: Vector clock pruning for collaborative tide chart annotation by sailing instructors
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/attention-head-pruning-for-on-device-bird-call-classification-in-wetland-reserves/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors/
+- erro: nenhum
+
+### PASS grandmothers-running-a-school-gate-rota-across-a-housing-estate
+- titulo: Grandmothers running a school gate rota across a housing estate
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/grandmothers-running-a-school-gate-rota-across-a-housing-estate/
+- erro: nenhum
+
+### PASS bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order
+- titulo: Bretton Woods in 1944: The IMF, the World Bank and the Dollar Order
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order/
 - erro: nenhum

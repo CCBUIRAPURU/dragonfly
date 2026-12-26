@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:51:41 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:57:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22870
+- catalogo_total: 22874
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:51:41 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19152
+- restantes: 19148
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19152
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19148
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:51:41 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS logo-mais-and-the-near-future-promised-without-a-clock
-- titulo: Logo mais and the near future promised without a clock
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/logo-mais-and-the-near-future-promised-without-a-clock/
+### PASS royal-missi-inspections-and-demesne-accounts-in-frankish-estates
+- titulo: Royal missi inspections and demesne accounts in Frankish estates
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/royal-missi-inspections-and-demesne-accounts-in-frankish-estates/
 - erro: nenhum
 
-### PASS de-repente-and-the-sudden-turn-that-breaks-a-calm-scene
-- titulo: De repente and the sudden turn that breaks a calm scene
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-repente-and-the-sudden-turn-that-breaks-a-calm-scene/
+### PASS storm-drain-crews-culverts-flooded-streets-brazil-1880-1970
+- titulo: When the Street Becomes a River: Storm Drain Crews, Culverts and Flooded Districts in Brazil, 1880-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/storm-drain-crews-culverts-flooded-streets-brazil-1880-1970/
 - erro: nenhum
 
-### PASS ryle-category-mistake-during-a-visitor-tour-around-a-university
-- titulo: Ryle category mistake during a visitor tour around a university
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ryle-category-mistake-during-a-visitor-tour-around-a-university/
+### PASS electric-streetlight-maintenance-crews-brazilian-cities-1900-1970
+- titulo: Changing the Bulbs of Modernity: Electric Streetlight Maintenance Crews in Brazilian Cities, 1900-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/electric-streetlight-maintenance-crews-brazilian-cities-1900-1970/
 - erro: nenhum
 
-### PASS em-troca-de-and-the-exchange-frame-balancing-favour-against-favour
-- titulo: Em troca de and the exchange frame balancing favour against favour
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-troca-de-and-the-exchange-frame-balancing-favour-against-favour/
+### PASS public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960
+- titulo: Soap, Steam and Supervision: Public Bathhouse Attendants and Municipal Washhouses in Brazil, 1880-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960/
 - erro: nenhum
 
-### PASS kneading-bread-dough-until-smooth-and-elastic
-- titulo: Kneading bread dough until smooth and elastic
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/kneading-bread-dough-until-smooth-and-elastic/
+### PASS paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960
+- titulo: Setting Stone, Rolling Asphalt: Paving Gangs and Municipal Roads in Brazilian Cities, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960/
 - erro: nenhum
 
-### PASS quic-stream-multiplexing-for-harbour-webcam-feeds-over-lossy-marina-wifi
-- titulo: QUIC stream multiplexing for harbour webcam feeds over lossy marina wireless
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-stream-multiplexing-for-harbour-webcam-feeds-over-lossy-marina-wifi/
+### PASS gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960
+- titulo: Hands That Open the Earth: Gravediggers, Exhumations and Ossuaries in Brazilian Municipal Cemeteries, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960/
 - erro: nenhum
 
-### PASS anscombe-on-intention-when-a-surgeon-describes-one-incision-two-ways
-- titulo: Anscombe on intention when a surgeon describes one incision two ways
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anscombe-on-intention-when-a-surgeon-describes-one-incision-two-ways/
+### PASS electric-tram-substation-attendants-power-brazil-1892-1965
+- titulo: The Hum Behind the Tram: Substation Attendants, Rotary Converters and Urban Power in Brazil, 1892-1965
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/electric-tram-substation-attendants-power-brazil-1892-1965/
 - erro: nenhum
 
-### PASS checking-whether-eggs-remain-fresh-in-a-bowl-of-water
-- titulo: Checking whether eggs remain fresh in a bowl of water
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/checking-whether-eggs-remain-fresh-in-a-bowl-of-water/
+### PASS sewer-inspectors-manhole-flushing-crews-brazil-1889-1960
+- titulo: Below the Pavement: Sewer Inspectors, Manhole Crews and Flushing Gangs in Brazilian Cities, 1889-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/sewer-inspectors-manhole-flushing-crews-brazil-1889-1960/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:51:41 -03",
+  "gerado_em": "2026-12-26 15:57:44 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22870,
+    "catalogo_total": 22874,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19152
+    "restantes": 19148
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19152",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19148",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "logo-mais-and-the-near-future-promised-without-a-clock",
-      "title": "Logo mais and the near future promised without a clock",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/logo-mais-and-the-near-future-promised-without-a-clock/",
+      "slug": "royal-missi-inspections-and-demesne-accounts-in-frankish-estates",
+      "title": "Royal missi inspections and demesne accounts in Frankish estates",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/royal-missi-inspections-and-demesne-accounts-in-frankish-estates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "de-repente-and-the-sudden-turn-that-breaks-a-calm-scene",
-      "title": "De repente and the sudden turn that breaks a calm scene",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-repente-and-the-sudden-turn-that-breaks-a-calm-scene/",
+      "slug": "storm-drain-crews-culverts-flooded-streets-brazil-1880-1970",
+      "title": "When the Street Becomes a River: Storm Drain Crews, Culverts and Flooded Districts in Brazil, 1880-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/storm-drain-crews-culverts-flooded-streets-brazil-1880-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "ryle-category-mistake-during-a-visitor-tour-around-a-university",
-      "title": "Ryle category mistake during a visitor tour around a university",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ryle-category-mistake-during-a-visitor-tour-around-a-university/",
+      "slug": "electric-streetlight-maintenance-crews-brazilian-cities-1900-1970",
+      "title": "Changing the Bulbs of Modernity: Electric Streetlight Maintenance Crews in Brazilian Cities, 1900-1970",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/electric-streetlight-maintenance-crews-brazilian-cities-1900-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "em-troca-de-and-the-exchange-frame-balancing-favour-against-favour",
-      "title": "Em troca de and the exchange frame balancing favour against favour",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-troca-de-and-the-exchange-frame-balancing-favour-against-favour/",
+      "slug": "public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960",
+      "title": "Soap, Steam and Supervision: Public Bathhouse Attendants and Municipal Washhouses in Brazil, 1880-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "kneading-bread-dough-until-smooth-and-elastic",
-      "title": "Kneading bread dough until smooth and elastic",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/kneading-bread-dough-until-smooth-and-elastic/",
+      "slug": "paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960",
+      "title": "Setting Stone, Rolling Asphalt: Paving Gangs and Municipal Roads in Brazilian Cities, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "quic-stream-multiplexing-for-harbour-webcam-feeds-over-lossy-marina-wifi",
-      "title": "QUIC stream multiplexing for harbour webcam feeds over lossy marina wireless",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quic-stream-multiplexing-for-harbour-webcam-feeds-over-lossy-marina-wifi/",
+      "slug": "gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960",
+      "title": "Hands That Open the Earth: Gravediggers, Exhumations and Ossuaries in Brazilian Municipal Cemeteries, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "anscombe-on-intention-when-a-surgeon-describes-one-incision-two-ways",
-      "title": "Anscombe on intention when a surgeon describes one incision two ways",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anscombe-on-intention-when-a-surgeon-describes-one-incision-two-ways/",
+      "slug": "electric-tram-substation-attendants-power-brazil-1892-1965",
+      "title": "The Hum Behind the Tram: Substation Attendants, Rotary Converters and Urban Power in Brazil, 1892-1965",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/electric-tram-substation-attendants-power-brazil-1892-1965/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "checking-whether-eggs-remain-fresh-in-a-bowl-of-water",
-      "title": "Checking whether eggs remain fresh in a bowl of water",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/checking-whether-eggs-remain-fresh-in-a-bowl-of-water/",
+      "slug": "sewer-inspectors-manhole-flushing-crews-brazil-1889-1960",
+      "title": "Below the Pavement: Sewer Inspectors, Manhole Crews and Flushing Gangs in Brazilian Cities, 1889-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/sewer-inspectors-manhole-flushing-crews-brazil-1889-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

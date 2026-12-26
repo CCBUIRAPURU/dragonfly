@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 22870,
+  "catalog_total": 22874,
   "checked_total": 18621,
-  "failed": 14908,
-  "passed": 3713,
-  "remaining_never_checked": 4249,
-  "updated_at": "2026-12-26T18:51:41Z"
+  "failed": 14900,
+  "passed": 3721,
+  "remaining_never_checked": 4253,
+  "updated_at": "2026-12-26T18:57:44Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -53451,7 +53451,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57168,7 +57168,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67885,7 +67885,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -71163,27 +71163,23 @@
    "title": "Electric scooter range on cold mornings along a commuter route"
   },
   "electric-streetlight-maintenance-crews-brazilian-cities-1900-1970": {
-   "central_url": "https://d-fly.pages.dev/articles/electric-streetlight-maintenance-crews-brazilian-cities-1900-1970/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/electric-streetlight-maintenance-crews-brazilian-cities-1900-1970/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/electric-streetlight-maintenance-crews-brazilian-cities-1900-1970/"
-   ],
+   "errors": [],
    "fingerprint": "1f06528e2cb68f95",
    "published_at": "2026-12-23T08:51:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Changing the Bulbs of Modernity: Electric Streetlight Maintenance Crews in Brazilian Cities, 1900-1970"
   },
   "electric-tram-substation-attendants-power-brazil-1892-1965": {
-   "central_url": "https://d-fly.pages.dev/articles/electric-tram-substation-attendants-power-brazil-1892-1965/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/electric-tram-substation-attendants-power-brazil-1892-1965/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/electric-tram-substation-attendants-power-brazil-1892-1965/"
-   ],
+   "errors": [],
    "fingerprint": "f40e0a0b59558823",
    "published_at": "2026-12-23T08:49:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Hum Behind the Tram: Substation Attendants, Rotary Converters and Urban Power in Brazil, 1892-1965"
   },
   "electric-trams-british-concession-recife-1914-1954": {
@@ -82038,7 +82034,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91343,7 +91339,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91592,7 +91588,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -92898,15 +92894,13 @@
    "title": "Grave diggers sexton fees and the pauper graves of the parish churchyard"
   },
   "gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960": {
-   "central_url": "https://d-fly.pages.dev/articles/gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960/"
-   ],
+   "errors": [],
    "fingerprint": "6e7ba6409af198fd",
    "published_at": "2026-12-23T08:49:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hands That Open the Earth: Gravediggers, Exhumations and Ossuaries in Brazilian Municipal Cemeteries, 1850-1960"
   },
   "gravediggers-opening-a-grave-in-frozen-churchyard-soil": {
@@ -95073,7 +95067,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -130727,7 +130721,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -146534,15 +146528,13 @@
    "title": "Pauson Khand cycloaddition of enyne with carbon monoxide toward cyclopentenone"
   },
   "paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960": {
-   "central_url": "https://d-fly.pages.dev/articles/paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/paving-gangs-cobblestones-asphalt-municipal-roads-brazil-1850-1960/"
-   ],
+   "errors": [],
    "fingerprint": "768436f6e5709f5a",
    "published_at": "2026-12-23T08:50:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Setting Stone, Rolling Asphalt: Paving Gangs and Municipal Roads in Brazilian Cities, 1850-1960"
   },
   "pawnbrokers-english-pledge-valuations-redemption-periods-unclaimed-goods": {
@@ -159050,15 +159042,13 @@
    "title": "Public Art and Street Art: Walls, Memory and Contested City Space"
   },
   "public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960": {
-   "central_url": "https://d-fly.pages.dev/articles/public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/public-bathhouse-attendants-municipal-washhouses-brazil-1880-1960/"
-   ],
+   "errors": [],
    "fingerprint": "fad8541c4bb3ceb5",
    "published_at": "2026-12-23T08:51:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Soap, Steam and Supervision: Public Bathhouse Attendants and Municipal Washhouses in Brazil, 1880-1960"
   },
   "public-broadcasting-independence-funding-editorial-freedom": {
@@ -161711,7 +161701,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -171675,15 +171665,13 @@
    "title": "The Royal Geographical Society in London: Expedition Sponsorship, Map Rooms and Imperial Knowledge, 1830-1870"
   },
   "royal-missi-inspections-and-demesne-accounts-in-frankish-estates": {
-   "central_url": "https://d-fly.pages.dev/articles/royal-missi-inspections-and-demesne-accounts-in-frankish-estates/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/royal-missi-inspections-and-demesne-accounts-in-frankish-estates/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/royal-missi-inspections-and-demesne-accounts-in-frankish-estates/"
-   ],
+   "errors": [],
    "fingerprint": "84d8f8ca1a530b55",
    "published_at": "2026-12-23T08:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Royal missi inspections and demesne accounts in Frankish estates"
   },
   "royal-poinciana-flame-flowers-shade": {
@@ -174294,7 +174282,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178415,7 +178403,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -180194,7 +180182,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -180548,15 +180536,13 @@
    "title": "Sewage treatment reed beds odour complaints and the wetland birds that colonise"
   },
   "sewer-inspectors-manhole-flushing-crews-brazil-1889-1960": {
-   "central_url": "https://d-fly.pages.dev/articles/sewer-inspectors-manhole-flushing-crews-brazil-1889-1960/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sewer-inspectors-manhole-flushing-crews-brazil-1889-1960/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/sewer-inspectors-manhole-flushing-crews-brazil-1889-1960/"
-   ],
+   "errors": [],
    "fingerprint": "6b420f0800f001d9",
    "published_at": "2026-12-23T08:49:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Below the Pavement: Sewer Inspectors, Manhole Crews and Flushing Gangs in Brazilian Cities, 1889-1960"
   },
   "sewing-a-loose-button-onto-a-school-shirt-securely": {
@@ -183655,7 +183641,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -191983,15 +191969,13 @@
    "title": "Storm Damage Reporting in English: Fallen Trees and Power Lines"
   },
   "storm-drain-crews-culverts-flooded-streets-brazil-1880-1970": {
-   "central_url": "https://d-fly.pages.dev/articles/storm-drain-crews-culverts-flooded-streets-brazil-1880-1970/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/storm-drain-crews-culverts-flooded-streets-brazil-1880-1970/",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/storm-drain-crews-culverts-flooded-streets-brazil-1880-1970/"
-   ],
+   "errors": [],
    "fingerprint": "5ef07aeb4686f835",
    "published_at": "2026-12-23T08:52:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the Street Becomes a River: Storm Drain Crews, Culverts and Flooded Districts in Brazil, 1880-1970"
   },
   "storm-surge-coastal-flooding-risk": {
@@ -203696,7 +203680,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -208257,7 +208241,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -208858,7 +208842,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209675,7 +209659,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T18:51:41Z",
+   "checked_at": "2026-12-26T18:57:44Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",

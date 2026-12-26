@@ -22,7 +22,45 @@ permissions:
 # deadlocks the run. The job-level group below is a different name, so it
 # still serializes direct central runs without colliding with the caller.
 jobs:
+  forward-volume:
+    # Virada 1GB (Paulo 2026-12-26): Worker velho manda para volume 1;
+    # se este repo nao e o ativo, encaminha inbox ao ativo e nao publica aqui.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      forwarded: ${{ steps.forward.outputs.forwarded }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          ref: main
+      - name: Check out the single central pattern (fresh every run)
+        uses: actions/checkout@v4
+        with:
+          repository: andradepsa/dragonfly
+          ref: ${{ github.repository == 'andradepsa/dragonfly' && github.sha || 'main' }}
+          path: .dragonfly-pattern
+      - {uses: actions/setup-python@v5, with: {python-version: '3.12'}}
+      - name: Encaminhar inbox ao volume ativo se este repo encheu (virada 1GB)
+        id: forward
+        env:
+          CENTRAL_SYNC_TOKEN: ${{ secrets.CENTRAL_SYNC_TOKEN }}
+          DRAGONFLY_VOLUME_TOKEN: ${{ secrets.DRAGONFLY_VOLUME_TOKEN }}
+          DRAGONFLY_ROOT: ${{ github.workspace }}
+        run: python3 .dragonfly-pattern/program/forward_inbox.py
+      - name: Registrar remocao da inbox encaminhada
+        if: steps.forward.outputs.forwarded == 'true'
+        run: |
+          git config user.name "dragonfly-bot"
+          git config user.email "actions@github.com"
+          git add -A article-inbox
+          if git diff --cached --quiet; then echo "nada encaminhado para registrar"; exit 0; fi
+          git commit -m "virada 1GB: inbox encaminhada ao volume ativo [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 20; done
+          exit 1
   publish:
+    needs: forward-volume
+    if: needs.forward-volume.outputs.forwarded != 'true'
     concurrency:
       group: dragonfly-publish-job-${{ github.repository }}
       cancel-in-progress: false

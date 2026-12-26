@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:41:56 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:47:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:41:56 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19441
+- restantes: 19436
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19441
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19436
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:41:56 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS library-regulars-claiming-morning-newspapers-by-an-unwritten-rota
-- titulo: Library regulars claiming morning newspapers by an unwritten rota
+### PASS pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day
+- titulo: Pigeon fanciers timing their birds home on a windy race day
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/library-regulars-claiming-morning-newspapers-by-an-unwritten-rota/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day/
 - erro: nenhum
 
-### PASS lifeboat-crew-members-launching-on-practice-at-high-tide
-- titulo: Lifeboat crew members launching on practice at high tide
+### PASS playground-parents-negotiating-swing-turns-on-a-busy-afternoon
+- titulo: Playground parents negotiating swing turns on a busy afternoon
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-crew-members-launching-on-practice-at-high-tide/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/playground-parents-negotiating-swing-turns-on-a-busy-afternoon/
 - erro: nenhum
 
-### PASS motorway-truck-drivers-cooking-supper-beside-their-parked-cabs
-- titulo: Motorway truck drivers cooking supper beside their parked cabs
+### PASS polling-station-tellers-from-rival-parties-sharing-one-umbrella
+- titulo: Polling station tellers from rival parties sharing one umbrella
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/motorway-truck-drivers-cooking-supper-beside-their-parked-cabs/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/polling-station-tellers-from-rival-parties-sharing-one-umbrella/
 - erro: nenhum
 
-### PASS office-cleaners-timing-their-rounds-around-lawyers-working-late
-- titulo: Workplace cleaners timing their rounds around lawyers working late
+### PASS prison-visitors-queueing-for-security-checks-on-a-visiting-morning
+- titulo: Prison visitors queueing for security checks on a visiting morning
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/office-cleaners-timing-their-rounds-around-lawyers-working-late/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/prison-visitors-queueing-for-security-checks-on-a-visiting-morning/
 - erro: nenhum
 
-### PASS parkrun-volunteers-scanning-finish-barcodes-with-frozen-fingers
-- titulo: Parkrun volunteers scanning race barcodes with cold hands
+### PASS rowing-club-crews-carrying-boats-down-to-the-river-at-sunrise
+- titulo: Rowing club crews carrying boats down to the river at sunrise
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/parkrun-volunteers-scanning-finish-barcodes-with-frozen-fingers/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/rowing-club-crews-carrying-boats-down-to-the-river-at-sunrise/
 - erro: nenhum

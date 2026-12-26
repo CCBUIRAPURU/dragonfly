@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:11:05 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:19:53 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23155
+- catalogo_total: 23184
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:11:05 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19301
+- restantes: 19324
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19301
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19324
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:11:05 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS hobbes-leviathan-read-by-harbour-wardens-after-a-disturbance
-- titulo: Hobbes Leviathan read by harbour wardens after a disturbance
+### PASS anselm-and-the-greatest-conceivable-being-above-a-cathedral-scaffold
+- titulo: Anselm and the greatest conceivable being above a cathedral scaffold
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/hobbes-leviathan-read-by-harbour-wardens-after-a-disturbance/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-and-the-greatest-conceivable-being-above-a-cathedral-scaffold/
 - erro: nenhum
 
-### PASS machiavelli-virtu-during-a-mayoral-recount-in-a-sports-hall
-- titulo: Machiavelli virtu during a mayoral recount in a sports hall
+### PASS boethius-consoles-a-prisoner-awaiting-an-appeal-hearing
+- titulo: Boethius consoles a prisoner awaiting an appeal hearing
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/machiavelli-virtu-during-a-mayoral-recount-in-a-sports-hall/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/boethius-consoles-a-prisoner-awaiting-an-appeal-hearing/
 - erro: nenhum
 
-### PASS ockham-razor-in-the-hands-of-a-watch-repairer-sorting-gears
-- titulo: Ockham razor in the hands of a watch repairer sorting gears
+### PASS what-epicurus-taught-a-night-baker-about-fearing-death
+- titulo: What Epicurus taught a night baker about fearing death
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-razor-in-the-hands-of-a-watch-repairer-sorting-gears/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/what-epicurus-taught-a-night-baker-about-fearing-death/
 - erro: nenhum
 
-### PASS aquinas-natural-law-meets-a-fisheries-inspector-checking-catches
-- titulo: Aquinas natural law meets a fisheries inspector checking catches
+### PASS frozen-lake-surveyors-test-parmenides-on-unchanging-being
+- titulo: Frozen lake surveyors test Parmenides on unchanging being
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/aquinas-natural-law-meets-a-fisheries-inspector-checking-catches/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/frozen-lake-surveyors-test-parmenides-on-unchanging-being/
 - erro: nenhum
 
-### PASS white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores
-- titulo: Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores/
+### PASS brooks-alberta-pond-basins-and-nesting-cover-for-ducks
+- titulo: Brooks Alberta pond basins and nesting cover for ducks
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/brooks-alberta-pond-basins-and-nesting-cover-for-ducks/
 - erro: nenhum
 
-### PASS aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission
-- titulo: Why aurora curtains glow green and red near the poles: solar wind, magnetosphere and oxygen emission
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission/
+### PASS a-ferrywoman-crossing-at-dawn-reads-heraclitus-on-universal-flux
+- titulo: A ferrywoman crossing at dawn reads Heraclitus on universal flux
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-ferrywoman-crossing-at-dawn-reads-heraclitus-on-universal-flux/
 - erro: nenhum

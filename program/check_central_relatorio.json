@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 18:42:18 -03",
+  "gerado_em": "2026-12-26 18:49:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23221,
+    "catalogo_total": 23243,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19337
+    "restantes": 19353
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19337",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19353",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "football-stewards-guiding-away-fans-toward-the-station-after-a-derby",
-      "title": "Football stewards guiding away fans toward the station after a derby",
+      "slug": "emergency-dispatchers-calming-callers-while-ambulances-roll",
+      "title": "Emergency dispatchers calming callers while ambulances roll",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/football-stewards-guiding-away-fans-toward-the-station-after-a-derby/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/emergency-dispatchers-calming-callers-while-ambulances-roll/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "memorial-masons-carving-names-into-granite-headstones",
-      "title": "Memorial masons carving names into granite headstones",
+      "slug": "parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies",
+      "title": "Parcel locker technicians clearing jammed doors in apartment lobbies",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/memorial-masons-carving-names-into-granite-headstones/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "ice-sculptors-carving-swans-for-winter-hotel-banquets",
-      "title": "Ice sculptors carving swans for winter hotel banquets",
+      "slug": "bicycle-couriers-swapping-route-warnings-at-a-city-junction",
+      "title": "Bicycle couriers swapping route warnings at a city junction",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/ice-sculptors-carving-swans-for-winter-hotel-banquets/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/bicycle-couriers-swapping-route-warnings-at-a-city-junction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "window-cleaners-descending-office-towers-on-rope-access-rigs",
-      "title": "Window cleaners descending tower towers on rope access rigs",
+      "slug": "toll-booth-operators-waving-night-lorries-through-a-motorway-plaza",
+      "title": "Toll booth operators waving night lorries through a motorway plaza",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/window-cleaners-descending-office-towers-on-rope-access-rigs/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/toll-booth-operators-waving-night-lorries-through-a-motorway-plaza/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "amazon-varzea-lakes-and-seasonal-water-level-near-manaus",
-      "title": "Amazon varzea lakes and seasonal water level near Manaus",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/amazon-varzea-lakes-and-seasonal-water-level-near-manaus/",
+      "slug": "fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage",
+      "title": "Fricker and epistemic injustice beside a patient describing pain at triage",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "horse-grooms-braiding-manes-before-dawn-at-a-showground",
-      "title": "Horse grooms braiding manes before dawn at a showground",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/horse-grooms-braiding-manes-before-dawn-at-a-showground/",
+      "slug": "lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide",
+      "title": "Lucretius and the swerve beside billiard players watching balls collide",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

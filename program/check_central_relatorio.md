@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:42:18 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:49:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23221
+- catalogo_total: 23243
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:42:18 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19337
+- restantes: 19353
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19337
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19353
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:42:18 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS football-stewards-guiding-away-fans-toward-the-station-after-a-derby
-- titulo: Football stewards guiding away fans toward the station after a derby
+### PASS emergency-dispatchers-calming-callers-while-ambulances-roll
+- titulo: Emergency dispatchers calming callers while ambulances roll
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/football-stewards-guiding-away-fans-toward-the-station-after-a-derby/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/emergency-dispatchers-calming-callers-while-ambulances-roll/
 - erro: nenhum
 
-### PASS memorial-masons-carving-names-into-granite-headstones
-- titulo: Memorial masons carving names into granite headstones
+### PASS parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies
+- titulo: Parcel locker technicians clearing jammed doors in apartment lobbies
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/memorial-masons-carving-names-into-granite-headstones/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies/
 - erro: nenhum
 
-### PASS ice-sculptors-carving-swans-for-winter-hotel-banquets
-- titulo: Ice sculptors carving swans for winter hotel banquets
+### PASS bicycle-couriers-swapping-route-warnings-at-a-city-junction
+- titulo: Bicycle couriers swapping route warnings at a city junction
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/ice-sculptors-carving-swans-for-winter-hotel-banquets/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/bicycle-couriers-swapping-route-warnings-at-a-city-junction/
 - erro: nenhum
 
-### PASS window-cleaners-descending-office-towers-on-rope-access-rigs
-- titulo: Window cleaners descending tower towers on rope access rigs
+### PASS toll-booth-operators-waving-night-lorries-through-a-motorway-plaza
+- titulo: Toll booth operators waving night lorries through a motorway plaza
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/window-cleaners-descending-office-towers-on-rope-access-rigs/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/toll-booth-operators-waving-night-lorries-through-a-motorway-plaza/
 - erro: nenhum
 
-### PASS amazon-varzea-lakes-and-seasonal-water-level-near-manaus
-- titulo: Amazon varzea lakes and seasonal water level near Manaus
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/amazon-varzea-lakes-and-seasonal-water-level-near-manaus/
+### PASS fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage
+- titulo: Fricker and epistemic injustice beside a patient describing pain at triage
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage/
 - erro: nenhum
 
-### PASS horse-grooms-braiding-manes-before-dawn-at-a-showground
-- titulo: Horse grooms braiding manes before dawn at a showground
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/horse-grooms-braiding-manes-before-dawn-at-a-showground/
+### PASS lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide
+- titulo: Lucretius and the swerve beside billiard players watching balls collide
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide/
 - erro: nenhum

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:06:35 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:12:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22786
+- catalogo_total: 22803
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:06:35 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19124
+- restantes: 19133
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19124
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19133
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:06:35 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS women-coffee-sorters-catadeiras-santos-warehouses-1880-1950
-- titulo: Sorting the Harvest by Hand: Women Coffee Sorters in Santos Warehouses, 1880-1950
+### PASS kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500
+- titulo: Gold, Ivory and Coral Stone: Kilwa and Swahili Coast Trade, 1000-1500
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/women-coffee-sorters-catadeiras-santos-warehouses-1880-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500/
 - erro: nenhum
 
-### PASS logo-ali-and-the-near-place-pointed-at-with-casual-certainty
-- titulo: Logo ali and the near place pointed at with casual certainty
+### PASS malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641
+- titulo: Waiting for the Monsoon: Malacca, Spices and the Making of an Entrepot, 1400-1641
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641/
+- erro: nenhum
+
+### PASS frankfurt-book-fair-print-catalogues-censorship-1564-1800
+- titulo: Books by the Bale: The Frankfurt Book Fair, Catalogues and Censorship, 1564-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/frankfurt-book-fair-print-catalogues-censorship-1564-1800/
+- erro: nenhum
+
+### PASS deshima-dutch-copper-nagasaki-trade-japan-1641-1854
+- titulo: Copper through a Narrow Gate: Deshima, the Dutch and Nagasaki Trade, 1641-1854
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/deshima-dutch-copper-nagasaki-trade-japan-1641-1854/
+- erro: nenhum
+
+### PASS por-um-triz-and-the-hairbreadth-escape-remembered-with-relief
+- titulo: Por um triz and the hairbreadth escape remembered with relief
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/logo-ali-and-the-near-place-pointed-at-with-casual-certainty/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-triz-and-the-hairbreadth-escape-remembered-with-relief/
 - erro: nenhum
 
-### PASS repotting-a-rootbound-houseplant-into-a-larger-container
-- titulo: Repotting a rootbound houseplant into a larger container
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/repotting-a-rootbound-houseplant-into-a-larger-container/
-- erro: nenhum
-
-### PASS commercial-clerks-caixeiros-shop-counters-brazil-1850-1930
-- titulo: Behind the Counter: Commercial Clerks, Caixeiros and Shop Sociability in Brazil, 1850-1930
+### PASS canton-cohong-tea-porcelain-foreign-trade-china-1757-1842
+- titulo: Tea behind the Cohong: Canton, Porcelain and Foreign Trade with China, 1757-1842
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/commercial-clerks-caixeiros-shop-counters-brazil-1850-1930/
+- url: https://andradepsa.github.io/dragonfly-history/articles/canton-cohong-tea-porcelain-foreign-trade-china-1757-1842/
 - erro: nenhum
 
-### PASS horse-carters-carroceiros-urban-freight-brazil-1800-1950
-- titulo: Between Horse and Load: Carters, Carroceiros and Urban Freight in Brazil, 1800-1950
+### PASS manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815
+- titulo: Silver for Silk across the Pacific: The Manila Galleon, Acapulco and Global Trade, 1565-1815
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/horse-carters-carroceiros-urban-freight-brazil-1800-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815/
 - erro: nenhum
 
-### PASS cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday
-- titulo: Cada vez mais and the growing trend that compares today with yesterday
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday/
-- erro: nenhum
-
-### PASS safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars
-- titulo: Safavid court workshops and carpet weaving in Isfahan bazaars
+### PASS champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350
+- titulo: Cloth, Bills and Safe-Conducts: The Champagne Fairs and Medieval European Credit, 1150-1350
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars/
-- erro: nenhum
-
-### PASS aos-poucos-and-the-gradual-change-measured-in-small-steps
-- titulo: Aos poucos and the gradual change measured in small steps
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/aos-poucos-and-the-gradual-change-measured-in-small-steps/
+- url: https://andradepsa.github.io/dragonfly-history/articles/champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350/
 - erro: nenhum

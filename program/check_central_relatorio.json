@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:06:35 -03",
+  "gerado_em": "2026-12-26 15:12:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22786,
+    "catalogo_total": 22803,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19124
+    "restantes": 19133
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19124",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19133",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "women-coffee-sorters-catadeiras-santos-warehouses-1880-1950",
-      "title": "Sorting the Harvest by Hand: Women Coffee Sorters in Santos Warehouses, 1880-1950",
+      "slug": "kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500",
+      "title": "Gold, Ivory and Coral Stone: Kilwa and Swahili Coast Trade, 1000-1500",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/women-coffee-sorters-catadeiras-santos-warehouses-1880-1950/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,55 @@
       "erros": []
     },
     {
-      "slug": "logo-ali-and-the-near-place-pointed-at-with-casual-certainty",
-      "title": "Logo ali and the near place pointed at with casual certainty",
+      "slug": "malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641",
+      "title": "Waiting for the Monsoon: Malacca, Spices and the Making of an Entrepot, 1400-1641",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "frankfurt-book-fair-print-catalogues-censorship-1564-1800",
+      "title": "Books by the Bale: The Frankfurt Book Fair, Catalogues and Censorship, 1564-1800",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/frankfurt-book-fair-print-catalogues-censorship-1564-1800/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deshima-dutch-copper-nagasaki-trade-japan-1641-1854",
+      "title": "Copper through a Narrow Gate: Deshima, the Dutch and Nagasaki Trade, 1641-1854",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/deshima-dutch-copper-nagasaki-trade-japan-1641-1854/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "por-um-triz-and-the-hairbreadth-escape-remembered-with-relief",
+      "title": "Por um triz and the hairbreadth escape remembered with relief",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/logo-ali-and-the-near-place-pointed-at-with-casual-certainty/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-triz-and-the-hairbreadth-escape-remembered-with-relief/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,25 +404,10 @@
       "erros": []
     },
     {
-      "slug": "repotting-a-rootbound-houseplant-into-a-larger-container",
-      "title": "Repotting a rootbound houseplant into a larger container",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/repotting-a-rootbound-houseplant-into-a-larger-container/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "commercial-clerks-caixeiros-shop-counters-brazil-1850-1930",
-      "title": "Behind the Counter: Commercial Clerks, Caixeiros and Shop Sociability in Brazil, 1850-1930",
+      "slug": "canton-cohong-tea-porcelain-foreign-trade-china-1757-1842",
+      "title": "Tea behind the Cohong: Canton, Porcelain and Foreign Trade with China, 1757-1842",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/commercial-clerks-caixeiros-shop-counters-brazil-1850-1930/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/canton-cohong-tea-porcelain-foreign-trade-china-1757-1842/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "horse-carters-carroceiros-urban-freight-brazil-1800-1950",
-      "title": "Between Horse and Load: Carters, Carroceiros and Urban Freight in Brazil, 1800-1950",
+      "slug": "manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815",
+      "title": "Silver for Silk across the Pacific: The Manila Galleon, Acapulco and Global Trade, 1565-1815",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/horse-carters-carroceiros-urban-freight-brazil-1800-1950/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,40 +434,10 @@
       "erros": []
     },
     {
-      "slug": "cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday",
-      "title": "Cada vez mais and the growing trend that compares today with yesterday",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars",
-      "title": "Safavid court workshops and carpet weaving in Isfahan bazaars",
+      "slug": "champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350",
+      "title": "Cloth, Bills and Safe-Conducts: The Champagne Fairs and Medieval European Credit, 1150-1350",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aos-poucos-and-the-gradual-change-measured-in-small-steps",
-      "title": "Aos poucos and the gradual change measured in small steps",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/aos-poucos-and-the-gradual-change-measured-in-small-steps/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

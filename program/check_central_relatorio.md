@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:59:55 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:05:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23363
+- catalogo_total: 23371
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 19:59:55 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19415
+- restantes: 19418
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19415
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19418
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 19:59:55 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS a-data-archivist-deleting-voice-messages-left-by-a-dead-subscriber
-- titulo: A data archivist deleting voice messages left by a dead subscriber
+### PASS a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden
+- titulo: A memory clinic doctor disclosing a diagnosis the family had hidden
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-data-archivist-deleting-voice-messages-left-by-a-dead-subscriber/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden/
 - erro: nenhum
 
-### PASS a-fortune-teller-reporting-a-bad-omen-she-does-not-believe
-- titulo: A fortune teller reporting a bad omen she does not believe
+### PASS a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks
+- titulo: A monk breaking a vow of silence to warn visitors of falling rocks
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-fortune-teller-reporting-a-bad-omen-she-does-not-believe/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks/
 - erro: nenhum
 
-### PASS a-hospital-chaplain-keeping-a-confession-from-a-grieving-widow
-- titulo: A hospital chaplain keeping a confession from a grieving widow
+### PASS a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger
+- titulo: A mountaineer leaving an oxygen bottle for a descending stranger
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-hospital-chaplain-keeping-a-confession-from-a-grieving-widow/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger/
 - erro: nenhum
 
-### PASS a-locksmith-opening-a-door-for-a-man-whose-wife-waits-inside
-- titulo: A locksmith opening a door for a man whose wife waits inside
+### PASS a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online
+- titulo: A newspaper editor naming a juvenile suspect already named online
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-locksmith-opening-a-door-for-a-man-whose-wife-waits-inside/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online/
 - erro: nenhum
 
-### PASS a-magician-revealing-a-cherished-trick-to-a-child-in-hospital
-- titulo: A magician revealing a cherished trick to a child in hospital
+### PASS a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round
+- titulo: A night watchman waking a sleeping colleague before the supervisor round
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-magician-revealing-a-cherished-trick-to-a-child-in-hospital/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round/
 - erro: nenhum

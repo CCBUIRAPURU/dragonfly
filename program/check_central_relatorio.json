@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 19:59:55 -03",
+  "gerado_em": "2026-12-26 20:05:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23363,
+    "catalogo_total": 23371,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19415
+    "restantes": 19418
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19415",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19418",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "a-data-archivist-deleting-voice-messages-left-by-a-dead-subscriber",
-      "title": "A data archivist deleting voice messages left by a dead subscriber",
+      "slug": "a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden",
+      "title": "A memory clinic doctor disclosing a diagnosis the family had hidden",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-data-archivist-deleting-voice-messages-left-by-a-dead-subscriber/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "a-fortune-teller-reporting-a-bad-omen-she-does-not-believe",
-      "title": "A fortune teller reporting a bad omen she does not believe",
+      "slug": "a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks",
+      "title": "A monk breaking a vow of silence to warn visitors of falling rocks",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-fortune-teller-reporting-a-bad-omen-she-does-not-believe/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "a-hospital-chaplain-keeping-a-confession-from-a-grieving-widow",
-      "title": "A hospital chaplain keeping a confession from a grieving widow",
+      "slug": "a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger",
+      "title": "A mountaineer leaving an oxygen bottle for a descending stranger",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-hospital-chaplain-keeping-a-confession-from-a-grieving-widow/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "a-locksmith-opening-a-door-for-a-man-whose-wife-waits-inside",
-      "title": "A locksmith opening a door for a man whose wife waits inside",
+      "slug": "a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online",
+      "title": "A newspaper editor naming a juvenile suspect already named online",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-locksmith-opening-a-door-for-a-man-whose-wife-waits-inside/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +443,10 @@
       "erros": []
     },
     {
-      "slug": "a-magician-revealing-a-cherished-trick-to-a-child-in-hospital",
-      "title": "A magician revealing a cherished trick to a child in hospital",
+      "slug": "a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round",
+      "title": "A night watchman waking a sleeping colleague before the supervisor round",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-magician-revealing-a-cherished-trick-to-a-child-in-hospital/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

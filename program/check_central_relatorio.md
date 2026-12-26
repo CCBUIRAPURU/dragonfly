@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:43:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:51:41 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22862
+- catalogo_total: 22870
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:43:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS acho-que-and-the-opinion-hedge-that-invites-disagreement-gently
-- titulo: Acho que and the opinion hedge that invites disagreement gently
+### PASS logo-mais-and-the-near-future-promised-without-a-clock
+- titulo: Logo mais and the near future promised without a clock
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/acho-que-and-the-opinion-hedge-that-invites-disagreement-gently/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/logo-mais-and-the-near-future-promised-without-a-clock/
 - erro: nenhum
 
-### PASS por-outro-lado-and-the-second-side-weighed-in-an-argument
-- titulo: Por outro lado and the second side weighed in an argument
+### PASS de-repente-and-the-sudden-turn-that-breaks-a-calm-scene
+- titulo: De repente and the sudden turn that breaks a calm scene
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-outro-lado-and-the-second-side-weighed-in-an-argument/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-repente-and-the-sudden-turn-that-breaks-a-calm-scene/
 - erro: nenhum
 
-### PASS sharpening-garden-secateurs-and-oiling-the-pivot
-- titulo: Sharpening garden secateurs and oiling the pivot
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-garden-secateurs-and-oiling-the-pivot/
-- erro: nenhum
-
-### PASS pose-graph-optimisation-for-orchard-row-mapping-by-a-slow-electric-cart
-- titulo: Pose graph optimisation for orchard row mapping by a slow electric cart
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/pose-graph-optimisation-for-orchard-row-mapping-by-a-slow-electric-cart/
-- erro: nenhum
-
-### PASS de-qualquer-modo-and-the-concession-that-keeps-a-plan-standing
-- titulo: De qualquer modo and the concession that keeps a plan standing
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-qualquer-modo-and-the-concession-that-keeps-a-plan-standing/
-- erro: nenhum
-
-### PASS putnam-twin-earth-beside-two-chemists-tasting-well-water-samples
-- titulo: Putnam twin earth beside two chemists tasting well water samples
+### PASS ryle-category-mistake-during-a-visitor-tour-around-a-university
+- titulo: Ryle category mistake during a visitor tour around a university
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/putnam-twin-earth-beside-two-chemists-tasting-well-water-samples/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ryle-category-mistake-during-a-visitor-tour-around-a-university/
 - erro: nenhum
 
-### PASS em-geral-and-the-broad-claim-that-admits-exceptions-quietly
-- titulo: Em geral and the broad claim that admits exceptions quietly
+### PASS em-troca-de-and-the-exchange-frame-balancing-favour-against-favour
+- titulo: Em troca de and the exchange frame balancing favour against favour
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-geral-and-the-broad-claim-that-admits-exceptions-quietly/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-troca-de-and-the-exchange-frame-balancing-favour-against-favour/
 - erro: nenhum
 
-### PASS hoje-em-dia-and-the-present-era-measured-against-memory
-- titulo: Hoje em dia and the present era measured against memory
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/hoje-em-dia-and-the-present-era-measured-against-memory/
+### PASS kneading-bread-dough-until-smooth-and-elastic
+- titulo: Kneading bread dough until smooth and elastic
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/kneading-bread-dough-until-smooth-and-elastic/
+- erro: nenhum
+
+### PASS quic-stream-multiplexing-for-harbour-webcam-feeds-over-lossy-marina-wifi
+- titulo: QUIC stream multiplexing for harbour webcam feeds over lossy marina wireless
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quic-stream-multiplexing-for-harbour-webcam-feeds-over-lossy-marina-wifi/
+- erro: nenhum
+
+### PASS anscombe-on-intention-when-a-surgeon-describes-one-incision-two-ways
+- titulo: Anscombe on intention when a surgeon describes one incision two ways
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anscombe-on-intention-when-a-surgeon-describes-one-incision-two-ways/
+- erro: nenhum
+
+### PASS checking-whether-eggs-remain-fresh-in-a-bowl-of-water
+- titulo: Checking whether eggs remain fresh in a bowl of water
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/checking-whether-eggs-remain-fresh-in-a-bowl-of-water/
 - erro: nenhum

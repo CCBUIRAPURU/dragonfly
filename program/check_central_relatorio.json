@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 17:41:06 -03",
+  "gerado_em": "2026-12-26 17:47:26 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23079,
+    "catalogo_total": 23117,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19255
+    "restantes": 19287
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19255",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19287",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,25 +365,10 @@
       ]
     },
     {
-      "slug": "pest-controllers-tracing-rat-runs-beneath-a-bakery-floor",
-      "title": "Pest controllers tracing rat runs beneath a bakery floor",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/pest-controllers-tracing-rat-runs-beneath-a-bakery-floor/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter",
-      "title": "Aristotle on practical wisdom when a judge sentences a young shoplifter",
+      "slug": "mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards",
+      "title": "Mill harm principle and a mayor silencing buskers near hospital wards",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +380,25 @@
       "erros": []
     },
     {
-      "slug": "borneo-peat-swamp-canals-and-subsidence-near-palangka-raya",
-      "title": "Borneo peat swamp canals and subsidence near Palangka Raya",
+      "slug": "farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light",
+      "title": "Farriers shoeing draught horses in a forge yard at first light",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela",
+      "title": "Ethiopian highland stone bunds and barley plots near Lalibela",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/borneo-peat-swamp-canals-and-subsidence-near-palangka-raya/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "after-midnight-with-mortuary-assistants-preparing-a-viewing-room",
-      "title": "After midnight with mortuary assistants preparing a viewing room",
+      "slug": "dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture",
+      "title": "Dry stone wallers rebuilding a collapsed boundary above sheep pasture",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/after-midnight-with-mortuary-assistants-preparing-a-viewing-room/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "foster-carers-facing-a-panel-review-of-their-approval",
-      "title": "Foster carers facing a panel review of their approval",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/foster-carers-facing-a-panel-review-of-their-approval/",
+      "slug": "al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks",
+      "title": "Al Ghazali occasionalism beside a candle maker testing wicks",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "how-sign-language-interpreters-pace-a-televised-emergency-briefing",
-      "title": "How sign language interpreters pace a televised emergency briefing",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/how-sign-language-interpreters-pace-a-televised-emergency-briefing/",
+      "slug": "siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi",
+      "title": "Siberian Lena delta channels and ice jam timing near Tiksi",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

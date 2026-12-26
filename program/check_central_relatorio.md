@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:41:06 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:47:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23079
+- catalogo_total: 23117
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:41:06 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19255
+- restantes: 19287
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19255
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19287
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:41:06 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS pest-controllers-tracing-rat-runs-beneath-a-bakery-floor
-- titulo: Pest controllers tracing rat runs beneath a bakery floor
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/pest-controllers-tracing-rat-runs-beneath-a-bakery-floor/
-- erro: nenhum
-
-### PASS aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter
-- titulo: Aristotle on practical wisdom when a judge sentences a young shoplifter
+### PASS mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards
+- titulo: Mill harm principle and a mayor silencing buskers near hospital wards
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards/
 - erro: nenhum
 
-### PASS borneo-peat-swamp-canals-and-subsidence-near-palangka-raya
-- titulo: Borneo peat swamp canals and subsidence near Palangka Raya
+### PASS farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light
+- titulo: Farriers shoeing draught horses in a forge yard at first light
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light/
+- erro: nenhum
+
+### PASS ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela
+- titulo: Ethiopian highland stone bunds and barley plots near Lalibela
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/borneo-peat-swamp-canals-and-subsidence-near-palangka-raya/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela/
 - erro: nenhum
 
-### PASS after-midnight-with-mortuary-assistants-preparing-a-viewing-room
-- titulo: After midnight with mortuary assistants preparing a viewing room
+### PASS dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture
+- titulo: Dry stone wallers rebuilding a collapsed boundary above sheep pasture
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/after-midnight-with-mortuary-assistants-preparing-a-viewing-room/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture/
 - erro: nenhum
 
-### PASS foster-carers-facing-a-panel-review-of-their-approval
-- titulo: Foster carers facing a panel review of their approval
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/foster-carers-facing-a-panel-review-of-their-approval/
+### PASS al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks
+- titulo: Al Ghazali occasionalism beside a candle maker testing wicks
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks/
 - erro: nenhum
 
-### PASS how-sign-language-interpreters-pace-a-televised-emergency-briefing
-- titulo: How sign language interpreters pace a televised emergency briefing
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/how-sign-language-interpreters-pace-a-televised-emergency-briefing/
+### PASS siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi
+- titulo: Siberian Lena delta channels and ice jam timing near Tiksi
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi/
 - erro: nenhum

@@ -1,5 +1,5 @@
 // Dragonfly Worker Cloudflare sem login
-// Versao: 2026-12-25 10:08 America/Sao_Paulo
+// Versao: 2026-12-26 17:10 America/Sao_Paulo (virada 1GB: le active do volumes.json central)
 // Limite: 40 papers no total a cada 5 minutos por IA. MMC gerencia a fila.
 // Chave GitHub so como segredo Cloudflare GITHUB_TOKEN, cadastrada por Paulo.
 // Dragonfly relay sem aprovacao/login em cada maquina (2026-12-24 18:18 -03).
@@ -184,6 +184,20 @@ async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
  }
  return {delivered,failed};
 }
+// Virada 1GB (Paulo 2026-12-26): repo destino e o volume ATIVO do
+// volumes.json central, nunca nome fixo volume 1. Se a leitura falhar,
+// volta ao volume 1 e o encaminhamento no GitHub (forward_inbox.py)
+// desvia para o ativo; paper nunca publica na pasta cheia.
+async function activeRepos(disciplines,fetchFn){
+ const fallback={};for(const d of disciplines)fallback[d]='dragonfly-'+DISC[d];
+ try{
+  const r=await fetchFn('https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json?t='+Date.now(),{headers:{'user-agent':'dragonfly-relay-sem-aprovacao'}});
+  if(!r.ok)return fallback;
+  const vol=await r.json();const out={};
+  for(const d of disciplines){const a=vol&&vol.disciplines&&vol.disciplines[d]&&vol.disciplines[d].active;out[d]=a||fallback[d];}
+  return out;
+ }catch(_){return fallback;}
+}
 async function serveSubmitArticle(request,env,fetchFn=fetch){
  const url=new URL(request.url);
  if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-25 10:08 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:40,window_seconds:300,disciplines:Object.keys(DISC)});
@@ -224,12 +238,13 @@ async function serveSubmitArticle(request,env,fetchFn=fetch){
  const errors=checked.flatMap(x=>x.errs);
  if(errors.length)return jr({ok:false,dry_run:dry,relay_calls:1,github_calls:0,errors,quality:checked.map(x=>({slug:x.a&&x.a.slug,score:x.quality.score,notes:x.quality.notes}))},422);
  if(!env.GITHUB_TOKEN)return jr({ok:false,relay_calls:1,github_calls:0,error:'relay sem chave escondida no servidor'},503);
- const repos=[...new Set(checked.map(x=>'dragonfly-'+DISC[x.a.discipline]))];
+ const repoByDisc=await activeRepos([...new Set(checked.map(x=>x.a.discipline))],fetchFn);
+ const repos=[...new Set(Object.values(repoByDisc))];
  let heads;
  try{heads=await headsAndInbox(env,repos,fetchFn);}
  catch(err){return jr({ok:false,relay_calls:1,github_calls:1,error:String(err&&err.message||err)},502);}
  const fresh=[];const already=[];
- for(const x of checked){const repo='dragonfly-'+DISC[x.a.discipline];
+ for(const x of checked){const repo=repoByDisc[x.a.discipline];
   if(heads[repo].existing.has(x.a.slug+'.json'))already.push({slug:x.a.slug,discipline:x.a.discipline,repo,path:'article-inbox/'+x.a.slug+'.json',already_in_inbox:true});
   else fresh.push({...x,repo,content:JSON.stringify(normalizeForInbox(x.a),null,2)+'\n'});}
  if(dry)return jr({ok:true,dry_run:true,relay_calls:1,github_calls:1,message:'teste seco aprovado',articles:checked.map(x=>({slug:x.a.slug,discipline:x.a.discipline,already_in_inbox:already.some(y=>y.slug===x.a.slug),quality:x.quality.score}))});

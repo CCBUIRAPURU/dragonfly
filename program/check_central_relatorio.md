@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:39:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:43:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22859
+- catalogo_total: 22862
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:39:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19157
+- restantes: 19152
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19157
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19152
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:39:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS mulching-a-vegetable-bed-with-straw-after-rain
-- titulo: Mulching a vegetable bed with straw after rain
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mulching-a-vegetable-bed-with-straw-after-rain/
-- erro: nenhum
-
-### PASS de-novo-and-the-repetition-marker-that-brings-an-action-back
-- titulo: De novo and the repetition marker that brings an action back
+### PASS acho-que-and-the-opinion-hedge-that-invites-disagreement-gently
+- titulo: Acho que and the opinion hedge that invites disagreement gently
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-novo-and-the-repetition-marker-that-brings-an-action-back/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/acho-que-and-the-opinion-hedge-that-invites-disagreement-gently/
 - erro: nenhum
 
-### PASS type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers
-- titulo: Type deduction for spreadsheet formulas audited by charity money volunteers
+### PASS por-outro-lado-and-the-second-side-weighed-in-an-argument
+- titulo: Por outro lado and the second side weighed in an argument
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-outro-lado-and-the-second-side-weighed-in-an-argument/
+- erro: nenhum
+
+### PASS sharpening-garden-secateurs-and-oiling-the-pivot
+- titulo: Sharpening garden secateurs and oiling the pivot
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-garden-secateurs-and-oiling-the-pivot/
+- erro: nenhum
+
+### PASS pose-graph-optimisation-for-orchard-row-mapping-by-a-slow-electric-cart
+- titulo: Pose graph optimisation for orchard row mapping by a slow electric cart
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/pose-graph-optimisation-for-orchard-row-mapping-by-a-slow-electric-cart/
 - erro: nenhum
 
-### PASS lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours
-- titulo: Lewis possible worlds beside a cartographer mapping unbuilt harbours
+### PASS de-qualquer-modo-and-the-concession-that-keeps-a-plan-standing
+- titulo: De qualquer modo and the concession that keeps a plan standing
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-qualquer-modo-and-the-concession-that-keeps-a-plan-standing/
+- erro: nenhum
+
+### PASS putnam-twin-earth-beside-two-chemists-tasting-well-water-samples
+- titulo: Putnam twin earth beside two chemists tasting well water samples
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/putnam-twin-earth-beside-two-chemists-tasting-well-water-samples/
 - erro: nenhum
 
-### PASS vai-que-and-the-playful-warning-about-a-chance-event
-- titulo: Vai que and the playful warning about a chance event
+### PASS em-geral-and-the-broad-claim-that-admits-exceptions-quietly
+- titulo: Em geral and the broad claim that admits exceptions quietly
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vai-que-and-the-playful-warning-about-a-chance-event/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-geral-and-the-broad-claim-that-admits-exceptions-quietly/
 - erro: nenhum
 
-### PASS watering-tomato-seedlings-during-a-dry-hot-week
-- titulo: Watering tomato seedlings during a dry hot week
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/watering-tomato-seedlings-during-a-dry-hot-week/
-- erro: nenhum
-
-### PASS com-certeza-and-the-certainty-booster-used-as-warm-agreement
-- titulo: Com certeza and the certainty booster used as warm agreement
+### PASS hoje-em-dia-and-the-present-era-measured-against-memory
+- titulo: Hoje em dia and the present era measured against memory
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-certeza-and-the-certainty-booster-used-as-warm-agreement/
-- erro: nenhum
-
-### PASS ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty
-- titulo: Ao que parece and the appearance frame that reports signs without certainty
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/hoje-em-dia-and-the-present-era-measured-against-memory/
 - erro: nenhum

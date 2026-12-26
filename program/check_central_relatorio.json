@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:39:08 -03",
+  "gerado_em": "2026-12-26 15:43:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22859,
+    "catalogo_total": 22862,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19157
+    "restantes": 19152
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19157",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19152",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "mulching-a-vegetable-bed-with-straw-after-rain",
-      "title": "Mulching a vegetable bed with straw after rain",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mulching-a-vegetable-bed-with-straw-after-rain/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-novo-and-the-repetition-marker-that-brings-an-action-back",
-      "title": "De novo and the repetition marker that brings an action back",
+      "slug": "acho-que-and-the-opinion-hedge-that-invites-disagreement-gently",
+      "title": "Acho que and the opinion hedge that invites disagreement gently",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-novo-and-the-repetition-marker-that-brings-an-action-back/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/acho-que-and-the-opinion-hedge-that-invites-disagreement-gently/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,40 @@
       "erros": []
     },
     {
-      "slug": "type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers",
-      "title": "Type deduction for spreadsheet formulas audited by charity money volunteers",
+      "slug": "por-outro-lado-and-the-second-side-weighed-in-an-argument",
+      "title": "Por outro lado and the second side weighed in an argument",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-outro-lado-and-the-second-side-weighed-in-an-argument/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sharpening-garden-secateurs-and-oiling-the-pivot",
+      "title": "Sharpening garden secateurs and oiling the pivot",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sharpening-garden-secateurs-and-oiling-the-pivot/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pose-graph-optimisation-for-orchard-row-mapping-by-a-slow-electric-cart",
+      "title": "Pose graph optimisation for orchard row mapping by a slow electric cart",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/pose-graph-optimisation-for-orchard-row-mapping-by-a-slow-electric-cart/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +389,25 @@
       "erros": []
     },
     {
-      "slug": "lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours",
-      "title": "Lewis possible worlds beside a cartographer mapping unbuilt harbours",
+      "slug": "de-qualquer-modo-and-the-concession-that-keeps-a-plan-standing",
+      "title": "De qualquer modo and the concession that keeps a plan standing",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-qualquer-modo-and-the-concession-that-keeps-a-plan-standing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "putnam-twin-earth-beside-two-chemists-tasting-well-water-samples",
+      "title": "Putnam twin earth beside two chemists tasting well water samples",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/putnam-twin-earth-beside-two-chemists-tasting-well-water-samples/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "vai-que-and-the-playful-warning-about-a-chance-event",
-      "title": "Vai que and the playful warning about a chance event",
+      "slug": "em-geral-and-the-broad-claim-that-admits-exceptions-quietly",
+      "title": "Em geral and the broad claim that admits exceptions quietly",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vai-que-and-the-playful-warning-about-a-chance-event/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-geral-and-the-broad-claim-that-admits-exceptions-quietly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,40 +434,10 @@
       "erros": []
     },
     {
-      "slug": "watering-tomato-seedlings-during-a-dry-hot-week",
-      "title": "Watering tomato seedlings during a dry hot week",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/watering-tomato-seedlings-during-a-dry-hot-week/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "com-certeza-and-the-certainty-booster-used-as-warm-agreement",
-      "title": "Com certeza and the certainty booster used as warm agreement",
+      "slug": "hoje-em-dia-and-the-present-era-measured-against-memory",
+      "title": "Hoje em dia and the present era measured against memory",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-certeza-and-the-certainty-booster-used-as-warm-agreement/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty",
-      "title": "Ao que parece and the appearance frame that reports signs without certainty",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/hoje-em-dia-and-the-present-era-measured-against-memory/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

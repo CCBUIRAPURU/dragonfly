@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:28:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:36:24 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23065
+- catalogo_total: 23079
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:28:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19253
+- restantes: 19261
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19253
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19261
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:28:27 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS fairground-showmen-building-a-carousel-on-a-recreation-ground
-- titulo: Fairground showmen building a carousel on a recreation ground
+### PASS mudlarks-searching-thames-foreshore-mud-at-low-tide
+- titulo: Mudlarks searching Thames foreshore mud at low tide
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/fairground-showmen-building-a-carousel-on-a-recreation-ground/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/mudlarks-searching-thames-foreshore-mud-at-low-tide/
 - erro: nenhum
 
-### PASS cinema-projectionists-threading-reels-for-a-repertory-double-bill
-- titulo: Cinema projectionists threading reels for a repertory double bill
+### PASS bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise
+- titulo: Bird ringers weighing warblers in a reedbed at sunrise
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/cinema-projectionists-threading-reels-for-a-repertory-double-bill/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise/
 - erro: nenhum
 
-### PASS rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery
-- titulo: Rawls veil of ignorance applied to school budgets drawn by lottery
+### PASS flood-wardens-knocking-on-doors-as-river-levels-climb
+- titulo: Flood wardens knocking on doors as river levels climb
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/flood-wardens-knocking-on-doors-as-river-levels-climb/
+- erro: nenhum
+
+### PASS plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel
+- titulo: Plato cave allegory read beside a teenager leaving a conspiracy channel
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel/
 - erro: nenhum
 
-### PASS coppice-workers-cutting-hazel-rods-in-a-winter-woodland
-- titulo: Coppice workers cutting hazel rods in a winter woodland
+### PASS cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole
+- titulo: Cave rescue volunteers rigging ropes in a limestone pothole
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/coppice-workers-cutting-hazel-rods-in-a-winter-woodland/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole/
 - erro: nenhum
 
-### PASS oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek
-- titulo: Oyster farmers turning bags on trestles in a tidal creek
+### PASS chimney-sweeps-brushing-soot-from-terraced-house-flues
+- titulo: Chimney sweeps brushing soot from terraced house flues
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek/
-- erro: nenhum
-
-### PASS metal-detectorists-recording-finds-with-a-museum-liaison-officer
-- titulo: Metal detectorists recording finds with a museum liaison officer
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/metal-detectorists-recording-finds-with-a-museum-liaison-officer/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/chimney-sweeps-brushing-soot-from-terraced-house-flues/
 - erro: nenhum

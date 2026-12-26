@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 17:28:27 -03",
+  "gerado_em": "2026-12-26 17:36:24 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23065,
+    "catalogo_total": 23079,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19253
+    "restantes": 19261
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19253",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19261",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "fairground-showmen-building-a-carousel-on-a-recreation-ground",
-      "title": "Fairground showmen building a carousel on a recreation ground",
+      "slug": "mudlarks-searching-thames-foreshore-mud-at-low-tide",
+      "title": "Mudlarks searching Thames foreshore mud at low tide",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/fairground-showmen-building-a-carousel-on-a-recreation-ground/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/mudlarks-searching-thames-foreshore-mud-at-low-tide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "cinema-projectionists-threading-reels-for-a-repertory-double-bill",
-      "title": "Cinema projectionists threading reels for a repertory double bill",
+      "slug": "bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise",
+      "title": "Bird ringers weighing warblers in a reedbed at sunrise",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cinema-projectionists-threading-reels-for-a-repertory-double-bill/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,25 @@
       "erros": []
     },
     {
-      "slug": "rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery",
-      "title": "Rawls veil of ignorance applied to school budgets drawn by lottery",
+      "slug": "flood-wardens-knocking-on-doors-as-river-levels-climb",
+      "title": "Flood wardens knocking on doors as river levels climb",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/flood-wardens-knocking-on-doors-as-river-levels-climb/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel",
+      "title": "Plato cave allegory read beside a teenager leaving a conspiracy channel",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "coppice-workers-cutting-hazel-rods-in-a-winter-woodland",
-      "title": "Coppice workers cutting hazel rods in a winter woodland",
+      "slug": "cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole",
+      "title": "Cave rescue volunteers rigging ropes in a limestone pothole",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/coppice-workers-cutting-hazel-rods-in-a-winter-woodland/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,25 +440,10 @@
       "erros": []
     },
     {
-      "slug": "oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek",
-      "title": "Oyster farmers turning bags on trestles in a tidal creek",
+      "slug": "chimney-sweeps-brushing-soot-from-terraced-house-flues",
+      "title": "Chimney sweeps brushing soot from terraced house flues",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "metal-detectorists-recording-finds-with-a-museum-liaison-officer",
-      "title": "Metal detectorists recording finds with a museum liaison officer",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/metal-detectorists-recording-finds-with-a-museum-liaison-officer/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/chimney-sweeps-brushing-soot-from-terraced-house-flues/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:41:25 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:47:24 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22950
+- catalogo_total: 22968
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:41:25 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 7
 - falharam: 18
-- restantes: 19170
+- restantes: 19181
 
 ## Prova
-- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19170
+- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19181
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -148,44 +148,44 @@ Data/hora: 2026-12-26 16:41:25 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/p
 - erro: malformed DOI: 10.3390/p
 
-### PASS arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers
-- titulo: Arendt banality of evil beside a clerk stamping deportation papers
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers/
-- erro: nenhum
-
-### PASS seasoning-a-cast-iron-pan-after-washing-and-drying
-- titulo: Seasoning a cast iron pan after washing and drying
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/seasoning-a-cast-iron-pan-after-washing-and-drying/
-- erro: nenhum
-
-### PASS regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog
-- titulo: Regan animal rights beside a farmer retiring an ageing sheepdog
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog/
-- erro: nenhum
-
-### PASS nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey
-- titulo: Nagano cadastral maps and land deeds after the Meiji survey
+### PASS brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960
+- titulo: Cold Cellars, Heavy Barrels: Brewery Cellarmen, Beer Draymen and Urban Thirst in Brazil, 1880-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey/
+- url: https://andradepsa.github.io/dragonfly-history/articles/brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960/
 - erro: nenhum
 
-### PASS dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster
-- titulo: Dennett intentional stance toward a chess program that misleads a grandmaster
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster/
+### PASS anatolian-cavalry-grants-and-village-survey-notebooks
+- titulo: Anatolian cavalry grants and village survey notebooks
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/anatolian-cavalry-grants-and-village-survey-notebooks/
 - erro: nenhum
 
-### PASS chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes
-- titulo: Chalmers hard problem beside an anaesthetist as a patient wakes
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes/
+### PASS who-global-malaria-eradication-programme-1955-1969-ddt
+- titulo: Spraying the World: The WHO Global Malaria Eradication Programme, DDT and the Limits of Vertical Public Health, 1955-1969
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/who-global-malaria-eradication-programme-1955-1969-ddt/
 - erro: nenhum
 
-### PASS kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf
-- titulo: Kripke rigid designators and the naming ceremony for a rescued whale calf
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf/
+### PASS eniac-1945-women-programmers-ballistics-computing-pennsylvania
+- titulo: Programming by Cable and Switch: ENIAC, Its Women Programmers and the Birth of Electronic Computing, 1945-1955
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/eniac-1945-women-programmers-ballistics-computing-pennsylvania/
+- erro: nenhum
+
+### PASS bell-laboratories-transistor-1947-1956-solid-state-industry
+- titulo: The Crystal That Replaced the Tube: Bell Laboratories, the Transistor of 1947 and the Making of Solid-State Industry
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-transistor-1947-1956-solid-state-industry/
+- erro: nenhum
+
+### PASS cern-founding-1954-european-particle-physics-collaboration-geneva
+- titulo: A Laboratory Without a Country: The Founding of CERN in 1954 and the Invention of European Big Science
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cern-founding-1954-european-particle-physics-collaboration-geneva/
+- erro: nenhum
+
+### PASS salk-polio-vaccine-field-trial-1954-march-of-dimes-children
+- titulo: One Million Children: The 1954 Salk Polio Vaccine Field Trial, the March of Dimes and the Making of Mass Prevention
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/salk-polio-vaccine-field-trial-1954-march-of-dimes-children/
 - erro: nenhum

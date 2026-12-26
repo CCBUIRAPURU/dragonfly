@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 16:41:25 -03",
+  "gerado_em": "2026-12-26 16:47:24 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22950,
+    "catalogo_total": 22968,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 7,
     "falharam": 18,
-    "restantes": 19170
+    "restantes": 19181
   },
   "prova": {
-    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 19170",
+    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 19181",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -347,55 +347,10 @@
       ]
     },
     {
-      "slug": "arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers",
-      "title": "Arendt banality of evil beside a clerk stamping deportation papers",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seasoning-a-cast-iron-pan-after-washing-and-drying",
-      "title": "Seasoning a cast iron pan after washing and drying",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/seasoning-a-cast-iron-pan-after-washing-and-drying/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog",
-      "title": "Regan animal rights beside a farmer retiring an ageing sheepdog",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey",
-      "title": "Nagano cadastral maps and land deeds after the Meiji survey",
+      "slug": "brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960",
+      "title": "Cold Cellars, Heavy Barrels: Brewery Cellarmen, Beer Draymen and Urban Thirst in Brazil, 1880-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster",
-      "title": "Dennett intentional stance toward a chess program that misleads a grandmaster",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster/",
+      "slug": "anatolian-cavalry-grants-and-village-survey-notebooks",
+      "title": "Anatolian cavalry grants and village survey notebooks",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/anatolian-cavalry-grants-and-village-survey-notebooks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes",
-      "title": "Chalmers hard problem beside an anaesthetist as a patient wakes",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes/",
+      "slug": "who-global-malaria-eradication-programme-1955-1969-ddt",
+      "title": "Spraying the World: The WHO Global Malaria Eradication Programme, DDT and the Limits of Vertical Public Health, 1955-1969",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/who-global-malaria-eradication-programme-1955-1969-ddt/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -437,10 +392,55 @@
       "erros": []
     },
     {
-      "slug": "kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf",
-      "title": "Kripke rigid designators and the naming ceremony for a rescued whale calf",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf/",
+      "slug": "eniac-1945-women-programmers-ballistics-computing-pennsylvania",
+      "title": "Programming by Cable and Switch: ENIAC, Its Women Programmers and the Birth of Electronic Computing, 1945-1955",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/eniac-1945-women-programmers-ballistics-computing-pennsylvania/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bell-laboratories-transistor-1947-1956-solid-state-industry",
+      "title": "The Crystal That Replaced the Tube: Bell Laboratories, the Transistor of 1947 and the Making of Solid-State Industry",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-transistor-1947-1956-solid-state-industry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cern-founding-1954-european-particle-physics-collaboration-geneva",
+      "title": "A Laboratory Without a Country: The Founding of CERN in 1954 and the Invention of European Big Science",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cern-founding-1954-european-particle-physics-collaboration-geneva/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salk-polio-vaccine-field-trial-1954-march-of-dimes-children",
+      "title": "One Million Children: The 1954 Salk Polio Vaccine Field Trial, the March of Dimes and the Making of Mass Prevention",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/salk-polio-vaccine-field-trial-1954-march-of-dimes-children/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

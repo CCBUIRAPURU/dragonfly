@@ -312,9 +312,10 @@ if _src_file.exists():
 else:
     sources_html = ""
 
-footer = (f"<footer>{name} · Paulo Sérgio de Andrade · ORCID "
-          f'<a href="{orcid_url}">{orcid}</a> · '
-          f'<a href="https://www.matematico10.com.br/">matematico10.com.br</a></footer>')
+footer = ('<footer style="text-align:center"><strong style="color:var(--gold)">🪰 Dragonfly</strong> · Paulo Sérgio de Andrade<br>'
+          f'<span style="font-size:.92em">ORCID <a href="{orcid_url}">{orcid}</a> · '
+          '<a href="https://andradepsa.github.io/MATEMATICO10/">Matemático 10</a> · '
+          '<a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Currículo Lattes</a></span></footer>')
 nav = site_nav()
 
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

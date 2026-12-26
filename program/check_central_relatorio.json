@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 18:49:11 -03",
+  "gerado_em": "2026-12-26 18:57:43 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23243,
+    "catalogo_total": 23247,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19353
+    "restantes": 19351
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19353",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19351",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,70 +365,10 @@
       ]
     },
     {
-      "slug": "emergency-dispatchers-calming-callers-while-ambulances-roll",
-      "title": "Emergency dispatchers calming callers while ambulances roll",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/emergency-dispatchers-calming-callers-while-ambulances-roll/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies",
-      "title": "Parcel locker technicians clearing jammed doors in apartment lobbies",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bicycle-couriers-swapping-route-warnings-at-a-city-junction",
-      "title": "Bicycle couriers swapping route warnings at a city junction",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/bicycle-couriers-swapping-route-warnings-at-a-city-junction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "toll-booth-operators-waving-night-lorries-through-a-motorway-plaza",
-      "title": "Toll booth operators waving night lorries through a motorway plaza",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/toll-booth-operators-waving-night-lorries-through-a-motorway-plaza/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage",
-      "title": "Fricker and epistemic injustice beside a patient describing pain at triage",
+      "slug": "maimonides-and-negative-theology-beside-a-calligrapher-leaving-blank-margins",
+      "title": "Maimonides and negative theology beside a calligrapher leaving blank margins",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-and-negative-theology-beside-a-calligrapher-leaving-blank-margins/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +380,70 @@
       "erros": []
     },
     {
-      "slug": "lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide",
-      "title": "Lucretius and the swerve beside billiard players watching balls collide",
+      "slug": "nagarjuna-and-emptiness-beside-a-potter-shaping-a-hollow-vessel",
+      "title": "Nagarjuna and emptiness beside a potter shaping a hollow vessel",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-and-emptiness-beside-a-potter-shaping-a-hollow-vessel/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "murray-darling-anabranch-wetlands-and-carp-movement-near-menindee",
+      "title": "Murray Darling anabranch wetlands and carp movement near Menindee",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/murray-darling-anabranch-wetlands-and-carp-movement-near-menindee/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "confucius-and-ren-beside-a-headteacher-greeting-late-pupils-at-the-gate",
+      "title": "Confucius and ren beside a headteacher greeting late pupils at the gate",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-and-ren-beside-a-headteacher-greeting-late-pupils-at-the-gate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "heidegger-and-dwelling-beside-a-carpenter-raising-a-timber-cabin-frame",
+      "title": "Heidegger and dwelling beside a carpenter raising a timber cabin frame",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-dwelling-beside-a-carpenter-raising-a-timber-cabin-frame/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "husserl-and-the-epoche-beside-a-museum-guard-bracketing-exhibit-labels",
+      "title": "Husserl and the epoche beside a museum guard bracketing exhibit labels",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-the-epoche-beside-a-museum-guard-bracketing-exhibit-labels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

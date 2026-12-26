@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:49:11 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:57:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23243
+- catalogo_total: 23247
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:49:11 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19353
+- restantes: 19351
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19353
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19351
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:49:11 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS emergency-dispatchers-calming-callers-while-ambulances-roll
-- titulo: Emergency dispatchers calming callers while ambulances roll
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/emergency-dispatchers-calming-callers-while-ambulances-roll/
-- erro: nenhum
-
-### PASS parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies
-- titulo: Parcel locker technicians clearing jammed doors in apartment lobbies
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies/
-- erro: nenhum
-
-### PASS bicycle-couriers-swapping-route-warnings-at-a-city-junction
-- titulo: Bicycle couriers swapping route warnings at a city junction
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bicycle-couriers-swapping-route-warnings-at-a-city-junction/
-- erro: nenhum
-
-### PASS toll-booth-operators-waving-night-lorries-through-a-motorway-plaza
-- titulo: Toll booth operators waving night lorries through a motorway plaza
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/toll-booth-operators-waving-night-lorries-through-a-motorway-plaza/
-- erro: nenhum
-
-### PASS fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage
-- titulo: Fricker and epistemic injustice beside a patient describing pain at triage
+### PASS maimonides-and-negative-theology-beside-a-calligrapher-leaving-blank-margins
+- titulo: Maimonides and negative theology beside a calligrapher leaving blank margins
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fricker-and-epistemic-injustice-beside-a-patient-describing-pain-at-triage/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-and-negative-theology-beside-a-calligrapher-leaving-blank-margins/
 - erro: nenhum
 
-### PASS lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide
-- titulo: Lucretius and the swerve beside billiard players watching balls collide
+### PASS nagarjuna-and-emptiness-beside-a-potter-shaping-a-hollow-vessel
+- titulo: Nagarjuna and emptiness beside a potter shaping a hollow vessel
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucretius-and-the-swerve-beside-billiard-players-watching-balls-collide/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-and-emptiness-beside-a-potter-shaping-a-hollow-vessel/
+- erro: nenhum
+
+### PASS murray-darling-anabranch-wetlands-and-carp-movement-near-menindee
+- titulo: Murray Darling anabranch wetlands and carp movement near Menindee
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/murray-darling-anabranch-wetlands-and-carp-movement-near-menindee/
+- erro: nenhum
+
+### PASS confucius-and-ren-beside-a-headteacher-greeting-late-pupils-at-the-gate
+- titulo: Confucius and ren beside a headteacher greeting late pupils at the gate
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-and-ren-beside-a-headteacher-greeting-late-pupils-at-the-gate/
+- erro: nenhum
+
+### PASS heidegger-and-dwelling-beside-a-carpenter-raising-a-timber-cabin-frame
+- titulo: Heidegger and dwelling beside a carpenter raising a timber cabin frame
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-dwelling-beside-a-carpenter-raising-a-timber-cabin-frame/
+- erro: nenhum
+
+### PASS husserl-and-the-epoche-beside-a-museum-guard-bracketing-exhibit-labels
+- titulo: Husserl and the epoche beside a museum guard bracketing exhibit labels
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-the-epoche-beside-a-museum-guard-bracketing-exhibit-labels/
 - erro: nenhum

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:20:05 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:29:15 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23407
+- catalogo_total: 23412
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:20:05 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS a-theatre-director-casting-her-own-daughter-over-a-stronger-audition
-- titulo: A theatre director casting her own daughter over a stronger audition
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-theatre-director-casting-her-own-daughter-over-a-stronger-audition/
-- erro: nenhum
-
-### PASS a-veterinarian-ending-the-life-of-a-healthy-dog-surrendered-by-its-owner
-- titulo: A veterinarian ending the life of a healthy dog surrendered by its owner
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-veterinarian-ending-the-life-of-a-healthy-dog-surrendered-by-its-owner/
-- erro: nenhum
-
-### PASS a-vineyard-owner-watering-young-vines-during-a-hosepipe-ban
-- titulo: A vineyard owner watering young vines during a hosepipe ban
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-vineyard-owner-watering-young-vines-during-a-hosepipe-ban/
-- erro: nenhum
-
-### PASS a-wind-turbine-technician-stopping-blades-for-migrating-cranes-overhead
-- titulo: A wind turbine technician stopping blades for migrating cranes overhead
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-wind-turbine-technician-stopping-blades-for-migrating-cranes-overhead/
-- erro: nenhum
-
-### PASS blood-donation-regulars-saving-seats-for-first-time-donors
-- titulo: Blood donation regulars saving seats for new donors
+### PASS car-boot-sale-sellers-arriving-long-before-the-gates-open
+- titulo: Car boot sale sellers arriving long before the gates open
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/blood-donation-regulars-saving-seats-for-first-time-donors/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/car-boot-sale-sellers-arriving-long-before-the-gates-open/
+- erro: nenhum
+
+### PASS carnival-costume-makers-sewing-sequins-through-the-winter-months
+- titulo: Carnival costume makers sewing sequins through the winter months
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/carnival-costume-makers-sewing-sequins-through-the-winter-months/
+- erro: nenhum
+
+### PASS church-bell-ringers-climbing-the-tower-for-weekly-practice-night
+- titulo: Church bell ringers climbing the tower for weekly practice night
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/church-bell-ringers-climbing-the-tower-for-weekly-practice-night/
+- erro: nenhum
+
+### PASS climbing-wall-regulars-belaying-strangers-who-arrive-without-partners
+- titulo: Climbing wall regulars belaying strangers who arrive without partners
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/climbing-wall-regulars-belaying-strangers-who-arrive-without-partners/
+- erro: nenhum
+
+### PASS dawn-lane-swimmers-negotiating-speed-etiquette-in-a-crowded-pool
+- titulo: Dawn lane swimmers negotiating speed etiquette in a crowded pool
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/dawn-lane-swimmers-negotiating-speed-etiquette-in-a-crowded-pool/
 - erro: nenhum

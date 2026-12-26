@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:47:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:49:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23419
+- catalogo_total: 23422
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:47:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19436
+- restantes: 19434
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19436
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19434
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:47:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day
-- titulo: Pigeon fanciers timing their birds home on a windy race day
+### PASS soup-kitchen-guests-washing-up-together-after-the-lunch-service
+- titulo: Soup kitchen guests washing up together after the lunch service
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/soup-kitchen-guests-washing-up-together-after-the-lunch-service/
 - erro: nenhum
 
-### PASS playground-parents-negotiating-swing-turns-on-a-busy-afternoon
-- titulo: Playground parents negotiating swing turns on a busy afternoon
+### PASS street-fundraisers-rotating-their-pitch-outside-the-station-entrance
+- titulo: Street fundraisers rotating their pitch outside the station entrance
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/playground-parents-negotiating-swing-turns-on-a-busy-afternoon/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-fundraisers-rotating-their-pitch-outside-the-station-entrance/
 - erro: nenhum
 
-### PASS polling-station-tellers-from-rival-parties-sharing-one-umbrella
-- titulo: Polling station tellers from rival parties sharing one umbrella
+### PASS student-house-sharers-dividing-fridge-shelves-at-the-start-of-term
+- titulo: Student house sharers dividing fridge shelves at the start of term
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/polling-station-tellers-from-rival-parties-sharing-one-umbrella/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/student-house-sharers-dividing-fridge-shelves-at-the-start-of-term/
 - erro: nenhum
 
-### PASS prison-visitors-queueing-for-security-checks-on-a-visiting-morning
-- titulo: Prison visitors queueing for security checks on a visiting morning
+### PASS wholesale-market-porters-queueing-for-handcarts-before-the-dawn-bell
+- titulo: Wholesale market porters queueing for handcarts before the dawn bell
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/prison-visitors-queueing-for-security-checks-on-a-visiting-morning/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/wholesale-market-porters-queueing-for-handcarts-before-the-dawn-bell/
 - erro: nenhum
 
-### PASS rowing-club-crews-carrying-boats-down-to-the-river-at-sunrise
-- titulo: Rowing club crews carrying boats down to the river at sunrise
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/rowing-club-crews-carrying-boats-down-to-the-river-at-sunrise/
+### PASS chola-merchant-guilds-and-temple-port-endowments-on-the-coromandel-coast
+- titulo: Chola merchant guilds and temple port endowments on the Coromandel coast
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/chola-merchant-guilds-and-temple-port-endowments-on-the-coromandel-coast/
 - erro: nenhum

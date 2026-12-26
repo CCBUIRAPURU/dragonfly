@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:47:20 -03",
+  "gerado_em": "2026-12-26 20:49:59 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23419,
+    "catalogo_total": 23422,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19436
+    "restantes": 19434
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19436",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19434",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day",
-      "title": "Pigeon fanciers timing their birds home on a windy race day",
+      "slug": "soup-kitchen-guests-washing-up-together-after-the-lunch-service",
+      "title": "Soup kitchen guests washing up together after the lunch service",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/pigeon-fanciers-timing-their-birds-home-on-a-windy-race-day/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/soup-kitchen-guests-washing-up-together-after-the-lunch-service/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "playground-parents-negotiating-swing-turns-on-a-busy-afternoon",
-      "title": "Playground parents negotiating swing turns on a busy afternoon",
+      "slug": "street-fundraisers-rotating-their-pitch-outside-the-station-entrance",
+      "title": "Street fundraisers rotating their pitch outside the station entrance",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/playground-parents-negotiating-swing-turns-on-a-busy-afternoon/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-fundraisers-rotating-their-pitch-outside-the-station-entrance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "polling-station-tellers-from-rival-parties-sharing-one-umbrella",
-      "title": "Polling station tellers from rival parties sharing one umbrella",
+      "slug": "student-house-sharers-dividing-fridge-shelves-at-the-start-of-term",
+      "title": "Student house sharers dividing fridge shelves at the start of term",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/polling-station-tellers-from-rival-parties-sharing-one-umbrella/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/student-house-sharers-dividing-fridge-shelves-at-the-start-of-term/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "prison-visitors-queueing-for-security-checks-on-a-visiting-morning",
-      "title": "Prison visitors queueing for security checks on a visiting morning",
+      "slug": "wholesale-market-porters-queueing-for-handcarts-before-the-dawn-bell",
+      "title": "Wholesale market porters queueing for handcarts before the dawn bell",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/prison-visitors-queueing-for-security-checks-on-a-visiting-morning/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/wholesale-market-porters-queueing-for-handcarts-before-the-dawn-bell/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +443,10 @@
       "erros": []
     },
     {
-      "slug": "rowing-club-crews-carrying-boats-down-to-the-river-at-sunrise",
-      "title": "Rowing club crews carrying boats down to the river at sunrise",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/rowing-club-crews-carrying-boats-down-to-the-river-at-sunrise/",
+      "slug": "chola-merchant-guilds-and-temple-port-endowments-on-the-coromandel-coast",
+      "title": "Chola merchant guilds and temple port endowments on the Coromandel coast",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/chola-merchant-guilds-and-temple-port-endowments-on-the-coromandel-coast/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:05:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:14:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22875
+- catalogo_total: 22887
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:05:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19141
+- restantes: 19145
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19141
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19145
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 16:05:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS interval-tree-scheduling-for-telescope-dome-slots-shared-by-amateur-astronomy-clubs
-- titulo: Interval tree scheduling for telescope dome slots shared by amateur astronomy clubs
+### PASS kaiser-wilhelm-society-dahlem-institutes-state-industry-1911-1933
+- titulo: Autonomy with Patrons: The Kaiser Wilhelm Society, Dahlem Institutes and German Science, 1911-1933
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kaiser-wilhelm-society-dahlem-institutes-state-industry-1911-1933/
+- erro: nenhum
+
+### PASS international-sanitary-conferences-cholera-quarantine-diplomacy-1851-1892
+- titulo: Diplomacy at the Gangway: International Sanitary Conferences, Cholera and Quarantine, 1851-1892
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/international-sanitary-conferences-cholera-quarantine-diplomacy-1851-1892/
+- erro: nenhum
+
+### PASS solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927
+- titulo: A Table for Rivals: The Solvay Conferences, Quantum Physics and Scientific Diplomacy in Brussels, 1911-1927
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927/
+- erro: nenhum
+
+### PASS rockefeller-international-health-division-hookworm-yellow-fever-1913-1934
+- titulo: Philanthropy with Microscopes: The Rockefeller International Health Division, Hookworm and Yellow Fever, 1913-1934
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rockefeller-international-health-division-hookworm-yellow-fever-1913-1934/
+- erro: nenhum
+
+### PASS nobel-prizes-swedish-neutrality-scientific-internationalism-1895-1919
+- titulo: Dynamite Money and Universal Merit: The Nobel Prizes, Swedish Neutrality and Scientific Internationalism, 1895-1919
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nobel-prizes-swedish-neutrality-scientific-internationalism-1895-1919/
+- erro: nenhum
+
+### PASS keeping-onions-and-potatoes-in-mesh-sacks-inside-a-dark-ventilated-cellar
+- titulo: Keeping onions and potatoes in mesh sacks inside a dark ventilated cellar
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-onions-and-potatoes-in-mesh-sacks-inside-a-dark-ventilated-cellar/
+- erro: nenhum
+
+### PASS beam-search-pruning-for-handwritten-recipe-transcription-from-stained-index-cards
+- titulo: Beam search pruning for handwritten recipe transcription from stained index cards
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/interval-tree-scheduling-for-telescope-dome-slots-shared-by-amateur-astronomy-clubs/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/beam-search-pruning-for-handwritten-recipe-transcription-from-stained-index-cards/
 - erro: nenhum
 
-### PASS water-meter-readers-billing-disputes-brazilian-cities-1900-1970
-- titulo: Reading the Dial: Water Meter Readers, Household Bills and Disputed Consumption in Brazilian Cities, 1900-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/water-meter-readers-billing-disputes-brazilian-cities-1900-1970/
-- erro: nenhum
-
-### PASS universal-postal-union-berne-single-postal-territory-1874-1914
-- titulo: Diplomacy by Delivery: The Universal Postal Union, Berne and the Single Postal Territory, 1874-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/universal-postal-union-berne-single-postal-territory-1874-1914/
-- erro: nenhum
-
-### PASS international-meteorological-organization-weather-telegraph-codes-1873-1939
-- titulo: Diplomacy by Observation: The International Meteorological Organization, Weather Codes and Telegraphy, 1873-1939
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/international-meteorological-organization-weather-telegraph-codes-1873-1939/
-- erro: nenhum
-
-### PASS korsgaard-on-self-constitution-beside-a-monk-keeping-a-dawn-rule
-- titulo: Korsgaard on self constitution beside a monk keeping a dawn rule
+### PASS scanlon-contractualism-among-neighbours-sharing-one-noisy-generator
+- titulo: Scanlon contractualism among neighbours sharing one noisy generator
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/korsgaard-on-self-constitution-beside-a-monk-keeping-a-dawn-rule/
-- erro: nenhum
-
-### PASS haffkine-plague-vaccine-bombay-colonial-medicine-1896-1902
-- titulo: Diplomacy by Inoculation: Haffkine Plague Vaccine, Bombay and Colonial Medicine, 1896-1902
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/haffkine-plague-vaccine-bombay-colonial-medicine-1896-1902/
-- erro: nenhum
-
-### PASS carte-du-ciel-astrographic-catalogue-observatory-cooperation-1887-1914
-- titulo: Dividing the Sky: The Carte du Ciel, Astrographic Catalogue and Observatory Cooperation, 1887-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/carte-du-ciel-astrographic-catalogue-observatory-cooperation-1887-1914/
-- erro: nenhum
-
-### PASS league-nations-health-organisation-rajchman-standardisation-1921-1939
-- titulo: Diplomacy by Standardisation: The League of Nations Health Organisation, Rajchman and Epidemic Intelligence, 1921-1939
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/league-nations-health-organisation-rajchman-standardisation-1921-1939/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/scanlon-contractualism-among-neighbours-sharing-one-noisy-generator/
 - erro: nenhum

@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 19:18:07 -03",
+  "gerado_em": "2026-12-26 19:24:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19395
+    "restantes": 19389
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19395",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19389",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,40 @@
       ]
     },
     {
-      "slug": "great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes",
-      "title": "Great Barrier Reef lagoon turbidity after Burdekin River plumes",
+      "slug": "nubian-christian-kingdoms-and-nile-cataract-toll-stations",
+      "title": "Nubian Christian kingdoms and Nile cataract toll stations",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nubian-christian-kingdoms-and-nile-cataract-toll-stations/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aksum-stelae-quarries-and-red-sea-ivory-exports",
+      "title": "Aksum stelae quarries and Red Sea ivory exports",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/aksum-stelae-quarries-and-red-sea-ivory-exports/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "permafrost-thaw-under-yamal-tundra-roads-and-gas-pads",
+      "title": "Permafrost thaw under Yamal tundra roads and gas pads",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/permafrost-thaw-under-yamal-tundra-roads-and-gas-pads/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours",
-      "title": "Basque whaling stations and cod drying racks in Newfoundland harbours",
+      "slug": "swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa",
+      "title": "Swahili dhow crews and monsoon sailing calendars at Kilwa",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,40 +425,10 @@
       "erros": []
     },
     {
-      "slug": "saxon-shire-courts-and-hundred-meeting-places-in-wessex",
-      "title": "Saxon shire courts and hundred meeting places in Wessex",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/saxon-shire-courts-and-hundred-meeting-places-in-wessex/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "irish-brehon-law-schools-and-fosterage-contracts",
-      "title": "Irish brehon law schools and fosterage contracts",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/irish-brehon-law-schools-and-fosterage-contracts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "danube-delta-reed-beds-and-sediment-trapping-near-sulina",
-      "title": "Danube delta reed beds and sediment trapping near Sulina",
+      "slug": "monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars",
+      "title": "Monsoon onset over the Kerala coast and rice transplant calendars",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/danube-delta-reed-beds-and-sediment-trapping-near-sulina/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "sealed-bottle-water-freezing-top-down-physics",
-      "title": "Why a Sealed Bottle of Water Can Freeze from the Top Down",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sealed-bottle-water-freezing-top-down-physics/",
+      "slug": "kongo-royal-court-titles-and-copper-cross-currency",
+      "title": "Kongo royal court titles and copper cross currency",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kongo-royal-court-titles-and-copper-cross-currency/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

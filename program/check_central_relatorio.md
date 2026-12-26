@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:18:07 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:24:20 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 19:18:07 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19395
+- restantes: 19389
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19395
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19389
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 19:18:07 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes
-- titulo: Great Barrier Reef lagoon turbidity after Burdekin River plumes
+### PASS nubian-christian-kingdoms-and-nile-cataract-toll-stations
+- titulo: Nubian Christian kingdoms and Nile cataract toll stations
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/nubian-christian-kingdoms-and-nile-cataract-toll-stations/
+- erro: nenhum
+
+### PASS aksum-stelae-quarries-and-red-sea-ivory-exports
+- titulo: Aksum stelae quarries and Red Sea ivory exports
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/aksum-stelae-quarries-and-red-sea-ivory-exports/
+- erro: nenhum
+
+### PASS permafrost-thaw-under-yamal-tundra-roads-and-gas-pads
+- titulo: Permafrost thaw under Yamal tundra roads and gas pads
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/permafrost-thaw-under-yamal-tundra-roads-and-gas-pads/
 - erro: nenhum
 
-### PASS basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours
-- titulo: Basque whaling stations and cod drying racks in Newfoundland harbours
+### PASS swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa
+- titulo: Swahili dhow crews and monsoon sailing calendars at Kilwa
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours/
+- url: https://andradepsa.github.io/dragonfly-history/articles/swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa/
 - erro: nenhum
 
-### PASS saxon-shire-courts-and-hundred-meeting-places-in-wessex
-- titulo: Saxon shire courts and hundred meeting places in Wessex
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/saxon-shire-courts-and-hundred-meeting-places-in-wessex/
-- erro: nenhum
-
-### PASS irish-brehon-law-schools-and-fosterage-contracts
-- titulo: Irish brehon law schools and fosterage contracts
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/irish-brehon-law-schools-and-fosterage-contracts/
-- erro: nenhum
-
-### PASS danube-delta-reed-beds-and-sediment-trapping-near-sulina
-- titulo: Danube delta reed beds and sediment trapping near Sulina
+### PASS monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars
+- titulo: Monsoon onset over the Kerala coast and rice transplant calendars
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/danube-delta-reed-beds-and-sediment-trapping-near-sulina/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars/
 - erro: nenhum
 
-### PASS sealed-bottle-water-freezing-top-down-physics
-- titulo: Why a Sealed Bottle of Water Can Freeze from the Top Down
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/sealed-bottle-water-freezing-top-down-physics/
+### PASS kongo-royal-court-titles-and-copper-cross-currency
+- titulo: Kongo royal court titles and copper cross currency
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kongo-royal-court-titles-and-copper-cross-currency/
 - erro: nenhum

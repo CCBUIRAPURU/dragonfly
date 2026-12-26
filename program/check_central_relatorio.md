@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:10:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:20:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23383
+- catalogo_total: 23407
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:10:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19425
+- restantes: 19444
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19425
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19444
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:10:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager
-- titulo: A plastic surgeon refusing cosmetic surgery requested by a teenager
+### PASS a-theatre-director-casting-her-own-daughter-over-a-stronger-audition
+- titulo: A theatre director casting her own daughter over a stronger audition
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-theatre-director-casting-her-own-daughter-over-a-stronger-audition/
 - erro: nenhum
 
-### PASS a-poker-player-returning-chips-won-from-a-confused-beginner
-- titulo: A poker player returning chips won from a confused beginner
+### PASS a-veterinarian-ending-the-life-of-a-healthy-dog-surrendered-by-its-owner
+- titulo: A veterinarian ending the life of a healthy dog surrendered by its owner
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-poker-player-returning-chips-won-from-a-confused-beginner/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-veterinarian-ending-the-life-of-a-healthy-dog-surrendered-by-its-owner/
 - erro: nenhum
 
-### PASS a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock
-- titulo: A shepherd culling weak lambs during drought to save the herd
+### PASS a-vineyard-owner-watering-young-vines-during-a-hosepipe-ban
+- titulo: A vineyard owner watering young vines during a hosepipe ban
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-vineyard-owner-watering-young-vines-during-a-hosepipe-ban/
 - erro: nenhum
 
-### PASS a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales
-- titulo: A submarine sonar operator reporting a contact that might be whales
+### PASS a-wind-turbine-technician-stopping-blades-for-migrating-cranes-overhead
+- titulo: A wind turbine technician stopping blades for migrating cranes overhead
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-wind-turbine-technician-stopping-blades-for-migrating-cranes-overhead/
 - erro: nenhum
 
-### PASS a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller
-- titulo: A suicide helpline volunteer staying past her shift with one caller
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller/
+### PASS blood-donation-regulars-saving-seats-for-first-time-donors
+- titulo: Blood donation regulars saving seats for new donors
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/blood-donation-regulars-saving-seats-for-first-time-donors/
 - erro: nenhum

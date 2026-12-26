@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:10:13 -03",
+  "gerado_em": "2026-12-26 20:20:05 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23383,
+    "catalogo_total": 23407,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19425
+    "restantes": 19444
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19425",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19444",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager",
-      "title": "A plastic surgeon refusing cosmetic surgery requested by a teenager",
+      "slug": "a-theatre-director-casting-her-own-daughter-over-a-stronger-audition",
+      "title": "A theatre director casting her own daughter over a stronger audition",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-theatre-director-casting-her-own-daughter-over-a-stronger-audition/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "a-poker-player-returning-chips-won-from-a-confused-beginner",
-      "title": "A poker player returning chips won from a confused beginner",
+      "slug": "a-veterinarian-ending-the-life-of-a-healthy-dog-surrendered-by-its-owner",
+      "title": "A veterinarian ending the life of a healthy dog surrendered by its owner",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-poker-player-returning-chips-won-from-a-confused-beginner/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-veterinarian-ending-the-life-of-a-healthy-dog-surrendered-by-its-owner/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock",
-      "title": "A shepherd culling weak lambs during drought to save the herd",
+      "slug": "a-vineyard-owner-watering-young-vines-during-a-hosepipe-ban",
+      "title": "A vineyard owner watering young vines during a hosepipe ban",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-vineyard-owner-watering-young-vines-during-a-hosepipe-ban/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales",
-      "title": "A submarine sonar operator reporting a contact that might be whales",
+      "slug": "a-wind-turbine-technician-stopping-blades-for-migrating-cranes-overhead",
+      "title": "A wind turbine technician stopping blades for migrating cranes overhead",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-wind-turbine-technician-stopping-blades-for-migrating-cranes-overhead/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +443,10 @@
       "erros": []
     },
     {
-      "slug": "a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller",
-      "title": "A suicide helpline volunteer staying past her shift with one caller",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller/",
+      "slug": "blood-donation-regulars-saving-seats-for-first-time-donors",
+      "title": "Blood donation regulars saving seats for new donors",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/blood-donation-regulars-saving-seats-for-first-time-donors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

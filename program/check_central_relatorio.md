@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:54:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:16:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22974
+- catalogo_total: 23027
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:54:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19180
+- restantes: 19227
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19180
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19227
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -148,36 +148,6 @@ Data/hora: 2026-12-26 16:54:04 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/p
 - erro: malformed DOI: 10.3390/p
 
-### PASS insulin-discovery-toronto-1921-1923-patent-connaught-laboratories
-- titulo: From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/insulin-discovery-toronto-1921-1923-patent-connaught-laboratories/
-- erro: nenhum
-
-### PASS flexner-report-1910-medical-education-reform-united-states-canada
-- titulo: Closing the Diploma Mills: The Flexner Report of 1910 and the Remaking of Medical Education in North America
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/flexner-report-1910-medical-education-reform-united-states-canada/
-- erro: nenhum
-
-### PASS pasteur-institute-paris-rabies-serum-therapy-network-1885-1914
-- titulo: Rabies, Serum and Subscription: The Pasteur Institute in Paris and Its Global Laboratory Network, 1885-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pasteur-institute-paris-rabies-serum-therapy-network-1885-1914/
-- erro: nenhum
-
-### PASS supermarket-cashiers-checkouts-self-service-brazil-1953-2000
-- titulo: At the Checkout: Supermarket Cashiers, Self-Service and Consumer Labour in Brazil, 1953-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/supermarket-cashiers-checkouts-self-service-brazil-1953-2000/
-- erro: nenhum
-
-### PASS construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970
-- titulo: On the Scaffold: Construction Labourers, Building Booms and Accidents in Brazilian Cities, 1890-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970/
-- erro: nenhum
-
 ### FAIL newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980
 - titulo: The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980
 - disciplina: Dragonfly History
@@ -185,8 +155,38 @@ Data/hora: 2026-12-26 16:54:04 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS waiters-cafes-restaurants-tips-unions-brazil-1880-1960
-- titulo: Between Kitchen and Table: Waiters, Tips and Union Sociability in Brazilian Cafes, 1880-1960
+### PASS apartment-doormen-porters-keys-residents-brazil-1920-1990
+- titulo: Keys at the Lobby Desk: Apartment Doormen, Residents and Threshold Labour in Brazil, 1920-1990
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/waiters-cafes-restaurants-tips-unions-brazil-1880-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/apartment-doormen-porters-keys-residents-brazil-1920-1990/
+- erro: nenhum
+
+### PASS postal-carriers-letter-routes-postboxes-brazil-1844-1970
+- titulo: Walking the Letter Route: Postal Carriers, Postboxes and Address Knowledge in Brazil, 1844-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/postal-carriers-letter-routes-postboxes-brazil-1844-1970/
+- erro: nenhum
+
+### PASS personal-assistants-supporting-disabled-employers-through-a-working-day
+- titulo: Personal assistants supporting disabled employers through a working day
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/personal-assistants-supporting-disabled-employers-through-a-working-day/
+- erro: nenhum
+
+### PASS restorative-justice-facilitators-preparing-a-circle-after-a-burglary
+- titulo: Restorative justice facilitators preparing a circle after a burglary
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/restorative-justice-facilitators-preparing-a-circle-after-a-burglary/
+- erro: nenhum
+
+### PASS quiz-masters-guarding-answer-sheets-in-a-crowded-pub-league
+- titulo: Quiz masters guarding answer sheets in a crowded pub league
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/quiz-masters-guarding-answer-sheets-in-a-crowded-pub-league/
+- erro: nenhum
+
+### PASS street-pastors-offering-water-outside-nightclubs-at-closing-time
+- titulo: Street pastors offering water outside nightclubs at closing time
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-pastors-offering-water-outside-nightclubs-at-closing-time/
 - erro: nenhum

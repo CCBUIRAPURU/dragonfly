@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:29:15 -03",
+  "gerado_em": "2026-12-26 20:34:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23412,
+    "catalogo_total": 23416,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19444
+    "restantes": 19443
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19444",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19443",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "car-boot-sale-sellers-arriving-long-before-the-gates-open",
-      "title": "Car boot sale sellers arriving long before the gates open",
+      "slug": "delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain",
+      "title": "Delivery riders sharing phone chargers under a bridge during heavy rain",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/car-boot-sale-sellers-arriving-long-before-the-gates-open/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "carnival-costume-makers-sewing-sequins-through-the-winter-months",
-      "title": "Carnival costume makers sewing sequins through the winter months",
+      "slug": "dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea",
+      "title": "Dementia cafe carers exchanging respite tips over cooling tea",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/carnival-costume-makers-sewing-sequins-through-the-winter-months/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "church-bell-ringers-climbing-the-tower-for-weekly-practice-night",
-      "title": "Church bell ringers climbing the tower for weekly practice night",
+      "slug": "film-extras-waiting-in-a-holding-tent-between-brief-takes",
+      "title": "Cinema extras waiting in a holding tent between brief takes",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/church-bell-ringers-climbing-the-tower-for-weekly-practice-night/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/film-extras-waiting-in-a-holding-tent-between-brief-takes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "climbing-wall-regulars-belaying-strangers-who-arrive-without-partners",
-      "title": "Climbing wall regulars belaying strangers who arrive without partners",
+      "slug": "hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together",
+      "title": "Hotel housekeepers dividing tips left in rooms they cleaned together",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/climbing-wall-regulars-belaying-strangers-who-arrive-without-partners/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +443,10 @@
       "erros": []
     },
     {
-      "slug": "dawn-lane-swimmers-negotiating-speed-etiquette-in-a-crowded-pool",
-      "title": "Dawn lane swimmers negotiating speed etiquette in a crowded pool",
+      "slug": "language-cafe-volunteers-practising-conversation-over-tea-and-biscuits",
+      "title": "Language cafe volunteers practising conversation over tea and biscuits",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dawn-lane-swimmers-negotiating-speed-etiquette-in-a-crowded-pool/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/language-cafe-volunteers-practising-conversation-over-tea-and-biscuits/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

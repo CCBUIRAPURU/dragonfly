@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:29:15 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:34:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23412
+- catalogo_total: 23416
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:29:15 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19444
+- restantes: 19443
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19444
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19443
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:29:15 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS car-boot-sale-sellers-arriving-long-before-the-gates-open
-- titulo: Car boot sale sellers arriving long before the gates open
+### PASS delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain
+- titulo: Delivery riders sharing phone chargers under a bridge during heavy rain
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/car-boot-sale-sellers-arriving-long-before-the-gates-open/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain/
 - erro: nenhum
 
-### PASS carnival-costume-makers-sewing-sequins-through-the-winter-months
-- titulo: Carnival costume makers sewing sequins through the winter months
+### PASS dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea
+- titulo: Dementia cafe carers exchanging respite tips over cooling tea
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/carnival-costume-makers-sewing-sequins-through-the-winter-months/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea/
 - erro: nenhum
 
-### PASS church-bell-ringers-climbing-the-tower-for-weekly-practice-night
-- titulo: Church bell ringers climbing the tower for weekly practice night
+### PASS film-extras-waiting-in-a-holding-tent-between-brief-takes
+- titulo: Cinema extras waiting in a holding tent between brief takes
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/church-bell-ringers-climbing-the-tower-for-weekly-practice-night/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/film-extras-waiting-in-a-holding-tent-between-brief-takes/
 - erro: nenhum
 
-### PASS climbing-wall-regulars-belaying-strangers-who-arrive-without-partners
-- titulo: Climbing wall regulars belaying strangers who arrive without partners
+### PASS hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together
+- titulo: Hotel housekeepers dividing tips left in rooms they cleaned together
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/climbing-wall-regulars-belaying-strangers-who-arrive-without-partners/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together/
 - erro: nenhum
 
-### PASS dawn-lane-swimmers-negotiating-speed-etiquette-in-a-crowded-pool
-- titulo: Dawn lane swimmers negotiating speed etiquette in a crowded pool
+### PASS language-cafe-volunteers-practising-conversation-over-tea-and-biscuits
+- titulo: Language cafe volunteers practising conversation over tea and biscuits
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dawn-lane-swimmers-negotiating-speed-etiquette-in-a-crowded-pool/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/language-cafe-volunteers-practising-conversation-over-tea-and-biscuits/
 - erro: nenhum

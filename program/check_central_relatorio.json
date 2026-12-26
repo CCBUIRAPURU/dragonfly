@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 14:18:29 -03",
+  "gerado_em": "2026-12-26 14:29:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22692,
+    "catalogo_total": 22708,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19086
+    "restantes": 19094
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19086",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19094",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,25 +329,10 @@
       ]
     },
     {
-      "slug": "spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning",
-      "title": "Spin liquid continuum in ruthenium chloride honeycomb layers under magnetic tuning",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gupta-era-temple-grants-and-village-assemblies-in-central-india",
-      "title": "Gupta era temple grants and village assemblies in central India",
+      "slug": "vienna-convention-diplomatic-relations-embassy-immunity-1961",
+      "title": "The Vienna Convention on Diplomatic Relations and Embassy Immunity in 1961",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/gupta-era-temple-grants-and-village-assemblies-in-central-india/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vienna-convention-diplomatic-relations-embassy-immunity-1961/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +344,55 @@
       "erros": []
     },
     {
-      "slug": "mucking-out-a-stable-and-laying-fresh-straw-bedding",
-      "title": "Mucking out a stable and laying fresh straw bedding",
+      "slug": "alem-disso-as-an-addition-marker-in-a-neighbourhood-petition",
+      "title": "Alem disso as an addition marker in a neighbourhood petition",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/alem-disso-as-an-addition-marker-in-a-neighbourhood-petition/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "isto-e-and-the-second-wording-that-rescues-a-technical-term",
+      "title": "Isto e and the second wording that rescues a technical term",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/isto-e-and-the-second-wording-that-rescues-a-technical-term/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature",
+      "title": "Pseudogap onset temperature in underdoped cuprate crystals from resistivity curvature",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "replacing-a-car-headlamp-bulb-without-touching-the-glass",
+      "title": "Replacing a car headlamp bulb without touching the glass",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mucking-out-a-stable-and-laying-fresh-straw-bedding/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-car-headlamp-bulb-without-touching-the-glass/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,70 +404,40 @@
       "erros": []
     },
     {
-      "slug": "optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants",
-      "title": "visual current occlusion handling for conveyor belt defect spotting in bottling plants",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning",
-      "title": "Quantum critical scaling in ytterbium rhodium silicide near zero temperature tuning",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank",
-      "title": "Taxi drivers keeping queue discipline at an airport terminal rank",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response",
-      "title": "Heavy electron coherence temperature in cerium cobalt indium crystals from Hall response",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nuclear-non-proliferation-treaty-1968-bargain-atoms",
-      "title": "The Nuclear Non-Proliferation Treaty of 1968 and the Bargain over Atoms",
+      "slug": "general-agreement-tariffs-trade-reciprocity-1947",
+      "title": "The General Agreement on Tariffs and Trade and Reciprocity after 1947",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nuclear-non-proliferation-treaty-1968-bargain-atoms/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/general-agreement-tariffs-trade-reciprocity-1947/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping",
+      "title": "Stripe order melting in lanthanum barium copper oxide near one eighth doping",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rome-statute-1998-permanent-international-criminal-court",
+      "title": "The Rome Statute of 1998 and the Making of a Permanent Criminal Court",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rome-statute-1998-permanent-international-criminal-court/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:18:29 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:29:42 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22692
+- catalogo_total: 22708
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:18:29 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19086
+- restantes: 19094
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19086
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19094
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:18:29 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning
-- titulo: Spin liquid continuum in ruthenium chloride honeycomb layers under magnetic tuning
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spin-liquid-continuum-in-ruthenium-chloride-honeycomb-layers-under-magnetic-tuning/
-- erro: nenhum
-
-### PASS gupta-era-temple-grants-and-village-assemblies-in-central-india
-- titulo: Gupta era temple grants and village assemblies in central India
+### PASS vienna-convention-diplomatic-relations-embassy-immunity-1961
+- titulo: The Vienna Convention on Diplomatic Relations and Embassy Immunity in 1961
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gupta-era-temple-grants-and-village-assemblies-in-central-india/
+- url: https://andradepsa.github.io/dragonfly-history/articles/vienna-convention-diplomatic-relations-embassy-immunity-1961/
 - erro: nenhum
 
-### PASS mucking-out-a-stable-and-laying-fresh-straw-bedding
-- titulo: Mucking out a stable and laying fresh straw bedding
+### PASS alem-disso-as-an-addition-marker-in-a-neighbourhood-petition
+- titulo: Alem disso as an addition marker in a neighbourhood petition
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/alem-disso-as-an-addition-marker-in-a-neighbourhood-petition/
+- erro: nenhum
+
+### PASS isto-e-and-the-second-wording-that-rescues-a-technical-term
+- titulo: Isto e and the second wording that rescues a technical term
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/isto-e-and-the-second-wording-that-rescues-a-technical-term/
+- erro: nenhum
+
+### PASS pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature
+- titulo: Pseudogap onset temperature in underdoped cuprate crystals from resistivity curvature
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature/
+- erro: nenhum
+
+### PASS replacing-a-car-headlamp-bulb-without-touching-the-glass
+- titulo: Replacing a car headlamp bulb without touching the glass
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mucking-out-a-stable-and-laying-fresh-straw-bedding/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-car-headlamp-bulb-without-touching-the-glass/
 - erro: nenhum
 
-### PASS optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants
-- titulo: visual current occlusion handling for conveyor belt defect spotting in bottling plants
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/optical-flow-occlusion-handling-for-conveyor-belt-defect-spotting-in-bottling-plants/
-- erro: nenhum
-
-### PASS quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning
-- titulo: Quantum critical scaling in ytterbium rhodium silicide near zero temperature tuning
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/quantum-critical-scaling-in-ytterbium-rhodium-silicide-near-zero-temperature-tuning/
-- erro: nenhum
-
-### PASS taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank
-- titulo: Taxi drivers keeping queue discipline at an airport terminal rank
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/taxi-drivers-keeping-queue-discipline-at-an-airport-terminal-rank/
-- erro: nenhum
-
-### PASS heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response
-- titulo: Heavy electron coherence temperature in cerium cobalt indium crystals from Hall response
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/heavy-electron-coherence-temperature-in-cerium-cobalt-indium-crystals-from-hall-response/
-- erro: nenhum
-
-### PASS nuclear-non-proliferation-treaty-1968-bargain-atoms
-- titulo: The Nuclear Non-Proliferation Treaty of 1968 and the Bargain over Atoms
+### PASS general-agreement-tariffs-trade-reciprocity-1947
+- titulo: The General Agreement on Tariffs and Trade and Reciprocity after 1947
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nuclear-non-proliferation-treaty-1968-bargain-atoms/
+- url: https://andradepsa.github.io/dragonfly-history/articles/general-agreement-tariffs-trade-reciprocity-1947/
+- erro: nenhum
+
+### PASS stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping
+- titulo: Stripe order melting in lanthanum barium copper oxide near one eighth doping
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping/
+- erro: nenhum
+
+### PASS rome-statute-1998-permanent-international-criminal-court
+- titulo: The Rome Statute of 1998 and the Making of a Permanent Criminal Court
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/rome-statute-1998-permanent-international-criminal-court/
 - erro: nenhum

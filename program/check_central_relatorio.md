@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:12:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:18:30 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22803
+- catalogo_total: 22812
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:12:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19133
+- restantes: 19134
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19133
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19134
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:12:17 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500
-- titulo: Gold, Ivory and Coral Stone: Kilwa and Swahili Coast Trade, 1000-1500
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500/
-- erro: nenhum
-
-### PASS malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641
-- titulo: Waiting for the Monsoon: Malacca, Spices and the Making of an Entrepot, 1400-1641
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641/
-- erro: nenhum
-
-### PASS frankfurt-book-fair-print-catalogues-censorship-1564-1800
-- titulo: Books by the Bale: The Frankfurt Book Fair, Catalogues and Censorship, 1564-1800
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/frankfurt-book-fair-print-catalogues-censorship-1564-1800/
-- erro: nenhum
-
-### PASS deshima-dutch-copper-nagasaki-trade-japan-1641-1854
-- titulo: Copper through a Narrow Gate: Deshima, the Dutch and Nagasaki Trade, 1641-1854
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/deshima-dutch-copper-nagasaki-trade-japan-1641-1854/
-- erro: nenhum
-
-### PASS por-um-triz-and-the-hairbreadth-escape-remembered-with-relief
-- titulo: Por um triz and the hairbreadth escape remembered with relief
+### PASS mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes
+- titulo: Mais ou menos and the middle answer that refuses a clean yes
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-triz-and-the-hairbreadth-escape-remembered-with-relief/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes/
 - erro: nenhum
 
-### PASS canton-cohong-tea-porcelain-foreign-trade-china-1757-1842
-- titulo: Tea behind the Cohong: Canton, Porcelain and Foreign Trade with China, 1757-1842
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/canton-cohong-tea-porcelain-foreign-trade-china-1757-1842/
+### PASS um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive
+- titulo: Um pouquinho and the tiny amount softened by a diminutive
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive/
 - erro: nenhum
 
-### PASS manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815
-- titulo: Silver for Silk across the Pacific: The Manila Galleon, Acapulco and Global Trade, 1565-1815
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815/
+### PASS volte-sempre-and-the-shop-farewell-that-invites-a-return-visit
+- titulo: Volte sempre and the shop farewell that invites a return visit
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/volte-sempre-and-the-shop-farewell-that-invites-a-return-visit/
 - erro: nenhum
 
-### PASS champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350
-- titulo: Cloth, Bills and Safe-Conducts: The Champagne Fairs and Medieval European Credit, 1150-1350
+### PASS tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends
+- titulo: Tim tim and the toast sound that seals a wish among friends
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends/
+- erro: nenhum
+
+### PASS dog-trainers-english-cue-timing-owner-coaching-reward-schedules
+- titulo: English for Dog Trainers: Cue Timing, Owner Coaching and Reward Schedules
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dog-trainers-english-cue-timing-owner-coaching-reward-schedules/
+- erro: nenhum
+
+### PASS calligraphy-instruction-english-stroke-sequences-tools-practice
+- titulo: Calligraphy Instruction in English: Stroke Sequences, Tool Handling and Practice Layouts
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/calligraphy-instruction-english-stroke-sequences-tools-practice/
+- erro: nenhum
+
+### PASS meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly
+- titulo: Meus pesames and the condolence phrase spoken low and slowly
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly/
+- erro: nenhum
+
+### PASS anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder
+- titulo: Anglo Saxon burh garrisons and coin minting under Edward the Elder
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350/
+- url: https://andradepsa.github.io/dragonfly-history/articles/anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:12:17 -03",
+  "gerado_em": "2026-12-26 15:18:30 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22803,
+    "catalogo_total": 22812,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19133
+    "restantes": 19134
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19133",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19134",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,70 +329,10 @@
       ]
     },
     {
-      "slug": "kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500",
-      "title": "Gold, Ivory and Coral Stone: Kilwa and Swahili Coast Trade, 1000-1500",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kilwa-gold-ivory-swahili-coast-indian-ocean-1000-1500/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641",
-      "title": "Waiting for the Monsoon: Malacca, Spices and the Making of an Entrepot, 1400-1641",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/malacca-monsoon-entrepot-spices-portuguese-dutch-1400-1641/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "frankfurt-book-fair-print-catalogues-censorship-1564-1800",
-      "title": "Books by the Bale: The Frankfurt Book Fair, Catalogues and Censorship, 1564-1800",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/frankfurt-book-fair-print-catalogues-censorship-1564-1800/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deshima-dutch-copper-nagasaki-trade-japan-1641-1854",
-      "title": "Copper through a Narrow Gate: Deshima, the Dutch and Nagasaki Trade, 1641-1854",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/deshima-dutch-copper-nagasaki-trade-japan-1641-1854/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "por-um-triz-and-the-hairbreadth-escape-remembered-with-relief",
-      "title": "Por um triz and the hairbreadth escape remembered with relief",
+      "slug": "mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes",
+      "title": "Mais ou menos and the middle answer that refuses a clean yes",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-um-triz-and-the-hairbreadth-escape-remembered-with-relief/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "canton-cohong-tea-porcelain-foreign-trade-china-1757-1842",
-      "title": "Tea behind the Cohong: Canton, Porcelain and Foreign Trade with China, 1757-1842",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/canton-cohong-tea-porcelain-foreign-trade-china-1757-1842/",
+      "slug": "um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive",
+      "title": "Um pouquinho and the tiny amount softened by a diminutive",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815",
-      "title": "Silver for Silk across the Pacific: The Manila Galleon, Acapulco and Global Trade, 1565-1815",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/manila-galleon-acapulco-silver-silk-pacific-trade-1565-1815/",
+      "slug": "volte-sempre-and-the-shop-farewell-that-invites-a-return-visit",
+      "title": "Volte sempre and the shop farewell that invites a return visit",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/volte-sempre-and-the-shop-farewell-that-invites-a-return-visit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +374,70 @@
       "erros": []
     },
     {
-      "slug": "champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350",
-      "title": "Cloth, Bills and Safe-Conducts: The Champagne Fairs and Medieval European Credit, 1150-1350",
+      "slug": "tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends",
+      "title": "Tim tim and the toast sound that seals a wish among friends",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dog-trainers-english-cue-timing-owner-coaching-reward-schedules",
+      "title": "English for Dog Trainers: Cue Timing, Owner Coaching and Reward Schedules",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dog-trainers-english-cue-timing-owner-coaching-reward-schedules/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calligraphy-instruction-english-stroke-sequences-tools-practice",
+      "title": "Calligraphy Instruction in English: Stroke Sequences, Tool Handling and Practice Layouts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/calligraphy-instruction-english-stroke-sequences-tools-practice/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly",
+      "title": "Meus pesames and the condolence phrase spoken low and slowly",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder",
+      "title": "Anglo Saxon burh garrisons and coin minting under Edward the Elder",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

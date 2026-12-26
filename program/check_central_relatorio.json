@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 16:14:13 -03",
+  "gerado_em": "2026-12-26 16:17:46 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22887,
+    "catalogo_total": 22900,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19145
+    "restantes": 19150
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19145",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19150",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,85 +329,10 @@
       ]
     },
     {
-      "slug": "kaiser-wilhelm-society-dahlem-institutes-state-industry-1911-1933",
-      "title": "Autonomy with Patrons: The Kaiser Wilhelm Society, Dahlem Institutes and German Science, 1911-1933",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kaiser-wilhelm-society-dahlem-institutes-state-industry-1911-1933/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "international-sanitary-conferences-cholera-quarantine-diplomacy-1851-1892",
-      "title": "Diplomacy at the Gangway: International Sanitary Conferences, Cholera and Quarantine, 1851-1892",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/international-sanitary-conferences-cholera-quarantine-diplomacy-1851-1892/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927",
-      "title": "A Table for Rivals: The Solvay Conferences, Quantum Physics and Scientific Diplomacy in Brussels, 1911-1927",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rockefeller-international-health-division-hookworm-yellow-fever-1913-1934",
-      "title": "Philanthropy with Microscopes: The Rockefeller International Health Division, Hookworm and Yellow Fever, 1913-1934",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rockefeller-international-health-division-hookworm-yellow-fever-1913-1934/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nobel-prizes-swedish-neutrality-scientific-internationalism-1895-1919",
-      "title": "Dynamite Money and Universal Merit: The Nobel Prizes, Swedish Neutrality and Scientific Internationalism, 1895-1919",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nobel-prizes-swedish-neutrality-scientific-internationalism-1895-1919/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "keeping-onions-and-potatoes-in-mesh-sacks-inside-a-dark-ventilated-cellar",
-      "title": "Keeping onions and potatoes in mesh sacks inside a dark ventilated cellar",
+      "slug": "sorting-laundry-by-colour-and-fabric-before-washing",
+      "title": "Sorting laundry by colour and fabric before washing",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-onions-and-potatoes-in-mesh-sacks-inside-a-dark-ventilated-cellar/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-laundry-by-colour-and-fabric-before-washing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "beam-search-pruning-for-handwritten-recipe-transcription-from-stained-index-cards",
-      "title": "Beam search pruning for handwritten recipe transcription from stained index cards",
+      "slug": "cleaning-mould-from-bathroom-grout-with-steady-ventilation",
+      "title": "Cleaning mould from bathroom grout with steady ventilation",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-mould-from-bathroom-grout-with-steady-ventilation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets",
+      "title": "CRDT counter merging for market stall inventory counted on unconnected tablets",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/beam-search-pruning-for-handwritten-recipe-transcription-from-stained-index-cards/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +374,70 @@
       "erros": []
     },
     {
-      "slug": "scanlon-contractualism-among-neighbours-sharing-one-noisy-generator",
-      "title": "Scanlon contractualism among neighbours sharing one noisy generator",
+      "slug": "personal-identity-and-a-patient-waking-with-borrowed-memories",
+      "title": "Personal identity and a patient waking with borrowed memories",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/scanlon-contractualism-among-neighbours-sharing-one-noisy-generator/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/personal-identity-and-a-patient-waking-with-borrowed-memories/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caulking-a-window-edge-before-winter-rain-arrives",
+      "title": "Caulking a window edge before winter rain arrives",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/caulking-a-window-edge-before-winter-rain-arrives/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind",
+      "title": "Kalman gain tuning for greenhouse vent actuators under gusty coastal wind",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "patching-a-small-hole-in-drywall-with-joint-compound",
+      "title": "Patching a small hole in drywall with joint compound",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-small-hole-in-drywall-with-joint-compound/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives",
+      "title": "ending automaton indexing of bell ringing change sequences in tower archives",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

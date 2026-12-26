@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:14:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:17:46 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22887
+- catalogo_total: 22900
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:14:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19145
+- restantes: 19150
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19145
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19150
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 16:14:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS kaiser-wilhelm-society-dahlem-institutes-state-industry-1911-1933
-- titulo: Autonomy with Patrons: The Kaiser Wilhelm Society, Dahlem Institutes and German Science, 1911-1933
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kaiser-wilhelm-society-dahlem-institutes-state-industry-1911-1933/
-- erro: nenhum
-
-### PASS international-sanitary-conferences-cholera-quarantine-diplomacy-1851-1892
-- titulo: Diplomacy at the Gangway: International Sanitary Conferences, Cholera and Quarantine, 1851-1892
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/international-sanitary-conferences-cholera-quarantine-diplomacy-1851-1892/
-- erro: nenhum
-
-### PASS solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927
-- titulo: A Table for Rivals: The Solvay Conferences, Quantum Physics and Scientific Diplomacy in Brussels, 1911-1927
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/solvay-conferences-brussels-quantum-physics-diplomacy-1911-1927/
-- erro: nenhum
-
-### PASS rockefeller-international-health-division-hookworm-yellow-fever-1913-1934
-- titulo: Philanthropy with Microscopes: The Rockefeller International Health Division, Hookworm and Yellow Fever, 1913-1934
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rockefeller-international-health-division-hookworm-yellow-fever-1913-1934/
-- erro: nenhum
-
-### PASS nobel-prizes-swedish-neutrality-scientific-internationalism-1895-1919
-- titulo: Dynamite Money and Universal Merit: The Nobel Prizes, Swedish Neutrality and Scientific Internationalism, 1895-1919
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nobel-prizes-swedish-neutrality-scientific-internationalism-1895-1919/
-- erro: nenhum
-
-### PASS keeping-onions-and-potatoes-in-mesh-sacks-inside-a-dark-ventilated-cellar
-- titulo: Keeping onions and potatoes in mesh sacks inside a dark ventilated cellar
+### PASS sorting-laundry-by-colour-and-fabric-before-washing
+- titulo: Sorting laundry by colour and fabric before washing
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/keeping-onions-and-potatoes-in-mesh-sacks-inside-a-dark-ventilated-cellar/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-laundry-by-colour-and-fabric-before-washing/
 - erro: nenhum
 
-### PASS beam-search-pruning-for-handwritten-recipe-transcription-from-stained-index-cards
-- titulo: Beam search pruning for handwritten recipe transcription from stained index cards
+### PASS cleaning-mould-from-bathroom-grout-with-steady-ventilation
+- titulo: Cleaning mould from bathroom grout with steady ventilation
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-mould-from-bathroom-grout-with-steady-ventilation/
+- erro: nenhum
+
+### PASS crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets
+- titulo: CRDT counter merging for market stall inventory counted on unconnected tablets
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/beam-search-pruning-for-handwritten-recipe-transcription-from-stained-index-cards/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets/
 - erro: nenhum
 
-### PASS scanlon-contractualism-among-neighbours-sharing-one-noisy-generator
-- titulo: Scanlon contractualism among neighbours sharing one noisy generator
+### PASS personal-identity-and-a-patient-waking-with-borrowed-memories
+- titulo: Personal identity and a patient waking with borrowed memories
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/scanlon-contractualism-among-neighbours-sharing-one-noisy-generator/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/personal-identity-and-a-patient-waking-with-borrowed-memories/
+- erro: nenhum
+
+### PASS caulking-a-window-edge-before-winter-rain-arrives
+- titulo: Caulking a window edge before winter rain arrives
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/caulking-a-window-edge-before-winter-rain-arrives/
+- erro: nenhum
+
+### PASS kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind
+- titulo: Kalman gain tuning for greenhouse vent actuators under gusty coastal wind
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind/
+- erro: nenhum
+
+### PASS patching-a-small-hole-in-drywall-with-joint-compound
+- titulo: Patching a small hole in drywall with joint compound
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-small-hole-in-drywall-with-joint-compound/
+- erro: nenhum
+
+### PASS suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives
+- titulo: ending automaton indexing of bell ringing change sequences in tower archives
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives/
 - erro: nenhum

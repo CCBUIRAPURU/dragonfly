@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 16:17:46 -03",
+  "gerado_em": "2026-12-26 16:23:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19150
+    "restantes": 19142
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19150",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19142",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,55 +329,10 @@
       ]
     },
     {
-      "slug": "sorting-laundry-by-colour-and-fabric-before-washing",
-      "title": "Sorting laundry by colour and fabric before washing",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-laundry-by-colour-and-fabric-before-washing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cleaning-mould-from-bathroom-grout-with-steady-ventilation",
-      "title": "Cleaning mould from bathroom grout with steady ventilation",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-mould-from-bathroom-grout-with-steady-ventilation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets",
-      "title": "CRDT counter merging for market stall inventory counted on unconnected tablets",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "personal-identity-and-a-patient-waking-with-borrowed-memories",
-      "title": "Personal identity and a patient waking with borrowed memories",
+      "slug": "williams-moral-luck-and-a-lorry-driver-who-brakes-too-late",
+      "title": "Williams moral luck and a lorry driver who brakes too late",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/personal-identity-and-a-patient-waking-with-borrowed-memories/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/williams-moral-luck-and-a-lorry-driver-who-brakes-too-late/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +344,55 @@
       "erros": []
     },
     {
-      "slug": "caulking-a-window-edge-before-winter-rain-arrives",
-      "title": "Caulking a window edge before winter rain arrives",
+      "slug": "bergen-bryggen-herring-barrels-and-kontor-privilege-charters",
+      "title": "Bergen Bryggen herring barrels and Kontor privilege charters",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/bergen-bryggen-herring-barrels-and-kontor-privilege-charters/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silala-waters-chile-bolivia-court",
+      "title": "The Silala Waters: Springs, Canals and a Boundary in the Atacama",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/silala-waters-chile-bolivia-court/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shared-escooters-kerbside-order",
+      "title": "Shared E-Scooters and the Contest for Kerbside Order",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/shared-escooters-kerbside-order/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reading-a-home-electricity-meter-and-recording-usage",
+      "title": "Reading a home electricity meter and recording usage",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/caulking-a-window-edge-before-winter-rain-arrives/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-home-electricity-meter-and-recording-usage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,10 @@
       "erros": []
     },
     {
-      "slug": "kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind",
-      "title": "Kalman gain tuning for greenhouse vent actuators under gusty coastal wind",
+      "slug": "copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts",
+      "title": "Copy on write snapshots for herbarium digitisation workstations between scanning shifts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +419,10 @@
       "erros": []
     },
     {
-      "slug": "patching-a-small-hole-in-drywall-with-joint-compound",
-      "title": "Patching a small hole in drywall with joint compound",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-small-hole-in-drywall-with-joint-compound/",
+      "slug": "macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice",
+      "title": "MacIntyre on virtue beside a blacksmith teaching patience to an apprentice",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives",
-      "title": "ending automaton indexing of bell ringing change sequences in tower archives",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives/",
+      "slug": "apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning",
+      "title": "Apprenticeship Mentor Feedback in English: Progress Reviews and Workplace Learning",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:17:46 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:23:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:17:46 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19150
+- restantes: 19142
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19150
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19142
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 16:17:46 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS sorting-laundry-by-colour-and-fabric-before-washing
-- titulo: Sorting laundry by colour and fabric before washing
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sorting-laundry-by-colour-and-fabric-before-washing/
-- erro: nenhum
-
-### PASS cleaning-mould-from-bathroom-grout-with-steady-ventilation
-- titulo: Cleaning mould from bathroom grout with steady ventilation
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cleaning-mould-from-bathroom-grout-with-steady-ventilation/
-- erro: nenhum
-
-### PASS crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets
-- titulo: CRDT counter merging for market stall inventory counted on unconnected tablets
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/crdt-counter-merging-for-market-stall-inventory-counted-on-offline-tablets/
-- erro: nenhum
-
-### PASS personal-identity-and-a-patient-waking-with-borrowed-memories
-- titulo: Personal identity and a patient waking with borrowed memories
+### PASS williams-moral-luck-and-a-lorry-driver-who-brakes-too-late
+- titulo: Williams moral luck and a lorry driver who brakes too late
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/personal-identity-and-a-patient-waking-with-borrowed-memories/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/williams-moral-luck-and-a-lorry-driver-who-brakes-too-late/
 - erro: nenhum
 
-### PASS caulking-a-window-edge-before-winter-rain-arrives
-- titulo: Caulking a window edge before winter rain arrives
+### PASS bergen-bryggen-herring-barrels-and-kontor-privilege-charters
+- titulo: Bergen Bryggen herring barrels and Kontor privilege charters
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bergen-bryggen-herring-barrels-and-kontor-privilege-charters/
+- erro: nenhum
+
+### PASS silala-waters-chile-bolivia-court
+- titulo: The Silala Waters: Springs, Canals and a Boundary in the Atacama
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/silala-waters-chile-bolivia-court/
+- erro: nenhum
+
+### PASS shared-escooters-kerbside-order
+- titulo: Shared E-Scooters and the Contest for Kerbside Order
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/shared-escooters-kerbside-order/
+- erro: nenhum
+
+### PASS reading-a-home-electricity-meter-and-recording-usage
+- titulo: Reading a home electricity meter and recording usage
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/caulking-a-window-edge-before-winter-rain-arrives/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-home-electricity-meter-and-recording-usage/
 - erro: nenhum
 
-### PASS kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind
-- titulo: Kalman gain tuning for greenhouse vent actuators under gusty coastal wind
+### PASS copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts
+- titulo: Copy on write snapshots for herbarium digitisation workstations between scanning shifts
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kalman-gain-tuning-for-greenhouse-vent-actuators-under-gusty-coastal-wind/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts/
 - erro: nenhum
 
-### PASS patching-a-small-hole-in-drywall-with-joint-compound
-- titulo: Patching a small hole in drywall with joint compound
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/patching-a-small-hole-in-drywall-with-joint-compound/
+### PASS macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice
+- titulo: MacIntyre on virtue beside a blacksmith teaching patience to an apprentice
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice/
 - erro: nenhum
 
-### PASS suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives
-- titulo: ending automaton indexing of bell ringing change sequences in tower archives
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/suffix-automaton-indexing-of-bell-ringing-change-sequences-in-tower-archives/
+### PASS apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning
+- titulo: Apprenticeship Mentor Feedback in English: Progress Reviews and Workplace Learning
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning/
 - erro: nenhum

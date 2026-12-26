@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:29:42 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:34:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22708
+- catalogo_total: 22718
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:29:42 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19094
+- restantes: 19096
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19094
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19096
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:29:42 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS vienna-convention-diplomatic-relations-embassy-immunity-1961
-- titulo: The Vienna Convention on Diplomatic Relations and Embassy Immunity in 1961
+### PASS pugwash-conferences-scientist-diplomacy-nuclear-age-1957
+- titulo: Pugwash Conferences and Scientist Diplomacy in the Nuclear Age after 1957
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vienna-convention-diplomatic-relations-embassy-immunity-1961/
+- url: https://andradepsa.github.io/dragonfly-history/articles/pugwash-conferences-scientist-diplomacy-nuclear-age-1957/
 - erro: nenhum
 
-### PASS alem-disso-as-an-addition-marker-in-a-neighbourhood-petition
-- titulo: Alem disso as an addition marker in a neighbourhood petition
+### PASS permanent-court-international-justice-interwar-legal-order-1922-1946
+- titulo: The Permanent Court of International Justice and Interwar Legal Order, 1922-1946
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/permanent-court-international-justice-interwar-legal-order-1922-1946/
+- erro: nenhum
+
+### PASS international-labour-organization-1919-tripartite-standard-setting
+- titulo: The International Labour Organization in 1919 and Tripartite Standard Setting
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/international-labour-organization-1919-tripartite-standard-setting/
+- erro: nenhum
+
+### PASS por-acaso-and-chance-encounters-that-rearrange-a-bus-journey
+- titulo: Por acaso and chance encounters that rearrange a bus journey
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/alem-disso-as-an-addition-marker-in-a-neighbourhood-petition/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-acaso-and-chance-encounters-that-rearrange-a-bus-journey/
 - erro: nenhum
 
-### PASS isto-e-and-the-second-wording-that-rescues-a-technical-term
-- titulo: Isto e and the second wording that rescues a technical term
+### PASS por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument
+- titulo: Por exemplo and the instance summoned to settle a kitchen argument
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/isto-e-and-the-second-wording-that-rescues-a-technical-term/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument/
 - erro: nenhum
 
-### PASS pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature
-- titulo: Pseudogap onset temperature in underdoped cuprate crystals from resistivity curvature
+### PASS past-perfect-layering-in-harbour-logbooks-kept-by-night-watch-crews
+- titulo: Past perfect layering in harbour logbooks kept by night watch crews
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/past-perfect-layering-in-harbour-logbooks-kept-by-night-watch-crews/
+- erro: nenhum
+
+### PASS breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series
+- titulo: Breathing kagome lattice magnetism in herbertsmithite zinc substitution series
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series/
 - erro: nenhum
 
-### PASS replacing-a-car-headlamp-bulb-without-touching-the-glass
-- titulo: Replacing a car headlamp bulb without touching the glass
+### PASS defrosting-a-chest-freezer-without-flooding-the-utility-room
+- titulo: Defrosting a chest freezer without inundating the utility room
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-car-headlamp-bulb-without-touching-the-glass/
-- erro: nenhum
-
-### PASS general-agreement-tariffs-trade-reciprocity-1947
-- titulo: The General Agreement on Tariffs and Trade and Reciprocity after 1947
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/general-agreement-tariffs-trade-reciprocity-1947/
-- erro: nenhum
-
-### PASS stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping
-- titulo: Stripe order melting in lanthanum barium copper oxide near one eighth doping
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping/
-- erro: nenhum
-
-### PASS rome-statute-1998-permanent-international-criminal-court
-- titulo: The Rome Statute of 1998 and the Making of a Permanent Criminal Court
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rome-statute-1998-permanent-international-criminal-court/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/defrosting-a-chest-freezer-without-flooding-the-utility-room/
 - erro: nenhum

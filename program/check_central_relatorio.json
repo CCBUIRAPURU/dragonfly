@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 14:29:42 -03",
+  "gerado_em": "2026-12-26 14:34:44 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22708,
+    "catalogo_total": 22718,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19094
+    "restantes": 19096
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19094",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19096",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "vienna-convention-diplomatic-relations-embassy-immunity-1961",
-      "title": "The Vienna Convention on Diplomatic Relations and Embassy Immunity in 1961",
+      "slug": "pugwash-conferences-scientist-diplomacy-nuclear-age-1957",
+      "title": "Pugwash Conferences and Scientist Diplomacy in the Nuclear Age after 1957",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vienna-convention-diplomatic-relations-embassy-immunity-1961/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pugwash-conferences-scientist-diplomacy-nuclear-age-1957/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,40 @@
       "erros": []
     },
     {
-      "slug": "alem-disso-as-an-addition-marker-in-a-neighbourhood-petition",
-      "title": "Alem disso as an addition marker in a neighbourhood petition",
+      "slug": "permanent-court-international-justice-interwar-legal-order-1922-1946",
+      "title": "The Permanent Court of International Justice and Interwar Legal Order, 1922-1946",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/permanent-court-international-justice-interwar-legal-order-1922-1946/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "international-labour-organization-1919-tripartite-standard-setting",
+      "title": "The International Labour Organization in 1919 and Tripartite Standard Setting",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/international-labour-organization-1919-tripartite-standard-setting/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "por-acaso-and-chance-encounters-that-rearrange-a-bus-journey",
+      "title": "Por acaso and chance encounters that rearrange a bus journey",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/alem-disso-as-an-addition-marker-in-a-neighbourhood-petition/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-acaso-and-chance-encounters-that-rearrange-a-bus-journey/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "isto-e-and-the-second-wording-that-rescues-a-technical-term",
-      "title": "Isto e and the second wording that rescues a technical term",
+      "slug": "por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument",
+      "title": "Por exemplo and the instance summoned to settle a kitchen argument",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/isto-e-and-the-second-wording-that-rescues-a-technical-term/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +404,25 @@
       "erros": []
     },
     {
-      "slug": "pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature",
-      "title": "Pseudogap onset temperature in underdoped cuprate crystals from resistivity curvature",
+      "slug": "past-perfect-layering-in-harbour-logbooks-kept-by-night-watch-crews",
+      "title": "Past perfect layering in harbour logbooks kept by night watch crews",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/past-perfect-layering-in-harbour-logbooks-kept-by-night-watch-crews/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series",
+      "title": "Breathing kagome lattice magnetism in herbertsmithite zinc substitution series",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pseudogap-onset-temperature-in-underdoped-cuprate-crystals-from-resistivity-curvature/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,55 +434,10 @@
       "erros": []
     },
     {
-      "slug": "replacing-a-car-headlamp-bulb-without-touching-the-glass",
-      "title": "Replacing a car headlamp bulb without touching the glass",
+      "slug": "defrosting-a-chest-freezer-without-flooding-the-utility-room",
+      "title": "Defrosting a chest freezer without inundating the utility room",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/replacing-a-car-headlamp-bulb-without-touching-the-glass/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "general-agreement-tariffs-trade-reciprocity-1947",
-      "title": "The General Agreement on Tariffs and Trade and Reciprocity after 1947",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/general-agreement-tariffs-trade-reciprocity-1947/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping",
-      "title": "Stripe order melting in lanthanum barium copper oxide near one eighth doping",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/stripe-order-melting-in-lanthanum-barium-copper-oxide-near-one-eighth-doping/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rome-statute-1998-permanent-international-criminal-court",
-      "title": "The Rome Statute of 1998 and the Making of a Permanent Criminal Court",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/rome-statute-1998-permanent-international-criminal-court/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/defrosting-a-chest-freezer-without-flooding-the-utility-room/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

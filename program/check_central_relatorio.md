@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:45:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:59:55 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23358
+- catalogo_total: 23363
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 19:45:30 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS a-bailiff-pausing-an-eviction-when-a-baby-is-ill-inside
-- titulo: An enforcement agent pausing an eviction when a baby is ill inside
+### PASS a-data-archivist-deleting-voice-messages-left-by-a-dead-subscriber
+- titulo: A data archivist deleting voice messages left by a dead subscriber
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-bailiff-pausing-an-eviction-when-a-baby-is-ill-inside/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-data-archivist-deleting-voice-messages-left-by-a-dead-subscriber/
 - erro: nenhum
 
-### PASS a-boxing-referee-stopping-a-title-fight-against-the-crowd-wishes
-- titulo: A boxing referee stopping a title bout against the crowd wishes
+### PASS a-fortune-teller-reporting-a-bad-omen-she-does-not-believe
+- titulo: A fortune teller reporting a bad omen she does not believe
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-boxing-referee-stopping-a-title-fight-against-the-crowd-wishes/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-fortune-teller-reporting-a-bad-omen-she-does-not-believe/
 - erro: nenhum
 
-### PASS a-bridge-keeper-opening-a-swing-bridge-while-an-ambulance-waits
-- titulo: A bridge keeper opening a swing bridge while an ambulance waits
+### PASS a-hospital-chaplain-keeping-a-confession-from-a-grieving-widow
+- titulo: A hospital chaplain keeping a confession from a grieving widow
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-bridge-keeper-opening-a-swing-bridge-while-an-ambulance-waits/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-hospital-chaplain-keeping-a-confession-from-a-grieving-widow/
 - erro: nenhum
 
-### PASS a-cave-explorer-mapping-a-chamber-she-promises-never-to-publish
-- titulo: A cave explorer mapping a chamber she promises never to publish
+### PASS a-locksmith-opening-a-door-for-a-man-whose-wife-waits-inside
+- titulo: A locksmith opening a door for a man whose wife waits inside
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-cave-explorer-mapping-a-chamber-she-promises-never-to-publish/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-locksmith-opening-a-door-for-a-man-whose-wife-waits-inside/
 - erro: nenhum
 
-### PASS a-chess-arbiter-ruling-on-a-phone-buzzing-inside-a-sealed-envelope
-- titulo: A chess arbiter ruling on a phone buzzing inside a sealed envelope
+### PASS a-magician-revealing-a-cherished-trick-to-a-child-in-hospital
+- titulo: A magician revealing a cherished trick to a child in hospital
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-chess-arbiter-ruling-on-a-phone-buzzing-inside-a-sealed-envelope/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-magician-revealing-a-cherished-trick-to-a-child-in-hospital/
 - erro: nenhum

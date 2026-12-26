@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:05:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:10:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23371
+- catalogo_total: 23383
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:05:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19418
+- restantes: 19425
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19418
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19425
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:05:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden
-- titulo: A memory clinic doctor disclosing a diagnosis the family had hidden
+### PASS a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager
+- titulo: A plastic surgeon refusing cosmetic surgery requested by a teenager
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager/
 - erro: nenhum
 
-### PASS a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks
-- titulo: A monk breaking a vow of silence to warn visitors of falling rocks
+### PASS a-poker-player-returning-chips-won-from-a-confused-beginner
+- titulo: A poker player returning chips won from a confused beginner
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-poker-player-returning-chips-won-from-a-confused-beginner/
 - erro: nenhum
 
-### PASS a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger
-- titulo: A mountaineer leaving an oxygen bottle for a descending stranger
+### PASS a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock
+- titulo: A shepherd culling weak lambs during drought to save the herd
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock/
 - erro: nenhum
 
-### PASS a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online
-- titulo: A newspaper editor naming a juvenile suspect already named online
+### PASS a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales
+- titulo: A submarine sonar operator reporting a contact that might be whales
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales/
 - erro: nenhum
 
-### PASS a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round
-- titulo: A night watchman waking a sleeping colleague before the supervisor round
+### PASS a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller
+- titulo: A suicide helpline volunteer staying past her shift with one caller
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller/
 - erro: nenhum

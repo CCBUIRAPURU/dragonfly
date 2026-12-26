@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:05:39 -03",
+  "gerado_em": "2026-12-26 20:10:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23371,
+    "catalogo_total": 23383,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19418
+    "restantes": 19425
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19418",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19425",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden",
-      "title": "A memory clinic doctor disclosing a diagnosis the family had hidden",
+      "slug": "a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager",
+      "title": "A plastic surgeon refusing cosmetic surgery requested by a teenager",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-memory-clinic-doctor-disclosing-a-diagnosis-the-family-had-hidden/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-plastic-surgeon-refusing-cosmetic-surgery-requested-by-a-teenager/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks",
-      "title": "A monk breaking a vow of silence to warn visitors of falling rocks",
+      "slug": "a-poker-player-returning-chips-won-from-a-confused-beginner",
+      "title": "A poker player returning chips won from a confused beginner",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-monk-breaking-a-vow-of-silence-to-warn-visitors-of-falling-rocks/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-poker-player-returning-chips-won-from-a-confused-beginner/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger",
-      "title": "A mountaineer leaving an oxygen bottle for a descending stranger",
+      "slug": "a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock",
+      "title": "A shepherd culling weak lambs during drought to save the herd",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-mountaineer-leaving-an-oxygen-bottle-for-a-descending-stranger/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-shepherd-culling-weak-lambs-during-drought-to-save-the-flock/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online",
-      "title": "A newspaper editor naming a juvenile suspect already named online",
+      "slug": "a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales",
+      "title": "A submarine sonar operator reporting a contact that might be whales",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-newspaper-editor-naming-a-juvenile-suspect-already-identified-online/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-submarine-sonar-operator-reporting-a-contact-that-might-be-whales/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +443,10 @@
       "erros": []
     },
     {
-      "slug": "a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round",
-      "title": "A night watchman waking a sleeping colleague before the supervisor round",
+      "slug": "a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller",
+      "title": "A suicide helpline volunteer staying past her shift with one caller",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-night-watchman-waking-a-sleeping-colleague-before-the-supervisor-round/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-suicide-helpline-volunteer-staying-past-her-shift-with-one-caller/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

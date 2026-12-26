@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:30:48 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:36:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23210
+- catalogo_total: 23212
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:30:48 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19338
+- restantes: 19334
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19338
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19334
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:30:48 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS housing-officers-inspecting-damp-flats-alongside-tenants
-- titulo: Housing inspectors inspecting damp pans alongside tenants
+### PASS homeless-outreach-teams-walking-a-riverbank-encampment-at-dusk
+- titulo: Homeless outreach teams walking a riverbank encampment at dusk
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/housing-officers-inspecting-damp-flats-alongside-tenants/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/homeless-outreach-teams-walking-a-riverbank-encampment-at-dusk/
 - erro: nenhum
 
-### PASS debt-advisers-negotiating-with-bailiffs-over-the-telephone
-- titulo: Debt advisers negotiating with wardens over the telephone
+### PASS womens-refuge-support-workers-answering-the-night-phone
+- titulo: Womens refuge support workers answering the night phone
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/debt-advisers-negotiating-with-bailiffs-over-the-telephone/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/womens-refuge-support-workers-answering-the-night-phone/
 - erro: nenhum
 
-### PASS court-ushers-calling-cases-in-a-crowded-waiting-room
-- titulo: Court ushers calling cases in a crowded waiting room
+### PASS mens-shed-members-repairing-bicycles-for-refugee-families
+- titulo: Mens shed members repairing bicycles for refugee families
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/court-ushers-calling-cases-in-a-crowded-waiting-room/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/mens-shed-members-repairing-bicycles-for-refugee-families/
 - erro: nenhum
 
-### PASS social-workers-carrying-case-files-between-home-visits
-- titulo: Social workers carrying case records between home visits
+### PASS sleep-clinic-patients-wired-for-overnight-monitoring-studies
+- titulo: Sleep clinic patients wired for overnight monitoring studies
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/social-workers-carrying-case-files-between-home-visits/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/sleep-clinic-patients-wired-for-overnight-monitoring-studies/
 - erro: nenhum
 
-### PASS probation-hostel-residents-cooking-shared-meals-under-curfew
-- titulo: Probation hostel residents cooking shared meals under curfew
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/probation-hostel-residents-cooking-shared-meals-under-curfew/
-- erro: nenhum
-
-### PASS baltic-sea-coastal-lagoons-and-reed-harvest-on-the-curonian-spit
-- titulo: Baltic Sea coastal lagoons and reed harvest on the Curonian Spit
+### PASS sahel-parkland-trees-and-millet-yields-near-maradi-in-niger
+- titulo: Sahel parkland trees and millet yields near Maradi in Niger
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/baltic-sea-coastal-lagoons-and-reed-harvest-on-the-curonian-spit/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sahel-parkland-trees-and-millet-yields-near-maradi-in-niger/
+- erro: nenhum
+
+### PASS marathon-marshals-handing-water-cups-to-runners-at-mile-twenty
+- titulo: Marathon marshals handing water cups to runners at mile twenty
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/marathon-marshals-handing-water-cups-to-runners-at-mile-twenty/
 - erro: nenhum

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:55:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:00:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22752
+- catalogo_total: 22773
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:55:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19106
+- restantes: 19119
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19106
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19119
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:55:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS house-clearance-english-probate-sensitivity-valuation-waste-notes
-- titulo: House Clearance English: Probate Sensitivity, Valuation Talk and Waste Transfer Notes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/house-clearance-english-probate-sensitivity-valuation-waste-notes/
-- erro: nenhum
-
-### PASS o-fato-e-que-and-the-fact-opener-that-prepares-an-unwelcome-truth
-- titulo: O fato e que and the fact opener that prepares an unwelcome truth
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/o-fato-e-que-and-the-fact-opener-that-prepares-an-unwelcome-truth/
-- erro: nenhum
-
-### PASS romanov-census-revisions-and-serf-households-in-tver-province
-- titulo: Romanov census revisions and serf households in Tver province
+### PASS washington-naval-conference-1921-1922-capital-ships-pacific-ratios
+- titulo: The Washington Naval Conference, 1921-1922: Capital Ships, Ratios and the Pacific
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/romanov-census-revisions-and-serf-households-in-tver-province/
+- url: https://andradepsa.github.io/dragonfly-history/articles/washington-naval-conference-1921-1922-capital-ships-pacific-ratios/
 - erro: nenhum
 
-### PASS por-causa-de-and-the-reason-marker-spoken-plainly-after-a-setback
-- titulo: Por causa de and the reason marker spoken plainly after a setback
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-causa-de-and-the-reason-marker-spoken-plainly-after-a-setback/
-- erro: nenhum
-
-### PASS pruning-dead-rose-stems-back-to-healthy-wood
-- titulo: Pruning dead rose stems back to healthy wood
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-dead-rose-stems-back-to-healthy-wood/
-- erro: nenhum
-
-### PASS vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors
-- titulo: Vector clock pruning for collaborative tide chart annotation by sailing instructors
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors/
-- erro: nenhum
-
-### PASS grandmothers-running-a-school-gate-rota-across-a-housing-estate
-- titulo: Grandmothers running a school gate rota across a housing estate
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/grandmothers-running-a-school-gate-rota-across-a-housing-estate/
-- erro: nenhum
-
-### PASS bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order
-- titulo: Bretton Woods in 1944: The IMF, the World Bank and the Dollar Order
+### PASS lausanne-treaty-1923-greek-turkish-population-exchange-refugees
+- titulo: The Lausanne Settlement of 1923: Greek-Turkish Population Exchange and Refugees
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order/
+- url: https://andradepsa.github.io/dragonfly-history/articles/lausanne-treaty-1923-greek-turkish-population-exchange-refugees/
+- erro: nenhum
+
+### PASS algeciras-conference-1906-morocco-police-bank-german-isolation
+- titulo: The Algeciras Conference of 1906: Morocco, Police, a Bank and German Isolation
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/algeciras-conference-1906-morocco-police-bank-german-isolation/
+- erro: nenhum
+
+### PASS la-em-casa-and-the-home-ground-invoked-as-warm-territory
+- titulo: La em casa and the home ground invoked as warm territory
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/la-em-casa-and-the-home-ground-invoked-as-warm-territory/
+- erro: nenhum
+
+### PASS treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown
+- titulo: The Treaty of Waitangi in 1840: Maori Sovereignty, Translation and the Crown
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown/
+- erro: nenhum
+
+### PASS salt-workers-salineiros-salt-pans-brazil-1850-1960
+- titulo: Harvesting White Gold by Hand: Salt Workers and Salineiros in Brazilian Salt Pans, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/salt-workers-salineiros-salt-pans-brazil-1850-1960/
+- erro: nenhum
+
+### PASS hammock-weavers-redeiras-ceara-households-1850-1960
+- titulo: Weaving Rest by Hand: Hammock Makers, Redeiras and Household Industry in Ceara, 1850-1960
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hammock-weavers-redeiras-ceara-households-1850-1960/
+- erro: nenhum
+
+### PASS por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk
+- titulo: Por ai and the vague place or rough agreement in casual talk
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk/
 - erro: nenhum

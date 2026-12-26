@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 14:55:39 -03",
+  "gerado_em": "2026-12-26 15:00:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22752,
+    "catalogo_total": 22773,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19106
+    "restantes": 19119
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19106",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19119",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,40 +329,10 @@
       ]
     },
     {
-      "slug": "house-clearance-english-probate-sensitivity-valuation-waste-notes",
-      "title": "House Clearance English: Probate Sensitivity, Valuation Talk and Waste Transfer Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/house-clearance-english-probate-sensitivity-valuation-waste-notes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "o-fato-e-que-and-the-fact-opener-that-prepares-an-unwelcome-truth",
-      "title": "O fato e que and the fact opener that prepares an unwelcome truth",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/o-fato-e-que-and-the-fact-opener-that-prepares-an-unwelcome-truth/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "romanov-census-revisions-and-serf-households-in-tver-province",
-      "title": "Romanov census revisions and serf households in Tver province",
+      "slug": "washington-naval-conference-1921-1922-capital-ships-pacific-ratios",
+      "title": "The Washington Naval Conference, 1921-1922: Capital Ships, Ratios and the Pacific",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/romanov-census-revisions-and-serf-households-in-tver-province/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/washington-naval-conference-1921-1922-capital-ships-pacific-ratios/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,70 +344,100 @@
       "erros": []
     },
     {
-      "slug": "por-causa-de-and-the-reason-marker-spoken-plainly-after-a-setback",
-      "title": "Por causa de and the reason marker spoken plainly after a setback",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-causa-de-and-the-reason-marker-spoken-plainly-after-a-setback/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pruning-dead-rose-stems-back-to-healthy-wood",
-      "title": "Pruning dead rose stems back to healthy wood",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pruning-dead-rose-stems-back-to-healthy-wood/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors",
-      "title": "Vector clock pruning for collaborative tide chart annotation by sailing instructors",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/vector-clock-pruning-for-collaborative-tide-chart-annotation-by-sailing-instructors/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grandmothers-running-a-school-gate-rota-across-a-housing-estate",
-      "title": "Grandmothers running a school gate rota across a housing estate",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/grandmothers-running-a-school-gate-rota-across-a-housing-estate/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order",
-      "title": "Bretton Woods in 1944: The IMF, the World Bank and the Dollar Order",
+      "slug": "lausanne-treaty-1923-greek-turkish-population-exchange-refugees",
+      "title": "The Lausanne Settlement of 1923: Greek-Turkish Population Exchange and Refugees",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bretton-woods-1944-imf-world-bank-dollar-gold-exchange-order/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lausanne-treaty-1923-greek-turkish-population-exchange-refugees/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "algeciras-conference-1906-morocco-police-bank-german-isolation",
+      "title": "The Algeciras Conference of 1906: Morocco, Police, a Bank and German Isolation",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/algeciras-conference-1906-morocco-police-bank-german-isolation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "la-em-casa-and-the-home-ground-invoked-as-warm-territory",
+      "title": "La em casa and the home ground invoked as warm territory",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/la-em-casa-and-the-home-ground-invoked-as-warm-territory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown",
+      "title": "The Treaty of Waitangi in 1840: Maori Sovereignty, Translation and the Crown",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salt-workers-salineiros-salt-pans-brazil-1850-1960",
+      "title": "Harvesting White Gold by Hand: Salt Workers and Salineiros in Brazilian Salt Pans, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/salt-workers-salineiros-salt-pans-brazil-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hammock-weavers-redeiras-ceara-households-1850-1960",
+      "title": "Weaving Rest by Hand: Hammock Makers, Redeiras and Household Industry in Ceara, 1850-1960",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/hammock-weavers-redeiras-ceara-households-1850-1960/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk",
+      "title": "Por ai and the vague place or rough agreement in casual talk",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

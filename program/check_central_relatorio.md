@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:36:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:45:30 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23353
+- catalogo_total: 23358
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 19:36:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS tokugawa-post-station-horse-levies-and-procession-lodging-lists
-- titulo: Tokugawa post station horse levies and procession lodging lists
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tokugawa-post-station-horse-levies-and-procession-lodging-lists/
+### PASS a-bailiff-pausing-an-eviction-when-a-baby-is-ill-inside
+- titulo: An enforcement agent pausing an eviction when a baby is ill inside
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-bailiff-pausing-an-eviction-when-a-baby-is-ill-inside/
 - erro: nenhum
 
-### PASS joseon-county-schools-and-magistrate-examination-registers
-- titulo: Joseon county schools and magistrate examination registers
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/joseon-county-schools-and-magistrate-examination-registers/
+### PASS a-boxing-referee-stopping-a-title-fight-against-the-crowd-wishes
+- titulo: A boxing referee stopping a title bout against the crowd wishes
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-boxing-referee-stopping-a-title-fight-against-the-crowd-wishes/
 - erro: nenhum
 
-### PASS pagan-temple-brick-kilns-and-merit-making-land-donations
-- titulo: Pagan temple brick kilns and merit making land donations
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pagan-temple-brick-kilns-and-merit-making-land-donations/
+### PASS a-bridge-keeper-opening-a-swing-bridge-while-an-ambulance-waits
+- titulo: A bridge keeper opening a swing bridge while an ambulance waits
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-bridge-keeper-opening-a-swing-bridge-while-an-ambulance-waits/
 - erro: nenhum
 
-### PASS khmer-baray-reservoirs-and-angkor-corvee-labour-rosters
-- titulo: Khmer baray reservoirs and Angkor corvee labour rosters
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/khmer-baray-reservoirs-and-angkor-corvee-labour-rosters/
+### PASS a-cave-explorer-mapping-a-chamber-she-promises-never-to-publish
+- titulo: A cave explorer mapping a chamber she promises never to publish
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-cave-explorer-mapping-a-chamber-she-promises-never-to-publish/
 - erro: nenhum
 
-### PASS transformer-humming-twice-mains-frequency-magnetostriction-core-laminations
-- titulo: Why a transformer hums at twice the mains frequency: magnetostriction, Maxwell forces and the vibrating laminated core
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/transformer-humming-twice-mains-frequency-magnetostriction-core-laminations/
+### PASS a-chess-arbiter-ruling-on-a-phone-buzzing-inside-a-sealed-envelope
+- titulo: A chess arbiter ruling on a phone buzzing inside a sealed envelope
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-chess-arbiter-ruling-on-a-phone-buzzing-inside-a-sealed-envelope/
 - erro: nenhum

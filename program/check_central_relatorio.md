@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:13:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:18:07 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23288
+- catalogo_total: 23315
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 19:13:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19374
+- restantes: 19395
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19374
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19395
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 19:13:12 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS schopenhauer-and-blind-will-beside-a-marathon-runner-refusing-to-stop
-- titulo: Schopenhauer and blind will beside a marathon runner refusing to stop
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-and-blind-will-beside-a-marathon-runner-refusing-to-stop/
+### PASS great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes
+- titulo: Great Barrier Reef lagoon turbidity after Burdekin River plumes
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes/
 - erro: nenhum
 
-### PASS berkeley-and-perceived-being-beside-a-night-watchman-patrolling-empty-warehouses
-- titulo: Berkeley and perceived being beside a night watchman patrolling empty warehouses
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-and-perceived-being-beside-a-night-watchman-patrolling-empty-warehouses/
+### PASS basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours
+- titulo: Basque whaling stations and cod drying racks in Newfoundland harbours
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours/
 - erro: nenhum
 
-### PASS rousseau-and-the-general-will-inside-a-village-assembly-voting-on-a-reservoir
-- titulo: Rousseau and the general will inside a village assembly voting on a reservoir
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-and-the-general-will-inside-a-village-assembly-voting-on-a-reservoir/
+### PASS saxon-shire-courts-and-hundred-meeting-places-in-wessex
+- titulo: Saxon shire courts and hundred meeting places in Wessex
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/saxon-shire-courts-and-hundred-meeting-places-in-wessex/
 - erro: nenhum
 
-### PASS spinoza-and-conatus-beside-an-orchard-keeper-grafting-young-apple-branches
-- titulo: Spinoza and conatus beside an orchard keeper grafting young apple branches
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/spinoza-and-conatus-beside-an-orchard-keeper-grafting-young-apple-branches/
+### PASS irish-brehon-law-schools-and-fosterage-contracts
+- titulo: Irish brehon law schools and fosterage contracts
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/irish-brehon-law-schools-and-fosterage-contracts/
 - erro: nenhum
 
-### PASS epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog
-- titulo: Epictetus on control beside an air vehicles controller guiding planes through fog
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog/
+### PASS danube-delta-reed-beds-and-sediment-trapping-near-sulina
+- titulo: Danube delta reed beds and sediment trapping near Sulina
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/danube-delta-reed-beds-and-sediment-trapping-near-sulina/
 - erro: nenhum
 
-### PASS descartes-and-radical-doubt-beside-a-lighthouse-keeper-checking-storm-signals
-- titulo: Descartes and radical doubt beside a lighthouse keeper checking storm signals
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-and-radical-doubt-beside-a-lighthouse-keeper-checking-storm-signals/
+### PASS sealed-bottle-water-freezing-top-down-physics
+- titulo: Why a Sealed Bottle of Water Can Freeze from the Top Down
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/sealed-bottle-water-freezing-top-down-physics/
 - erro: nenhum

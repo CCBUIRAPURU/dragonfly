@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 19:13:12 -03",
+  "gerado_em": "2026-12-26 19:18:07 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23288,
+    "catalogo_total": 23315,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19374
+    "restantes": 19395
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19374",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19395",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "schopenhauer-and-blind-will-beside-a-marathon-runner-refusing-to-stop",
-      "title": "Schopenhauer and blind will beside a marathon runner refusing to stop",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-and-blind-will-beside-a-marathon-runner-refusing-to-stop/",
+      "slug": "great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes",
+      "title": "Great Barrier Reef lagoon turbidity after Burdekin River plumes",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/great-barrier-reef-lagoon-turbidity-after-burdekin-river-plumes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "berkeley-and-perceived-being-beside-a-night-watchman-patrolling-empty-warehouses",
-      "title": "Berkeley and perceived being beside a night watchman patrolling empty warehouses",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-and-perceived-being-beside-a-night-watchman-patrolling-empty-warehouses/",
+      "slug": "basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours",
+      "title": "Basque whaling stations and cod drying racks in Newfoundland harbours",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/basque-whaling-stations-and-cod-drying-racks-in-newfoundland-harbours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "rousseau-and-the-general-will-inside-a-village-assembly-voting-on-a-reservoir",
-      "title": "Rousseau and the general will inside a village assembly voting on a reservoir",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-and-the-general-will-inside-a-village-assembly-voting-on-a-reservoir/",
+      "slug": "saxon-shire-courts-and-hundred-meeting-places-in-wessex",
+      "title": "Saxon shire courts and hundred meeting places in Wessex",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/saxon-shire-courts-and-hundred-meeting-places-in-wessex/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "spinoza-and-conatus-beside-an-orchard-keeper-grafting-young-apple-branches",
-      "title": "Spinoza and conatus beside an orchard keeper grafting young apple branches",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/spinoza-and-conatus-beside-an-orchard-keeper-grafting-young-apple-branches/",
+      "slug": "irish-brehon-law-schools-and-fosterage-contracts",
+      "title": "Irish brehon law schools and fosterage contracts",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/irish-brehon-law-schools-and-fosterage-contracts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog",
-      "title": "Epictetus on control beside an air vehicles controller guiding planes through fog",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog/",
+      "slug": "danube-delta-reed-beds-and-sediment-trapping-near-sulina",
+      "title": "Danube delta reed beds and sediment trapping near Sulina",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/danube-delta-reed-beds-and-sediment-trapping-near-sulina/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "descartes-and-radical-doubt-beside-a-lighthouse-keeper-checking-storm-signals",
-      "title": "Descartes and radical doubt beside a lighthouse keeper checking storm signals",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-and-radical-doubt-beside-a-lighthouse-keeper-checking-storm-signals/",
+      "slug": "sealed-bottle-water-freezing-top-down-physics",
+      "title": "Why a Sealed Bottle of Water Can Freeze from the Top Down",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sealed-bottle-water-freezing-top-down-physics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

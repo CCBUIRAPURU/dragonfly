@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 17:47:26 -03",
+  "gerado_em": "2026-12-26 17:54:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23117,
+    "catalogo_total": 23129,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19287
+    "restantes": 19293
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19287",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19293",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards",
-      "title": "Mill harm principle and a mayor silencing buskers near hospital wards",
+      "slug": "haraway-companion-species-in-a-veterinary-waiting-room-at-midnight",
+      "title": "Haraway companion species in a veterinary waiting room at midnight",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/haraway-companion-species-in-a-veterinary-waiting-room-at-midnight/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,55 +380,10 @@
       "erros": []
     },
     {
-      "slug": "farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light",
-      "title": "Farriers shoeing draught horses in a forge yard at first light",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela",
-      "title": "Ethiopian highland stone bunds and barley plots near Lalibela",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture",
-      "title": "Dry stone wallers rebuilding a collapsed boundary above sheep pasture",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks",
-      "title": "Al Ghazali occasionalism beside a candle maker testing wicks",
+      "slug": "mbembe-necropolitics-along-a-checkpoint-road-at-curfew",
+      "title": "Mbembe necropolitics along a checkpoint road at curfew",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/mbembe-necropolitics-along-a-checkpoint-road-at-curfew/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +395,55 @@
       "erros": []
     },
     {
-      "slug": "siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi",
-      "title": "Siberian Lena delta channels and ice jam timing near Tiksi",
+      "slug": "agamben-bare-life-at-a-detention-centre-visiting-room",
+      "title": "Agamben bare life at a detention centre visiting room",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-bare-life-at-a-detention-centre-visiting-room/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gadamer-fusion-of-horizons-over-a-translated-war-diary",
+      "title": "Gadamer fusion of horizons over a translated war diary",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-fusion-of-horizons-over-a-translated-war-diary/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ricoeur-narrative-identity-told-by-a-retired-miner-to-grandchildren",
+      "title": "Ricoeur narrative identity told by a retired miner to grandchildren",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ricoeur-narrative-identity-told-by-a-retired-miner-to-grandchildren/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "colorado-river-delta-tidal-marsh-near-the-mexicali-valley",
+      "title": "Colorado River delta tidal marsh near the Mexicali valley",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/colorado-river-delta-tidal-marsh-near-the-mexicali-valley/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:47:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:54:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23117
+- catalogo_total: 23129
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:47:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19287
+- restantes: 19293
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19287
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19293
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:47:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards
-- titulo: Mill harm principle and a mayor silencing buskers near hospital wards
+### PASS haraway-companion-species-in-a-veterinary-waiting-room-at-midnight
+- titulo: Haraway companion species in a veterinary waiting room at midnight
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mill-harm-principle-and-a-mayor-silencing-buskers-near-hospital-wards/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/haraway-companion-species-in-a-veterinary-waiting-room-at-midnight/
 - erro: nenhum
 
-### PASS farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light
-- titulo: Farriers shoeing draught horses in a forge yard at first light
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light/
-- erro: nenhum
-
-### PASS ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela
-- titulo: Ethiopian highland stone bunds and barley plots near Lalibela
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-stone-bunds-and-barley-plots-near-lalibela/
-- erro: nenhum
-
-### PASS dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture
-- titulo: Dry stone wallers rebuilding a collapsed boundary above sheep pasture
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture/
-- erro: nenhum
-
-### PASS al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks
-- titulo: Al Ghazali occasionalism beside a candle maker testing wicks
+### PASS mbembe-necropolitics-along-a-checkpoint-road-at-curfew
+- titulo: Mbembe necropolitics along a checkpoint road at curfew
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/al-ghazali-occasionalism-beside-a-candle-maker-testing-wicks/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mbembe-necropolitics-along-a-checkpoint-road-at-curfew/
 - erro: nenhum
 
-### PASS siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi
-- titulo: Siberian Lena delta channels and ice jam timing near Tiksi
+### PASS agamben-bare-life-at-a-detention-centre-visiting-room
+- titulo: Agamben bare life at a detention centre visiting room
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-bare-life-at-a-detention-centre-visiting-room/
+- erro: nenhum
+
+### PASS gadamer-fusion-of-horizons-over-a-translated-war-diary
+- titulo: Gadamer fusion of horizons over a translated war diary
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-fusion-of-horizons-over-a-translated-war-diary/
+- erro: nenhum
+
+### PASS ricoeur-narrative-identity-told-by-a-retired-miner-to-grandchildren
+- titulo: Ricoeur narrative identity told by a retired miner to grandchildren
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ricoeur-narrative-identity-told-by-a-retired-miner-to-grandchildren/
+- erro: nenhum
+
+### PASS colorado-river-delta-tidal-marsh-near-the-mexicali-valley
+- titulo: Colorado River delta tidal marsh near the Mexicali valley
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/siberian-lena-delta-channels-and-ice-jam-timing-near-tiksi/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/colorado-river-delta-tidal-marsh-near-the-mexicali-valley/
 - erro: nenhum

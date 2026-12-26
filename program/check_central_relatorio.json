@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:00:27 -03",
+  "gerado_em": "2026-12-26 15:06:35 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22773,
+    "catalogo_total": 22786,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19119
+    "restantes": 19124
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19119",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19124",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "washington-naval-conference-1921-1922-capital-ships-pacific-ratios",
-      "title": "The Washington Naval Conference, 1921-1922: Capital Ships, Ratios and the Pacific",
+      "slug": "women-coffee-sorters-catadeiras-santos-warehouses-1880-1950",
+      "title": "Sorting the Harvest by Hand: Women Coffee Sorters in Santos Warehouses, 1880-1950",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/washington-naval-conference-1921-1922-capital-ships-pacific-ratios/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/women-coffee-sorters-catadeiras-santos-warehouses-1880-1950/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,40 +344,10 @@
       "erros": []
     },
     {
-      "slug": "lausanne-treaty-1923-greek-turkish-population-exchange-refugees",
-      "title": "The Lausanne Settlement of 1923: Greek-Turkish Population Exchange and Refugees",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lausanne-treaty-1923-greek-turkish-population-exchange-refugees/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "algeciras-conference-1906-morocco-police-bank-german-isolation",
-      "title": "The Algeciras Conference of 1906: Morocco, Police, a Bank and German Isolation",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/algeciras-conference-1906-morocco-police-bank-german-isolation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "la-em-casa-and-the-home-ground-invoked-as-warm-territory",
-      "title": "La em casa and the home ground invoked as warm territory",
+      "slug": "logo-ali-and-the-near-place-pointed-at-with-casual-certainty",
+      "title": "Logo ali and the near place pointed at with casual certainty",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/la-em-casa-and-the-home-ground-invoked-as-warm-territory/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/logo-ali-and-the-near-place-pointed-at-with-casual-certainty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +359,25 @@
       "erros": []
     },
     {
-      "slug": "treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown",
-      "title": "The Treaty of Waitangi in 1840: Maori Sovereignty, Translation and the Crown",
+      "slug": "repotting-a-rootbound-houseplant-into-a-larger-container",
+      "title": "Repotting a rootbound houseplant into a larger container",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/repotting-a-rootbound-houseplant-into-a-larger-container/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "commercial-clerks-caixeiros-shop-counters-brazil-1850-1930",
+      "title": "Behind the Counter: Commercial Clerks, Caixeiros and Shop Sociability in Brazil, 1850-1930",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/commercial-clerks-caixeiros-shop-counters-brazil-1850-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "salt-workers-salineiros-salt-pans-brazil-1850-1960",
-      "title": "Harvesting White Gold by Hand: Salt Workers and Salineiros in Brazilian Salt Pans, 1850-1960",
+      "slug": "horse-carters-carroceiros-urban-freight-brazil-1800-1950",
+      "title": "Between Horse and Load: Carters, Carroceiros and Urban Freight in Brazil, 1800-1950",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/salt-workers-salineiros-salt-pans-brazil-1850-1960/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/horse-carters-carroceiros-urban-freight-brazil-1800-1950/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +404,40 @@
       "erros": []
     },
     {
-      "slug": "hammock-weavers-redeiras-ceara-households-1850-1960",
-      "title": "Weaving Rest by Hand: Hammock Makers, Redeiras and Household Industry in Ceara, 1850-1960",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/hammock-weavers-redeiras-ceara-households-1850-1960/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk",
-      "title": "Por ai and the vague place or rough agreement in casual talk",
+      "slug": "cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday",
+      "title": "Cada vez mais and the growing trend that compares today with yesterday",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars",
+      "title": "Safavid court workshops and carpet weaving in Isfahan bazaars",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aos-poucos-and-the-gradual-change-measured-in-small-steps",
+      "title": "Aos poucos and the gradual change measured in small steps",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/aos-poucos-and-the-gradual-change-measured-in-small-steps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

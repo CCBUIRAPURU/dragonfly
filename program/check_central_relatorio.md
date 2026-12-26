@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:00:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:06:35 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22773
+- catalogo_total: 22786
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:00:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19119
+- restantes: 19124
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19119
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19124
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:00:27 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS washington-naval-conference-1921-1922-capital-ships-pacific-ratios
-- titulo: The Washington Naval Conference, 1921-1922: Capital Ships, Ratios and the Pacific
+### PASS women-coffee-sorters-catadeiras-santos-warehouses-1880-1950
+- titulo: Sorting the Harvest by Hand: Women Coffee Sorters in Santos Warehouses, 1880-1950
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/washington-naval-conference-1921-1922-capital-ships-pacific-ratios/
+- url: https://andradepsa.github.io/dragonfly-history/articles/women-coffee-sorters-catadeiras-santos-warehouses-1880-1950/
 - erro: nenhum
 
-### PASS lausanne-treaty-1923-greek-turkish-population-exchange-refugees
-- titulo: The Lausanne Settlement of 1923: Greek-Turkish Population Exchange and Refugees
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lausanne-treaty-1923-greek-turkish-population-exchange-refugees/
-- erro: nenhum
-
-### PASS algeciras-conference-1906-morocco-police-bank-german-isolation
-- titulo: The Algeciras Conference of 1906: Morocco, Police, a Bank and German Isolation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/algeciras-conference-1906-morocco-police-bank-german-isolation/
-- erro: nenhum
-
-### PASS la-em-casa-and-the-home-ground-invoked-as-warm-territory
-- titulo: La em casa and the home ground invoked as warm territory
+### PASS logo-ali-and-the-near-place-pointed-at-with-casual-certainty
+- titulo: Logo ali and the near place pointed at with casual certainty
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/la-em-casa-and-the-home-ground-invoked-as-warm-territory/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/logo-ali-and-the-near-place-pointed-at-with-casual-certainty/
 - erro: nenhum
 
-### PASS treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown
-- titulo: The Treaty of Waitangi in 1840: Maori Sovereignty, Translation and the Crown
+### PASS repotting-a-rootbound-houseplant-into-a-larger-container
+- titulo: Repotting a rootbound houseplant into a larger container
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/repotting-a-rootbound-houseplant-into-a-larger-container/
+- erro: nenhum
+
+### PASS commercial-clerks-caixeiros-shop-counters-brazil-1850-1930
+- titulo: Behind the Counter: Commercial Clerks, Caixeiros and Shop Sociability in Brazil, 1850-1930
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-waitangi-1840-maori-sovereignty-translation-chiefs-crown/
+- url: https://andradepsa.github.io/dragonfly-history/articles/commercial-clerks-caixeiros-shop-counters-brazil-1850-1930/
 - erro: nenhum
 
-### PASS salt-workers-salineiros-salt-pans-brazil-1850-1960
-- titulo: Harvesting White Gold by Hand: Salt Workers and Salineiros in Brazilian Salt Pans, 1850-1960
+### PASS horse-carters-carroceiros-urban-freight-brazil-1800-1950
+- titulo: Between Horse and Load: Carters, Carroceiros and Urban Freight in Brazil, 1800-1950
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/salt-workers-salineiros-salt-pans-brazil-1850-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/horse-carters-carroceiros-urban-freight-brazil-1800-1950/
 - erro: nenhum
 
-### PASS hammock-weavers-redeiras-ceara-households-1850-1960
-- titulo: Weaving Rest by Hand: Hammock Makers, Redeiras and Household Industry in Ceara, 1850-1960
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hammock-weavers-redeiras-ceara-households-1850-1960/
-- erro: nenhum
-
-### PASS por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk
-- titulo: Por ai and the vague place or rough agreement in casual talk
+### PASS cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday
+- titulo: Cada vez mais and the growing trend that compares today with yesterday
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-ai-and-the-vague-place-or-rough-agreement-in-casual-talk/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cada-vez-mais-and-the-growing-trend-that-compares-today-with-yesterday/
+- erro: nenhum
+
+### PASS safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars
+- titulo: Safavid court workshops and carpet weaving in Isfahan bazaars
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/safavid-court-workshops-and-carpet-weaving-in-isfahan-bazaars/
+- erro: nenhum
+
+### PASS aos-poucos-and-the-gradual-change-measured-in-small-steps
+- titulo: Aos poucos and the gradual change measured in small steps
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/aos-poucos-and-the-gradual-change-measured-in-small-steps/
 - erro: nenhum

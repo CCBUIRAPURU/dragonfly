@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:36:24 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:41:06 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:36:24 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19261
+- restantes: 19255
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19261
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19255
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:36:24 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS mudlarks-searching-thames-foreshore-mud-at-low-tide
-- titulo: Mudlarks searching Thames foreshore mud at low tide
+### PASS pest-controllers-tracing-rat-runs-beneath-a-bakery-floor
+- titulo: Pest controllers tracing rat runs beneath a bakery floor
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/mudlarks-searching-thames-foreshore-mud-at-low-tide/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/pest-controllers-tracing-rat-runs-beneath-a-bakery-floor/
 - erro: nenhum
 
-### PASS bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise
-- titulo: Bird ringers weighing warblers in a reedbed at sunrise
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise/
-- erro: nenhum
-
-### PASS flood-wardens-knocking-on-doors-as-river-levels-climb
-- titulo: Flood wardens knocking on doors as river levels climb
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/flood-wardens-knocking-on-doors-as-river-levels-climb/
-- erro: nenhum
-
-### PASS plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel
-- titulo: Plato cave allegory read beside a teenager leaving a conspiracy channel
+### PASS aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter
+- titulo: Aristotle on practical wisdom when a judge sentences a young shoplifter
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter/
 - erro: nenhum
 
-### PASS cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole
-- titulo: Cave rescue volunteers rigging ropes in a limestone pothole
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole/
+### PASS borneo-peat-swamp-canals-and-subsidence-near-palangka-raya
+- titulo: Borneo peat swamp canals and subsidence near Palangka Raya
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/borneo-peat-swamp-canals-and-subsidence-near-palangka-raya/
 - erro: nenhum
 
-### PASS chimney-sweeps-brushing-soot-from-terraced-house-flues
-- titulo: Chimney sweeps brushing soot from terraced house flues
+### PASS after-midnight-with-mortuary-assistants-preparing-a-viewing-room
+- titulo: After midnight with mortuary assistants preparing a viewing room
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/chimney-sweeps-brushing-soot-from-terraced-house-flues/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/after-midnight-with-mortuary-assistants-preparing-a-viewing-room/
+- erro: nenhum
+
+### PASS foster-carers-facing-a-panel-review-of-their-approval
+- titulo: Foster carers facing a panel review of their approval
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/foster-carers-facing-a-panel-review-of-their-approval/
+- erro: nenhum
+
+### PASS how-sign-language-interpreters-pace-a-televised-emergency-briefing
+- titulo: How sign language interpreters pace a televised emergency briefing
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/how-sign-language-interpreters-pace-a-televised-emergency-briefing/
 - erro: nenhum

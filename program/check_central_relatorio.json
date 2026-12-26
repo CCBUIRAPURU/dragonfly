@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 17:36:24 -03",
+  "gerado_em": "2026-12-26 17:41:06 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19261
+    "restantes": 19255
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19261",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19255",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "mudlarks-searching-thames-foreshore-mud-at-low-tide",
-      "title": "Mudlarks searching Thames foreshore mud at low tide",
+      "slug": "pest-controllers-tracing-rat-runs-beneath-a-bakery-floor",
+      "title": "Pest controllers tracing rat runs beneath a bakery floor",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/mudlarks-searching-thames-foreshore-mud-at-low-tide/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/pest-controllers-tracing-rat-runs-beneath-a-bakery-floor/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,40 +380,10 @@
       "erros": []
     },
     {
-      "slug": "bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise",
-      "title": "Bird ringers weighing warblers in a reedbed at sunrise",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/bird-ringers-weighing-warblers-in-a-reedbed-at-sunrise/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "flood-wardens-knocking-on-doors-as-river-levels-climb",
-      "title": "Flood wardens knocking on doors as river levels climb",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/flood-wardens-knocking-on-doors-as-river-levels-climb/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel",
-      "title": "Plato cave allegory read beside a teenager leaving a conspiracy channel",
+      "slug": "aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter",
+      "title": "Aristotle on practical wisdom when a judge sentences a young shoplifter",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/plato-cave-allegory-read-beside-a-teenager-leaving-a-conspiracy-channel/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/aristotle-on-practical-wisdom-when-a-judge-sentences-a-young-shoplifter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole",
-      "title": "Cave rescue volunteers rigging ropes in a limestone pothole",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cave-rescue-volunteers-rigging-ropes-in-a-limestone-pothole/",
+      "slug": "borneo-peat-swamp-canals-and-subsidence-near-palangka-raya",
+      "title": "Borneo peat swamp canals and subsidence near Palangka Raya",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/borneo-peat-swamp-canals-and-subsidence-near-palangka-raya/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +410,40 @@
       "erros": []
     },
     {
-      "slug": "chimney-sweeps-brushing-soot-from-terraced-house-flues",
-      "title": "Chimney sweeps brushing soot from terraced house flues",
+      "slug": "after-midnight-with-mortuary-assistants-preparing-a-viewing-room",
+      "title": "After midnight with mortuary assistants preparing a viewing room",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/chimney-sweeps-brushing-soot-from-terraced-house-flues/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/after-midnight-with-mortuary-assistants-preparing-a-viewing-room/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "foster-carers-facing-a-panel-review-of-their-approval",
+      "title": "Foster carers facing a panel review of their approval",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/foster-carers-facing-a-panel-review-of-their-approval/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "how-sign-language-interpreters-pace-a-televised-emergency-briefing",
+      "title": "How sign language interpreters pace a televised emergency briefing",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/how-sign-language-interpreters-pace-a-televised-emergency-briefing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

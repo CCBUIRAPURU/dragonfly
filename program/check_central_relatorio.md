@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:28:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:35:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22922
+- catalogo_total: 22950
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:28:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 7
 - falharam: 18
-- restantes: 19156
+- restantes: 19177
 
 ## Prova
-- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19156
+- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19177
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,42 +141,6 @@ Data/hora: 2026-12-26 16:28:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS levinas-face-of-the-other-beside-a-night-porter-at-a-locked-ward
-- titulo: Levinas face of the other beside a night porter at a locked ward
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-face-of-the-other-beside-a-night-porter-at-a-locked-ward/
-- erro: nenhum
-
-### PASS diagnostic-listening-assessment-decoding-meaning-building-english
-- titulo: Diagnostic Listening Assessment Decoding and Meaning Building in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/diagnostic-listening-assessment-decoding-meaning-building-english/
-- erro: nenhum
-
-### PASS teacher-assessment-literacy-classroom-english-assessment
-- titulo: Teacher Assessment Literacy for Classroom English Language Assessment
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/teacher-assessment-literacy-classroom-english-assessment/
-- erro: nenhum
-
-### PASS anchoring-a-tall-bookcase-to-a-wall-stud-safely
-- titulo: Anchoring a tall bookcase to a wall stud safely
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/anchoring-a-tall-bookcase-to-a-wall-stud-safely/
-- erro: nenhum
-
-### PASS retrieval-practice-interleaving-durable-english-grammar-learning
-- titulo: Retrieval Practice and Interleaving for Durable English Grammar Learning
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/retrieval-practice-interleaving-durable-english-grammar-learning/
-- erro: nenhum
-
-### PASS linking-english-tests-cefr-standard-setting-procedures
-- titulo: Linking English Tests to the CEFR Through Standard Setting Procedures
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/linking-english-tests-cefr-standard-setting-procedures/
-- erro: nenhum
-
 ### FAIL henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development
 - titulo: Henna dyeing: lawsone naphthoquinone binding to keratin, stain colour development and fading
 - disciplina: Dragonfly Chemistry
@@ -184,8 +148,44 @@ Data/hora: 2026-12-26 16:28:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/p
 - erro: malformed DOI: 10.3390/p
 
-### PASS akbar-court-rank-grades-and-jagir-grants-for-cavalry
-- titulo: Akbar court rank grades and jagir grants for cavalry
+### PASS raft-leader-lease-renewal-during-ferry-terminal-ticket-gate-failover
+- titulo: Raft leader lease renewal during ferry terminal ticket gate failover
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-lease-renewal-during-ferry-terminal-ticket-gate-failover/
+- erro: nenhum
+
+### PASS fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name
+- titulo: Fanon on recognition when a border guard mangles a traveller name
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name/
+- erro: nenhum
+
+### PASS sewing-a-loose-button-onto-a-school-shirt-securely
+- titulo: Sewing a loose button onto a school shirt securely
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-loose-button-onto-a-school-shirt-securely/
+- erro: nenhum
+
+### PASS beauvoir-ethics-of-ambiguity-when-a-dancer-leaves-a-touring-company
+- titulo: Beauvoir ethics of ambiguity when a dancer leaves a touring company
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-ethics-of-ambiguity-when-a-dancer-leaves-a-touring-company/
+- erro: nenhum
+
+### PASS song-dynasty-maritime-trade-taxes-at-the-quanzhou-port
+- titulo: Song dynasty maritime trade taxes at the Quanzhou port
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/akbar-court-rank-grades-and-jagir-grants-for-cavalry/
+- url: https://andradepsa.github.io/dragonfly-history/articles/song-dynasty-maritime-trade-taxes-at-the-quanzhou-port/
+- erro: nenhum
+
+### PASS brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation
+- titulo: Why large grains rise in a shaken mixture: void filling, convection, percolation and the reverse Brazil nut effect
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation/
+- erro: nenhum
+
+### PASS mending-a-torn-jacket-seam-by-hand-during-a-quiet-evening-at-home
+- titulo: Mending a torn jacket seam by hand during a quiet evening at home
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-a-torn-jacket-seam-by-hand-during-a-quiet-evening-at-home/
 - erro: nenhum

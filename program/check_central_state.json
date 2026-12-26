@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23184,
+  "catalog_total": 23193,
   "checked_total": 18621,
-  "failed": 14768,
-  "passed": 3853,
-  "remaining_never_checked": 4563,
-  "updated_at": "2026-12-26T21:19:53Z"
+  "failed": 14762,
+  "passed": 3859,
+  "remaining_never_checked": 4572,
+  "updated_at": "2026-12-26T21:24:59Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -7373,15 +7373,13 @@
    "title": "Homes become hotel rooms: short-term rentals, rents, and neighbours who disappear"
   },
   "aircraft-cleaners-turning-cabins-between-short-haul-flights": {
-   "central_url": "https://d-fly.pages.dev/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/"
-   ],
+   "errors": [],
    "fingerprint": "29579d00591db7d1",
    "published_at": "2026-12-23T04:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Aircraft cleaners turning cabins between short haul journeys"
   },
   "aircraft-fuelling-safety-briefings-english-bonding-deadman": {
@@ -53377,7 +53375,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57088,7 +57086,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67799,7 +67797,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -81934,7 +81932,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -91221,7 +91219,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91470,7 +91468,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -94949,7 +94947,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -98296,7 +98294,7 @@
   },
   "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.3390/p",
@@ -130552,7 +130550,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -136349,7 +136347,7 @@
   },
   "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -161503,7 +161501,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -173471,15 +173469,13 @@
    "title": "Salt on the table and blood pressure in the neighbourhood: reformulation, taste and quiet prevention"
   },
   "salt-pan-workers-raking-crystals-under-a-fierce-summer-sun": {
-   "central_url": "https://d-fly.pages.dev/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/"
-   ],
+   "errors": [],
    "fingerprint": "280b4959f516a609",
    "published_at": "2026-12-23T04:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salt pan workers raking crystals under a harsh summer sun"
   },
   "salt-pans-brine-channels-and-seasonal-labour-on-coastal-wetlands": {
@@ -174064,7 +174060,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178181,7 +178177,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -179960,7 +179956,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -181256,15 +181252,13 @@
    "title": "Shear wave elastography dispersion correction in liver tissue mapping"
   },
   "shearers-travelling-from-farm-to-farm-through-the-season": {
-   "central_url": "https://d-fly.pages.dev/articles/shearers-travelling-from-farm-to-farm-through-the-season/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/shearers-travelling-from-farm-to-farm-through-the-season/",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/shearers-travelling-from-farm-to-farm-through-the-season/"
-   ],
+   "errors": [],
    "fingerprint": "f4a8e5e9b41c43a9",
    "published_at": "2026-12-23T04:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shearers travelling from farm to farm through the season"
   },
   "shearing-sheep-with-hand-blades-before-lambing-season-begins-outdoors": {
@@ -183411,7 +183405,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -184045,15 +184039,13 @@
    "title": "Sleep, shift work and the night bus driver: fatigue as a public safety problem"
   },
   "sleeper-train-attendants-making-berths-for-night-passengers": {
-   "central_url": "https://d-fly.pages.dev/articles/sleeper-train-attendants-making-berths-for-night-passengers/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sleeper-train-attendants-making-berths-for-night-passengers/",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/sleeper-train-attendants-making-berths-for-night-passengers/"
-   ],
+   "errors": [],
    "fingerprint": "14e13ec3d4d58a14",
    "published_at": "2026-12-23T04:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sleeper train attendants making berths for night passengers"
   },
   "sleeper-train-english-berths-conductor-wake-up-breakfast": {
@@ -203434,7 +203426,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -207993,7 +207985,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -208594,7 +208586,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209094,15 +209086,13 @@
    "title": "Vinegar pickled red onions turning pink as anthocyanins meet acid"
   },
   "vineyard-pickers-moving-along-rows-at-harvest-dawn": {
-   "central_url": "https://d-fly.pages.dev/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/"
-   ],
+   "errors": [],
    "fingerprint": "8271663a776035f2",
    "published_at": "2026-12-23T04:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vineyard pickers moving along rows at harvest dawn"
   },
   "vineyard-trellis-wire-heights-row-spacing-and-morning-sun-access": {
@@ -209411,7 +209401,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T21:19:53Z",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
@@ -215689,15 +215679,13 @@
    "title": "Zone map pruning for solar generation archives queried by season"
   },
   "zoo-keepers-preparing-enrichment-puzzles-for-primates": {
-   "central_url": "https://d-fly.pages.dev/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/",
+   "checked_at": "2026-12-26T21:24:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/"
-   ],
+   "errors": [],
    "fingerprint": "bc73924fdbef5065",
    "published_at": "2026-12-23T04:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zoo keepers preparing enrichment puzzles for primates"
   },
   "zorapteran-angel-insect-rotting-wood": {

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 18:19:53 -03",
+  "gerado_em": "2026-12-26 18:24:59 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23184,
+    "catalogo_total": 23193,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19324
+    "restantes": 19327
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19324",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19327",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "anselm-and-the-greatest-conceivable-being-above-a-cathedral-scaffold",
-      "title": "Anselm and the greatest conceivable being above a cathedral scaffold",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-and-the-greatest-conceivable-being-above-a-cathedral-scaffold/",
+      "slug": "zoo-keepers-preparing-enrichment-puzzles-for-primates",
+      "title": "Zoo keepers preparing enrichment puzzles for primates",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "boethius-consoles-a-prisoner-awaiting-an-appeal-hearing",
-      "title": "Boethius consoles a prisoner awaiting an appeal hearing",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/boethius-consoles-a-prisoner-awaiting-an-appeal-hearing/",
+      "slug": "shearers-travelling-from-farm-to-farm-through-the-season",
+      "title": "Shearers travelling from farm to farm through the season",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/shearers-travelling-from-farm-to-farm-through-the-season/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "what-epicurus-taught-a-night-baker-about-fearing-death",
-      "title": "What Epicurus taught a night baker about fearing death",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/what-epicurus-taught-a-night-baker-about-fearing-death/",
+      "slug": "vineyard-pickers-moving-along-rows-at-harvest-dawn",
+      "title": "Vineyard pickers moving along rows at harvest dawn",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "frozen-lake-surveyors-test-parmenides-on-unchanging-being",
-      "title": "Frozen lake surveyors test Parmenides on unchanging being",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/frozen-lake-surveyors-test-parmenides-on-unchanging-being/",
+      "slug": "salt-pan-workers-raking-crystals-under-a-fierce-summer-sun",
+      "title": "Salt pan workers raking crystals under a harsh summer sun",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "brooks-alberta-pond-basins-and-nesting-cover-for-ducks",
-      "title": "Brooks Alberta pond basins and nesting cover for ducks",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/brooks-alberta-pond-basins-and-nesting-cover-for-ducks/",
+      "slug": "aircraft-cleaners-turning-cabins-between-short-haul-flights",
+      "title": "Aircraft cleaners turning cabins between short haul journeys",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "a-ferrywoman-crossing-at-dawn-reads-heraclitus-on-universal-flux",
-      "title": "A ferrywoman crossing at dawn reads Heraclitus on universal flux",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-ferrywoman-crossing-at-dawn-reads-heraclitus-on-universal-flux/",
+      "slug": "sleeper-train-attendants-making-berths-for-night-passengers",
+      "title": "Sleeper train attendants making berths for night passengers",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/sleeper-train-attendants-making-berths-for-night-passengers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

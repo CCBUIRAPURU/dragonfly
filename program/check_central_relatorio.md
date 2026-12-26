@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:19:53 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:24:59 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23184
+- catalogo_total: 23193
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:19:53 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19324
+- restantes: 19327
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19324
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19327
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:19:53 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS anselm-and-the-greatest-conceivable-being-above-a-cathedral-scaffold
-- titulo: Anselm and the greatest conceivable being above a cathedral scaffold
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anselm-and-the-greatest-conceivable-being-above-a-cathedral-scaffold/
+### PASS zoo-keepers-preparing-enrichment-puzzles-for-primates
+- titulo: Zoo keepers preparing enrichment puzzles for primates
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/
 - erro: nenhum
 
-### PASS boethius-consoles-a-prisoner-awaiting-an-appeal-hearing
-- titulo: Boethius consoles a prisoner awaiting an appeal hearing
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/boethius-consoles-a-prisoner-awaiting-an-appeal-hearing/
+### PASS shearers-travelling-from-farm-to-farm-through-the-season
+- titulo: Shearers travelling from farm to farm through the season
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/shearers-travelling-from-farm-to-farm-through-the-season/
 - erro: nenhum
 
-### PASS what-epicurus-taught-a-night-baker-about-fearing-death
-- titulo: What Epicurus taught a night baker about fearing death
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/what-epicurus-taught-a-night-baker-about-fearing-death/
+### PASS vineyard-pickers-moving-along-rows-at-harvest-dawn
+- titulo: Vineyard pickers moving along rows at harvest dawn
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/
 - erro: nenhum
 
-### PASS frozen-lake-surveyors-test-parmenides-on-unchanging-being
-- titulo: Frozen lake surveyors test Parmenides on unchanging being
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/frozen-lake-surveyors-test-parmenides-on-unchanging-being/
+### PASS salt-pan-workers-raking-crystals-under-a-fierce-summer-sun
+- titulo: Salt pan workers raking crystals under a harsh summer sun
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/
 - erro: nenhum
 
-### PASS brooks-alberta-pond-basins-and-nesting-cover-for-ducks
-- titulo: Brooks Alberta pond basins and nesting cover for ducks
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/brooks-alberta-pond-basins-and-nesting-cover-for-ducks/
+### PASS aircraft-cleaners-turning-cabins-between-short-haul-flights
+- titulo: Aircraft cleaners turning cabins between short haul journeys
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/
 - erro: nenhum
 
-### PASS a-ferrywoman-crossing-at-dawn-reads-heraclitus-on-universal-flux
-- titulo: A ferrywoman crossing at dawn reads Heraclitus on universal flux
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-ferrywoman-crossing-at-dawn-reads-heraclitus-on-universal-flux/
+### PASS sleeper-train-attendants-making-berths-for-night-passengers
+- titulo: Sleeper train attendants making berths for night passengers
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/sleeper-train-attendants-making-berths-for-night-passengers/
 - erro: nenhum

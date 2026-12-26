@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:18:30 -03",
+  "gerado_em": "2026-12-26 15:22:32 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22812,
+    "catalogo_total": 22816,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19134
+    "restantes": 19130
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19134",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19130",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes",
-      "title": "Mais ou menos and the middle answer that refuses a clean yes",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes/",
+      "slug": "night-bus-drivers-sharing-route-knowledge-at-a-depot-canteen",
+      "title": "Night bus drivers sharing route knowledge at a depot canteen",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/night-bus-drivers-sharing-route-knowledge-at-a-depot-canteen/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,10 @@
       "erros": []
     },
     {
-      "slug": "um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive",
-      "title": "Um pouquinho and the tiny amount softened by a diminutive",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive/",
+      "slug": "tying-bean-plants-to-canes-as-stems-climb",
+      "title": "Tying bean plants to canes as stems climb",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-bean-plants-to-canes-as-stems-climb/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "volte-sempre-and-the-shop-farewell-that-invites-a-return-visit",
-      "title": "Volte sempre and the shop farewell that invites a return visit",
+      "slug": "boa-sorte-and-the-luck-wish-sent-ahead-of-a-hard-test",
+      "title": "Boa sorte and the luck wish sent ahead of a hard test",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/volte-sempre-and-the-shop-farewell-that-invites-a-return-visit/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/boa-sorte-and-the-luck-wish-sent-ahead-of-a-hard-test/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends",
-      "title": "Tim tim and the toast sound that seals a wish among friends",
+      "slug": "bom-proveito-and-the-meal-wish-that-blesses-appetite-and-company",
+      "title": "Bom proveito and the meal wish that blesses appetite and company",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bom-proveito-and-the-meal-wish-that-blesses-appetite-and-company/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +389,25 @@
       "erros": []
     },
     {
-      "slug": "dog-trainers-english-cue-timing-owner-coaching-reward-schedules",
-      "title": "English for Dog Trainers: Cue Timing, Owner Coaching and Reward Schedules",
+      "slug": "as-ordens-and-the-formal-welcome-that-places-help-on-standby",
+      "title": "As ordens and the formal welcome that places help on standby",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/as-ordens-and-the-formal-welcome-that-places-help-on-standby/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "piano-tuning-consultations-english-pitch-touch-expectations",
+      "title": "Piano Tuning Consultations in English: Pitch, Touch and Client Expectations",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/dog-trainers-english-cue-timing-owner-coaching-reward-schedules/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/piano-tuning-consultations-english-pitch-touch-expectations/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,25 +419,10 @@
       "erros": []
     },
     {
-      "slug": "calligraphy-instruction-english-stroke-sequences-tools-practice",
-      "title": "Calligraphy Instruction in English: Stroke Sequences, Tool Handling and Practice Layouts",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/calligraphy-instruction-english-stroke-sequences-tools-practice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly",
-      "title": "Meus pesames and the condolence phrase spoken low and slowly",
+      "slug": "em-que-posso-ajudar-and-the-service-question-that-opens-a-counter-encounter",
+      "title": "Em que posso ajudar and the service question that opens a counter encounter",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-que-posso-ajudar-and-the-service-question-that-opens-a-counter-encounter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +434,10 @@
       "erros": []
     },
     {
-      "slug": "anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder",
-      "title": "Anglo Saxon burh garrisons and coin minting under Edward the Elder",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder/",
+      "slug": "pode-deixar-and-the-reassurance-that-takes-a-task-from-another-hand",
+      "title": "Pode deixar and the reassurance that takes a task from another hand",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pode-deixar-and-the-reassurance-that-takes-a-task-from-another-hand/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:18:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:22:32 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22812
+- catalogo_total: 22816
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:18:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19134
+- restantes: 19130
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19134
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19130
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:18:30 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes
-- titulo: Mais ou menos and the middle answer that refuses a clean yes
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/mais-ou-menos-and-the-middle-answer-that-refuses-a-clean-yes/
+### PASS night-bus-drivers-sharing-route-knowledge-at-a-depot-canteen
+- titulo: Night bus drivers sharing route knowledge at a depot canteen
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/night-bus-drivers-sharing-route-knowledge-at-a-depot-canteen/
 - erro: nenhum
 
-### PASS um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive
-- titulo: Um pouquinho and the tiny amount softened by a diminutive
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/um-pouquinho-and-the-tiny-amount-softened-by-a-diminutive/
+### PASS tying-bean-plants-to-canes-as-stems-climb
+- titulo: Tying bean plants to canes as stems climb
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-bean-plants-to-canes-as-stems-climb/
 - erro: nenhum
 
-### PASS volte-sempre-and-the-shop-farewell-that-invites-a-return-visit
-- titulo: Volte sempre and the shop farewell that invites a return visit
+### PASS boa-sorte-and-the-luck-wish-sent-ahead-of-a-hard-test
+- titulo: Boa sorte and the luck wish sent ahead of a hard test
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/volte-sempre-and-the-shop-farewell-that-invites-a-return-visit/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/boa-sorte-and-the-luck-wish-sent-ahead-of-a-hard-test/
 - erro: nenhum
 
-### PASS tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends
-- titulo: Tim tim and the toast sound that seals a wish among friends
+### PASS bom-proveito-and-the-meal-wish-that-blesses-appetite-and-company
+- titulo: Bom proveito and the meal wish that blesses appetite and company
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tim-tim-and-the-toast-sound-that-seals-a-wish-among-friends/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bom-proveito-and-the-meal-wish-that-blesses-appetite-and-company/
 - erro: nenhum
 
-### PASS dog-trainers-english-cue-timing-owner-coaching-reward-schedules
-- titulo: English for Dog Trainers: Cue Timing, Owner Coaching and Reward Schedules
+### PASS as-ordens-and-the-formal-welcome-that-places-help-on-standby
+- titulo: As ordens and the formal welcome that places help on standby
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/as-ordens-and-the-formal-welcome-that-places-help-on-standby/
+- erro: nenhum
+
+### PASS piano-tuning-consultations-english-pitch-touch-expectations
+- titulo: Piano Tuning Consultations in English: Pitch, Touch and Client Expectations
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dog-trainers-english-cue-timing-owner-coaching-reward-schedules/
+- url: https://andradepsa.github.io/dragonfly-english/articles/piano-tuning-consultations-english-pitch-touch-expectations/
 - erro: nenhum
 
-### PASS calligraphy-instruction-english-stroke-sequences-tools-practice
-- titulo: Calligraphy Instruction in English: Stroke Sequences, Tool Handling and Practice Layouts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/calligraphy-instruction-english-stroke-sequences-tools-practice/
-- erro: nenhum
-
-### PASS meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly
-- titulo: Meus pesames and the condolence phrase spoken low and slowly
+### PASS em-que-posso-ajudar-and-the-service-question-that-opens-a-counter-encounter
+- titulo: Em que posso ajudar and the service question that opens a counter encounter
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/meus-pesames-and-the-condolence-phrase-spoken-low-and-slowly/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-que-posso-ajudar-and-the-service-question-that-opens-a-counter-encounter/
 - erro: nenhum
 
-### PASS anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder
-- titulo: Anglo Saxon burh garrisons and coin minting under Edward the Elder
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/anglo-saxon-burh-garrisons-and-coin-minting-under-edward-the-elder/
+### PASS pode-deixar-and-the-reassurance-that-takes-a-task-from-another-hand
+- titulo: Pode deixar and the reassurance that takes a task from another hand
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pode-deixar-and-the-reassurance-that-takes-a-task-from-another-hand/
 - erro: nenhum

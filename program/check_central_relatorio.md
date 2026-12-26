@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:35:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:41:25 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 16:35:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 7
 - falharam: 18
-- restantes: 19177
+- restantes: 19170
 
 ## Prova
-- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19177
+- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19170
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -148,44 +148,44 @@ Data/hora: 2026-12-26 16:35:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/p
 - erro: malformed DOI: 10.3390/p
 
-### PASS raft-leader-lease-renewal-during-ferry-terminal-ticket-gate-failover
-- titulo: Raft leader lease renewal during ferry terminal ticket gate failover
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-lease-renewal-during-ferry-terminal-ticket-gate-failover/
-- erro: nenhum
-
-### PASS fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name
-- titulo: Fanon on recognition when a border guard mangles a traveller name
+### PASS arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers
+- titulo: Arendt banality of evil beside a clerk stamping deportation papers
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers/
 - erro: nenhum
 
-### PASS sewing-a-loose-button-onto-a-school-shirt-securely
-- titulo: Sewing a loose button onto a school shirt securely
+### PASS seasoning-a-cast-iron-pan-after-washing-and-drying
+- titulo: Seasoning a cast iron pan after washing and drying
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-loose-button-onto-a-school-shirt-securely/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/seasoning-a-cast-iron-pan-after-washing-and-drying/
 - erro: nenhum
 
-### PASS beauvoir-ethics-of-ambiguity-when-a-dancer-leaves-a-touring-company
-- titulo: Beauvoir ethics of ambiguity when a dancer leaves a touring company
+### PASS regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog
+- titulo: Regan animal rights beside a farmer retiring an ageing sheepdog
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-ethics-of-ambiguity-when-a-dancer-leaves-a-touring-company/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog/
 - erro: nenhum
 
-### PASS song-dynasty-maritime-trade-taxes-at-the-quanzhou-port
-- titulo: Song dynasty maritime trade taxes at the Quanzhou port
+### PASS nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey
+- titulo: Nagano cadastral maps and land deeds after the Meiji survey
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/song-dynasty-maritime-trade-taxes-at-the-quanzhou-port/
+- url: https://andradepsa.github.io/dragonfly-history/articles/nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey/
 - erro: nenhum
 
-### PASS brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation
-- titulo: Why large grains rise in a shaken mixture: void filling, convection, percolation and the reverse Brazil nut effect
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation/
+### PASS dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster
+- titulo: Dennett intentional stance toward a chess program that misleads a grandmaster
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster/
 - erro: nenhum
 
-### PASS mending-a-torn-jacket-seam-by-hand-during-a-quiet-evening-at-home
-- titulo: Mending a torn jacket seam by hand during a quiet evening at home
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-a-torn-jacket-seam-by-hand-during-a-quiet-evening-at-home/
+### PASS chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes
+- titulo: Chalmers hard problem beside an anaesthetist as a patient wakes
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes/
+- erro: nenhum
+
+### PASS kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf
+- titulo: Kripke rigid designators and the naming ceremony for a rescued whale calf
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf/
 - erro: nenhum

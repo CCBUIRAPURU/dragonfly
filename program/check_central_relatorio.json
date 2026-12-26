@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 16:35:45 -03",
+  "gerado_em": "2026-12-26 16:41:25 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 7,
     "falharam": 18,
-    "restantes": 19177
+    "restantes": 19170
   },
   "prova": {
-    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 19177",
+    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 19170",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -347,25 +347,10 @@
       ]
     },
     {
-      "slug": "raft-leader-lease-renewal-during-ferry-terminal-ticket-gate-failover",
-      "title": "Raft leader lease renewal during ferry terminal ticket gate failover",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/raft-leader-lease-renewal-during-ferry-terminal-ticket-gate-failover/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name",
-      "title": "Fanon on recognition when a border guard mangles a traveller name",
+      "slug": "arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers",
+      "title": "Arendt banality of evil beside a clerk stamping deportation papers",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/fanon-on-recognition-when-a-border-guard-mangles-a-traveller-name/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/arendt-banality-of-evil-beside-a-clerk-stamping-deportation-papers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "sewing-a-loose-button-onto-a-school-shirt-securely",
-      "title": "Sewing a loose button onto a school shirt securely",
+      "slug": "seasoning-a-cast-iron-pan-after-washing-and-drying",
+      "title": "Seasoning a cast iron pan after washing and drying",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sewing-a-loose-button-onto-a-school-shirt-securely/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/seasoning-a-cast-iron-pan-after-washing-and-drying/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "beauvoir-ethics-of-ambiguity-when-a-dancer-leaves-a-touring-company",
-      "title": "Beauvoir ethics of ambiguity when a dancer leaves a touring company",
+      "slug": "regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog",
+      "title": "Regan animal rights beside a farmer retiring an ageing sheepdog",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/beauvoir-ethics-of-ambiguity-when-a-dancer-leaves-a-touring-company/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/regan-animal-rights-beside-a-farmer-retiring-an-ageing-sheepdog/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +392,10 @@
       "erros": []
     },
     {
-      "slug": "song-dynasty-maritime-trade-taxes-at-the-quanzhou-port",
-      "title": "Song dynasty maritime trade taxes at the Quanzhou port",
+      "slug": "nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey",
+      "title": "Nagano cadastral maps and land deeds after the Meiji survey",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/song-dynasty-maritime-trade-taxes-at-the-quanzhou-port/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,10 +407,10 @@
       "erros": []
     },
     {
-      "slug": "brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation",
-      "title": "Why large grains rise in a shaken mixture: void filling, convection, percolation and the reverse Brazil nut effect",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/brazil-nut-effect-large-grains-rise-shaken-granular-segregation-convection-percolation/",
+      "slug": "dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster",
+      "title": "Dennett intentional stance toward a chess program that misleads a grandmaster",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dennett-intentional-stance-toward-a-chess-program-that-misleads-a-grandmaster/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -437,10 +422,25 @@
       "erros": []
     },
     {
-      "slug": "mending-a-torn-jacket-seam-by-hand-during-a-quiet-evening-at-home",
-      "title": "Mending a torn jacket seam by hand during a quiet evening at home",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mending-a-torn-jacket-seam-by-hand-during-a-quiet-evening-at-home/",
+      "slug": "chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes",
+      "title": "Chalmers hard problem beside an anaesthetist as a patient wakes",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/chalmers-hard-problem-beside-an-anaesthetist-as-a-patient-wakes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf",
+      "title": "Kripke rigid designators and the naming ceremony for a rescued whale calf",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kripke-rigid-designators-and-the-naming-ceremony-for-a-rescued-whale-calf/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

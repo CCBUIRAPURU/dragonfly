@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:05:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:11:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23154
+- catalogo_total: 23155
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:05:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19306
+- restantes: 19301
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19306
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19301
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:05:59 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS tibetan-plateau-thermokarst-lakes-near-nagqu-grasslands
-- titulo: Tibetan plateau thermokarst lakes near Nagqu grasslands
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tibetan-plateau-thermokarst-lakes-near-nagqu-grasslands/
-- erro: nenhum
-
-### PASS bergson-duration-inside-a-darkroom-where-prints-develop-slowly
-- titulo: Bergson duration inside a darkroom where prints develop slowly
+### PASS hobbes-leviathan-read-by-harbour-wardens-after-a-disturbance
+- titulo: Hobbes Leviathan read by harbour wardens after a disturbance
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/bergson-duration-inside-a-darkroom-where-prints-develop-slowly/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/hobbes-leviathan-read-by-harbour-wardens-after-a-disturbance/
 - erro: nenhum
 
-### PASS marx-alienation-on-an-assembly-line-packing-toy-trains
-- titulo: Marx alienation on an assembly line packing toy trains
+### PASS machiavelli-virtu-during-a-mayoral-recount-in-a-sports-hall
+- titulo: Machiavelli virtu during a mayoral recount in a sports hall
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/marx-alienation-on-an-assembly-line-packing-toy-trains/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/machiavelli-virtu-during-a-mayoral-recount-in-a-sports-hall/
 - erro: nenhum
 
-### PASS hegel-recognition-between-rival-chess-coaches-at-a-junior-tournament
-- titulo: Hegel recognition between rival chess coaches at a junior tournament
+### PASS ockham-razor-in-the-hands-of-a-watch-repairer-sorting-gears
+- titulo: Ockham razor in the hands of a watch repairer sorting gears
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/hegel-recognition-between-rival-chess-coaches-at-a-junior-tournament/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ockham-razor-in-the-hands-of-a-watch-repairer-sorting-gears/
 - erro: nenhum
 
-### PASS wollstonecraft-claims-schooling-for-girls-in-a-mill-town-classroom
-- titulo: Wollstonecraft claims schooling for girls in a mill town classroom
+### PASS aquinas-natural-law-meets-a-fisheries-inspector-checking-catches
+- titulo: Aquinas natural law meets a fisheries inspector checking catches
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/wollstonecraft-claims-schooling-for-girls-in-a-mill-town-classroom/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/aquinas-natural-law-meets-a-fisheries-inspector-checking-catches/
 - erro: nenhum
 
-### PASS irrawaddy-delta-cyclone-surge-and-embankment-height-near-pyapon
-- titulo: Irrawaddy delta cyclone surge and embankment height near Pyapon
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/irrawaddy-delta-cyclone-surge-and-embankment-height-near-pyapon/
+### PASS white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores
+- titulo: Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/white-plastic-yellowing-ultraviolet-oxidation-brominated-flame-retardant-chromophores/
+- erro: nenhum
+
+### PASS aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission
+- titulo: Why aurora curtains glow green and red near the poles: solar wind, magnetosphere and oxygen emission
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/aurora-curtains-polar-sky-solar-wind-magnetosphere-oxygen-emission/
 - erro: nenhum

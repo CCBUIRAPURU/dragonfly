@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23212,
+  "catalog_total": 23221,
   "checked_total": 18621,
-  "failed": 14750,
-  "passed": 3871,
-  "remaining_never_checked": 4591,
-  "updated_at": "2026-12-26T21:36:47Z"
+  "failed": 14744,
+  "passed": 3877,
+  "remaining_never_checked": 4600,
+  "updated_at": "2026-12-26T21:42:18Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -10333,15 +10333,13 @@
    "title": "Amazon Várzea Fisheries: Floodplain Forests and Community Fishing Agreements"
   },
   "amazon-varzea-lakes-and-seasonal-water-level-near-manaus": {
-   "central_url": "https://d-fly.pages.dev/articles/amazon-varzea-lakes-and-seasonal-water-level-near-manaus/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/amazon-varzea-lakes-and-seasonal-water-level-near-manaus/",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/amazon-varzea-lakes-and-seasonal-water-level-near-manaus/"
-   ],
+   "errors": [],
    "fingerprint": "b6a90c8d478e42a4",
    "published_at": "2026-12-23T04:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amazon varzea lakes and seasonal water level near Manaus"
   },
   "amazonian-flood-tale-riverside-community-isolation-review": {
@@ -53373,7 +53371,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -57082,7 +57080,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67791,7 +67789,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -81926,7 +81924,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -83940,15 +83938,13 @@
    "title": "Football as Global Game: Tactics, Fandom and the Business of Clubs"
   },
   "football-stewards-guiding-away-fans-toward-the-station-after-a-derby": {
-   "central_url": "https://d-fly.pages.dev/articles/football-stewards-guiding-away-fans-toward-the-station-after-a-derby/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/football-stewards-guiding-away-fans-toward-the-station-after-a-derby/",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/football-stewards-guiding-away-fans-toward-the-station-after-a-derby/"
-   ],
+   "errors": [],
    "fingerprint": "022a92b3dbe63e5f",
    "published_at": "2026-12-23T04:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Football stewards guiding away fans toward the station after a derby"
   },
   "football-supporters-away-travel-loyalty-tested-losing-seasons": {
@@ -91213,7 +91209,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91462,7 +91458,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -94941,7 +94937,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -98288,7 +98284,7 @@
   },
   "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.3390/p",
@@ -100802,15 +100798,13 @@
    "title": "Horse chestnut conkers, leaf miner moths and urban canopy cooling"
   },
   "horse-grooms-braiding-manes-before-dawn-at-a-showground": {
-   "central_url": "https://d-fly.pages.dev/articles/horse-grooms-braiding-manes-before-dawn-at-a-showground/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/horse-grooms-braiding-manes-before-dawn-at-a-showground/",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/horse-grooms-braiding-manes-before-dawn-at-a-showground/"
-   ],
+   "errors": [],
    "fingerprint": "8dadc5c79e7ddb1e",
    "published_at": "2026-12-23T04:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Horse grooms braiding manes before dawn at a showground"
   },
   "horse-omnibus-drivers-stable-hands-brazilian-capitals-1850-1910": {
@@ -103704,15 +103698,13 @@
    "title": "Ice rink skate hire tickets and the size words exchanged over a wet counter"
   },
   "ice-sculptors-carving-swans-for-winter-hotel-banquets": {
-   "central_url": "https://d-fly.pages.dev/articles/ice-sculptors-carving-swans-for-winter-hotel-banquets/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/ice-sculptors-carving-swans-for-winter-hotel-banquets/",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/ice-sculptors-carving-swans-for-winter-hotel-banquets/"
-   ],
+   "errors": [],
    "fingerprint": "84f9047bfe0d4fa6",
    "published_at": "2026-12-23T04:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ice sculptors carving swans for winter hotel banquets"
   },
   "ice-shelf-buttressing-antarctic-stability": {
@@ -126611,15 +126603,13 @@
    "title": "Memorial Gardeners: Planting Choices, Care, Places, Loss"
   },
   "memorial-masons-carving-names-into-granite-headstones": {
-   "central_url": "https://d-fly.pages.dev/articles/memorial-masons-carving-names-into-granite-headstones/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/memorial-masons-carving-names-into-granite-headstones/",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/memorial-masons-carving-names-into-granite-headstones/"
-   ],
+   "errors": [],
    "fingerprint": "964e25d8e86cce7d",
    "published_at": "2026-12-23T04:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Memorial masons carving names into granite headstones"
   },
   "memorising-a-short-poem-by-spaced-repetition-over-a-week": {
@@ -130536,7 +130526,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -136333,7 +136323,7 @@
   },
   "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -161485,7 +161475,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -174042,7 +174032,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -178159,7 +178149,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -179938,7 +179928,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -183387,7 +183377,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -203404,7 +203394,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -207963,7 +207953,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -208564,7 +208554,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209379,7 +209369,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-26T21:36:47Z",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",
@@ -213143,15 +213133,13 @@
    "title": "Windmill sails and miller toll measures in Norfolk marsh parishes"
   },
   "window-cleaners-descending-office-towers-on-rope-access-rigs": {
-   "central_url": "https://d-fly.pages.dev/articles/window-cleaners-descending-office-towers-on-rope-access-rigs/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/window-cleaners-descending-office-towers-on-rope-access-rigs/",
+   "checked_at": "2026-12-26T21:42:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/window-cleaners-descending-office-towers-on-rope-access-rigs/"
-   ],
+   "errors": [],
    "fingerprint": "6d11a4fa1748a198",
    "published_at": "2026-12-23T04:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Window cleaners descending tower towers on rope access rigs"
   },
   "window-condensation-humidity-readings-and-ventilation-opening-schedules": {

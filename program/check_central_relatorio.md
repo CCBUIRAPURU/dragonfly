@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:36:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:42:18 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23212
+- catalogo_total: 23221
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:36:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19334
+- restantes: 19337
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19334
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19337
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:36:47 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS homeless-outreach-teams-walking-a-riverbank-encampment-at-dusk
-- titulo: Homeless outreach teams walking a riverbank encampment at dusk
+### PASS football-stewards-guiding-away-fans-toward-the-station-after-a-derby
+- titulo: Football stewards guiding away fans toward the station after a derby
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/homeless-outreach-teams-walking-a-riverbank-encampment-at-dusk/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/football-stewards-guiding-away-fans-toward-the-station-after-a-derby/
 - erro: nenhum
 
-### PASS womens-refuge-support-workers-answering-the-night-phone
-- titulo: Womens refuge support workers answering the night phone
+### PASS memorial-masons-carving-names-into-granite-headstones
+- titulo: Memorial masons carving names into granite headstones
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/womens-refuge-support-workers-answering-the-night-phone/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/memorial-masons-carving-names-into-granite-headstones/
 - erro: nenhum
 
-### PASS mens-shed-members-repairing-bicycles-for-refugee-families
-- titulo: Mens shed members repairing bicycles for refugee families
+### PASS ice-sculptors-carving-swans-for-winter-hotel-banquets
+- titulo: Ice sculptors carving swans for winter hotel banquets
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/mens-shed-members-repairing-bicycles-for-refugee-families/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/ice-sculptors-carving-swans-for-winter-hotel-banquets/
 - erro: nenhum
 
-### PASS sleep-clinic-patients-wired-for-overnight-monitoring-studies
-- titulo: Sleep clinic patients wired for overnight monitoring studies
+### PASS window-cleaners-descending-office-towers-on-rope-access-rigs
+- titulo: Window cleaners descending tower towers on rope access rigs
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/sleep-clinic-patients-wired-for-overnight-monitoring-studies/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/window-cleaners-descending-office-towers-on-rope-access-rigs/
 - erro: nenhum
 
-### PASS sahel-parkland-trees-and-millet-yields-near-maradi-in-niger
-- titulo: Sahel parkland trees and millet yields near Maradi in Niger
+### PASS amazon-varzea-lakes-and-seasonal-water-level-near-manaus
+- titulo: Amazon varzea lakes and seasonal water level near Manaus
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sahel-parkland-trees-and-millet-yields-near-maradi-in-niger/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/amazon-varzea-lakes-and-seasonal-water-level-near-manaus/
 - erro: nenhum
 
-### PASS marathon-marshals-handing-water-cups-to-runners-at-mile-twenty
-- titulo: Marathon marshals handing water cups to runners at mile twenty
+### PASS horse-grooms-braiding-manes-before-dawn-at-a-showground
+- titulo: Horse grooms braiding manes before dawn at a showground
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/marathon-marshals-handing-water-cups-to-runners-at-mile-twenty/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/horse-grooms-braiding-manes-before-dawn-at-a-showground/
 - erro: nenhum

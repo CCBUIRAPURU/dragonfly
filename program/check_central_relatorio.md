@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:34:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:39:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22718
+- catalogo_total: 22719
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:34:44 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19096
+- restantes: 19089
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19096
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19089
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:34:44 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS pugwash-conferences-scientist-diplomacy-nuclear-age-1957
-- titulo: Pugwash Conferences and Scientist Diplomacy in the Nuclear Age after 1957
+### PASS railway-workshop-fitters-boilermakers-repair-labour-brazil-1860-1960
+- titulo: Railway Workshop Fitters, Boilermakers and Repair Labour in Brazil, 1860-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pugwash-conferences-scientist-diplomacy-nuclear-age-1957/
+- url: https://andradepsa.github.io/dragonfly-history/articles/railway-workshop-fitters-boilermakers-repair-labour-brazil-1860-1960/
 - erro: nenhum
 
-### PASS permanent-court-international-justice-interwar-legal-order-1922-1946
-- titulo: The Permanent Court of International Justice and Interwar Legal Order, 1922-1946
+### PASS match-factory-workers-phosphorus-child-labour-brazil-1880-1950
+- titulo: Match Factory Workers, Phosphorus and Child Labour in Brazil, 1880-1950
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/permanent-court-international-justice-interwar-legal-order-1922-1946/
+- url: https://andradepsa.github.io/dragonfly-history/articles/match-factory-workers-phosphorus-child-labour-brazil-1880-1950/
 - erro: nenhum
 
-### PASS international-labour-organization-1919-tripartite-standard-setting
-- titulo: The International Labour Organization in 1919 and Tripartite Standard Setting
+### PASS hat-makers-milliners-fashion-workshops-brazilian-cities-1880-1950
+- titulo: Hat Makers, Milliners and Fashion Workshops in Brazilian Cities, 1880-1950
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/international-labour-organization-1919-tripartite-standard-setting/
+- url: https://andradepsa.github.io/dragonfly-history/articles/hat-makers-milliners-fashion-workshops-brazilian-cities-1880-1950/
 - erro: nenhum
 
-### PASS por-acaso-and-chance-encounters-that-rearrange-a-bus-journey
-- titulo: Por acaso and chance encounters that rearrange a bus journey
+### PASS vergonha-alheia-and-the-borrowed-embarrassment-felt-for-another-person
+- titulo: Vergonha alheia and the borrowed embarrassment felt for another person
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-acaso-and-chance-encounters-that-rearrange-a-bus-journey/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vergonha-alheia-and-the-borrowed-embarrassment-felt-for-another-person/
 - erro: nenhum
 
-### PASS por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument
-- titulo: Por exemplo and the instance summoned to settle a kitchen argument
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-exemplo-and-the-instance-summoned-to-settle-a-kitchen-argument/
+### PASS two-phase-commit-timeouts-for-interlibrary-loan-requests-across-branch-catalogues
+- titulo: Two phase commit timeouts for interlibrary loan requests across branch catalogues
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/two-phase-commit-timeouts-for-interlibrary-loan-requests-across-branch-catalogues/
 - erro: nenhum
 
-### PASS past-perfect-layering-in-harbour-logbooks-kept-by-night-watch-crews
-- titulo: Past perfect layering in harbour logbooks kept by night watch crews
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/past-perfect-layering-in-harbour-logbooks-kept-by-night-watch-crews/
+### PASS cinema-ushers-torchlight-audience-order-brazil-1907-1970
+- titulo: Cinema Ushers, Torchlight and Audience Order in Brazil, 1907-1970
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cinema-ushers-torchlight-audience-order-brazil-1907-1970/
 - erro: nenhum
 
-### PASS breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series
-- titulo: Breathing kagome lattice magnetism in herbertsmithite zinc substitution series
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/breathing-kagome-lattice-magnetism-in-herbertsmithite-zinc-substitution-series/
+### PASS yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940
+- titulo: Yerba Mate Workers, Forest Harvests and River Trade in Brazil, 1850-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940/
 - erro: nenhum
 
-### PASS defrosting-a-chest-freezer-without-flooding-the-utility-room
-- titulo: Defrosting a chest freezer without inundating the utility room
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/defrosting-a-chest-freezer-without-flooding-the-utility-room/
+### PASS muleteers-pack-trains-inland-trade-brazil-1700-1930
+- titulo: Muleteers, Pack Trains and Inland Trade in Brazil, 1700-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/muleteers-pack-trains-inland-trade-brazil-1700-1930/
 - erro: nenhum

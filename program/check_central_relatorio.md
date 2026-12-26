@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:24:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 18:30:48 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23193
+- catalogo_total: 23210
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 18:24:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19327
+- restantes: 19338
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19327
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19338
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:24:59 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS zoo-keepers-preparing-enrichment-puzzles-for-primates
-- titulo: Zoo keepers preparing enrichment puzzles for primates
+### PASS housing-officers-inspecting-damp-flats-alongside-tenants
+- titulo: Housing inspectors inspecting damp pans alongside tenants
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/housing-officers-inspecting-damp-flats-alongside-tenants/
 - erro: nenhum
 
-### PASS shearers-travelling-from-farm-to-farm-through-the-season
-- titulo: Shearers travelling from farm to farm through the season
+### PASS debt-advisers-negotiating-with-bailiffs-over-the-telephone
+- titulo: Debt advisers negotiating with wardens over the telephone
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/shearers-travelling-from-farm-to-farm-through-the-season/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/debt-advisers-negotiating-with-bailiffs-over-the-telephone/
 - erro: nenhum
 
-### PASS vineyard-pickers-moving-along-rows-at-harvest-dawn
-- titulo: Vineyard pickers moving along rows at harvest dawn
+### PASS court-ushers-calling-cases-in-a-crowded-waiting-room
+- titulo: Court ushers calling cases in a crowded waiting room
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/court-ushers-calling-cases-in-a-crowded-waiting-room/
 - erro: nenhum
 
-### PASS salt-pan-workers-raking-crystals-under-a-fierce-summer-sun
-- titulo: Salt pan workers raking crystals under a harsh summer sun
+### PASS social-workers-carrying-case-files-between-home-visits
+- titulo: Social workers carrying case records between home visits
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/social-workers-carrying-case-files-between-home-visits/
 - erro: nenhum
 
-### PASS aircraft-cleaners-turning-cabins-between-short-haul-flights
-- titulo: Aircraft cleaners turning cabins between short haul journeys
+### PASS probation-hostel-residents-cooking-shared-meals-under-curfew
+- titulo: Probation hostel residents cooking shared meals under curfew
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/probation-hostel-residents-cooking-shared-meals-under-curfew/
 - erro: nenhum
 
-### PASS sleeper-train-attendants-making-berths-for-night-passengers
-- titulo: Sleeper train attendants making berths for night passengers
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/sleeper-train-attendants-making-berths-for-night-passengers/
+### PASS baltic-sea-coastal-lagoons-and-reed-harvest-on-the-curonian-spit
+- titulo: Baltic Sea coastal lagoons and reed harvest on the Curonian Spit
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/baltic-sea-coastal-lagoons-and-reed-harvest-on-the-curonian-spit/
 - erro: nenhum

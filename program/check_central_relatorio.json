@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 18:24:59 -03",
+  "gerado_em": "2026-12-26 18:30:48 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23193,
+    "catalogo_total": 23210,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19327
+    "restantes": 19338
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19327",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19338",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "zoo-keepers-preparing-enrichment-puzzles-for-primates",
-      "title": "Zoo keepers preparing enrichment puzzles for primates",
+      "slug": "housing-officers-inspecting-damp-flats-alongside-tenants",
+      "title": "Housing inspectors inspecting damp pans alongside tenants",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/zoo-keepers-preparing-enrichment-puzzles-for-primates/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/housing-officers-inspecting-damp-flats-alongside-tenants/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,10 @@
       "erros": []
     },
     {
-      "slug": "shearers-travelling-from-farm-to-farm-through-the-season",
-      "title": "Shearers travelling from farm to farm through the season",
+      "slug": "debt-advisers-negotiating-with-bailiffs-over-the-telephone",
+      "title": "Debt advisers negotiating with wardens over the telephone",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/shearers-travelling-from-farm-to-farm-through-the-season/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/debt-advisers-negotiating-with-bailiffs-over-the-telephone/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "vineyard-pickers-moving-along-rows-at-harvest-dawn",
-      "title": "Vineyard pickers moving along rows at harvest dawn",
+      "slug": "court-ushers-calling-cases-in-a-crowded-waiting-room",
+      "title": "Court ushers calling cases in a crowded waiting room",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/vineyard-pickers-moving-along-rows-at-harvest-dawn/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/court-ushers-calling-cases-in-a-crowded-waiting-room/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "salt-pan-workers-raking-crystals-under-a-fierce-summer-sun",
-      "title": "Salt pan workers raking crystals under a harsh summer sun",
+      "slug": "social-workers-carrying-case-files-between-home-visits",
+      "title": "Social workers carrying case records between home visits",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/salt-pan-workers-raking-crystals-under-a-fierce-summer-sun/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/social-workers-carrying-case-files-between-home-visits/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "aircraft-cleaners-turning-cabins-between-short-haul-flights",
-      "title": "Aircraft cleaners turning cabins between short haul journeys",
+      "slug": "probation-hostel-residents-cooking-shared-meals-under-curfew",
+      "title": "Probation hostel residents cooking shared meals under curfew",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/aircraft-cleaners-turning-cabins-between-short-haul-flights/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/probation-hostel-residents-cooking-shared-meals-under-curfew/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "sleeper-train-attendants-making-berths-for-night-passengers",
-      "title": "Sleeper train attendants making berths for night passengers",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/sleeper-train-attendants-making-berths-for-night-passengers/",
+      "slug": "baltic-sea-coastal-lagoons-and-reed-harvest-on-the-curonian-spit",
+      "title": "Baltic Sea coastal lagoons and reed harvest on the Curonian Spit",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/baltic-sea-coastal-lagoons-and-reed-harvest-on-the-curonian-spit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:34:01 -03",
+  "gerado_em": "2026-12-26 20:41:56 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23416,
+    "catalogo_total": 23419,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19443
+    "restantes": 19441
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19443",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19441",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain",
-      "title": "Delivery riders sharing phone chargers under a bridge during heavy rain",
+      "slug": "library-regulars-claiming-morning-newspapers-by-an-unwritten-rota",
+      "title": "Library regulars claiming morning newspapers by an unwritten rota",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/library-regulars-claiming-morning-newspapers-by-an-unwritten-rota/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea",
-      "title": "Dementia cafe carers exchanging respite tips over cooling tea",
+      "slug": "lifeboat-crew-members-launching-on-practice-at-high-tide",
+      "title": "Lifeboat crew members launching on practice at high tide",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-crew-members-launching-on-practice-at-high-tide/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,10 @@
       "erros": []
     },
     {
-      "slug": "film-extras-waiting-in-a-holding-tent-between-brief-takes",
-      "title": "Cinema extras waiting in a holding tent between brief takes",
+      "slug": "motorway-truck-drivers-cooking-supper-beside-their-parked-cabs",
+      "title": "Motorway truck drivers cooking supper beside their parked cabs",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/film-extras-waiting-in-a-holding-tent-between-brief-takes/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/motorway-truck-drivers-cooking-supper-beside-their-parked-cabs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +428,10 @@
       "erros": []
     },
     {
-      "slug": "hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together",
-      "title": "Hotel housekeepers dividing tips left in rooms they cleaned together",
+      "slug": "office-cleaners-timing-their-rounds-around-lawyers-working-late",
+      "title": "Workplace cleaners timing their rounds around lawyers working late",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/office-cleaners-timing-their-rounds-around-lawyers-working-late/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +443,10 @@
       "erros": []
     },
     {
-      "slug": "language-cafe-volunteers-practising-conversation-over-tea-and-biscuits",
-      "title": "Language cafe volunteers practising conversation over tea and biscuits",
+      "slug": "parkrun-volunteers-scanning-finish-barcodes-with-frozen-fingers",
+      "title": "Parkrun volunteers scanning race barcodes with cold hands",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/language-cafe-volunteers-practising-conversation-over-tea-and-biscuits/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/parkrun-volunteers-scanning-finish-barcodes-with-frozen-fingers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:34:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 20:41:56 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23416
+- catalogo_total: 23419
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:34:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19443
+- restantes: 19441
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19443
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19441
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:34:01 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain
-- titulo: Delivery riders sharing phone chargers under a bridge during heavy rain
+### PASS library-regulars-claiming-morning-newspapers-by-an-unwritten-rota
+- titulo: Library regulars claiming morning newspapers by an unwritten rota
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/library-regulars-claiming-morning-newspapers-by-an-unwritten-rota/
 - erro: nenhum
 
-### PASS dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea
-- titulo: Dementia cafe carers exchanging respite tips over cooling tea
+### PASS lifeboat-crew-members-launching-on-practice-at-high-tide
+- titulo: Lifeboat crew members launching on practice at high tide
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dementia-cafe-carers-exchanging-respite-tips-over-cooling-tea/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-crew-members-launching-on-practice-at-high-tide/
 - erro: nenhum
 
-### PASS film-extras-waiting-in-a-holding-tent-between-brief-takes
-- titulo: Cinema extras waiting in a holding tent between brief takes
+### PASS motorway-truck-drivers-cooking-supper-beside-their-parked-cabs
+- titulo: Motorway truck drivers cooking supper beside their parked cabs
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/film-extras-waiting-in-a-holding-tent-between-brief-takes/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/motorway-truck-drivers-cooking-supper-beside-their-parked-cabs/
 - erro: nenhum
 
-### PASS hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together
-- titulo: Hotel housekeepers dividing tips left in rooms they cleaned together
+### PASS office-cleaners-timing-their-rounds-around-lawyers-working-late
+- titulo: Workplace cleaners timing their rounds around lawyers working late
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/hotel-housekeepers-dividing-tips-left-in-rooms-they-cleaned-together/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/office-cleaners-timing-their-rounds-around-lawyers-working-late/
 - erro: nenhum
 
-### PASS language-cafe-volunteers-practising-conversation-over-tea-and-biscuits
-- titulo: Language cafe volunteers practising conversation over tea and biscuits
+### PASS parkrun-volunteers-scanning-finish-barcodes-with-frozen-fingers
+- titulo: Parkrun volunteers scanning race barcodes with cold hands
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/language-cafe-volunteers-practising-conversation-over-tea-and-biscuits/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/parkrun-volunteers-scanning-finish-barcodes-with-frozen-fingers/
 - erro: nenhum

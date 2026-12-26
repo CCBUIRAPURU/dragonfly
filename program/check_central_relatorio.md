@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 14:39:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 14:49:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22719
+- catalogo_total: 22747
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 14:39:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19089
+- restantes: 19109
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19089
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19109
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 14:39:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS railway-workshop-fitters-boilermakers-repair-labour-brazil-1860-1960
-- titulo: Railway Workshop Fitters, Boilermakers and Repair Labour in Brazil, 1860-1960
+### PASS baruch-plan-1946-international-control-atomic-energy-veto
+- titulo: The Baruch Plan of 1946: International Control of Atomic Energy and the Veto
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/railway-workshop-fitters-boilermakers-repair-labour-brazil-1860-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/baruch-plan-1946-international-control-atomic-energy-veto/
 - erro: nenhum
 
-### PASS match-factory-workers-phosphorus-child-labour-brazil-1880-1950
-- titulo: Match Factory Workers, Phosphorus and Child Labour in Brazil, 1880-1950
+### PASS haber-bosch-ammonia-synthesis-1909-1913-nitrogen-food-explosives
+- titulo: Haber-Bosch Ammonia Synthesis, 1909-1913: Nitrogen, Food and Explosives
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/match-factory-workers-phosphorus-child-labour-brazil-1880-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/haber-bosch-ammonia-synthesis-1909-1913-nitrogen-food-explosives/
 - erro: nenhum
 
-### PASS hat-makers-milliners-fashion-workshops-brazilian-cities-1880-1950
-- titulo: Hat Makers, Milliners and Fashion Workshops in Brazilian Cities, 1880-1950
+### PASS treaty-tlatelolco-1967-latin-america-nuclear-weapon-free-zone
+- titulo: The Treaty of Tlatelolco in 1967: Latin America as a Nuclear-Weapon-Free Zone
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/hat-makers-milliners-fashion-workshops-brazilian-cities-1880-1950/
+- url: https://andradepsa.github.io/dragonfly-history/articles/treaty-tlatelolco-1967-latin-america-nuclear-weapon-free-zone/
 - erro: nenhum
 
-### PASS vergonha-alheia-and-the-borrowed-embarrassment-felt-for-another-person
-- titulo: Vergonha alheia and the borrowed embarrassment felt for another person
+### PASS para-mim-and-the-pronoun-choice-signalling-a-personal-view
+- titulo: Para mim and the pronoun choice signalling a personal view
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vergonha-alheia-and-the-borrowed-embarrassment-felt-for-another-person/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/para-mim-and-the-pronoun-choice-signalling-a-personal-view/
 - erro: nenhum
 
-### PASS two-phase-commit-timeouts-for-interlibrary-loan-requests-across-branch-catalogues
-- titulo: Two phase commit timeouts for interlibrary loan requests across branch catalogues
+### PASS geneva-accords-1954-vietnam-partition-elections-dien-bien-phu
+- titulo: The Geneva Accords of 1954: Vietnam Partition, Promised Elections and Dien Bien Phu
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/geneva-accords-1954-vietnam-partition-elections-dien-bien-phu/
+- erro: nenhum
+
+### PASS o-pessoal-and-the-collective-noun-that-gathers-a-group-warmly
+- titulo: O pessoal and the collective noun that gathers a group warmly
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/o-pessoal-and-the-collective-noun-that-gathers-a-group-warmly/
+- erro: nenhum
+
+### PASS tanto-quanto-and-the-equal-measure-compared-without-a-winner
+- titulo: Tanto quanto and the equal measure compared without a winner
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tanto-quanto-and-the-equal-measure-compared-without-a-winner/
+- erro: nenhum
+
+### PASS attention-head-pruning-for-on-device-bird-call-classification-in-wetland-reserves
+- titulo: Attention head pruning for on device bird call sorting in wetland reserves
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/two-phase-commit-timeouts-for-interlibrary-loan-requests-across-branch-catalogues/
-- erro: nenhum
-
-### PASS cinema-ushers-torchlight-audience-order-brazil-1907-1970
-- titulo: Cinema Ushers, Torchlight and Audience Order in Brazil, 1907-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cinema-ushers-torchlight-audience-order-brazil-1907-1970/
-- erro: nenhum
-
-### PASS yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940
-- titulo: Yerba Mate Workers, Forest Harvests and River Trade in Brazil, 1850-1940
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/yerba-mate-workers-forest-harvests-river-trade-brazil-1850-1940/
-- erro: nenhum
-
-### PASS muleteers-pack-trains-inland-trade-brazil-1700-1930
-- titulo: Muleteers, Pack Trains and Inland Trade in Brazil, 1700-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/muleteers-pack-trains-inland-trade-brazil-1700-1930/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/attention-head-pruning-for-on-device-bird-call-classification-in-wetland-reserves/
 - erro: nenhum

@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 16:23:39 -03",
+  "gerado_em": "2026-12-26 16:28:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22900,
+    "catalogo_total": 22922,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 8,
-    "falharam": 17,
-    "restantes": 19142
+    "passaram": 7,
+    "falharam": 18,
+    "restantes": 19156
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19142",
+    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 19156",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "williams-moral-luck-and-a-lorry-driver-who-brakes-too-late",
-      "title": "Williams moral luck and a lorry driver who brakes too late",
+      "slug": "levinas-face-of-the-other-beside-a-night-porter-at-a-locked-ward",
+      "title": "Levinas face of the other beside a night porter at a locked ward",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/williams-moral-luck-and-a-lorry-driver-who-brakes-too-late/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-face-of-the-other-beside-a-night-porter-at-a-locked-ward/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,100 +344,103 @@
       "erros": []
     },
     {
-      "slug": "bergen-bryggen-herring-barrels-and-kontor-privilege-charters",
-      "title": "Bergen Bryggen herring barrels and Kontor privilege charters",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bergen-bryggen-herring-barrels-and-kontor-privilege-charters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silala-waters-chile-bolivia-court",
-      "title": "The Silala Waters: Springs, Canals and a Boundary in the Atacama",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/silala-waters-chile-bolivia-court/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shared-escooters-kerbside-order",
-      "title": "Shared E-Scooters and the Contest for Kerbside Order",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/shared-escooters-kerbside-order/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reading-a-home-electricity-meter-and-recording-usage",
-      "title": "Reading a home electricity meter and recording usage",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-home-electricity-meter-and-recording-usage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts",
-      "title": "Copy on write snapshots for herbarium digitisation workstations between scanning shifts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice",
-      "title": "MacIntyre on virtue beside a blacksmith teaching patience to an apprentice",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning",
-      "title": "Apprenticeship Mentor Feedback in English: Progress Reviews and Workplace Learning",
+      "slug": "diagnostic-listening-assessment-decoding-meaning-building-english",
+      "title": "Diagnostic Listening Assessment Decoding and Meaning Building in English",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/diagnostic-listening-assessment-decoding-meaning-building-english/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "teacher-assessment-literacy-classroom-english-assessment",
+      "title": "Teacher Assessment Literacy for Classroom English Language Assessment",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/teacher-assessment-literacy-classroom-english-assessment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anchoring-a-tall-bookcase-to-a-wall-stud-safely",
+      "title": "Anchoring a tall bookcase to a wall stud safely",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/anchoring-a-tall-bookcase-to-a-wall-stud-safely/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "retrieval-practice-interleaving-durable-english-grammar-learning",
+      "title": "Retrieval Practice and Interleaving for Durable English Grammar Learning",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/retrieval-practice-interleaving-durable-english-grammar-learning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "linking-english-tests-cefr-standard-setting-procedures",
+      "title": "Linking English Tests to the CEFR Through Standard Setting Procedures",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/linking-english-tests-cefr-standard-setting-procedures/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development",
+      "title": "Henna dyeing: lawsone naphthoquinone binding to keratin, stain colour development and fading",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.3390/p",
+        "malformed DOI: 10.3390/p"
+      ]
+    },
+    {
+      "slug": "akbar-court-rank-grades-and-jagir-grants-for-cavalry",
+      "title": "Akbar court rank grades and jagir grants for cavalry",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/akbar-court-rank-grades-and-jagir-grants-for-cavalry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:23:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:28:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22900
+- catalogo_total: 22922
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 8
-- falharam: 17
-- restantes: 19142
+- passaram: 7
+- falharam: 18
+- restantes: 19156
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19142
+- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19156
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,51 @@ Data/hora: 2026-12-26 16:23:39 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS williams-moral-luck-and-a-lorry-driver-who-brakes-too-late
-- titulo: Williams moral luck and a lorry driver who brakes too late
+### PASS levinas-face-of-the-other-beside-a-night-porter-at-a-locked-ward
+- titulo: Levinas face of the other beside a night porter at a locked ward
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/williams-moral-luck-and-a-lorry-driver-who-brakes-too-late/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/levinas-face-of-the-other-beside-a-night-porter-at-a-locked-ward/
 - erro: nenhum
 
-### PASS bergen-bryggen-herring-barrels-and-kontor-privilege-charters
-- titulo: Bergen Bryggen herring barrels and Kontor privilege charters
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bergen-bryggen-herring-barrels-and-kontor-privilege-charters/
-- erro: nenhum
-
-### PASS silala-waters-chile-bolivia-court
-- titulo: The Silala Waters: Springs, Canals and a Boundary in the Atacama
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/silala-waters-chile-bolivia-court/
-- erro: nenhum
-
-### PASS shared-escooters-kerbside-order
-- titulo: Shared E-Scooters and the Contest for Kerbside Order
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/shared-escooters-kerbside-order/
-- erro: nenhum
-
-### PASS reading-a-home-electricity-meter-and-recording-usage
-- titulo: Reading a home electricity meter and recording usage
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-a-home-electricity-meter-and-recording-usage/
-- erro: nenhum
-
-### PASS copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts
-- titulo: Copy on write snapshots for herbarium digitisation workstations between scanning shifts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/copy-on-write-snapshots-for-herbarium-digitisation-workstations-between-scanning-shifts/
-- erro: nenhum
-
-### PASS macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice
-- titulo: MacIntyre on virtue beside a blacksmith teaching patience to an apprentice
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/macintyre-on-virtue-beside-a-blacksmith-teaching-patience-to-an-apprentice/
-- erro: nenhum
-
-### PASS apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning
-- titulo: Apprenticeship Mentor Feedback in English: Progress Reviews and Workplace Learning
+### PASS diagnostic-listening-assessment-decoding-meaning-building-english
+- titulo: Diagnostic Listening Assessment Decoding and Meaning Building in English
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/apprenticeship-mentor-feedback-english-progress-reviews-workplace-learning/
+- url: https://andradepsa.github.io/dragonfly-english/articles/diagnostic-listening-assessment-decoding-meaning-building-english/
+- erro: nenhum
+
+### PASS teacher-assessment-literacy-classroom-english-assessment
+- titulo: Teacher Assessment Literacy for Classroom English Language Assessment
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/teacher-assessment-literacy-classroom-english-assessment/
+- erro: nenhum
+
+### PASS anchoring-a-tall-bookcase-to-a-wall-stud-safely
+- titulo: Anchoring a tall bookcase to a wall stud safely
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/anchoring-a-tall-bookcase-to-a-wall-stud-safely/
+- erro: nenhum
+
+### PASS retrieval-practice-interleaving-durable-english-grammar-learning
+- titulo: Retrieval Practice and Interleaving for Durable English Grammar Learning
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/retrieval-practice-interleaving-durable-english-grammar-learning/
+- erro: nenhum
+
+### PASS linking-english-tests-cefr-standard-setting-procedures
+- titulo: Linking English Tests to the CEFR Through Standard Setting Procedures
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/linking-english-tests-cefr-standard-setting-procedures/
+- erro: nenhum
+
+### FAIL henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development
+- titulo: Henna dyeing: lawsone naphthoquinone binding to keratin, stain colour development and fading
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/
+- erro: malformed DOI: 10.3390/p
+- erro: malformed DOI: 10.3390/p
+
+### PASS akbar-court-rank-grades-and-jagir-grants-for-cavalry
+- titulo: Akbar court rank grades and jagir grants for cavalry
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/akbar-court-rank-grades-and-jagir-grants-for-cavalry/
 - erro: nenhum

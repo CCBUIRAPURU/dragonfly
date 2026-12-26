@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 15:31:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 15:39:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22841
+- catalogo_total: 22859
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 15:31:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 8
 - falharam: 17
-- restantes: 19147
+- restantes: 19157
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19147
+- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 19157
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -141,50 +141,50 @@ Data/hora: 2026-12-26 15:31:23 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/a
 - erro: malformed DOI: 10.3390/a
 
-### PASS da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule
-- titulo: Da tempo de and the time enough frame that tests a schedule
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule/
+### PASS mulching-a-vegetable-bed-with-straw-after-rain
+- titulo: Mulching a vegetable bed with straw after rain
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/mulching-a-vegetable-bed-with-straw-after-rain/
 - erro: nenhum
 
-### PASS cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage
-- titulo: Cache replacement with ghost entries for museum kiosk media on slow storage
+### PASS de-novo-and-the-repetition-marker-that-brings-an-action-back
+- titulo: De novo and the repetition marker that brings an action back
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/de-novo-and-the-repetition-marker-that-brings-an-action-back/
+- erro: nenhum
+
+### PASS type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers
+- titulo: Type deduction for spreadsheet formulas audited by charity money volunteers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers/
 - erro: nenhum
 
-### PASS precisar-de-and-the-need-verb-that-points-at-a-missing-piece
-- titulo: Precisar de and the need verb that points at a missing piece
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/precisar-de-and-the-need-verb-that-points-at-a-missing-piece/
-- erro: nenhum
-
-### PASS habermas-communicative-action-inside-a-tenants-meeting-on-rent-rises
-- titulo: Habermas communicative action inside a tenants meeting on rent rises
+### PASS lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours
+- titulo: Lewis possible worlds beside a cartographer mapping unbuilt harbours
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-communicative-action-inside-a-tenants-meeting-on-rent-rises/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours/
 - erro: nenhum
 
-### PASS faria-se-pudesse-and-the-conditional-wish-held-back-by-circumstance
-- titulo: Faria se pudesse and the conditional wish held back by circumstance
+### PASS vai-que-and-the-playful-warning-about-a-chance-event
+- titulo: Vai que and the playful warning about a chance event
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/faria-se-pudesse-and-the-conditional-wish-held-back-by-circumstance/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vai-que-and-the-playful-warning-about-a-chance-event/
 - erro: nenhum
 
-### PASS tinha-feito-and-the-earlier-past-layered-behind-another-past
-- titulo: Tinha feito and the earlier past layered behind another past
+### PASS watering-tomato-seedlings-during-a-dry-hot-week
+- titulo: Watering tomato seedlings during a dry hot week
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/watering-tomato-seedlings-during-a-dry-hot-week/
+- erro: nenhum
+
+### PASS com-certeza-and-the-certainty-booster-used-as-warm-agreement
+- titulo: Com certeza and the certainty booster used as warm agreement
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tinha-feito-and-the-earlier-past-layered-behind-another-past/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/com-certeza-and-the-certainty-booster-used-as-warm-agreement/
 - erro: nenhum
 
-### PASS qing-dynasty-granary-audits-and-ever-normal-granaries-in-jiangsu
-- titulo: Qing dynasty granary audits and ever normal granaries in Jiangsu
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/qing-dynasty-granary-audits-and-ever-normal-granaries-in-jiangsu/
-- erro: nenhum
-
-### PASS estar-para-and-the-imminent-action-paused-at-the-threshold
-- titulo: Estar para and the imminent action paused at the threshold
+### PASS ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty
+- titulo: Ao que parece and the appearance frame that reports signs without certainty
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/estar-para-and-the-imminent-action-paused-at-the-threshold/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty/
 - erro: nenhum

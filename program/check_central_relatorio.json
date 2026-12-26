@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:31:23 -03",
+  "gerado_em": "2026-12-26 15:39:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22841,
+    "catalogo_total": 22859,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19147
+    "restantes": 19157
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19147",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19157",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,10 +329,10 @@
       ]
     },
     {
-      "slug": "da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule",
-      "title": "Da tempo de and the time enough frame that tests a schedule",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule/",
+      "slug": "mulching-a-vegetable-bed-with-straw-after-rain",
+      "title": "Mulching a vegetable bed with straw after rain",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mulching-a-vegetable-bed-with-straw-after-rain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -344,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage",
-      "title": "Cache replacement with ghost entries for museum kiosk media on slow storage",
+      "slug": "de-novo-and-the-repetition-marker-that-brings-an-action-back",
+      "title": "De novo and the repetition marker that brings an action back",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-novo-and-the-repetition-marker-that-brings-an-action-back/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers",
+      "title": "Type deduction for spreadsheet formulas audited by charity money volunteers",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/type-inference-for-spreadsheet-formulas-audited-by-charity-finance-volunteers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,25 +374,10 @@
       "erros": []
     },
     {
-      "slug": "precisar-de-and-the-need-verb-that-points-at-a-missing-piece",
-      "title": "Precisar de and the need verb that points at a missing piece",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/precisar-de-and-the-need-verb-that-points-at-a-missing-piece/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "habermas-communicative-action-inside-a-tenants-meeting-on-rent-rises",
-      "title": "Habermas communicative action inside a tenants meeting on rent rises",
+      "slug": "lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours",
+      "title": "Lewis possible worlds beside a cartographer mapping unbuilt harbours",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-communicative-action-inside-a-tenants-meeting-on-rent-rises/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lewis-possible-worlds-beside-a-cartographer-mapping-unbuilt-harbours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "faria-se-pudesse-and-the-conditional-wish-held-back-by-circumstance",
-      "title": "Faria se pudesse and the conditional wish held back by circumstance",
+      "slug": "vai-que-and-the-playful-warning-about-a-chance-event",
+      "title": "Vai que and the playful warning about a chance event",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/faria-se-pudesse-and-the-conditional-wish-held-back-by-circumstance/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vai-que-and-the-playful-warning-about-a-chance-event/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,10 +404,25 @@
       "erros": []
     },
     {
-      "slug": "tinha-feito-and-the-earlier-past-layered-behind-another-past",
-      "title": "Tinha feito and the earlier past layered behind another past",
+      "slug": "watering-tomato-seedlings-during-a-dry-hot-week",
+      "title": "Watering tomato seedlings during a dry hot week",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/watering-tomato-seedlings-during-a-dry-hot-week/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "com-certeza-and-the-certainty-booster-used-as-warm-agreement",
+      "title": "Com certeza and the certainty booster used as warm agreement",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tinha-feito-and-the-earlier-past-layered-behind-another-past/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-certeza-and-the-certainty-booster-used-as-warm-agreement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,25 +434,10 @@
       "erros": []
     },
     {
-      "slug": "qing-dynasty-granary-audits-and-ever-normal-granaries-in-jiangsu",
-      "title": "Qing dynasty granary audits and ever normal granaries in Jiangsu",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/qing-dynasty-granary-audits-and-ever-normal-granaries-in-jiangsu/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "estar-para-and-the-imminent-action-paused-at-the-threshold",
-      "title": "Estar para and the imminent action paused at the threshold",
+      "slug": "ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty",
+      "title": "Ao que parece and the appearance frame that reports signs without certainty",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estar-para-and-the-imminent-action-paused-at-the-threshold/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ao-que-parece-and-the-appearance-frame-that-reports-signs-without-certainty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:49:59 -03",
+  "gerado_em": "2026-12-26 20:53:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23422,
+    "catalogo_total": 23430,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19434
+    "restantes": 19437
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19434",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19437",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,70 +383,70 @@
       ]
     },
     {
-      "slug": "soup-kitchen-guests-washing-up-together-after-the-lunch-service",
-      "title": "Soup kitchen guests washing up together after the lunch service",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/soup-kitchen-guests-washing-up-together-after-the-lunch-service/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "street-fundraisers-rotating-their-pitch-outside-the-station-entrance",
-      "title": "Street fundraisers rotating their pitch outside the station entrance",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-fundraisers-rotating-their-pitch-outside-the-station-entrance/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "student-house-sharers-dividing-fridge-shelves-at-the-start-of-term",
-      "title": "Student house sharers dividing fridge shelves at the start of term",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/student-house-sharers-dividing-fridge-shelves-at-the-start-of-term/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wholesale-market-porters-queueing-for-handcarts-before-the-dawn-bell",
-      "title": "Wholesale market porters queueing for handcarts before the dawn bell",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/wholesale-market-porters-queueing-for-handcarts-before-the-dawn-bell/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chola-merchant-guilds-and-temple-port-endowments-on-the-coromandel-coast",
-      "title": "Chola merchant guilds and temple port endowments on the Coromandel coast",
+      "slug": "majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java",
+      "title": "Majapahit rice tax villages and ferry crossing tolls in eastern Java",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chola-merchant-guilds-and-temple-port-endowments-on-the-coromandel-coast/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ayutthaya-royal-warehouse-monopolies-and-river-customs-posts",
+      "title": "Ayutthaya royal warehouse monopolies and river customs posts",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ayutthaya-royal-warehouse-monopolies-and-river-customs-posts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation",
+      "title": "Why hand sanitiser gel feels cool and works: ethanol, water, carbomer and protein denaturation",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vijayanagara-temple-tank-endowments-and-nayaka-tribute-payments",
+      "title": "Vijayanagara temple tank endowments and nayaka tribute payments",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/vijayanagara-temple-tank-endowments-and-nayaka-tribute-payments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maratha-deshmukh-rights-and-village-revenue-shares-in-the-deccan",
+      "title": "Maratha deshmukh rights and village revenue shares in the Deccan",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/maratha-deshmukh-rights-and-village-revenue-shares-in-the-deccan/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

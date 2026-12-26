@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:08:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:13:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23277
+- catalogo_total: 23288
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 19:08:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19369
+- restantes: 19374
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19369
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19374
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 19:08:00 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS butler-and-performativity-beside-actors-rehearsing-a-wedding-scene-nightly
-- titulo: Butler and performativity beside actors rehearsing a wedding scene nightly
+### PASS schopenhauer-and-blind-will-beside-a-marathon-runner-refusing-to-stop
+- titulo: Schopenhauer and blind will beside a marathon runner refusing to stop
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/butler-and-performativity-beside-actors-rehearsing-a-wedding-scene-nightly/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/schopenhauer-and-blind-will-beside-a-marathon-runner-refusing-to-stop/
 - erro: nenhum
 
-### PASS derrida-and-differance-beside-a-translator-choosing-between-two-dictionaries
-- titulo: Derrida and deferral beside a translator choosing between two dictionaries
+### PASS berkeley-and-perceived-being-beside-a-night-watchman-patrolling-empty-warehouses
+- titulo: Berkeley and perceived being beside a night watchman patrolling empty warehouses
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/derrida-and-differance-beside-a-translator-choosing-between-two-dictionaries/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/berkeley-and-perceived-being-beside-a-night-watchman-patrolling-empty-warehouses/
 - erro: nenhum
 
-### PASS simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice
-- titulo: Simone Weil and attention beside a hospice volunteer listening without advice
+### PASS rousseau-and-the-general-will-inside-a-village-assembly-voting-on-a-reservoir
+- titulo: Rousseau and the general will inside a village assembly voting on a reservoir
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rousseau-and-the-general-will-inside-a-village-assembly-voting-on-a-reservoir/
 - erro: nenhum
 
-### PASS merleau-ponty-and-embodied-perception-beside-a-blind-piano-tuner-at-work
-- titulo: Merleau Ponty and embodied perception beside a blind piano tuner at work
+### PASS spinoza-and-conatus-beside-an-orchard-keeper-grafting-young-apple-branches
+- titulo: Spinoza and conatus beside an orchard keeper grafting young apple branches
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/merleau-ponty-and-embodied-perception-beside-a-blind-piano-tuner-at-work/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/spinoza-and-conatus-beside-an-orchard-keeper-grafting-young-apple-branches/
 - erro: nenhum
 
-### PASS camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings
-- titulo: Camus and the absurd beside a lighthouse painter repainting salt worn railings
+### PASS epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog
+- titulo: Epictetus on control beside an air vehicles controller guiding planes through fog
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/epictetus-on-control-beside-an-air-traffic-controller-guiding-planes-through-fog/
 - erro: nenhum
 
-### PASS sahara-erg-dune-migration-over-roads-near-merzouga-in-morocco
-- titulo: Sahara erg dune migration over roads near Merzouga in Morocco
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sahara-erg-dune-migration-over-roads-near-merzouga-in-morocco/
+### PASS descartes-and-radical-doubt-beside-a-lighthouse-keeper-checking-storm-signals
+- titulo: Descartes and radical doubt beside a lighthouse keeper checking storm signals
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/descartes-and-radical-doubt-beside-a-lighthouse-keeper-checking-storm-signals/
 - erro: nenhum

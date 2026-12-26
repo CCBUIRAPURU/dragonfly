@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:54:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:59:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23129
+- catalogo_total: 23136
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:54:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19293
+- restantes: 19294
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19293
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19294
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:54:34 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS haraway-companion-species-in-a-veterinary-waiting-room-at-midnight
-- titulo: Haraway companion species in a veterinary waiting room at midnight
+### PASS fraser-redistribution-and-recognition-at-a-benefits-advice-desk
+- titulo: Fraser redistribution and recognition at a benefits advice desk
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/haraway-companion-species-in-a-veterinary-waiting-room-at-midnight/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fraser-redistribution-and-recognition-at-a-benefits-advice-desk/
 - erro: nenhum
 
-### PASS mbembe-necropolitics-along-a-checkpoint-road-at-curfew
-- titulo: Mbembe necropolitics along a checkpoint road at curfew
+### PASS foot-and-the-virtues-in-a-community-garden-tended-by-neighbours
+- titulo: Foot and the virtues in a community garden tended by neighbours
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/mbembe-necropolitics-along-a-checkpoint-road-at-curfew/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/foot-and-the-virtues-in-a-community-garden-tended-by-neighbours/
 - erro: nenhum
 
-### PASS agamben-bare-life-at-a-detention-centre-visiting-room
-- titulo: Agamben bare life at a detention centre visiting room
+### PASS anderson-relational-equality-in-a-school-admissions-lottery-office
+- titulo: Anderson relational equality in a school admissions lottery office
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/agamben-bare-life-at-a-detention-centre-visiting-room/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anderson-relational-equality-in-a-school-admissions-lottery-office/
 - erro: nenhum
 
-### PASS gadamer-fusion-of-horizons-over-a-translated-war-diary
-- titulo: Gadamer fusion of horizons over a translated war diary
+### PASS gettier-luck-in-the-notebook-of-a-birdwatcher-claiming-a-rarity
+- titulo: Gettier luck in the notebook of a birdwatcher claiming a rarity
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gadamer-fusion-of-horizons-over-a-translated-war-diary/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gettier-luck-in-the-notebook-of-a-birdwatcher-claiming-a-rarity/
 - erro: nenhum
 
-### PASS ricoeur-narrative-identity-told-by-a-retired-miner-to-grandchildren
-- titulo: Ricoeur narrative identity told by a retired miner to grandchildren
+### PASS frege-on-sense-and-reference-beside-twin-signposts-at-a-crossroads
+- titulo: Frege on sense and reference beside twin signposts at a crossroads
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ricoeur-narrative-identity-told-by-a-retired-miner-to-grandchildren/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/frege-on-sense-and-reference-beside-twin-signposts-at-a-crossroads/
 - erro: nenhum
 
-### PASS colorado-river-delta-tidal-marsh-near-the-mexicali-valley
-- titulo: Colorado River delta tidal marsh near the Mexicali valley
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/colorado-river-delta-tidal-marsh-near-the-mexicali-valley/
+### PASS russell-on-denoting-phrases-beside-a-station-clerk-sorting-umbrellas
+- titulo: Russell on denoting phrases beside a station clerk sorting umbrellas
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/russell-on-denoting-phrases-beside-a-station-clerk-sorting-umbrellas/
 - erro: nenhum

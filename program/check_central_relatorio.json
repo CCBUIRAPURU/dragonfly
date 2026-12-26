@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 17:22:27 -03",
+  "gerado_em": "2026-12-26 17:28:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23027,
+    "catalogo_total": 23065,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19221
+    "restantes": 19253
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19221",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19253",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,40 @@
       ]
     },
     {
-      "slug": "nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail",
-      "title": "Nussbaum capabilities approach beside a wheelchair user on a mountain trail",
+      "slug": "fairground-showmen-building-a-carousel-on-a-recreation-ground",
+      "title": "Fairground showmen building a carousel on a recreation ground",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/fairground-showmen-building-a-carousel-on-a-recreation-ground/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cinema-projectionists-threading-reels-for-a-repertory-double-bill",
+      "title": "Cinema projectionists threading reels for a repertory double bill",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cinema-projectionists-threading-reels-for-a-repertory-double-bill/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery",
+      "title": "Rawls veil of ignorance applied to school budgets drawn by lottery",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "falconers-flying-hawks-over-stubble-fields-at-dusk",
-      "title": "Falconers flying hawks over stubble fields at dusk",
+      "slug": "coppice-workers-cutting-hazel-rods-in-a-winter-woodland",
+      "title": "Coppice workers cutting hazel rods in a winter woodland",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/falconers-flying-hawks-over-stubble-fields-at-dusk/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/coppice-workers-cutting-hazel-rods-in-a-winter-woodland/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "dog-walkers-negotiating-leads-on-a-narrow-canal-towpath",
-      "title": "Dog walkers negotiating leads on a narrow canal towpath",
+      "slug": "oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek",
+      "title": "Oyster farmers turning bags on trestles in a tidal creek",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dog-walkers-negotiating-leads-on-a-narrow-canal-towpath/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,40 +440,10 @@
       "erros": []
     },
     {
-      "slug": "nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household",
-      "title": "Nozick entitlement theory tested at a village well dug by one household",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "canary-breeders-preparing-songbirds-for-a-cage-bird-show",
-      "title": "Canary breeders preparing songbirds for a cage bird show",
+      "slug": "metal-detectorists-recording-finds-with-a-museum-liaison-officer",
+      "title": "Metal detectorists recording finds with a museum liaison officer",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/canary-breeders-preparing-songbirds-for-a-cage-bird-show/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth",
-      "title": "Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/metal-detectorists-recording-finds-with-a-museum-liaison-officer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

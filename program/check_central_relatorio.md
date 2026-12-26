@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:22:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:28:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23027
+- catalogo_total: 23065
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:22:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19221
+- restantes: 19253
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19221
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19253
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:22:27 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail
-- titulo: Nussbaum capabilities approach beside a wheelchair user on a mountain trail
+### PASS fairground-showmen-building-a-carousel-on-a-recreation-ground
+- titulo: Fairground showmen building a carousel on a recreation ground
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/fairground-showmen-building-a-carousel-on-a-recreation-ground/
+- erro: nenhum
+
+### PASS cinema-projectionists-threading-reels-for-a-repertory-double-bill
+- titulo: Cinema projectionists threading reels for a repertory double bill
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cinema-projectionists-threading-reels-for-a-repertory-double-bill/
+- erro: nenhum
+
+### PASS rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery
+- titulo: Rawls veil of ignorance applied to school budgets drawn by lottery
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rawls-veil-of-ignorance-applied-to-school-budgets-drawn-by-lottery/
 - erro: nenhum
 
-### PASS falconers-flying-hawks-over-stubble-fields-at-dusk
-- titulo: Falconers flying hawks over stubble fields at dusk
+### PASS coppice-workers-cutting-hazel-rods-in-a-winter-woodland
+- titulo: Coppice workers cutting hazel rods in a winter woodland
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/falconers-flying-hawks-over-stubble-fields-at-dusk/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/coppice-workers-cutting-hazel-rods-in-a-winter-woodland/
 - erro: nenhum
 
-### PASS dog-walkers-negotiating-leads-on-a-narrow-canal-towpath
-- titulo: Dog walkers negotiating leads on a narrow canal towpath
+### PASS oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek
+- titulo: Oyster farmers turning bags on trestles in a tidal creek
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dog-walkers-negotiating-leads-on-a-narrow-canal-towpath/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/oyster-farmers-turning-bags-on-trestles-in-a-tidal-creek/
 - erro: nenhum
 
-### PASS nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household
-- titulo: Nozick entitlement theory tested at a village well dug by one household
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household/
-- erro: nenhum
-
-### PASS canary-breeders-preparing-songbirds-for-a-cage-bird-show
-- titulo: Canary breeders preparing songbirds for a cage bird show
+### PASS metal-detectorists-recording-finds-with-a-museum-liaison-officer
+- titulo: Metal detectorists recording finds with a museum liaison officer
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/canary-breeders-preparing-songbirds-for-a-cage-bird-show/
-- erro: nenhum
-
-### PASS indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth
-- titulo: Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/metal-detectorists-recording-finds-with-a-museum-liaison-officer/
 - erro: nenhum

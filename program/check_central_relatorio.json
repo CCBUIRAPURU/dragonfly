@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 19:04:27 -03",
+  "gerado_em": "2026-12-26 19:08:00 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23253,
+    "catalogo_total": 23277,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19351
+    "restantes": 19369
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19351",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19369",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "popper-and-falsifiability-beside-a-forecaster-issuing-a-storm-warning",
-      "title": "Popper and testability beside a forecaster issuing a storm warning",
+      "slug": "butler-and-performativity-beside-actors-rehearsing-a-wedding-scene-nightly",
+      "title": "Butler and performativity beside actors rehearsing a wedding scene nightly",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/popper-and-falsifiability-beside-a-forecaster-issuing-a-storm-warning/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/butler-and-performativity-beside-actors-rehearsing-a-wedding-scene-nightly/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,70 +380,70 @@
       "erros": []
     },
     {
-      "slug": "iceland-jokulhlaup-outburst-routes-across-the-skeidararsandur-plain",
-      "title": "Iceland jokulhlaup outburst routes across the Skeidararsandur plain",
+      "slug": "derrida-and-differance-beside-a-translator-choosing-between-two-dictionaries",
+      "title": "Derrida and deferral beside a translator choosing between two dictionaries",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/derrida-and-differance-beside-a-translator-choosing-between-two-dictionaries/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice",
+      "title": "Simone Weil and attention beside a hospice volunteer listening without advice",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "merleau-ponty-and-embodied-perception-beside-a-blind-piano-tuner-at-work",
+      "title": "Merleau Ponty and embodied perception beside a blind piano tuner at work",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/merleau-ponty-and-embodied-perception-beside-a-blind-piano-tuner-at-work/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings",
+      "title": "Camus and the absurd beside a lighthouse painter repainting salt worn railings",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sahara-erg-dune-migration-over-roads-near-merzouga-in-morocco",
+      "title": "Sahara erg dune migration over roads near Merzouga in Morocco",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/iceland-jokulhlaup-outburst-routes-across-the-skeidararsandur-plain/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs",
-      "title": "Kuhn and paradigms beside geology students arguing over layered crags",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain",
-      "title": "Peirce and abduction beside a tracker reading footprints after rain",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "william-james-and-pragmatism-beside-a-ferry-mechanic-choosing-spare-parts",
-      "title": "William James and pragmatism beside a ferry mechanic choosing spare parts",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/william-james-and-pragmatism-beside-a-ferry-mechanic-choosing-spare-parts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dewey-and-inquiry-beside-a-primary-teacher-repairing-a-classroom-aquarium",
-      "title": "Dewey and inquiry beside a primary teacher repairing a classroom aquarium",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-inquiry-beside-a-primary-teacher-repairing-a-classroom-aquarium/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sahara-erg-dune-migration-over-roads-near-merzouga-in-morocco/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

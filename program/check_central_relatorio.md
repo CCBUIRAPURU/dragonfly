@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:04:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:08:00 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23253
+- catalogo_total: 23277
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 19:04:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19351
+- restantes: 19369
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19351
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19369
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 19:04:27 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS popper-and-falsifiability-beside-a-forecaster-issuing-a-storm-warning
-- titulo: Popper and testability beside a forecaster issuing a storm warning
+### PASS butler-and-performativity-beside-actors-rehearsing-a-wedding-scene-nightly
+- titulo: Butler and performativity beside actors rehearsing a wedding scene nightly
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/popper-and-falsifiability-beside-a-forecaster-issuing-a-storm-warning/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/butler-and-performativity-beside-actors-rehearsing-a-wedding-scene-nightly/
 - erro: nenhum
 
-### PASS iceland-jokulhlaup-outburst-routes-across-the-skeidararsandur-plain
-- titulo: Iceland jokulhlaup outburst routes across the Skeidararsandur plain
+### PASS derrida-and-differance-beside-a-translator-choosing-between-two-dictionaries
+- titulo: Derrida and deferral beside a translator choosing between two dictionaries
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/derrida-and-differance-beside-a-translator-choosing-between-two-dictionaries/
+- erro: nenhum
+
+### PASS simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice
+- titulo: Simone Weil and attention beside a hospice volunteer listening without advice
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simone-weil-and-attention-beside-a-hospice-volunteer-listening-without-advice/
+- erro: nenhum
+
+### PASS merleau-ponty-and-embodied-perception-beside-a-blind-piano-tuner-at-work
+- titulo: Merleau Ponty and embodied perception beside a blind piano tuner at work
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/merleau-ponty-and-embodied-perception-beside-a-blind-piano-tuner-at-work/
+- erro: nenhum
+
+### PASS camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings
+- titulo: Camus and the absurd beside a lighthouse painter repainting salt worn railings
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings/
+- erro: nenhum
+
+### PASS sahara-erg-dune-migration-over-roads-near-merzouga-in-morocco
+- titulo: Sahara erg dune migration over roads near Merzouga in Morocco
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/iceland-jokulhlaup-outburst-routes-across-the-skeidararsandur-plain/
-- erro: nenhum
-
-### PASS kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs
-- titulo: Kuhn and paradigms beside geology students arguing over layered crags
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs/
-- erro: nenhum
-
-### PASS peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain
-- titulo: Peirce and abduction beside a tracker reading footprints after rain
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain/
-- erro: nenhum
-
-### PASS william-james-and-pragmatism-beside-a-ferry-mechanic-choosing-spare-parts
-- titulo: William James and pragmatism beside a ferry mechanic choosing spare parts
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/william-james-and-pragmatism-beside-a-ferry-mechanic-choosing-spare-parts/
-- erro: nenhum
-
-### PASS dewey-and-inquiry-beside-a-primary-teacher-repairing-a-classroom-aquarium
-- titulo: Dewey and inquiry beside a primary teacher repairing a classroom aquarium
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-inquiry-beside-a-primary-teacher-repairing-a-classroom-aquarium/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sahara-erg-dune-migration-over-roads-near-merzouga-in-morocco/
 - erro: nenhum

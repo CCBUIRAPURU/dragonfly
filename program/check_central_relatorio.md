@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 18:57:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:04:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23247
+- catalogo_total: 23253
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 18:57:43 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS maimonides-and-negative-theology-beside-a-calligrapher-leaving-blank-margins
-- titulo: Maimonides and negative theology beside a calligrapher leaving blank margins
+### PASS popper-and-falsifiability-beside-a-forecaster-issuing-a-storm-warning
+- titulo: Popper and testability beside a forecaster issuing a storm warning
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/maimonides-and-negative-theology-beside-a-calligrapher-leaving-blank-margins/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/popper-and-falsifiability-beside-a-forecaster-issuing-a-storm-warning/
 - erro: nenhum
 
-### PASS nagarjuna-and-emptiness-beside-a-potter-shaping-a-hollow-vessel
-- titulo: Nagarjuna and emptiness beside a potter shaping a hollow vessel
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nagarjuna-and-emptiness-beside-a-potter-shaping-a-hollow-vessel/
-- erro: nenhum
-
-### PASS murray-darling-anabranch-wetlands-and-carp-movement-near-menindee
-- titulo: Murray Darling anabranch wetlands and carp movement near Menindee
+### PASS iceland-jokulhlaup-outburst-routes-across-the-skeidararsandur-plain
+- titulo: Iceland jokulhlaup outburst routes across the Skeidararsandur plain
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/murray-darling-anabranch-wetlands-and-carp-movement-near-menindee/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/iceland-jokulhlaup-outburst-routes-across-the-skeidararsandur-plain/
 - erro: nenhum
 
-### PASS confucius-and-ren-beside-a-headteacher-greeting-late-pupils-at-the-gate
-- titulo: Confucius and ren beside a headteacher greeting late pupils at the gate
+### PASS kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs
+- titulo: Kuhn and paradigms beside geology students arguing over layered crags
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/confucius-and-ren-beside-a-headteacher-greeting-late-pupils-at-the-gate/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kuhn-and-paradigms-beside-geology-students-arguing-over-layered-cliffs/
 - erro: nenhum
 
-### PASS heidegger-and-dwelling-beside-a-carpenter-raising-a-timber-cabin-frame
-- titulo: Heidegger and dwelling beside a carpenter raising a timber cabin frame
+### PASS peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain
+- titulo: Peirce and abduction beside a tracker reading footprints after rain
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/heidegger-and-dwelling-beside-a-carpenter-raising-a-timber-cabin-frame/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain/
 - erro: nenhum
 
-### PASS husserl-and-the-epoche-beside-a-museum-guard-bracketing-exhibit-labels
-- titulo: Husserl and the epoche beside a museum guard bracketing exhibit labels
+### PASS william-james-and-pragmatism-beside-a-ferry-mechanic-choosing-spare-parts
+- titulo: William James and pragmatism beside a ferry mechanic choosing spare parts
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/husserl-and-the-epoche-beside-a-museum-guard-bracketing-exhibit-labels/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/william-james-and-pragmatism-beside-a-ferry-mechanic-choosing-spare-parts/
+- erro: nenhum
+
+### PASS dewey-and-inquiry-beside-a-primary-teacher-repairing-a-classroom-aquarium
+- titulo: Dewey and inquiry beside a primary teacher repairing a classroom aquarium
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dewey-and-inquiry-beside-a-primary-teacher-repairing-a-classroom-aquarium/
 - erro: nenhum

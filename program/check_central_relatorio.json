@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 19:24:20 -03",
+  "gerado_em": "2026-12-26 19:29:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23315,
+    "catalogo_total": 23330,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19389
+    "restantes": 19398
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19389",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19398",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "nubian-christian-kingdoms-and-nile-cataract-toll-stations",
-      "title": "Nubian Christian kingdoms and Nile cataract toll stations",
+      "slug": "kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets",
+      "title": "Kanem Bornu cavalry remounts and Lake Chad shore markets",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nubian-christian-kingdoms-and-nile-cataract-toll-stations/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,10 +380,25 @@
       "erros": []
     },
     {
-      "slug": "aksum-stelae-quarries-and-red-sea-ivory-exports",
-      "title": "Aksum stelae quarries and Red Sea ivory exports",
+      "slug": "seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor",
+      "title": "Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "timurid-charitable-libraries-and-samarkand-paper-workshops",
+      "title": "Timurid charitable libraries and Samarkand paper workshops",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/aksum-stelae-quarries-and-red-sea-ivory-exports/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/timurid-charitable-libraries-and-samarkand-paper-workshops/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -395,25 +410,10 @@
       "erros": []
     },
     {
-      "slug": "permafrost-thaw-under-yamal-tundra-roads-and-gas-pads",
-      "title": "Permafrost thaw under Yamal tundra roads and gas pads",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/permafrost-thaw-under-yamal-tundra-roads-and-gas-pads/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa",
-      "title": "Swahili dhow crews and monsoon sailing calendars at Kilwa",
+      "slug": "venetian-arsenal-timber-requisition-in-dalmatian-forests",
+      "title": "Venetian arsenal timber requisition in Dalmatian forests",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-arsenal-timber-requisition-in-dalmatian-forests/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +425,10 @@
       "erros": []
     },
     {
-      "slug": "monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars",
-      "title": "Monsoon onset over the Kerala coast and rice transplant calendars",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars/",
+      "slug": "turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation",
+      "title": "Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +440,10 @@
       "erros": []
     },
     {
-      "slug": "kongo-royal-court-titles-and-copper-cross-currency",
-      "title": "Kongo royal court titles and copper cross currency",
+      "slug": "ming-military-colony-grain-farms-and-garrison-ration-accounts",
+      "title": "Ming military colony grain farms and garrison ration accounts",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/kongo-royal-court-titles-and-copper-cross-currency/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ming-military-colony-grain-farms-and-garrison-ration-accounts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

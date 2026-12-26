@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 19:24:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 19:29:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23315
+- catalogo_total: 23330
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 19:24:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19389
+- restantes: 19398
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19389
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19398
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 19:24:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS nubian-christian-kingdoms-and-nile-cataract-toll-stations
-- titulo: Nubian Christian kingdoms and Nile cataract toll stations
+### PASS kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets
+- titulo: Kanem Bornu cavalry remounts and Lake Chad shore markets
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/nubian-christian-kingdoms-and-nile-cataract-toll-stations/
+- url: https://andradepsa.github.io/dragonfly-history/articles/kanem-bornu-cavalry-remounts-and-lake-chad-shore-markets/
 - erro: nenhum
 
-### PASS aksum-stelae-quarries-and-red-sea-ivory-exports
-- titulo: Aksum stelae quarries and Red Sea ivory exports
+### PASS seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor
+- titulo: Why a seat belt locks on a fast pull: the emergency-locking retractor and its inertia sensors
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/seat-belt-locks-fast-pull-emergency-locking-retractor-inertia-sensor/
+- erro: nenhum
+
+### PASS timurid-charitable-libraries-and-samarkand-paper-workshops
+- titulo: Timurid charitable libraries and Samarkand paper workshops
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/aksum-stelae-quarries-and-red-sea-ivory-exports/
+- url: https://andradepsa.github.io/dragonfly-history/articles/timurid-charitable-libraries-and-samarkand-paper-workshops/
 - erro: nenhum
 
-### PASS permafrost-thaw-under-yamal-tundra-roads-and-gas-pads
-- titulo: Permafrost thaw under Yamal tundra roads and gas pads
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/permafrost-thaw-under-yamal-tundra-roads-and-gas-pads/
-- erro: nenhum
-
-### PASS swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa
-- titulo: Swahili dhow crews and monsoon sailing calendars at Kilwa
+### PASS venetian-arsenal-timber-requisition-in-dalmatian-forests
+- titulo: Venetian arsenal timber requisition in Dalmatian forests
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/swahili-dhow-crews-and-monsoon-sailing-calendars-at-kilwa/
+- url: https://andradepsa.github.io/dragonfly-history/articles/venetian-arsenal-timber-requisition-in-dalmatian-forests/
 - erro: nenhum
 
-### PASS monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars
-- titulo: Monsoon onset over the Kerala coast and rice transplant calendars
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/monsoon-onset-over-the-kerala-coast-and-rice-transplant-calendars/
+### PASS turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation
+- titulo: Why turmeric stains fingers and cotton yellow: curcumin, keratin, cellulose and sunlight
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stains-fingers-cotton-curcumin-keratin-cellulose-photodegradation/
 - erro: nenhum
 
-### PASS kongo-royal-court-titles-and-copper-cross-currency
-- titulo: Kongo royal court titles and copper cross currency
+### PASS ming-military-colony-grain-farms-and-garrison-ration-accounts
+- titulo: Ming military colony grain farms and garrison ration accounts
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kongo-royal-court-titles-and-copper-cross-currency/
+- url: https://andradepsa.github.io/dragonfly-history/articles/ming-military-colony-grain-farms-and-garrison-ration-accounts/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 15:22:32 -03",
+  "gerado_em": "2026-12-26 15:31:23 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22816,
+    "catalogo_total": 22841,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 8,
     "falharam": 17,
-    "restantes": 19130
+    "restantes": 19147
   },
   "prova": {
-    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19130",
+    "resultado": "RESULT: 8/25 passed, 17 failed, remaining needing check: 19147",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -329,40 +329,10 @@
       ]
     },
     {
-      "slug": "night-bus-drivers-sharing-route-knowledge-at-a-depot-canteen",
-      "title": "Night bus drivers sharing route knowledge at a depot canteen",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/night-bus-drivers-sharing-route-knowledge-at-a-depot-canteen/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tying-bean-plants-to-canes-as-stems-climb",
-      "title": "Tying bean plants to canes as stems climb",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tying-bean-plants-to-canes-as-stems-climb/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "boa-sorte-and-the-luck-wish-sent-ahead-of-a-hard-test",
-      "title": "Boa sorte and the luck wish sent ahead of a hard test",
+      "slug": "da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule",
+      "title": "Da tempo de and the time enough frame that tests a schedule",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/boa-sorte-and-the-luck-wish-sent-ahead-of-a-hard-test/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/da-tempo-de-and-the-time-enough-frame-that-tests-a-schedule/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,10 +344,25 @@
       "erros": []
     },
     {
-      "slug": "bom-proveito-and-the-meal-wish-that-blesses-appetite-and-company",
-      "title": "Bom proveito and the meal wish that blesses appetite and company",
+      "slug": "cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage",
+      "title": "Cache replacement with ghost entries for museum kiosk media on slow storage",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cache-replacement-with-ghost-entries-for-museum-kiosk-media-on-slow-storage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "precisar-de-and-the-need-verb-that-points-at-a-missing-piece",
+      "title": "Precisar de and the need verb that points at a missing piece",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bom-proveito-and-the-meal-wish-that-blesses-appetite-and-company/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/precisar-de-and-the-need-verb-that-points-at-a-missing-piece/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -389,10 +374,25 @@
       "erros": []
     },
     {
-      "slug": "as-ordens-and-the-formal-welcome-that-places-help-on-standby",
-      "title": "As ordens and the formal welcome that places help on standby",
+      "slug": "habermas-communicative-action-inside-a-tenants-meeting-on-rent-rises",
+      "title": "Habermas communicative action inside a tenants meeting on rent rises",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/habermas-communicative-action-inside-a-tenants-meeting-on-rent-rises/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "faria-se-pudesse-and-the-conditional-wish-held-back-by-circumstance",
+      "title": "Faria se pudesse and the conditional wish held back by circumstance",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/as-ordens-and-the-formal-welcome-that-places-help-on-standby/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/faria-se-pudesse-and-the-conditional-wish-held-back-by-circumstance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -404,25 +404,10 @@
       "erros": []
     },
     {
-      "slug": "piano-tuning-consultations-english-pitch-touch-expectations",
-      "title": "Piano Tuning Consultations in English: Pitch, Touch and Client Expectations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/piano-tuning-consultations-english-pitch-touch-expectations/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "em-que-posso-ajudar-and-the-service-question-that-opens-a-counter-encounter",
-      "title": "Em que posso ajudar and the service question that opens a counter encounter",
+      "slug": "tinha-feito-and-the-earlier-past-layered-behind-another-past",
+      "title": "Tinha feito and the earlier past layered behind another past",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/em-que-posso-ajudar-and-the-service-question-that-opens-a-counter-encounter/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tinha-feito-and-the-earlier-past-layered-behind-another-past/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -434,10 +419,25 @@
       "erros": []
     },
     {
-      "slug": "pode-deixar-and-the-reassurance-that-takes-a-task-from-another-hand",
-      "title": "Pode deixar and the reassurance that takes a task from another hand",
+      "slug": "qing-dynasty-granary-audits-and-ever-normal-granaries-in-jiangsu",
+      "title": "Qing dynasty granary audits and ever normal granaries in Jiangsu",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/qing-dynasty-granary-audits-and-ever-normal-granaries-in-jiangsu/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "estar-para-and-the-imminent-action-paused-at-the-threshold",
+      "title": "Estar para and the imminent action paused at the threshold",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pode-deixar-and-the-reassurance-that-takes-a-task-from-another-hand/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estar-para-and-the-imminent-action-paused-at-the-threshold/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

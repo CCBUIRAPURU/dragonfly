@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 17:16:38 -03",
+  "gerado_em": "2026-12-26 17:22:27 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 6,
     "falharam": 19,
-    "restantes": 19227
+    "restantes": 19221
   },
   "prova": {
-    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19227",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19221",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -365,10 +365,10 @@
       ]
     },
     {
-      "slug": "apartment-doormen-porters-keys-residents-brazil-1920-1990",
-      "title": "Keys at the Lobby Desk: Apartment Doormen, Residents and Threshold Labour in Brazil, 1920-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/apartment-doormen-porters-keys-residents-brazil-1920-1990/",
+      "slug": "nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail",
+      "title": "Nussbaum capabilities approach beside a wheelchair user on a mountain trail",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -380,25 +380,10 @@
       "erros": []
     },
     {
-      "slug": "postal-carriers-letter-routes-postboxes-brazil-1844-1970",
-      "title": "Walking the Letter Route: Postal Carriers, Postboxes and Address Knowledge in Brazil, 1844-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/postal-carriers-letter-routes-postboxes-brazil-1844-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "personal-assistants-supporting-disabled-employers-through-a-working-day",
-      "title": "Personal assistants supporting disabled employers through a working day",
+      "slug": "falconers-flying-hawks-over-stubble-fields-at-dusk",
+      "title": "Falconers flying hawks over stubble fields at dusk",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/personal-assistants-supporting-disabled-employers-through-a-working-day/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/falconers-flying-hawks-over-stubble-fields-at-dusk/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -410,10 +395,10 @@
       "erros": []
     },
     {
-      "slug": "restorative-justice-facilitators-preparing-a-circle-after-a-burglary",
-      "title": "Restorative justice facilitators preparing a circle after a burglary",
+      "slug": "dog-walkers-negotiating-leads-on-a-narrow-canal-towpath",
+      "title": "Dog walkers negotiating leads on a narrow canal towpath",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/restorative-justice-facilitators-preparing-a-circle-after-a-burglary/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dog-walkers-negotiating-leads-on-a-narrow-canal-towpath/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -425,10 +410,10 @@
       "erros": []
     },
     {
-      "slug": "quiz-masters-guarding-answer-sheets-in-a-crowded-pub-league",
-      "title": "Quiz masters guarding answer sheets in a crowded pub league",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/quiz-masters-guarding-answer-sheets-in-a-crowded-pub-league/",
+      "slug": "nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household",
+      "title": "Nozick entitlement theory tested at a village well dug by one household",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -440,10 +425,25 @@
       "erros": []
     },
     {
-      "slug": "street-pastors-offering-water-outside-nightclubs-at-closing-time",
-      "title": "Street pastors offering water outside nightclubs at closing time",
+      "slug": "canary-breeders-preparing-songbirds-for-a-cage-bird-show",
+      "title": "Canary breeders preparing songbirds for a cage bird show",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-pastors-offering-water-outside-nightclubs-at-closing-time/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/canary-breeders-preparing-songbirds-for-a-cage-bird-show/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth",
+      "title": "Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

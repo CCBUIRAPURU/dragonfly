@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 17:16:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 17:22:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 17:16:38 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 6
 - falharam: 19
-- restantes: 19227
+- restantes: 19221
 
 ## Prova
-- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19227
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19221
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -155,38 +155,38 @@ Data/hora: 2026-12-26 17:16:38 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.4000/e
 - erro: malformed DOI: 10.4000/e
 
-### PASS apartment-doormen-porters-keys-residents-brazil-1920-1990
-- titulo: Keys at the Lobby Desk: Apartment Doormen, Residents and Threshold Labour in Brazil, 1920-1990
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/apartment-doormen-porters-keys-residents-brazil-1920-1990/
+### PASS nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail
+- titulo: Nussbaum capabilities approach beside a wheelchair user on a mountain trail
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nussbaum-capabilities-approach-beside-a-wheelchair-user-on-a-mountain-trail/
 - erro: nenhum
 
-### PASS postal-carriers-letter-routes-postboxes-brazil-1844-1970
-- titulo: Walking the Letter Route: Postal Carriers, Postboxes and Address Knowledge in Brazil, 1844-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/postal-carriers-letter-routes-postboxes-brazil-1844-1970/
-- erro: nenhum
-
-### PASS personal-assistants-supporting-disabled-employers-through-a-working-day
-- titulo: Personal assistants supporting disabled employers through a working day
+### PASS falconers-flying-hawks-over-stubble-fields-at-dusk
+- titulo: Falconers flying hawks over stubble fields at dusk
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/personal-assistants-supporting-disabled-employers-through-a-working-day/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/falconers-flying-hawks-over-stubble-fields-at-dusk/
 - erro: nenhum
 
-### PASS restorative-justice-facilitators-preparing-a-circle-after-a-burglary
-- titulo: Restorative justice facilitators preparing a circle after a burglary
+### PASS dog-walkers-negotiating-leads-on-a-narrow-canal-towpath
+- titulo: Dog walkers negotiating leads on a narrow canal towpath
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/restorative-justice-facilitators-preparing-a-circle-after-a-burglary/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/dog-walkers-negotiating-leads-on-a-narrow-canal-towpath/
 - erro: nenhum
 
-### PASS quiz-masters-guarding-answer-sheets-in-a-crowded-pub-league
-- titulo: Quiz masters guarding answer sheets in a crowded pub league
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/quiz-masters-guarding-answer-sheets-in-a-crowded-pub-league/
+### PASS nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household
+- titulo: Nozick entitlement theory tested at a village well dug by one household
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nozick-entitlement-theory-tested-at-a-village-well-dug-by-one-household/
 - erro: nenhum
 
-### PASS street-pastors-offering-water-outside-nightclubs-at-closing-time
-- titulo: Street pastors offering water outside nightclubs at closing time
+### PASS canary-breeders-preparing-songbirds-for-a-cage-bird-show
+- titulo: Canary breeders preparing songbirds for a cage bird show
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-pastors-offering-water-outside-nightclubs-at-closing-time/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/canary-breeders-preparing-songbirds-for-a-cage-bird-show/
+- erro: nenhum
+
+### PASS indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth
+- titulo: Indigo vat dyeing: leucoindigo reduction, fibre uptake and air oxidation back to blue cloth
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth/
 - erro: nenhum

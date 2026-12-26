@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 16:47:24 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 16:54:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 22968
+- catalogo_total: 22974
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 7
-- falharam: 18
-- restantes: 19181
+- passaram: 6
+- falharam: 19
+- restantes: 19180
 
 ## Prova
-- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 19181
+- resultado: RESULT: 6/25 passed, 19 failed, remaining needing check: 19180
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -148,44 +148,45 @@ Data/hora: 2026-12-26 16:47:24 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.3390/p
 - erro: malformed DOI: 10.3390/p
 
-### PASS brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960
-- titulo: Cold Cellars, Heavy Barrels: Brewery Cellarmen, Beer Draymen and Urban Thirst in Brazil, 1880-1960
+### PASS insulin-discovery-toronto-1921-1923-patent-connaught-laboratories
+- titulo: From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960/
+- url: https://andradepsa.github.io/dragonfly-history/articles/insulin-discovery-toronto-1921-1923-patent-connaught-laboratories/
 - erro: nenhum
 
-### PASS anatolian-cavalry-grants-and-village-survey-notebooks
-- titulo: Anatolian cavalry grants and village survey notebooks
+### PASS flexner-report-1910-medical-education-reform-united-states-canada
+- titulo: Closing the Diploma Mills: The Flexner Report of 1910 and the Remaking of Medical Education in North America
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/anatolian-cavalry-grants-and-village-survey-notebooks/
+- url: https://andradepsa.github.io/dragonfly-history/articles/flexner-report-1910-medical-education-reform-united-states-canada/
 - erro: nenhum
 
-### PASS who-global-malaria-eradication-programme-1955-1969-ddt
-- titulo: Spraying the World: The WHO Global Malaria Eradication Programme, DDT and the Limits of Vertical Public Health, 1955-1969
+### PASS pasteur-institute-paris-rabies-serum-therapy-network-1885-1914
+- titulo: Rabies, Serum and Subscription: The Pasteur Institute in Paris and Its Global Laboratory Network, 1885-1914
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/who-global-malaria-eradication-programme-1955-1969-ddt/
+- url: https://andradepsa.github.io/dragonfly-history/articles/pasteur-institute-paris-rabies-serum-therapy-network-1885-1914/
 - erro: nenhum
 
-### PASS eniac-1945-women-programmers-ballistics-computing-pennsylvania
-- titulo: Programming by Cable and Switch: ENIAC, Its Women Programmers and the Birth of Electronic Computing, 1945-1955
+### PASS supermarket-cashiers-checkouts-self-service-brazil-1953-2000
+- titulo: At the Checkout: Supermarket Cashiers, Self-Service and Consumer Labour in Brazil, 1953-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/eniac-1945-women-programmers-ballistics-computing-pennsylvania/
+- url: https://andradepsa.github.io/dragonfly-history/articles/supermarket-cashiers-checkouts-self-service-brazil-1953-2000/
 - erro: nenhum
 
-### PASS bell-laboratories-transistor-1947-1956-solid-state-industry
-- titulo: The Crystal That Replaced the Tube: Bell Laboratories, the Transistor of 1947 and the Making of Solid-State Industry
+### PASS construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970
+- titulo: On the Scaffold: Construction Labourers, Building Booms and Accidents in Brazilian Cities, 1890-1970
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-transistor-1947-1956-solid-state-industry/
+- url: https://andradepsa.github.io/dragonfly-history/articles/construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970/
 - erro: nenhum
 
-### PASS cern-founding-1954-european-particle-physics-collaboration-geneva
-- titulo: A Laboratory Without a Country: The Founding of CERN in 1954 and the Invention of European Big Science
+### FAIL newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980
+- titulo: The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cern-founding-1954-european-particle-physics-collaboration-geneva/
-- erro: nenhum
+- url: https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/
+- erro: malformed DOI: 10.4000/e
+- erro: malformed DOI: 10.4000/e
 
-### PASS salk-polio-vaccine-field-trial-1954-march-of-dimes-children
-- titulo: One Million Children: The 1954 Salk Polio Vaccine Field Trial, the March of Dimes and the Making of Mass Prevention
+### PASS waiters-cafes-restaurants-tips-unions-brazil-1880-1960
+- titulo: Between Kitchen and Table: Waiters, Tips and Union Sociability in Brazilian Cafes, 1880-1960
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/salk-polio-vaccine-field-trial-1954-march-of-dimes-children/
+- url: https://andradepsa.github.io/dragonfly-history/articles/waiters-cafes-restaurants-tips-unions-brazil-1880-1960/
 - erro: nenhum

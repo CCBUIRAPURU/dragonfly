@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 16:47:24 -03",
+  "gerado_em": "2026-12-26 16:54:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 22968,
+    "catalogo_total": 22974,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 7,
-    "falharam": 18,
-    "restantes": 19181
+    "passaram": 6,
+    "falharam": 19,
+    "restantes": 19180
   },
   "prova": {
-    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 19181",
+    "resultado": "RESULT: 6/25 passed, 19 failed, remaining needing check: 19180",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -347,10 +347,10 @@
       ]
     },
     {
-      "slug": "brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960",
-      "title": "Cold Cellars, Heavy Barrels: Brewery Cellarmen, Beer Draymen and Urban Thirst in Brazil, 1880-1960",
+      "slug": "insulin-discovery-toronto-1921-1923-patent-connaught-laboratories",
+      "title": "From Dog Pancreas to Drug Factory: Insulin in Toronto, 1921-1923, and the Birth of a Manufactured Hormone",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brewery-cellarmen-beer-draymen-brazilian-cities-1880-1960/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/insulin-discovery-toronto-1921-1923-patent-connaught-laboratories/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -362,10 +362,10 @@
       "erros": []
     },
     {
-      "slug": "anatolian-cavalry-grants-and-village-survey-notebooks",
-      "title": "Anatolian cavalry grants and village survey notebooks",
+      "slug": "flexner-report-1910-medical-education-reform-united-states-canada",
+      "title": "Closing the Diploma Mills: The Flexner Report of 1910 and the Remaking of Medical Education in North America",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/anatolian-cavalry-grants-and-village-survey-notebooks/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/flexner-report-1910-medical-education-reform-united-states-canada/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -377,10 +377,10 @@
       "erros": []
     },
     {
-      "slug": "who-global-malaria-eradication-programme-1955-1969-ddt",
-      "title": "Spraying the World: The WHO Global Malaria Eradication Programme, DDT and the Limits of Vertical Public Health, 1955-1969",
+      "slug": "pasteur-institute-paris-rabies-serum-therapy-network-1885-1914",
+      "title": "Rabies, Serum and Subscription: The Pasteur Institute in Paris and Its Global Laboratory Network, 1885-1914",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/who-global-malaria-eradication-programme-1955-1969-ddt/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pasteur-institute-paris-rabies-serum-therapy-network-1885-1914/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -392,10 +392,10 @@
       "erros": []
     },
     {
-      "slug": "eniac-1945-women-programmers-ballistics-computing-pennsylvania",
-      "title": "Programming by Cable and Switch: ENIAC, Its Women Programmers and the Birth of Electronic Computing, 1945-1955",
+      "slug": "supermarket-cashiers-checkouts-self-service-brazil-1953-2000",
+      "title": "At the Checkout: Supermarket Cashiers, Self-Service and Consumer Labour in Brazil, 1953-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/eniac-1945-women-programmers-ballistics-computing-pennsylvania/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/supermarket-cashiers-checkouts-self-service-brazil-1953-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -407,10 +407,10 @@
       "erros": []
     },
     {
-      "slug": "bell-laboratories-transistor-1947-1956-solid-state-industry",
-      "title": "The Crystal That Replaced the Tube: Bell Laboratories, the Transistor of 1947 and the Making of Solid-State Industry",
+      "slug": "construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970",
+      "title": "On the Scaffold: Construction Labourers, Building Booms and Accidents in Brazilian Cities, 1890-1970",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bell-laboratories-transistor-1947-1956-solid-state-industry/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/construction-labourers-scaffolds-accidents-brazilian-cities-1890-1970/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -422,11 +422,11 @@
       "erros": []
     },
     {
-      "slug": "cern-founding-1954-european-particle-physics-collaboration-geneva",
-      "title": "A Laboratory Without a Country: The Founding of CERN in 1954 and the Invention of European Big Science",
+      "slug": "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980",
+      "title": "The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/cern-founding-1954-european-particle-physics-collaboration-geneva/",
-      "status": "PASS",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
+      "status": "FAIL",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -434,13 +434,16 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": []
+      "erros": [
+        "malformed DOI: 10.4000/e",
+        "malformed DOI: 10.4000/e"
+      ]
     },
     {
-      "slug": "salk-polio-vaccine-field-trial-1954-march-of-dimes-children",
-      "title": "One Million Children: The 1954 Salk Polio Vaccine Field Trial, the March of Dimes and the Making of Mass Prevention",
+      "slug": "waiters-cafes-restaurants-tips-unions-brazil-1880-1960",
+      "title": "Between Kitchen and Table: Waiters, Tips and Union Sociability in Brazilian Cafes, 1880-1960",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/salk-polio-vaccine-field-trial-1954-march-of-dimes-children/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/waiters-cafes-restaurants-tips-unions-brazil-1880-1960/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

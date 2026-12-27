@@ -1,4 +1,25 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/sync_central.py | TOP 5 e 14 indexador e sincronizador | Auditor confere pelo TOP
+# Resumo: indexa papers novos e sincroniza codigos na central.
+# Partes e funcoes, linha exata:
+#   load linha 0039
+#   write linha 0042
+#   fetch linha 0045
+#   listing linha 0049
+#   light linha 0057
+#   article linha 0089
+#   fix_links linha 0194
+# Entrada: repos disciplinas.
+# Saida: articles-index e mapas.
+# Quem chama: sync-central.yml, check-central.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Lean central sync (Paulo 2026-12-22): only what is NOT indexed yet.
 
 Old way: regenerate everything (all data files, hundreds of listing

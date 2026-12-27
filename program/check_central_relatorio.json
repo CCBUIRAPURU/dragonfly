@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:04:43 -03",
+  "gerado_em": "2026-12-26 23:08:51 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23660,
+    "catalogo_total": 23663,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19594
+    "restantes": 19593
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19594",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19593",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "richardson-effect-and-scale-dependent-length-measurement",
-      "title": "Richardson Effect and Scale Dependent Length Measurement",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/richardson-effect-and-scale-dependent-length-measurement/",
+      "slug": "alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure",
+      "title": "Alkene metathesis ruthenium catalyst decomposition under ethylene exposure",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "ross-paradox-and-permission-disjunction-introduction",
-      "title": "Ross Paradox and Permission Disjunction Introduction",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ross-paradox-and-permission-disjunction-introduction/",
+      "slug": "salerno-medical-school-trotula-texts-practice-1000-1300",
+      "title": "The Salerno Medical School, the Trotula Texts and Bedside Practice, 1000-1300",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/salerno-medical-school-trotula-texts-practice-1000-1300/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "skolem-paradox-and-countable-models-of-set-theory",
-      "title": "Skolem Paradox and Countable Models of Set Theory",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/skolem-paradox-and-countable-models-of-set-theory/",
+      "slug": "antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour",
+      "title": "How antiperspirant aluminium salts form a gel plug in the sweat duct",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "sloppy-models-and-eigenvalue-spectra-in-parameter-space",
-      "title": "Sloppy Models and Eigenvalue Spectra in Parameter Space",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sloppy-models-and-eigenvalue-spectra-in-parameter-space/",
+      "slug": "swimming-pool-green-hair-copper-keratin-complex-not-chlorine",
+      "title": "Why swimming pool hair turns green: copper-keratin complexes, not chlorine",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/swimming-pool-green-hair-copper-keratin-complex-not-chlorine/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

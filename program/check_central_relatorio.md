@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:04:43 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:08:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23660
+- catalogo_total: 23663
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:04:43 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19594
+- restantes: 19593
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19594
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19593
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:04:43 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS richardson-effect-and-scale-dependent-length-measurement
-- titulo: Richardson Effect and Scale Dependent Length Measurement
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/richardson-effect-and-scale-dependent-length-measurement/
+### PASS alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure
+- titulo: Alkene metathesis ruthenium catalyst decomposition under ethylene exposure
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure/
 - erro: nenhum
 
-### PASS ross-paradox-and-permission-disjunction-introduction
-- titulo: Ross Paradox and Permission Disjunction Introduction
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ross-paradox-and-permission-disjunction-introduction/
+### PASS salerno-medical-school-trotula-texts-practice-1000-1300
+- titulo: The Salerno Medical School, the Trotula Texts and Bedside Practice, 1000-1300
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/salerno-medical-school-trotula-texts-practice-1000-1300/
 - erro: nenhum
 
-### PASS skolem-paradox-and-countable-models-of-set-theory
-- titulo: Skolem Paradox and Countable Models of Set Theory
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/skolem-paradox-and-countable-models-of-set-theory/
+### PASS antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour
+- titulo: How antiperspirant aluminium salts form a gel plug in the sweat duct
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour/
 - erro: nenhum
 
-### PASS sloppy-models-and-eigenvalue-spectra-in-parameter-space
-- titulo: Sloppy Models and Eigenvalue Spectra in Parameter Space
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sloppy-models-and-eigenvalue-spectra-in-parameter-space/
+### PASS swimming-pool-green-hair-copper-keratin-complex-not-chlorine
+- titulo: Why swimming pool hair turns green: copper-keratin complexes, not chlorine
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/swimming-pool-green-hair-copper-keratin-complex-not-chlorine/
 - erro: nenhum

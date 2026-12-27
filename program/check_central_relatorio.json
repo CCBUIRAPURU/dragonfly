@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 16:37:35 -03",
+  "gerado_em": "2026-12-27 16:51:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24151,
+    "catalogo_total": 24152,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,169 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23314
+    "restantes": 23290
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23314",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23290",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "recipe-discovery-experimentation-failure-cost-crafting-game-design",
-      "title": "Recipe Discovery, Experimentation, and Failure Cost in Crafting Game Design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/recipe-discovery-experimentation-failure-cost-crafting-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "market-stall-pitch-allocation-dawn-tenure-trader-sociology",
-      "title": "Pitching up at dawn: stall allocation, tenure and trust in the street market",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/market-stall-pitch-allocation-dawn-tenure-trader-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rutherford-alpha-scattering-impact-parameter-angle-closest-approach-gold",
-      "title": "Rare rebounds, tiny nucleus: alpha scattering angle, impact parameter and closest approach on gold",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/rutherford-alpha-scattering-impact-parameter-angle-closest-approach-gold/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seebeck-thermoelectric-generator-temperature-difference-load-matching-efficiency",
-      "title": "Voltage is linear, power is quadratic: Seebeck generation, load matching and the efficiency ceiling",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/seebeck-thermoelectric-generator-temperature-difference-load-matching-efficiency/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chicago-river-reversal-sanitary-ship-canal-lake-michigan-1900",
-      "title": "Reversing a river to save a lake: Chicago, sewage, typhoid and the Sanitary and Ship Canal",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/chicago-river-reversal-sanitary-ship-canal-lake-michigan-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "azolla-filiculoides-nostoc-azollae-vertical-transmission-genome-erosion-leaf-cavity",
-      "title": "A Fern That Inherits Its Fertilizer: Vertical Transmission and Genome Erosion in the Azolla-Nostoc Symbiosis",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/azolla-filiculoides-nostoc-azollae-vertical-transmission-genome-erosion-leaf-cavity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elysia-marginata-extreme-autotomy-head-survival-whole-body-regeneration-kleptoplasty",
-      "title": "The Head That Rebuilds the Body: Extreme Autotomy and Regeneration in Elysia Sea Slugs",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/elysia-marginata-extreme-autotomy-head-survival-whole-body-regeneration-kleptoplasty/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "magnetospirillum-gryphiswaldense-mamk-magnetosome-chain-segregation-compass",
-      "title": "A Bacterial Compass Built by a Cytoskeleton: MamK, Magnetosome Chains, and Organelle Inheritance",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/magnetospirillum-gryphiswaldense-mamk-magnetosome-chain-segregation-compass/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "draw-offer-resignation-incentives-online-chess-game-design",
-      "title": "Draw Offers and Resignation Incentives in Online Chess Game Design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/draw-offer-resignation-incentives-online-chess-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "school-reunion-organising-committee-memory-status-return-sociology",
-      "title": "Who organises the reunion: memory, status and return at the school reunion",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-reunion-organising-committee-memory-status-return-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "booster-seats-belt-fit-routing-posture-rear-seating-children",
-      "title": "The cushion that positions the belt: booster seats, belt fit, routing, posture and rear seating",
+      "slug": "leap-seconds-utc-earth-rotation-atomic-time-computing-infrastructure",
+      "title": "One second, occasionally: leap seconds, UTC, Earth rotation, atomic time and computing infrastructure",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/booster-seats-belt-fit-routing-posture-rear-seating-children/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/leap-seconds-utc-earth-rotation-atomic-time-computing-infrastructure/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +38,40 @@
       "erros": []
     },
     {
-      "slug": "mertens-function-sign-census-ten-million-mobius-summatory",
-      "title": "1037 after ten million terms: exact Mertens function sign census and Mobius summatory behaviour",
+      "slug": "radiosonde-weather-balloons-upper-air-observations-forecasts-climate-records",
+      "title": "Twice a day, everywhere: radiosondes, weather balloons, upper-air observations, forecasts and climate records",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/radiosonde-weather-balloons-upper-air-observations-forecasts-climate-records/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seed-vaults-viability-monitoring-regeneration-safety-duplication-food-security",
+      "title": "Cold rooms for future harvests: seed vaults, viability monitoring, regeneration and safety duplication for food security",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-vaults-viability-monitoring-regeneration-safety-duplication-food-security/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "free-polyominoes-enumeration-eleven-cells-perimeter-holes",
+      "title": "Free polyominoes up to eleven cells: exact enumeration, perimeter and holes",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/mertens-function-sign-census-ten-million-mobius-summatory/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/free-polyominoes-enumeration-eleven-cells-perimeter-holes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +83,40 @@
       "erros": []
     },
     {
-      "slug": "indefinite-article-a-an-initial-sound-spelling-english-choice",
-      "title": "A university, an hour: sound, spelling and the choice of a or an in English",
+      "slug": "diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese",
+      "title": "Diz que: reportative evidentiality, rumour, and source in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ser-estar-copula-identity-stage-location-brazilian-portuguese",
+      "title": "Ser or estar: classification, stage, and location in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ser-estar-copula-identity-stage-location-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mass-count-coercion-packaging-grinding-quantifier-context-english-judgement",
+      "title": "Two coffees, not two furnitures: packaging, grinding, quantifier and context in English mass count coercion",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/indefinite-article-a-an-initial-sound-spelling-english-choice/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mass-count-coercion-packaging-grinding-quantifier-context-english-judgement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,25 +128,10 @@
       "erros": []
     },
     {
-      "slug": "serial-comma-apposition-list-ambiguity-english-reading-interpretation",
-      "title": "One comma, three readings: serial punctuation, apposition and list ambiguity in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/serial-comma-apposition-list-ambiguity-english-reading-interpretation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ferrate-vi-oxidation-exposure-self-decay-ph-speciation-iron-solids-dosing-window",
-      "title": "Ferrate(VI) oxidation exposure under self-decay: pH speciation, contact time and iron solids dosing window",
+      "slug": "geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life",
+      "title": "Direct lithium extraction from geothermal brine with manganese oxide ion sieves: inventory, regeneration and cycle-life thresholds",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ferrate-vi-oxidation-exposure-self-decay-ph-speciation-iron-solids-dosing-window/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "lanthanum-modified-bentonite-phosphorus-inactivation-dose-inventory-humic-alkalinity-limits",
-      "title": "Lanthanum-modified bentonite phosphorus inactivation: dose inventory, humic interference and alkalinity limits",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lanthanum-modified-bentonite-phosphorus-inactivation-dose-inventory-humic-alkalinity-limits/",
+      "slug": "photoelectric-stopping-potential-frequency-work-function-threshold-wavelength",
+      "title": "Photoelectric stopping potential versus frequency: work function and threshold wavelength by metal",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-stopping-potential-frequency-work-function-threshold-wavelength/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,130 +158,235 @@
       "erros": []
     },
     {
-      "slug": "zero-valent-iron-trichloroethylene-electron-efficiency-passivation-residence-time-barrier-life",
-      "title": "Zero-valent iron trichloroethylene dechlorination: electron efficiency, passivation and barrier residence time",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zero-valent-iron-trichloroethylene-electron-efficiency-passivation-residence-time-barrier-life/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "peatland-ditch-block-spacing-slope-water-table-rewetting-geography",
-      "title": "How close should peat dams be? Ditch block spacing, slope and water table rewetting",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/peatland-ditch-block-spacing-slope-water-table-rewetting-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "carrier-pigeon-loft-homing-training-message-capsule-weather-game-design",
-      "title": "Home is the address: carrier pigeon loft, homing training, message capsule, and weather in game design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/carrier-pigeon-loft-homing-training-message-capsule-weather-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "charcoal-earth-kiln-mound-vent-control-wood-yield-smoke-game-design",
-      "title": "Burning without flame: charcoal earth kiln, mound, vent control, wood yield, and smoke in game design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/charcoal-earth-kiln-mound-vent-control-wood-yield-smoke-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dry-stone-wall-through-stones-batter-coping-field-boundary-game-design",
-      "title": "Gravity is the mortar: dry stone wall, through stones, batter, coping, and field boundary in game design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/dry-stone-wall-through-stones-batter-coping-field-boundary-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sidewalk-vendor-pitch-clear-width-wheelchair-passage-peak-flow-audit-geography",
-      "title": "Rotation Cannot Widen a Sidewalk: Vendor Pitch Depth, Clear Width and Wheelchair Passage at Peak Flow",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sidewalk-vendor-pitch-clear-width-wheelchair-passage-peak-flow-audit-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "forgotten-parenthesis-syntax-error-first-diagnostic-cascade-audit",
-      "title": "One Forgotten Parenthesis: First Diagnostics, Cascade Errors and Bracket Matching for Novice Programmers",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/forgotten-parenthesis-syntax-error-first-diagnostic-cascade-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pool-fencing-isolation-gates-inspection-child-drowning-prevention",
-      "title": "The gate that must latch: pool fencing, isolation barriers, inspection and child drowning prevention",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pool-fencing-isolation-gates-inspection-child-drowning-prevention/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fish-ladder-passage-fraction-compounding-upstream-dams-spawning-audit",
-      "title": "Fish Ladders and Compounding Passage Losses: A Spawning Migration Audit",
+      "slug": "mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution",
+      "title": "A nervous system without separate net neurons: the syncytial nerve net of Mnemiopsis leidyi",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/fish-ladder-passage-fraction-compounding-upstream-dams-spawning-audit/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting",
+      "title": "Reversing development in Turritopsis dohrnii: transdifferentiation, epigenetic resetting and repeated rejuvenation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cuckoo-hashing-bucket-size-load-factor-displacement-stash",
+      "title": "Two buckets, many slots: cuckoo hashing bucket size, load factor, displacement and stash",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-hashing-bucket-size-load-factor-displacement-stash/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "minhash-signature-length-jaccard-variance-threshold-decisions",
+      "title": "How many minima are enough? Signature length, Jaccard variance and threshold decisions in MinHash",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minhash-signature-length-jaccard-variance-threshold-decisions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "balinese-subak-water-temple-irrigation-pest-synchrony-game-design",
+      "title": "Keeping time together: Balinese subak water temple irrigation and pest synchrony in game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/balinese-subak-water-temple-irrigation-pest-synchrony-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design",
+      "title": "The sealed box: Svalbard seed vault black box duplication, regeneration, and withdrawal in game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "degree-heating-weeks-coral-bleaching-threshold-forecast-audit",
+      "title": "Degree Heating Weeks and Coral Bleaching: A Threshold Forecast Audit",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/degree-heating-weeks-coral-bleaching-threshold-forecast-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "assisted-bill-payment-payee-confirmation-digit-transposition-audit",
+      "title": "Helping Without Taking Over: Payee Confirmation, Digit Transposition and Undo Windows in Assisted Bill Payment",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/assisted-bill-payment-payee-confirmation-digit-transposition-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "half-proverb-grandmother-chronicle-truncation-miscompletion-audit",
+      "title": "Half a Proverb Is Enough to Mislead: A Truncation and Miscompletion Audit of a Grandmother Chronicle",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/half-proverb-grandmother-chronicle-truncation-miscompletion-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "primitive-pythagorean-triples-hypotenuse-census-ten-thousand",
+      "title": "Primitive Pythagorean triples with hypotenuse at most ten thousand: an exact census",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/primitive-pythagorean-triples-hypotenuse-census-ten-thousand/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography",
+      "title": "Distance or balance? Geothermal borehole spacing, thermal interference and seasonal recharge",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit",
+      "title": "The Fingerprint That Fails: Pension Kiosks, Assisted Proof of Life and the Relocated Queue",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steel-thermos-lid-opening-pouring-heat-loss-lunch-audit",
+      "title": "Opening the Steel Thermos at School: Lid, Pouring and Fill-Level Heat-Loss Audit",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/steel-thermos-lid-opening-pouring-heat-loss-lunch-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-action-trailer-subtitle-speaker-change-family-promise-audit",
+      "title": "Who Is Speaking Now: English Action Trailers, Subtitle Speaker Changes and the Family Promise",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-action-trailer-subtitle-speaker-change-family-promise-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "landslide-rainfall-threshold-antecedent-moisture-warning-lead-time-geography",
+      "title": "How much less rain fails a wet slope? Antecedent moisture, landslide thresholds and warning lead time",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/landslide-rainfall-threshold-antecedent-moisture-warning-lead-time-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shared-fair-spreadsheet-price-overwrite-conflict-version-audit",
+      "title": "When Two Stallholders Edit One Price: Overwrite Conflicts and Version Checks in a Shared Fair Spreadsheet",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-price-overwrite-conflict-version-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

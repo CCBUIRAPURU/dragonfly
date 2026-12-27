@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24151,
+  "catalog_total": 24152,
   "checked_total": 23983,
-  "failed": 23134,
-  "passed": 849,
-  "remaining_never_checked": 168,
-  "updated_at": "2026-12-27T19:37:35Z"
+  "failed": 23109,
+  "passed": 874,
+  "remaining_never_checked": 169,
+  "updated_at": "2026-12-27T19:51:42Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -23775,15 +23775,12 @@
   },
   "assisted-bill-payment-payee-confirmation-digit-transposition-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/assisted-bill-payment-payee-confirmation-digit-transposition-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/assisted-bill-payment-payee-confirmation-digit-transposition-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/assisted-bill-payment-payee-confirmation-digit-transposition-audit/"
-   ],
+   "errors": [],
    "fingerprint": "9b28a332d2786b24",
    "published_at": "2026-12-26T16:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Helping Without Taking Over: Payee Confirmation, Digit Transposition and Undo Windows in Assisted Bill Payment"
   },
   "assisted-dying-autonomy-suffering-philosophy-review": {
@@ -29466,15 +29463,12 @@
   },
   "balinese-subak-water-temple-irrigation-pest-synchrony-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/balinese-subak-water-temple-irrigation-pest-synchrony-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/balinese-subak-water-temple-irrigation-pest-synchrony-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/balinese-subak-water-temple-irrigation-pest-synchrony-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "218c1f04c5675dd1",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping time together: Balinese subak water temple irrigation and pest synchrony in game design"
   },
   "ball-bearing-drawer-slide-load-rating-and-the-racking-of-a-wide-kitchen-drawer": {
@@ -81975,15 +81969,12 @@
   },
   "cuckoo-hashing-bucket-size-load-factor-displacement-stash": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-hashing-bucket-size-load-factor-displacement-stash/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-hashing-bucket-size-load-factor-displacement-stash/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-hashing-bucket-size-load-factor-displacement-stash/"
-   ],
+   "errors": [],
    "fingerprint": "99fd3571d9a1ad62",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two buckets, many slots: cuckoo hashing bucket size, load factor, displacement and stash"
   },
   "cuckoo-hashing-displacement-chains-when-inserting-network-flow-identifiers": {
@@ -87025,15 +87016,12 @@
   },
   "degree-heating-weeks-coral-bleaching-threshold-forecast-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/degree-heating-weeks-coral-bleaching-threshold-forecast-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/degree-heating-weeks-coral-bleaching-threshold-forecast-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/degree-heating-weeks-coral-bleaching-threshold-forecast-audit/"
-   ],
+   "errors": [],
    "fingerprint": "8204defc2cfbcab8",
    "published_at": "2026-12-26T16:52:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Degree Heating Weeks and Coral Bleaching: A Threshold Forecast Audit"
   },
   "degree-modifiers-in-reviews-of-chamber-music-performed-in-a-stone-chapel": {
@@ -92830,15 +92818,12 @@
   },
   "diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/diz-que-reportative-evidentiality-rumor-source-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "85ad6f98b90b5022",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Diz que: reportative evidentiality, rumour, and source in Brazilian Portuguese"
   },
   "djamila-ribeiro-lugar-de-fala-standpoint-essay": {
@@ -103151,15 +103136,12 @@
   },
   "english-action-trailer-subtitle-speaker-change-family-promise-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-action-trailer-subtitle-speaker-change-family-promise-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-action-trailer-subtitle-speaker-change-family-promise-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-action-trailer-subtitle-speaker-change-family-promise-audit/"
-   ],
+   "errors": [],
    "fingerprint": "0466bfa9e0629aa9",
    "published_at": "2026-12-26T16:50:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who Is Speaking Now: English Action Trailers, Subtitle Speaker Changes and the Family Promise"
   },
   "english-adjective-order-size-age-material-descriptive-writing": {
@@ -122284,15 +122266,12 @@
   },
   "free-polyominoes-enumeration-eleven-cells-perimeter-holes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/free-polyominoes-enumeration-eleven-cells-perimeter-holes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/free-polyominoes-enumeration-eleven-cells-perimeter-holes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/free-polyominoes-enumeration-eleven-cells-perimeter-holes/"
-   ],
+   "errors": [],
    "fingerprint": "06e9d9082481c18e",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Free polyominoes up to eleven cells: exact enumeration, perimeter and holes"
   },
   "free-radical-chain-mine-drainage-ph-dependence": {
@@ -128133,28 +128112,22 @@
   },
   "geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/geothermal-borehole-spacing-thermal-interference-seasonal-recharge-geography/"
-   ],
+   "errors": [],
    "fingerprint": "93637881471df2de",
    "published_at": "2026-12-26T16:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Distance or balance? Geothermal borehole spacing, thermal interference and seasonal recharge"
   },
   "geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life/"
-   ],
+   "errors": [],
    "fingerprint": "d00ba0e156fbe11c",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Direct lithium extraction from geothermal brine with manganese oxide ion sieves: inventory, regeneration and cycle-life thresholds"
   },
   "geothermal-district-heating-pipelines-beneath-the-streets-of-reykjavik": {
@@ -137224,15 +137197,12 @@
   },
   "half-proverb-grandmother-chronicle-truncation-miscompletion-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/half-proverb-grandmother-chronicle-truncation-miscompletion-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/half-proverb-grandmother-chronicle-truncation-miscompletion-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/half-proverb-grandmother-chronicle-truncation-miscompletion-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ebf684597bcd88e3",
    "published_at": "2026-12-26T16:51:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Half a Proverb Is Enough to Mislead: A Truncation and Miscompletion Audit of a Grandmother Chronicle"
   },
   "halfway-houses-curfews-and-the-first-months-after-prison": {
@@ -162365,15 +162335,12 @@
   },
   "landslide-rainfall-threshold-antecedent-moisture-warning-lead-time-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/landslide-rainfall-threshold-antecedent-moisture-warning-lead-time-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/landslide-rainfall-threshold-antecedent-moisture-warning-lead-time-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/landslide-rainfall-threshold-antecedent-moisture-warning-lead-time-geography/"
-   ],
+   "errors": [],
    "fingerprint": "93ed63541ba2d712",
    "published_at": "2026-12-26T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How much less rain fails a wet slope? Antecedent moisture, landslide thresholds and warning lead time"
   },
   "landslide-rainfall-thresholds-himalaya": {
@@ -164626,15 +164593,12 @@
   },
   "leap-seconds-utc-earth-rotation-atomic-time-computing-infrastructure": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/leap-seconds-utc-earth-rotation-atomic-time-computing-infrastructure/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/leap-seconds-utc-earth-rotation-atomic-time-computing-infrastructure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/leap-seconds-utc-earth-rotation-atomic-time-computing-infrastructure/"
-   ],
+   "errors": [],
    "fingerprint": "44ae36159b46baf7",
    "published_at": "2026-12-26T16:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One second, occasionally: leap seconds, UTC, Earth rotation, atomic time and computing infrastructure"
   },
   "learned-index-error-bounds-for-cadastral-parcel-coordinate-lookup": {
@@ -177495,15 +177459,12 @@
   },
   "mass-count-coercion-packaging-grinding-quantifier-context-english-judgement": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/mass-count-coercion-packaging-grinding-quantifier-context-english-judgement/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/mass-count-coercion-packaging-grinding-quantifier-context-english-judgement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/mass-count-coercion-packaging-grinding-quantifier-context-english-judgement/"
-   ],
+   "errors": [],
    "fingerprint": "fe3c8f50ad38fb2b",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two coffees, not two furnitures: packaging, grinding, quantifier and context in English mass count coercion"
   },
   "mass-count-nouns-individuation": {
@@ -183885,15 +183846,12 @@
   },
   "minhash-signature-length-jaccard-variance-threshold-decisions": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/minhash-signature-length-jaccard-variance-threshold-decisions/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/minhash-signature-length-jaccard-variance-threshold-decisions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/minhash-signature-length-jaccard-variance-threshold-decisions/"
-   ],
+   "errors": [],
    "fingerprint": "9ff8c0e5d6d4fc10",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How many minima are enough? Signature length, Jaccard variance and threshold decisions in MinHash"
   },
   "minhash-signatures-estimating-similarity-between-student-code-submissions": {
@@ -184737,15 +184695,12 @@
   },
   "mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mnemiopsis-leidyi-syncytial-nerve-net-ctenophore-nervous-system-evolution/"
-   ],
+   "errors": [],
    "fingerprint": "d65ce4677e954fde",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A nervous system without separate net neurons: the syncytial nerve net of Mnemiopsis leidyi"
   },
   "moba-draft-pick-ban-balance-design": {
@@ -208798,15 +208753,12 @@
   },
   "pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit/"
-   ],
+   "errors": [],
    "fingerprint": "cacec295f87d3894",
    "published_at": "2026-12-26T16:50:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Fingerprint That Fails: Pension Kiosks, Assisted Proof of Life and the Relocated Queue"
   },
   "pensions-retirement-income-longevity": {
@@ -212166,15 +212118,12 @@
   },
   "photoelectric-stopping-potential-frequency-work-function-threshold-wavelength": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-stopping-potential-frequency-work-function-threshold-wavelength/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-stopping-potential-frequency-work-function-threshold-wavelength/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/photoelectric-stopping-potential-frequency-work-function-threshold-wavelength/"
-   ],
+   "errors": [],
    "fingerprint": "d7ecae1ea43caf66",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Photoelectric stopping potential versus frequency: work function and threshold wavelength by metal"
   },
   "photoelectron-spectroscopy-binding-energies": {
@@ -222203,15 +222152,12 @@
   },
   "primitive-pythagorean-triples-hypotenuse-census-ten-thousand": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/primitive-pythagorean-triples-hypotenuse-census-ten-thousand/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/primitive-pythagorean-triples-hypotenuse-census-ten-thousand/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/primitive-pythagorean-triples-hypotenuse-census-ten-thousand/"
-   ],
+   "errors": [],
    "fingerprint": "b4e609018ea4266f",
    "published_at": "2026-12-26T16:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Primitive Pythagorean triples with hypotenuse at most ten thousand: an exact census"
   },
   "primordial-black-hole-evaporation-gamma-ray-bursts-in-nearby-galactic-halo-searches": {
@@ -228822,15 +228768,12 @@
   },
   "radiosonde-weather-balloons-upper-air-observations-forecasts-climate-records": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/radiosonde-weather-balloons-upper-air-observations-forecasts-climate-records/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/radiosonde-weather-balloons-upper-air-observations-forecasts-climate-records/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/radiosonde-weather-balloons-upper-air-observations-forecasts-climate-records/"
-   ],
+   "errors": [],
    "fingerprint": "229746b04596d5e2",
    "published_at": "2026-12-26T16:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twice a day, everywhere: radiosondes, weather balloons, upper-air observations, forecasts and climate records"
   },
   "radiosondes-upper-air-observing-network-1929-1960": {
@@ -252382,15 +252325,12 @@
   },
   "seed-vaults-viability-monitoring-regeneration-safety-duplication-food-security": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-vaults-viability-monitoring-regeneration-safety-duplication-food-security/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-vaults-viability-monitoring-regeneration-safety-duplication-food-security/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-vaults-viability-monitoring-regeneration-safety-duplication-food-security/"
-   ],
+   "errors": [],
    "fingerprint": "9fd082e511ebcabe",
    "published_at": "2026-12-26T16:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cold rooms for future harvests: seed vaults, viability monitoring, regeneration and safety duplication for food security"
   },
   "seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit": {
@@ -253859,15 +253799,12 @@
   },
   "ser-estar-copula-identity-stage-location-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ser-estar-copula-identity-stage-location-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ser-estar-copula-identity-stage-location-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ser-estar-copula-identity-stage-location-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "f73fdf1b45861c89",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ser or estar: classification, stage, and location in Brazilian Portuguese"
   },
   "ser-estar-copula-identity-state-review": {
@@ -255515,15 +255452,12 @@
   },
   "shared-fair-spreadsheet-price-overwrite-conflict-version-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-price-overwrite-conflict-version-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-price-overwrite-conflict-version-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-price-overwrite-conflict-version-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b9a05cc5943e86e6",
    "published_at": "2026-12-26T16:45:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When Two Stallholders Edit One Price: Overwrite Conflicts and Version Checks in a Shared Fair Spreadsheet"
   },
   "shared-family-tablet-profiles-english-guest-sessions-app-limits-sign-out-routines": {
@@ -269339,15 +269273,12 @@
   },
   "steel-thermos-lid-opening-pouring-heat-loss-lunch-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/steel-thermos-lid-opening-pouring-heat-loss-lunch-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/steel-thermos-lid-opening-pouring-heat-loss-lunch-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/steel-thermos-lid-opening-pouring-heat-loss-lunch-audit/"
-   ],
+   "errors": [],
    "fingerprint": "96781dac0a589926",
    "published_at": "2026-12-26T16:50:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Opening the Steel Thermos at School: Lid, Pouring and Fill-Level Heat-Loss Audit"
   },
   "steel-thermos-ordinary-bottle-school-lunch-temperature-game": {
@@ -275484,15 +275415,12 @@
   },
   "svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/svalbard-seed-vault-black-box-duplication-regeneration-withdrawal-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "08a1dfe91397df7c",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The sealed box: Svalbard seed vault black box duplication, regeneration, and withdrawal in game design"
   },
   "svalbard-seed-vault-meltwater-intrusion-and-permafrost-cooling-design": {
@@ -291467,15 +291395,12 @@
   },
   "turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:51:42Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/turritopsis-dohrnii-life-cycle-reversal-transdifferentiation-epigenetic-resetting/"
-   ],
+   "errors": [],
    "fingerprint": "e98ccee04a498ea5",
    "published_at": "2026-12-26T16:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reversing development in Turritopsis dohrnii: transdifferentiation, epigenetic resetting and repeated rejuvenation"
   },
   "turritopsis-medusa-reverting-toward-polyp-stage-after-injury": {

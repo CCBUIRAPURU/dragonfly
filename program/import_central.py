@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/import_central.py | TOP 5 e 14 importador | Auditor confere pelo TOP
+# Resumo: importa papers das disciplinas para a central.
+# Partes e funcoes, linha exata:
+#   get linha 0021
+#   main linha 0027
+# Entrada: repos disciplinas.
+# Saida: indice central.
+# Quem chama: check-central.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 import json, urllib.request
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent

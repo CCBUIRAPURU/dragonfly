@@ -16,10 +16,16 @@
    "regra": "pages-fecha",
    "top": 12,
    "ultimo_relatorio": "2026-12-27"
+  },
+  "f0f30fb682842a92": {
+   "primeiro": "2026-12-27",
+   "regra": "backup-bate",
+   "top": 23,
+   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "373307a5c2cdb6a100f5c61f6503e41713209913cad420b028c0504d377b5e31",
- "impressao_anterior": "9d2aaaf491a02546a4e50f9868a230e013659087aee7d7487c0763337137c72b",
+ "impressao": "2837fb51b50f76713e2a35c4a35d6c989af1208e2d8d11dc368fe7275d74513c",
+ "impressao_anterior": "373307a5c2cdb6a100f5c61f6503e41713209913cad420b028c0504d377b5e31",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -113,6 +119,11 @@
    true,
    true,
    true
+  ],
+  "23": [
+   true,
+   true,
+   false
   ],
   "3": [
    false,

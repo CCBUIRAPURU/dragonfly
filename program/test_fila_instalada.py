@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/test_fila_instalada.py | teste TOP 10 | Auditor confere pelo TOP
+# Resumo: teste da fila instalada.
+# Partes e funcoes, linha exata:
+#   paper linha 0024
+#   Resp linha 0039
+# Entrada: fila de teste.
+# Saida: passou ou falhou.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Teste/auditoria da fila instalada, fora de producao (2026-12-24)."""
 import gzip, http.client, io, json, sys, tempfile
 from pathlib import Path

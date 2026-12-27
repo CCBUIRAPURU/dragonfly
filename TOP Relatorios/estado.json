@@ -1,10 +1,16 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35169,
-  "papers": 24233
+  "codigos": 35190,
+  "papers": 24254
  },
  "erros": {
+  "06dd373cfe02e408": {
+   "primeiro": "2026-12-27",
+   "regra": "corretor-rodada",
+   "top": 18,
+   "ultimo_relatorio": "2026-12-27"
+  },
   "3b4a2a4a2de4af2a": {
    "primeiro": "2026-12-27",
    "regra": "verificador-rodada",
@@ -24,8 +30,8 @@
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "6998757ed9f110a18f0f703bd6b7a316ba811dc2326b3d34cba85a150a5aa6e5",
- "impressao_anterior": "e36d8c9b6bd069d0a8ab774e4531bac7f80b2e818d11af10310466a63e067c59",
+ "impressao": "ad4c52f492b91d09fd74ecc33185e44882b6c21a2f7557c6474f19012c20506f",
+ "impressao_anterior": "6998757ed9f110a18f0f703bd6b7a316ba811dc2326b3d34cba85a150a5aa6e5",
  "quarentena": {
   "19a9f05d64702a92": {
    "regra": "sem-reserva-dependente",
@@ -95,7 +101,7 @@
    true
   ],
   "18": [
-   true,
+   false,
    true,
    true
   ],

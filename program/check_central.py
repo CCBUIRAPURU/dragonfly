@@ -101,103 +101,103 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P11-check-url | parte check_url | linha 0508
+# INDICE-MARCA dragonfly/program/check_central.py#P11-check-url | parte check_url | linha 0512
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P12-check-paper | parte check_paper | linha 0527
+# INDICE-MARCA dragonfly/program/check_central.py#P12-check-paper | parte check_paper | linha 0531
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P13-load-catalog | parte load_catalog | linha 0554
+# INDICE-MARCA dragonfly/program/check_central.py#P13-load-catalog | parte load_catalog | linha 0558
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P14-load-state | parte load_state | linha 0583
+# INDICE-MARCA dragonfly/program/check_central.py#P14-load-state | parte load_state | linha 0587
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P15-save-state | parte save_state | linha 0593
+# INDICE-MARCA dragonfly/program/check_central.py#P15-save-state | parte save_state | linha 0597
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P16-needs-check | parte needs_check | linha 0609
+# INDICE-MARCA dragonfly/program/check_central.py#P16-needs-check | parte needs_check | linha 0613
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P17-select-papers | parte select_papers | linha 0624
+# INDICE-MARCA dragonfly/program/check_central.py#P17-select-papers | parte select_papers | linha 0628
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P18-self-test | parte self_test | linha 0641
+# INDICE-MARCA dragonfly/program/check_central.py#P18-self-test | parte self_test | linha 0645
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P19-main | parte main | linha 0700
+# INDICE-MARCA dragonfly/program/check_central.py#P19-main | parte main | linha 0704
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P20-main | parte main | linha 0765
+# INDICE-MARCA dragonfly/program/check_central.py#P20-main | parte main | linha 0769
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P21-now-sp | parte _now_sp | linha 0770
+# INDICE-MARCA dragonfly/program/check_central.py#P21-now-sp | parte _now_sp | linha 0774
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P22-build-report | parte build_report | linha 0779
+# INDICE-MARCA dragonfly/program/check_central.py#P22-build-report | parte build_report | linha 0783
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P23-render-report-md | parte render_report_md | linha 0783
+# INDICE-MARCA dragonfly/program/check_central.py#P23-render-report-md | parte render_report_md | linha 0787
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P24-write-report | parte write_report | linha 0801
+# INDICE-MARCA dragonfly/program/check_central.py#P24-write-report | parte write_report | linha 0805
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P25-categorias | parte _categorias | linha 0808
+# INDICE-MARCA dragonfly/program/check_central.py#P25-categorias | parte _categorias | linha 0812
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P26-write-report-from-main | parte _write_report_from_main | linha 0821
+# INDICE-MARCA dragonfly/program/check_central.py#P26-write-report-from-main | parte _write_report_from_main | linha 0825
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/check_central.py#P27-main | parte main | linha 0837
+# INDICE-MARCA dragonfly/program/check_central.py#P27-main | parte main | linha 0841
 #   entrada: catalogo e paginas | saida: relatorio de erros | quem chama: check-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -496,6 +496,10 @@ def validate_html(page, slug, title="", central=CENTRAL):
 
 # INDICE-MARCA dragonfly/program/check_central.py#P10-collect-urls
 def collect_urls(page, base):
+    # preconnect e dns-prefetch apontam para a origem, nao sao link
+    # de leitura: raiz github.io sem site de usuario da 404 e isso
+    # e alarme falso, nao pagina quebrada (Paulo, 2026-12-27 10:07).
+    page = re.sub(r"<link[^>]*rel=[\"\'](?:preconnect|dns-prefetch)[\"\'][^>]*>", "", page, flags=re.I)
     urls = []
     for attr in ("href", "src"):
         for u in re.findall(attr + r'=["\']([^"\']+)["\']', page, re.I):

@@ -92,6 +92,7 @@ def normalize_fingerprint(values):
 def validate(a):
     e=[]
     if not isinstance(a,dict): return ["article must be a JSON object"]
+    if "schema_version" in a and (type(a["schema_version"]) is not int or a["schema_version"] != 1): e.append(f"schema_version must be integer 1 (got {a['schema_version']!r}); omit it for legacy articles")
     for k in ("slug","title","abstract","discipline","author","orcid","language","article_type"):
         if not isinstance(a.get(k,""),str): e.append(f"{k} must be text"); a=dict(a); a[k]=""
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",a.get("slug","")) or not (8<=len(a.get("slug",""))<=100): e.append(f"invalid slug {a.get('slug')!r} ({len(a.get('slug',''))} chars): use 8-100 chars, lowercase letters/digits joined by single hyphens, no spaces/accents/uppercase")

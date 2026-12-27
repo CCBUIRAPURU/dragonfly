@@ -714,7 +714,8 @@ def generate(a, ids, base=R):
     # menu superior so Home centralizado, texto Dragonfly no final,
     # PDF/LaTeX diretos e codigo para a pagina do paper. Sem apagar as
     # outras paginas. Canonical e padrao do paper intactos.
-    _data = {k: v for k, v in a.items() if k not in ("republish",)}
+    _data = {"schema_version": 1}
+    _data.update({k: v for k, v in a.items() if k not in ("republish", "schema_version")})
     _data.update({"code": display_code(ids.get("code", "")), "canonical": canonical,
                   "pdf_url": pdf_url, "tex_url": tex_url,
                   "published_iso": published_iso(a), "published_long": published_long(a)})

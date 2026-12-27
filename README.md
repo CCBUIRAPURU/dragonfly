@@ -761,3 +761,7 @@ Quem fez: andradepsageral3@gmail.com, Paulo confirmou SIM, uma por vez com prova
 5. TOP2 links amostra attunement: href igual ao texto visivel inteiro sem criar outro link, URL da referencia igual ao DOI, canonical GitHub Pages, rodape perene, commit de2225b. Gerador atual ja tinha _ref_html corrigido e canonical paper_url; a pagina amostra era antiga.
 
 Falta: prova Pages propagada ao vivo.
+
+## Item 142 schema_version 2026-12-27 America/Sao_Paulo
+
+Quem fez: andradepsageral3@gmail.com, Paulo confirmou SIM. JSON paper nasce com "schema_version": 1 primeira chave ao publicar (generate_article.py carimba mesmo entrada antiga); pre_test_article.py aceita ausente como legado para nao barrar a fila guardada e barra presente diferente de inteiro 1 com erro exato. Exemplo atualizado. Teste local: 1 APPROVED, 0/999/"1" REJECTED, ausente APPROVED. Estado: pendente prova ao vivo no proximo paper publicado pela fila; nada fechado sem prova ao vivo (Paulo).

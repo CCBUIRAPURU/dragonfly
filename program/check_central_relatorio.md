@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:01:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:07:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23441
+- catalogo_total: 23443
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 21:01:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19443
+- restantes: 19440
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19443
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19440
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 21:01:19 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation
-- titulo: Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation/
-- erro: nenhum
-
-### PASS gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset
-- titulo: Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset/
-- erro: nenhum
-
-### PASS garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day
-- titulo: Why garlic breath lasts until tomorrow: allyl methyl sulfide from gut to blood to lungs
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day/
-- erro: nenhum
-
-### PASS smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation
-- titulo: Smallmouth bass rocky rivers, nest guarding and bronze predation
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation/
-- erro: nenhum
-
-### PASS representationalism-transparency-and-whether-experience-presents-only-worldly-properties
-- titulo: Representationalism, Transparency, and Whether Experience Presents Only Worldly Properties
+### PASS rosenthal-inner-awareness-the-transitivity-principle-and-states-one-is-aware-of-oneself-in
+- titulo: Rosenthal Inner Awareness, the Transitivity Principle, and States One Is Aware of Oneself In
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/representationalism-transparency-and-whether-experience-presents-only-worldly-properties/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rosenthal-inner-awareness-the-transitivity-principle-and-states-one-is-aware-of-oneself-in/
+- erro: nenhum
+
+### PASS simples-arranged-tablewise-paraphrase-strategies-and-denying-composite-material-things
+- titulo: Simples Arranged Tablewise, Paraphrase Strategies, and Denying Composite Material Things
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/simples-arranged-tablewise-paraphrase-strategies-and-denying-composite-material-things/
+- erro: nenhum
+
+### PASS sortals-counting-criteria-and-why-identity-needs-a-kind-to-count-under
+- titulo: Sortals, Counting Criteria, and Why Identity Needs a Kind to Count Under
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sortals-counting-criteria-and-why-identity-needs-a-kind-to-count-under/
+- erro: nenhum
+
+### PASS split-brain-unity-interhemispheric-transfer-and-one-mind-or-two-streams
+- titulo: Split Brain Unity, Interhemispheric Transfer, and One Mind or Two Streams
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/split-brain-unity-interhemispheric-transfer-and-one-mind-or-two-streams/
+- erro: nenhum
+
+### PASS regal-horned-lizard-harvester-ants-blood-squirting-and-desert-camouflage
+- titulo: Regal horned lizard harvester ants, blood squirting and desert camouflage
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/regal-horned-lizard-harvester-ants-blood-squirting-and-desert-camouflage/
 - erro: nenhum

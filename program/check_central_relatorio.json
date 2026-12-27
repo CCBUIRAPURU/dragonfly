@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 21:01:19 -03",
+  "gerado_em": "2026-12-26 21:07:26 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23441,
+    "catalogo_total": 23443,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19443
+    "restantes": 19440
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19443",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19440",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,70 +383,70 @@
       ]
     },
     {
-      "slug": "superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation",
-      "title": "Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset",
-      "title": "Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day",
-      "title": "Why garlic breath lasts until tomorrow: allyl methyl sulfide from gut to blood to lungs",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation",
-      "title": "Smallmouth bass rocky rivers, nest guarding and bronze predation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "representationalism-transparency-and-whether-experience-presents-only-worldly-properties",
-      "title": "Representationalism, Transparency, and Whether Experience Presents Only Worldly Properties",
+      "slug": "rosenthal-inner-awareness-the-transitivity-principle-and-states-one-is-aware-of-oneself-in",
+      "title": "Rosenthal Inner Awareness, the Transitivity Principle, and States One Is Aware of Oneself In",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/representationalism-transparency-and-whether-experience-presents-only-worldly-properties/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rosenthal-inner-awareness-the-transitivity-principle-and-states-one-is-aware-of-oneself-in/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simples-arranged-tablewise-paraphrase-strategies-and-denying-composite-material-things",
+      "title": "Simples Arranged Tablewise, Paraphrase Strategies, and Denying Composite Material Things",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/simples-arranged-tablewise-paraphrase-strategies-and-denying-composite-material-things/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sortals-counting-criteria-and-why-identity-needs-a-kind-to-count-under",
+      "title": "Sortals, Counting Criteria, and Why Identity Needs a Kind to Count Under",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sortals-counting-criteria-and-why-identity-needs-a-kind-to-count-under/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "split-brain-unity-interhemispheric-transfer-and-one-mind-or-two-streams",
+      "title": "Split Brain Unity, Interhemispheric Transfer, and One Mind or Two Streams",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/split-brain-unity-interhemispheric-transfer-and-one-mind-or-two-streams/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "regal-horned-lizard-harvester-ants-blood-squirting-and-desert-camouflage",
+      "title": "Regal horned lizard harvester ants, blood squirting and desert camouflage",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/regal-horned-lizard-harvester-ants-blood-squirting-and-desert-camouflage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

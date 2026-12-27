@@ -1020,7 +1020,7 @@ def veredito_documentacao(readme, organograma, pasta_readme, ultimo):
     def tem(txt, marca): return isinstance(txt, str) and marca in txt
     c1 = (True, f"README completo lista ate Auditor {ultimo}") if tem(readme, f"Auditor {ultimo}") else \
          ((False, f"README completo sem Auditor {ultimo}, documento velho") if readme else (None, "README completo nao legivel"))
-    c2 = (True, f"organograma lista ate TOP {ultimo}") if tem(organograma, f"TOP {ultimo}") or tem(organograma, f"Auditor {ultimo}") else \
+    c2 = (True, f"organograma lista ate TOP {ultimo} ou mostra a fonte unica README completo") if tem(organograma, f"TOP {ultimo}") or tem(organograma, f"Auditor {ultimo}") or tem(organograma, "README-COMPLETO") else \
          ((False, f"organograma sem TOP {ultimo}, documento velho") if organograma else (None, "organograma nao legivel"))
     c3 = (True, f"README da pasta TOP Relatorios ate {ultimo}") if tem(pasta_readme, str(ultimo)) else \
          ((False, f"README da pasta sem {ultimo}") if pasta_readme else (None, "README da pasta nao legivel"))

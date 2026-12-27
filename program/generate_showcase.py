@@ -103,6 +103,7 @@ Metadata: Dublin Core, Highwire citation_*, Open Graph, JSON-LD
 (schema.org Periodical). No invented registrations.
 English only.
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import json, html, datetime, re, math, shutil, urllib.parse, urllib.request, hashlib, string
 from common import R, CFG, PATTERN, slugify as _disc_slug, minify_html, mint_code, site_nav, SITE_NAV_CSS, bare_code, display_code, CODE_ALPHABET
 
@@ -611,11 +612,11 @@ _disc_all = ["Mathematics","Portuguese","English","Chemistry","Physics","History
 # disciplines aggregated above); JS refreshes today/total/latest live, so the
 # static HTML never claims 0 / "no articles" when articles exist. In a
 # discipline repo the other disciplines are not local: neutral loading text.
-_today_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+_today_utc = relogio.agora_dt().strftime("%Y-%m-%d")
 # Latest links wait 600s after published_at: GitHub Pages builds take
 # minutes and frequent commits supersede builds (85 of last 100 errored in
 # Geography 2026-12-27), so linking earlier shows a 404.
-_sb_cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(seconds=600)
+_sb_cutoff = relogio.agora_dt() - datetime.timedelta(seconds=600)
 # INDICE-MARCA dragonfly/program/generate_showcase.py#P05-sb-old-enough
 def _sb_old_enough(a):
     try:

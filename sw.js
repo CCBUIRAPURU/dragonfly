@@ -10,4 +10,4 @@
 //   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 // INDICE-MARCAS-FIM
 // INDICE-MARCA dragonfly/sw.js#P01-arquivo
-const C='dragonfly-v1';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['/instalar.html','/manifest.webmanifest','/icon.svg'])));self.skipWaiting()});self.addEventListener('activate',e=>e.waitUntil(clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))});
+const C='dragonfly-v2';self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['/instalar.html','/manifest.webmanifest','/icon.svg'])));self.skipWaiting()});self.addEventListener('activate',e=>e.waitUntil(clients.claim()));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))});

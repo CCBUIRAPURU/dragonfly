@@ -49,12 +49,16 @@
 
 Separado do reenvio/refunil, que segue desativado. Corrige so erro de
 pagina ja publicada: link DOI cortado pelo gerador antigo, com o resto
-do DOI fora do link. Nao muda padrao, menu, rodape, codigo, JSON, PDF
+do DOI fora do link, e injeta o programinha so-links aprovado por
+Paulo em 2026-12-27 (mesmo LINK_FIX_JS de regenerar_top2.py) em
+pagina antiga sem ele, antes de </body>, interface intacta. Nao muda padrao, menu, rodape, codigo, JSON, PDF
 nem LaTeX. Nao exclui paper. Erro de pagina nao e erro de qualidade.
 Uso: corretor_pagina_top18.py --root repo --limite 200 [--slug slug]
 Limite = maximo de paginas corrigidas nesta rodada (lote discreto).
 """
 import argparse, pathlib, re, sys
+
+LINK_FIX_JS = '<script>/* Dragonfly link fix (Paulo 2026-12-27): so links, interface intacta. */\n(function(){var re=/(https?:\\/\\/[^\\s<>"\']+)/g;\ndocument.querySelectorAll(\'.refs li\').forEach(function(li){if(li.firstChild&&li.firstChild.nodeType===3&&!/^\\s/.test(li.firstChild.textContent))li.insertBefore(document.createTextNode(\' \'),li.firstChild);});\nvar w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentElement;if(!p||p.closest(\'a,script,style,code,pre\'))return NodeFilter.FILTER_REJECT;return /https?:\\/\\//.test(n.textContent)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;}});\nvar nodes=[];while(w.nextNode())nodes.push(w.currentNode);\nnodes.forEach(function(n){var t=n.textContent,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;\nwhile((m=re.exec(t))){var url=m[1],trail=\'\';while(url&&/[.,;:!?]$/.test(url)){trail=url.slice(-1)+trail;url=url.slice(0,-1);}\nif(m.index>last)f.appendChild(document.createTextNode(t.slice(last,m.index)));\nvar a=document.createElement(\'a\');a.href=url;a.rel=\'noopener\';a.textContent=url;a.style.overflowWrap=\'anywhere\';f.appendChild(a);\nif(trail)f.appendChild(document.createTextNode(trail));last=m.index+m[1].length;}\nif(last<t.length)f.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(f,n);});\ndocument.querySelectorAll(\'a[href^="http"]\').forEach(function(a){a.style.overflowWrap=\'anywhere\';});})();\n</script>'
 
 DOI_CUT = re.compile(
     r'<a href="(https://doi\.org/[^"]+)"([^>]*)>\1</a>'
@@ -75,6 +79,11 @@ def fix_doi_links(s, slug=""):
                           "https://andradepsa.github.io/" + m.group(1) + "/articles/" + slug + "/")
     return s
 
+def inject_link_fix(s):
+    if 'Dragonfly link fix' in s or '</body>' not in s:
+        return s
+    return s.replace('</body>', LINK_FIX_JS + '\n</body>', 1)
+
 # INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard
 def guard(old, new):
     # So o link DOI pode mudar: codigo, menu Home e rodape intactos.
@@ -85,6 +94,10 @@ def guard(old, new):
         return 'guard: DOI cortado restou'
     if 'fly/articles/' in new:
         return 'guard: link fly/articles restou'
+    if 'Dragonfly link fix' not in new:
+        return 'guard: programinha links nao injetado'
+    if new.count('Dragonfly link fix') != 1:
+        return 'guard: programinha links duplicado'
     return ''
 
 # INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main
@@ -103,7 +116,7 @@ def main():
     for f in files:
         scanned += 1
         s = f.read_text(encoding='utf-8', errors='ignore')
-        new = fix_doi_links(s, f.parent.name)
+        new = inject_link_fix(fix_doi_links(s, f.parent.name))
         if new == s:
             continue
         if changed >= a.limite:

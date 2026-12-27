@@ -75,6 +75,7 @@ This way: read the 14 discipline listings, compare slugs with the
 central index, and touch ONLY the new papers. Done is done: no
 history kept, nothing already indexed is rechecked or rewritten.
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import concurrent.futures, datetime, hashlib, html, json, math, pathlib, re, time, urllib.request
 from common import R, CFG, slugify, bare_code, display_code, mint_code, CODE_ALPHABET
 
@@ -82,7 +83,7 @@ from common import R, CFG, slugify, bare_code, display_code, mint_code, CODE_ALP
 # d-fly.pages.dev e o endereco antigo Cloudflare, nao gravar mais.
 BASE = "https://andradepsa.github.io/fly/"
 # Scoreboard day = indexing day (Paulo 2026-12-22), not the paper date.
-NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); START = time.monotonic(); CHANGED = []; log = lambda msg: print(f"[sync {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}] {msg}", flush=True); finish = lambda summary: (log(f"FIM UTC={datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} duracao={time.monotonic() - START:.1f}s"), log(f"RESUMO: {summary}")); pname = lambda p: p.get("name") or p.get("discipline") or p.get("repository") or "?"; log(f"INICIO UTC={NOW} etapa=carregar-indice-central disciplinas_configuradas={len(CFG.get('projects', []))}")
+NOW = relogio.agora_dt().strftime("%Y-%m-%dT%H:%M:%SZ"); START = time.monotonic(); CHANGED = []; log = lambda msg: print(f"[sync {relogio.agora_dt().strftime('%Y-%m-%dT%H:%M:%SZ')}] {msg}", flush=True); finish = lambda summary: (log(f"FIM UTC={relogio.agora_dt().strftime('%Y-%m-%dT%H:%M:%SZ')} duracao={time.monotonic() - START:.1f}s"), log(f"RESUMO: {summary}")); pname = lambda p: p.get("name") or p.get("discipline") or p.get("repository") or "?"; log(f"INICIO UTC={NOW} etapa=carregar-indice-central disciplinas_configuradas={len(CFG.get('projects', []))}")
 # INDICE-MARCA dragonfly/program/sync_central.py#P01-load
 def load(p, d):
     try: return json.loads(p.read_text(encoding="utf-8"))

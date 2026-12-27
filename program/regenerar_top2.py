@@ -52,6 +52,7 @@ codigo para a pagina do paper, sem Share/painel, texto Dragonfly no final.
 Nao apaga nada. Pagina ja no padrao novo (data-top2) fica intacta, salvo link DOI cortado: corrige so o link (2026-12-25 20:00)."""
 import pathlib, re, sys
 
+LINK_FIX_JS = '<script>/* Dragonfly link fix (Paulo 2026-12-27): so links, interface intacta. */\n(function(){var re=/(https?:\\/\\/[^\\s<>"\']+)/g;\ndocument.querySelectorAll(\'.refs li\').forEach(function(li){if(li.firstChild&&li.firstChild.nodeType===3&&!/^\\s/.test(li.firstChild.textContent))li.insertBefore(document.createTextNode(\' \'),li.firstChild);});\nvar w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentElement;if(!p||p.closest(\'a,script,style,code,pre\'))return NodeFilter.FILTER_REJECT;return /https?:\\/\\//.test(n.textContent)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;}});\nvar nodes=[];while(w.nextNode())nodes.push(w.currentNode);\nnodes.forEach(function(n){var t=n.textContent,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;\nwhile((m=re.exec(t))){var url=m[1],trail=\'\';while(url&&/[.,;:!?]$/.test(url)){trail=url.slice(-1)+trail;url=url.slice(0,-1);}\nif(m.index>last)f.appendChild(document.createTextNode(t.slice(last,m.index)));\nvar a=document.createElement(\'a\');a.href=url;a.rel=\'noopener\';a.textContent=url;a.style.overflowWrap=\'anywhere\';f.appendChild(a);\nif(trail)f.appendChild(document.createTextNode(trail));last=m.index+m[1].length;}\nif(last<t.length)f.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(f,n);});\ndocument.querySelectorAll(\'a[href^="http"]\').forEach(function(a){a.style.overflowWrap=\'anywhere\';});})();\n</script>'
 FOOTER = ("<footer>Dragonfly \u00b7 A science communication website with scientific "
           "articles of 10 to 15 pages, across 14 disciplines, in English "
           "(ORCID 0009-0007-6299-2008). Every article carries one persistent "
@@ -74,6 +75,8 @@ def fix_doi_links(s):
 def transform(s, repo, slug, style):
     if 'data-top2=' in s:
         fixed=fix_doi_links(s)
+        if 'Dragonfly link fix' not in fixed and '</body>' in fixed:
+            fixed=fixed.replace('</body>',LINK_FIX_JS+'\n</body>',1)
         return fixed if fixed!=s else None
     head_end = s.find('</head>')
     if head_end < 0:
@@ -147,7 +150,7 @@ def transform(s, repo, slug, style):
           '<a class="btn" href="https://andradepsa.github.io/fly/">All articles</a></div>'
         + f'<div class="id"><b>Dragonfly code:</b><a href="{paper}">{code}</a></div>'
         + core
-        + cite_html + FOOTER
+        + cite_html + FOOTER + LINK_FIX_JS
         + '</article></main></body></html>\n'
     )
     return head + new_body

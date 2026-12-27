@@ -12,7 +12,7 @@
 name: Garantir .nojekyll nos 16 repos
 on:
   schedule:
-    - cron: '17 6 * * *'
+    - cron: '27 6 * * *'
   workflow_dispatch:
 permissions:
   contents: write

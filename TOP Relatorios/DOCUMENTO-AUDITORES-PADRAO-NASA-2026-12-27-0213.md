@@ -1360,3 +1360,15 @@ numero AUX repetido ou buraco reprova no teste, nome de auxiliar faltando
 reprova, TOP ou Auditor sem nome explicito reprova.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 28. Pastas velhas de documentacao arquivadas, 2026-12-27 09:44 America/Sao_Paulo
+
+Ordem de Paulo: ver se tem alguma coisa na pasta documentacao das IAs,
+documentacao da equipe e Conversas IA, incluir na centralizacao, arquivar
+velha com aviso sem apagar. Achado: documentacao-equipe local, conversas-ia
+do pacote do projeto, documento Conversa IA no Drive e historico da pasta
+relatorios. Tudo entra registrado na fonte unica como arquivado historico,
+com aviso nas pastas locais, nada apagado, regra vigente so no README
+completo. Conteudo velho nao vira ordem nova.
+
+Quem fez: andradepsageral2@gmail.com.

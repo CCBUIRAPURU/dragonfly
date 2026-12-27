@@ -1,3 +1,20 @@
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/test_github_direct.py | teste PORTO SEGURO | Auditor confere pelo TOP
+# Resumo: teste do envio com login, nao mexer no original.
+# Partes e funcoes, linha exata:
+#   Resp linha 0066
+#   fake_open linha 0074
+#   fake_open2 linha 0085
+# Entrada: envio de teste.
+# Saida: passou ou falhou.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 import io, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from github_direct import (resolve, register, submit, validate_article,

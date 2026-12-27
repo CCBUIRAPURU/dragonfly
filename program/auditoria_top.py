@@ -171,65 +171,65 @@
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
 # TOP 25 documentacao README e organograma | linha 1029 aud25() | chama: rodar() na ordem numerada
 #   entrada: README completo e organograma brutos, README da pasta
-#   saida: 3 vereditos (organograma-atual, pasta-relatorios-readme, readme-completo-atual), True passa False erro com prova None quarentena
+#   saida: 3 vereditos (organograma-atual, pasta-relatorios-readme, readme-completo-atual, utf-8), True passa False erro com prova None quarentena
 #   erro que pega: documento velho sem o ultimo numero
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 26 cache e endereco Cloudflare | linha 1056 aud26() | chama: rodar() na ordem numerada
+# TOP 26 cache e endereco Cloudflare | linha 1063 aud26() | chama: rodar() na ordem numerada
 #   entrada: arquivos _headers brutos, codigo deste Auditor, cache github.io
 #   saida: 3 vereditos (cache-pagina-github, dragonfly-resolver, headers-cache-curto, sem-chamada-cloudflare), True passa False erro com prova None quarentena
 #   erro que pega: cache errado, chamada Cloudflare no Auditor, cache pagina errado
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 27 temas repetidos | linha 1089 aud27() | chama: rodar() na ordem numerada
+# TOP 27 temas repetidos | linha 1096 aud27() | chama: rodar() na ordem numerada
 #   entrada: resolve-map local, titulos latest, total e shards indice
 #   saida: 3 vereditos (shards-batem-total, slug-sem-duplicado, titulo-sem-repetido), True passa False erro com prova None quarentena
 #   erro que pega: slug duplicado, titulo repetido ou quase igual, shards diferentes
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 28 equilibrio das disciplinas | linha 1114 aud28() | chama: rodar() na ordem numerada
+# TOP 28 equilibrio das disciplinas | linha 1121 aud28() | chama: rodar() na ordem numerada
 #   entrada: by_discipline do indice, falhas publicacao
 #   saida: 3 vereditos (nenhuma-vermelha-escondida, quatorze-com-paper, razao-menor-maior), True passa False erro com prova None quarentena
 #   erro que pega: disciplina zerada, razao acima de 3, vermelha escondida
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 29 chave vencendo | linha 1133 aud29() | chama: rodar() na ordem numerada
+# TOP 29 chave vencendo | linha 1140 aud29() | chama: rodar() na ordem numerada
 #   entrada: nome e data de segredo via API, documento token, programas locais
 #   saida: 3 vereditos (chave-nome-data, documento-token, sem-valor-no-codigo), True passa False erro com prova None quarentena
 #   erro que pega: chave velha ou ausente, documento sumido, valor no codigo
 #   teste: self_test veredito bom passa ruim barra | dependencia: sem permissao de listar segredo vira quarentena
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 30 limite do GitHub | linha 1165 aud30() | chama: rodar() na ordem numerada
+# TOP 30 limite do GitHub | linha 1172 aud30() | chama: rodar() na ordem numerada
 #   entrada: rate_limit GitHub, tamanho repo central, builds Pages
 #   saida: 3 vereditos (cota-github, pages-fecha-build, repo-abaixo-1gb), True passa False erro com prova None quarentena
 #   erro que pega: cota baixa, repo perto de 1 GB, Pages sem fechar
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 31 programa velho sem uso | linha 1186 aud31() | chama: rodar() na ordem numerada
+# TOP 31 programa velho sem uso | linha 1193 aud31() | chama: rodar() na ordem numerada
 #   entrada: workflows locais, ultima rodada de cada um, programas citados
 #   saida: 3 vereditos (agendado-rodando, citado-existe, velho-para-decisao), True passa False erro com prova None quarentena
 #   erro que pega: agendado parado, citado sumido, velho para decisao
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 32 SEO sitemap feed OAI | linha 1216 aud32() | chama: rodar() na ordem numerada
+# TOP 32 SEO sitemap feed OAI | linha 1223 aud32() | chama: rodar() na ordem numerada
 #   entrada: sitemap feed OAI robots central github.io, links stats e HD
 #   saida: 3 vereditos (link-seo-resolve, robots-sitemap, seo-arquivos-abrem), True passa False erro com prova None quarentena
 #   erro que pega: arquivo SEO fora, robots errado, link SEO 404
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 33 rodape ORCID Lattes perene | linha 1251 aud33() | chama: rodar() na ordem numerada
+# TOP 33 rodape ORCID Lattes perene | linha 1258 aud33() | chama: rodar() na ordem numerada
 #   entrada: stats e HD github.io, so o rodape
 #   saida: 3 vereditos (rodape-hd-perene, rodape-stats-perene, sem-social-pago), True passa False erro com prova None quarentena
 #   erro que pega: rodape sem perene, rede social ou pago no rodape
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 34 home unica e pagina padrao unica | linha 1270 aud34() | chama: rodar() na ordem numerada
+# TOP 34 home unica e pagina padrao unica | linha 1277 aud34() | chama: rodar() na ordem numerada
 #   entrada: home fly bruta, generate_article local, pagina amostra
 #   saida: 3 vereditos (amostra-padrao-unico, gerador-unico-aviso, home-unica-aviso), True passa False erro com prova None quarentena
 #   erro que pega: home ou gerador sem aviso de unico, amostra fora do padrao
 #   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
 #   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
-# TOP 35 programas identificados um por um | linha 1286 aud35() | chama: rodar() na ordem numerada
+# TOP 35 programas identificados um por um | linha 1293 aud35() | chama: rodar() na ordem numerada
 #   entrada: programas em program/ e worker.js, inicio de cada arquivo
 #   saida: 3 vereditos (excecoes-declaradas, indice-completo, programas-com-indice), True passa False erro com prova None quarentena
 #   erro que pega: programa sem indice no inicio ou sem TOP identificado
@@ -1031,8 +1031,15 @@ def aud25(estado):
     pasta = ""
     try: pasta = open(os.path.join(PASTA, "README.md"), encoding="utf-8", errors="replace").read()
     except Exception: pasta = ""
-    return veredito_documentacao(raw_text("MATEMATICO10", "relatorios/README-COMPLETO.md"),
-                                  raw_text("MATEMATICO10", "relatorios/index.html"), pasta, ultimo)
+    def fresco(path):  # API le o arquivo atual, raw pode vir de cache velho
+        d = api("MATEMATICO10/contents/" + path)
+        if isinstance(d, dict) and d.get("content"):
+            import base64
+            try: return base64.b64decode(d["content"]).decode("utf-8", "replace")
+            except Exception: pass
+        return raw_text("MATEMATICO10", path)
+    return veredito_documentacao(fresco("relatorios/README-COMPLETO.md"),
+                                  fresco("relatorios/index.html"), pasta, ultimo)
 
 def veredito_cache(headers_lista, codigo_auditor, cache_pagina):
     lista = headers_lista if isinstance(headers_lista, list) else [headers_lista]

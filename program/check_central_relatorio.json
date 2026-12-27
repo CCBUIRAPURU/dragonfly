@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 21:30:01 -03",
+  "gerado_em": "2026-12-26 21:39:33 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23482,
+    "catalogo_total": 23508,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19464
+    "restantes": 19486
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19464",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19486",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,66 +383,6 @@
       ]
     },
     {
-      "slug": "relevance-logic-and-the-requirement-that-premises-matter",
-      "title": "Relevance Logic and the Requirement That Premises Matter",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/relevance-logic-and-the-requirement-that-premises-matter/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology",
-      "title": "Schinus terebinthifolia aroeira berries and coastal restinga ecology",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep",
-      "title": "Russian tortoise steppe burrows, spring ephemerals and long sleep",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "side-blotched-lizard-rock-paper-scissors-morph-cycles",
-      "title": "Side-blotched lizards and rock-paper-scissors morphs: frequency-dependent mating games",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/side-blotched-lizard-rock-paper-scissors-morph-cycles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "shmt2-mitochondrial-serine-catabolism-glycine-production",
       "title": "SHMT2 mitochondrial serine catabolism and glycine production",
       "discipline": "Dragonfly Biology",
@@ -459,6 +399,66 @@
         "malformed DOI: 10.7554/e",
         "malformed DOI: 10.7554/e"
       ]
+    },
+    {
+      "slug": "slc7a11-xct-cystine-import-glutathione-ferroptosis",
+      "title": "xCT cystine import sustaining glutathione and ferroptosis resistance",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/slc7a11-xct-cystine-import-glutathione-ferroptosis/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sesn2-leucine-sensing-oxidative-stress-mtorc1",
+      "title": "SESN2 leucine sensing and oxidative stress adaptation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sesn2-leucine-sensing-oxidative-stress-mtorc1/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "samtor-s-adenosylmethionine-sensing-mtorc1",
+      "title": "SAMTOR methionine metabolite sensing upstream of mTORC1",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/samtor-s-adenosylmethionine-sensing-mtorc1/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity",
+      "title": "Why blowing across a bottle mouth sings: the jet and the Helmholtz cavity in feedback",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
     }
   ]
 }

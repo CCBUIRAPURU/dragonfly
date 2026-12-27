@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:30:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:39:33 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23482
+- catalogo_total: 23508
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 21:30:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19464
+- restantes: 19486
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19464
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19486
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,33 +162,33 @@ Data/hora: 2026-12-26 21:30:01 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS relevance-logic-and-the-requirement-that-premises-matter
-- titulo: Relevance Logic and the Requirement That Premises Matter
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/relevance-logic-and-the-requirement-that-premises-matter/
-- erro: nenhum
-
-### PASS schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology
-- titulo: Schinus terebinthifolia aroeira berries and coastal restinga ecology
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology/
-- erro: nenhum
-
-### PASS russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep
-- titulo: Russian tortoise steppe burrows, spring ephemerals and long sleep
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep/
-- erro: nenhum
-
-### PASS side-blotched-lizard-rock-paper-scissors-morph-cycles
-- titulo: Side-blotched lizards and rock-paper-scissors morphs: frequency-dependent mating games
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/side-blotched-lizard-rock-paper-scissors-morph-cycles/
-- erro: nenhum
-
 ### FAIL shmt2-mitochondrial-serine-catabolism-glycine-production
 - titulo: SHMT2 mitochondrial serine catabolism and glycine production
 - disciplina: Dragonfly Biology
 - url: https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
+
+### PASS slc7a11-xct-cystine-import-glutathione-ferroptosis
+- titulo: xCT cystine import sustaining glutathione and ferroptosis resistance
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/slc7a11-xct-cystine-import-glutathione-ferroptosis/
+- erro: nenhum
+
+### PASS sesn2-leucine-sensing-oxidative-stress-mtorc1
+- titulo: SESN2 leucine sensing and oxidative stress adaptation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sesn2-leucine-sensing-oxidative-stress-mtorc1/
+- erro: nenhum
+
+### PASS samtor-s-adenosylmethionine-sensing-mtorc1
+- titulo: SAMTOR methionine metabolite sensing upstream of mTORC1
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/samtor-s-adenosylmethionine-sensing-mtorc1/
+- erro: nenhum
+
+### PASS blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity
+- titulo: Why blowing across a bottle mouth sings: the jet and the Helmholtz cavity in feedback
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity/
+- erro: nenhum

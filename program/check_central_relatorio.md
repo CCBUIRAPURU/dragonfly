@@ -1,141 +1,27 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 01:04:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 01:11:25 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23916
+- catalogo_total: 23917
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 23
-- falharam: 2
-- restantes: 19778
+- passaram: 24
+- falharam: 1
+- restantes: 19756
 
 ## Prova
-- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 19778
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 19756
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS vault-end-world-svalbard-global-seed-vault-2008-2020
-- titulo: A Vault at the End of the World: The Svalbard Global Seed Vault, 2008-2020
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/
-- erro: nenhum
-
-### PASS vocabulary-size-testing-receptive-productive-gap-english-learners
-- titulo: Vocabulary Size Testing in English: Measuring the Gap Between Receptive Recognition and Productive Use
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/
-- erro: nenhum
-
-### PASS gutta-percha-collectors-singapore-submarine-cables-1843-1900
-- titulo: Insulating the Oceans: Gutta-Percha Collectors, Singapore Traders and Submarine Cables, 1843-1900
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/
-- erro: nenhum
-
-### PASS mohenjo-daro-drainage-wells-indus-city-life
-- titulo: Mohenjo-daro Drains and Wells: Indus City Life in Brick
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/
-- erro: nenhum
-
-### PASS good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning
-- titulo: The Good Friday Agreement of 1998: Power-Sharing and Decommissioning in Northern Ireland
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/
-- erro: nenhum
-
-### PASS golden-law-1888-abolition-compensation-landowners-brazil
-- titulo: The Golden Law of 1888: Abolition Without Compensation and the Fall of the Monarchy
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/
-- erro: nenhum
-
-### PASS vessel-traffic-service-operators-english-berthing-movements-tidal-windows
-- titulo: Vessel Traffic Service Operators in English: Berthing Movements and Tidal Windows
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/
-- erro: nenhum
-
-### PASS crispr-cas9-genome-editing-discovery-2012-2020
-- titulo: CRISPR-Cas9 Genome Editing from Bacterial Immunity to Programmable Tool, 2012-2020
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/
-- erro: nenhum
-
-### PASS construction-method-statements-in-english-sequence-plant-and-hold-points
-- titulo: Construction Method Statements in English: Sequence, Plant and Hold Points
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/
-- erro: nenhum
-
-### PASS sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980
-- titulo: Sisal Rope Makers and Twisted Fibre in Bahia, Brazil, 1900-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/
-- erro: nenhum
-
-### PASS secondhand-bookshops-sebistas-books-moving-brazil-1900-1980
-- titulo: Secondhand Bookshops and the Sebistas Who Kept Books Moving in Brazil, 1900-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/
-- erro: nenhum
-
-### PASS firework-makers-june-festival-nights-brazilian-towns-1880-1970
-- titulo: Firework Makers and June Festival Nights in Brazilian Towns, 1880-1970
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/
-- erro: nenhum
-
-### PASS radon-testing-english-home-kits-ventilation-action-levels
-- titulo: Radon Testing in English: Home Kits, Ventilation and Action Levels
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/
-- erro: nenhum
-
-### PASS transcribing-breath-punctuation-pause-and-the-remaking-of-oral
-- titulo: Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/
-- erro: nenhum
-
-### PASS dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue
-- titulo: Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/
-- erro: nenhum
-
-### PASS sao-francisco-river-irrigation-settlements-1948-1988
-- titulo: Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/
-- erro: nenhum
-
-### PASS sertao-drought-migration-retirantes-roads-1877-1932
-- titulo: Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/
-- erro: nenhum
-
-### PASS henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development
-- titulo: Henna dyeing: lawsone naphthoquinone binding to keratin, stain colour development and fading
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/
-- erro: nenhum
-
-### PASS newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980
-- titulo: The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/
-- erro: nenhum
-
 ### FAIL fibre-optic-cable-light-bending-total-internal-reflection-critical-angle
 - titulo: How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary
 - disciplina: Dragonfly Physics
@@ -143,33 +29,146 @@ Data/hora: 2026-12-27 01:04:44 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### FAIL shmt2-mitochondrial-serine-catabolism-glycine-production
+### PASS shmt2-mitochondrial-serine-catabolism-glycine-production
 - titulo: SHMT2 mitochondrial serine catabolism and glycine production
 - disciplina: Dragonfly Biology
 - url: https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/
-- erro: malformed DOI: 10.7554/e
-- erro: malformed DOI: 10.7554/e
-
-### PASS animation-storyboard-artists-english-panels-pitch-timing-notes
-- titulo: Animation Storyboard Artists in English: Panels, Pitches and Timing Notes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/animation-storyboard-artists-english-panels-pitch-timing-notes/
 - erro: nenhum
 
-### PASS mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification
-- titulo: Why hot mozzarella stretches into strands: casein fibres, calcium and the pasta filata network
+### PASS sorites-tolerance-vague-predicates-and-sharp-boundaries
+- titulo: Sorites Tolerance, Vague Predicates, and Sharp Boundaries
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sorites-tolerance-vague-predicates-and-sharp-boundaries/
+- erro: nenhum
+
+### PASS perovskite-solar-cell-moisture-degradation-and-encapsulation-edge-seal-permeation
+- titulo: Perovskite solar cell moisture degradation and encapsulation edge seal permeation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-cell-moisture-degradation-and-encapsulation-edge-seal-permeation/
 - erro: nenhum
 
-### PASS stone-black-crust-gypsum-sulphation-on-limestone-cathedral-facades
-- titulo: Stone black crust gypsum sulphation on limestone cathedral facades
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/stone-black-crust-gypsum-sulphation-on-limestone-cathedral-facades/
-- erro: nenhum
-
-### PASS railway-gauge-diversity-break-of-gauge-brazil-1854-1957
-- titulo: Gauge Diversity and the Break of Gauge in Brazilian Railways, 1854-1957
+### PASS teresa-cristina-railway-coal-santa-catarina-brazil-1884-1930
+- titulo: The Teresa Cristina Railway and Coal Mining in Santa Catarina, 1884-1930
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/railway-gauge-diversity-break-of-gauge-brazil-1854-1957/
+- url: https://andradepsa.github.io/dragonfly-history/articles/teresa-cristina-railway-coal-santa-catarina-brazil-1884-1930/
+- erro: nenhum
+
+### PASS laterite-plateau-cashew-groves-and-monsoon-runoff-gullies-in-goa-uplands
+- titulo: Laterite plateau cashew groves and monsoon drainage gullies in Goa uplands
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-cashew-groves-and-monsoon-runoff-gullies-in-goa-uplands/
+- erro: nenhum
+
+### PASS seed-dispersal-by-hornbills-and-large-seeded-tree-recruitment-in-asian-rainforests
+- titulo: Seed dispersal by hornbills and large seeded tree recruitment in Asian rainforests
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-by-hornbills-and-large-seeded-tree-recruitment-in-asian-rainforests/
+- erro: nenhum
+
+### PASS speleonectes-lucayensis-remipede-cave-predator
+- titulo: Speleonectes lucayensis remipedes hunting inside anchialine cave darkness
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/speleonectes-lucayensis-remipede-cave-predator/
+- erro: nenhum
+
+### PASS araraquara-railway-coffee-northwest-frontier-brazil-1896-1930
+- titulo: The Araraquara Railway and the Northwest Coffee Frontier, 1896-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/araraquara-railway-coffee-northwest-frontier-brazil-1896-1930/
+- erro: nenhum
+
+### PASS silicon-anode-volume-expansion-binder-elasticity-and-cycle-retention
+- titulo: Silicon anode volume expansion binder elasticity and cycle retention
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-anode-volume-expansion-binder-elasticity-and-cycle-retention/
+- erro: nenhum
+
+### PASS great-western-brazil-railway-pernambuco-sugar-1881-1930
+- titulo: The Great Western of Brazil Railway and Sugar Districts of Pernambuco, 1881-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/great-western-brazil-railway-pernambuco-sugar-1881-1930/
+- erro: nenhum
+
+### PASS stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater
+- titulo: Stainless steel pitting chloride threshold under deposits in seawater
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater/
+- erro: nenhum
+
+### PASS russian-desman-proboscis-swimming-and-floodplain-burrows-in-eurasian-river-basins
+- titulo: Russian desman proboscis swimming and floodplain burrows in Eurasian river basins
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/russian-desman-proboscis-swimming-and-floodplain-burrows-in-eurasian-river-basins/
+- erro: nenhum
+
+### PASS delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation
+- titulo: Delatar beside dilatar and the vowel that changes a denunciation
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation/
+- erro: nenhum
+
+### PASS art-critique-english-sentence-frames-pupils
+- titulo: Sentence frames for art critique in English: describing, interpreting and judging pupil artwork
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/art-critique-english-sentence-frames-pupils/
+- erro: nenhum
+
+### PASS assessment-command-verbs-english-examinations-pupils
+- titulo: Teaching pupils to decode assessment command verbs in English examinations
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/assessment-command-verbs-english-examinations-pupils/
+- erro: nenhum
+
+### PASS coding-pair-programming-english-classroom-talk
+- titulo: English for pair programming in school coding lessons: negotiating code, bugs and next steps
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/coding-pair-programming-english-classroom-talk/
+- erro: nenhum
+
+### PASS feedback-conferences-pupils-english-dialogue
+- titulo: Feedback conferences with pupils in English: dialogue that turns comments into next learning steps
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/feedback-conferences-pupils-english-dialogue/
+- erro: nenhum
+
+### PASS geography-map-skills-english-directions-scale
+- titulo: English for geography map skills: directions, scale, symbols and evidence from atlas pages
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/geography-map-skills-english-directions-scale/
+- erro: nenhum
+
+### PASS history-source-analysis-english-vocabulary
+- titulo: English vocabulary for history source analysis: provenance, corroboration and cautious claims in the classroom
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/history-source-analysis-english-vocabulary/
+- erro: nenhum
+
+### PASS maths-word-problem-english-language-demands
+- titulo: The English of mathematics word problems: reading quantities, relations and hidden questions before calculating
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/maths-word-problem-english-language-demands/
+- erro: nenhum
+
+### PASS music-ensemble-rehearsal-english-talk
+- titulo: English talk in school music ensemble rehearsals: counting in, balancing parts and repairing mistakes
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/music-ensemble-rehearsal-english-talk/
+- erro: nenhum
+
+### PASS science-lab-safety-english-instructions-pupils
+- titulo: English instructions for science laboratory safety: warnings, sequencing and pupil confirmation in school practical work
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/science-lab-safety-english-instructions-pupils/
+- erro: nenhum
+
+### PASS old-books-vanilla-smell-lignin-degradation-vanillin-volatiles
+- titulo: Why Old Books Smell Sweet Like Vanilla: Lignin Degradation to Vanillin, Cellulose Hydrolysis and Volatile Organic Compounds
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/old-books-vanilla-smell-lignin-degradation-vanillin-volatiles/
+- erro: nenhum
+
+### PASS anodised-aluminium-dye-fading-under-ultraviolet-exposure-on-architectural-panels
+- titulo: Anodised aluminium dye fading under ultraviolet exposure on architectural panels
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anodised-aluminium-dye-fading-under-ultraviolet-exposure-on-architectural-panels/
 - erro: nenhum

@@ -1,312 +1,27 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 01:04:44 -03",
+  "gerado_em": "2026-12-27 01:11:25 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23916,
+    "catalogo_total": 23917,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 23,
-    "falharam": 2,
-    "restantes": 19778
+    "passaram": 24,
+    "falharam": 1,
+    "restantes": 19756
   },
   "prova": {
-    "resultado": "RESULT: 23/25 passed, 2 failed, remaining needing check: 19778",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19756",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
-    {
-      "slug": "vault-end-world-svalbard-global-seed-vault-2008-2020",
-      "title": "A Vault at the End of the World: The Svalbard Global Seed Vault, 2008-2020",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vocabulary-size-testing-receptive-productive-gap-english-learners",
-      "title": "Vocabulary Size Testing in English: Measuring the Gap Between Receptive Recognition and Productive Use",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gutta-percha-collectors-singapore-submarine-cables-1843-1900",
-      "title": "Insulating the Oceans: Gutta-Percha Collectors, Singapore Traders and Submarine Cables, 1843-1900",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mohenjo-daro-drainage-wells-indus-city-life",
-      "title": "Mohenjo-daro Drains and Wells: Indus City Life in Brick",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning",
-      "title": "The Good Friday Agreement of 1998: Power-Sharing and Decommissioning in Northern Ireland",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "golden-law-1888-abolition-compensation-landowners-brazil",
-      "title": "The Golden Law of 1888: Abolition Without Compensation and the Fall of the Monarchy",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vessel-traffic-service-operators-english-berthing-movements-tidal-windows",
-      "title": "Vessel Traffic Service Operators in English: Berthing Movements and Tidal Windows",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "crispr-cas9-genome-editing-discovery-2012-2020",
-      "title": "CRISPR-Cas9 Genome Editing from Bacterial Immunity to Programmable Tool, 2012-2020",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "construction-method-statements-in-english-sequence-plant-and-hold-points",
-      "title": "Construction Method Statements in English: Sequence, Plant and Hold Points",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980",
-      "title": "Sisal Rope Makers and Twisted Fibre in Bahia, Brazil, 1900-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980",
-      "title": "Secondhand Bookshops and the Sebistas Who Kept Books Moving in Brazil, 1900-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "firework-makers-june-festival-nights-brazilian-towns-1880-1970",
-      "title": "Firework Makers and June Festival Nights in Brazilian Towns, 1880-1970",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "radon-testing-english-home-kits-ventilation-action-levels",
-      "title": "Radon Testing in English: Home Kits, Ventilation and Action Levels",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "transcribing-breath-punctuation-pause-and-the-remaking-of-oral",
-      "title": "Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
-      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sao-francisco-river-irrigation-settlements-1948-1988",
-      "title": "Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sertao-drought-migration-retirantes-roads-1877-1932",
-      "title": "Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development",
-      "title": "Henna dyeing: lawsone naphthoquinone binding to keratin, stain colour development and fading",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980",
-      "title": "The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
     {
       "slug": "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle",
       "title": "How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary",
@@ -330,24 +45,6 @@
       "title": "SHMT2 mitochondrial serine catabolism and glycine production",
       "discipline": "Dragonfly Biology",
       "url": "https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "malformed DOI: 10.7554/e",
-        "malformed DOI: 10.7554/e"
-      ]
-    },
-    {
-      "slug": "animation-storyboard-artists-english-panels-pitch-timing-notes",
-      "title": "Animation Storyboard Artists in English: Panels, Pitches and Timing Notes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/animation-storyboard-artists-english-panels-pitch-timing-notes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -359,10 +56,25 @@
       "erros": []
     },
     {
-      "slug": "mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification",
-      "title": "Why hot mozzarella stretches into strands: casein fibres, calcium and the pasta filata network",
+      "slug": "sorites-tolerance-vague-predicates-and-sharp-boundaries",
+      "title": "Sorites Tolerance, Vague Predicates, and Sharp Boundaries",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sorites-tolerance-vague-predicates-and-sharp-boundaries/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "perovskite-solar-cell-moisture-degradation-and-encapsulation-edge-seal-permeation",
+      "title": "Perovskite solar cell moisture degradation and encapsulation edge seal permeation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-cell-moisture-degradation-and-encapsulation-edge-seal-permeation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -374,25 +86,310 @@
       "erros": []
     },
     {
-      "slug": "stone-black-crust-gypsum-sulphation-on-limestone-cathedral-facades",
-      "title": "Stone black crust gypsum sulphation on limestone cathedral facades",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stone-black-crust-gypsum-sulphation-on-limestone-cathedral-facades/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "railway-gauge-diversity-break-of-gauge-brazil-1854-1957",
-      "title": "Gauge Diversity and the Break of Gauge in Brazilian Railways, 1854-1957",
+      "slug": "teresa-cristina-railway-coal-santa-catarina-brazil-1884-1930",
+      "title": "The Teresa Cristina Railway and Coal Mining in Santa Catarina, 1884-1930",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/railway-gauge-diversity-break-of-gauge-brazil-1854-1957/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/teresa-cristina-railway-coal-santa-catarina-brazil-1884-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laterite-plateau-cashew-groves-and-monsoon-runoff-gullies-in-goa-uplands",
+      "title": "Laterite plateau cashew groves and monsoon drainage gullies in Goa uplands",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-cashew-groves-and-monsoon-runoff-gullies-in-goa-uplands/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seed-dispersal-by-hornbills-and-large-seeded-tree-recruitment-in-asian-rainforests",
+      "title": "Seed dispersal by hornbills and large seeded tree recruitment in Asian rainforests",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-by-hornbills-and-large-seeded-tree-recruitment-in-asian-rainforests/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "speleonectes-lucayensis-remipede-cave-predator",
+      "title": "Speleonectes lucayensis remipedes hunting inside anchialine cave darkness",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/speleonectes-lucayensis-remipede-cave-predator/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "araraquara-railway-coffee-northwest-frontier-brazil-1896-1930",
+      "title": "The Araraquara Railway and the Northwest Coffee Frontier, 1896-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/araraquara-railway-coffee-northwest-frontier-brazil-1896-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silicon-anode-volume-expansion-binder-elasticity-and-cycle-retention",
+      "title": "Silicon anode volume expansion binder elasticity and cycle retention",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-anode-volume-expansion-binder-elasticity-and-cycle-retention/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "great-western-brazil-railway-pernambuco-sugar-1881-1930",
+      "title": "The Great Western of Brazil Railway and Sugar Districts of Pernambuco, 1881-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/great-western-brazil-railway-pernambuco-sugar-1881-1930/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater",
+      "title": "Stainless steel pitting chloride threshold under deposits in seawater",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "russian-desman-proboscis-swimming-and-floodplain-burrows-in-eurasian-river-basins",
+      "title": "Russian desman proboscis swimming and floodplain burrows in Eurasian river basins",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/russian-desman-proboscis-swimming-and-floodplain-burrows-in-eurasian-river-basins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation",
+      "title": "Delatar beside dilatar and the vowel that changes a denunciation",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "art-critique-english-sentence-frames-pupils",
+      "title": "Sentence frames for art critique in English: describing, interpreting and judging pupil artwork",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/art-critique-english-sentence-frames-pupils/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "assessment-command-verbs-english-examinations-pupils",
+      "title": "Teaching pupils to decode assessment command verbs in English examinations",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/assessment-command-verbs-english-examinations-pupils/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coding-pair-programming-english-classroom-talk",
+      "title": "English for pair programming in school coding lessons: negotiating code, bugs and next steps",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/coding-pair-programming-english-classroom-talk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "feedback-conferences-pupils-english-dialogue",
+      "title": "Feedback conferences with pupils in English: dialogue that turns comments into next learning steps",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/feedback-conferences-pupils-english-dialogue/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "geography-map-skills-english-directions-scale",
+      "title": "English for geography map skills: directions, scale, symbols and evidence from atlas pages",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/geography-map-skills-english-directions-scale/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "history-source-analysis-english-vocabulary",
+      "title": "English vocabulary for history source analysis: provenance, corroboration and cautious claims in the classroom",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/history-source-analysis-english-vocabulary/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "maths-word-problem-english-language-demands",
+      "title": "The English of mathematics word problems: reading quantities, relations and hidden questions before calculating",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/maths-word-problem-english-language-demands/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "music-ensemble-rehearsal-english-talk",
+      "title": "English talk in school music ensemble rehearsals: counting in, balancing parts and repairing mistakes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/music-ensemble-rehearsal-english-talk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "science-lab-safety-english-instructions-pupils",
+      "title": "English instructions for science laboratory safety: warnings, sequencing and pupil confirmation in school practical work",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/science-lab-safety-english-instructions-pupils/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "old-books-vanilla-smell-lignin-degradation-vanillin-volatiles",
+      "title": "Why Old Books Smell Sweet Like Vanilla: Lignin Degradation to Vanillin, Cellulose Hydrolysis and Volatile Organic Compounds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/old-books-vanilla-smell-lignin-degradation-vanillin-volatiles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anodised-aluminium-dye-fading-under-ultraviolet-exposure-on-architectural-panels",
+      "title": "Anodised aluminium dye fading under ultraviolet exposure on architectural panels",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anodised-aluminium-dye-fading-under-ultraviolet-exposure-on-architectural-panels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

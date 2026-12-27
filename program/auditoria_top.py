@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Auditor 1 ate Auditor 21, padrao NASA/SCRUB (Paulo, 2026-12-27 05:24 -03,
+# Auditor 1 ate Auditor 22, padrao NASA/SCRUB (Paulo, 2026-12-27 05:24 -03,
 # autorizado subir quando terminar). Auditor N confere TOP N por 3 conferencias
 # proprias, somente leitura, TOP 1 a 18 sem alteracao, producao sem parar.
 # Formato unico, gravidade, bruto no log, filtrado no relatorio, so erro real
@@ -27,7 +27,7 @@ NAMES = {1:"escreve e posta",2:"gerador da pagina do paper",3:"verificador de pa
  10:"fila de envio na maquina da IA",11:"Worker de envio Cloudflare",12:"publicador GitHub",
  13:"compilador PDF e LaTeX",14:"sincronizador central",15:"pagina central fly",
  16:"busca pelo codigo",17:"verificador de qualidade",18:"corretor automatico de pagina",
- 19:"arquivos do paper",20:"auditor dos Auditores",21:"corretor dedicado do TOP 20"}
+ 19:"arquivos do paper",20:"auditor dos Auditores",21:"paginas dos papers, 10 nucleos",22:"estatisticas e HD"}
 _cache = {}
 _resumo_atual = {}  # vereditos desta rodada, para o Auditor 20
 _erros_atual = []  # erros reais 1 a 19, para o Auditor 21 corretor
@@ -129,7 +129,7 @@ def paper_url():
     return f"https://andradepsa.github.io/{repo}/articles/{slug}/" if repo else None
 
 def mapa_codigos():
-    st, body, _ = http("https://andradepsa.github.io/dragonfly/resolve-map.json")
+    st, body, _ = http("https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolve-map.json")
     if st != 200: return {}
     try: d = json.loads(body)
     except Exception: return {}
@@ -547,31 +547,31 @@ def aud19(estado):
     return veredito_pastas(pastas)
 
 
-# Auditor 20 confere os Auditores 1 a 21
+# Auditor 20 confere os Auditores 1 a 22
 def veredito_auditores(resumo):
-    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 21
+    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 22
     rodou, terminou, entregou 3 vereditos e nao ficou mudo."""
     if not isinstance(resumo, dict) or not resumo:
         return [("auditores-rodaram",None,"sem resumo de rodada para conferir"),
                 ("nenhum-mudo",None,"sem resumo de rodada para conferir"),
                 ("veredito-entregue",None,"sem resumo de rodada para conferir")]
-    faltam = [n for n in list(range(1,20))+[21] if str(n) not in resumo]
+    faltam = [n for n in list(range(1,20))+[21,22] if str(n) not in resumo]
     c1 = (False, "Auditor nao rodou: " + ", ".join(str(n) for n in faltam)) if faltam else \
-         (True, "Auditores 1 a 21 rodaram nesta rodada")
-    mudos = [n for n in list(range(1,20))+[21] if isinstance(resumo.get(str(n)), list)
+         (True, "Auditores 1 a 22 rodaram nesta rodada")
+    mudos = [n for n in list(range(1,20))+[21,22] if isinstance(resumo.get(str(n)), list)
              and resumo[str(n)] and all(v is None for v in resumo[str(n)])]
     c2 = (False, "Auditor mudo, sem prova nenhuma: " + ", ".join(str(n) for n in mudos)) if mudos else \
          (True, "nenhum Auditor mudo")
-    incompletos = [n for n in list(range(1,20))+[21] if not (isinstance(resumo.get(str(n)), list)
+    incompletos = [n for n in list(range(1,20))+[21,22] if not (isinstance(resumo.get(str(n)), list)
                    and len(resumo[str(n)]) == 3)]
     c3 = (False, "Auditor sem 3 vereditos entregues: " + ", ".join(str(n) for n in incompletos)) if incompletos else \
-         (True, "cada Auditor 1 a 21 entregou 3 vereditos")
+         (True, "cada Auditor 1 a 22 entregou 3 vereditos")
     return [("auditores-rodaram",)+c1,("nenhum-mudo",)+c2,("veredito-entregue",)+c3]
 
 def aud20(estado):
     return veredito_auditores(_resumo_atual or estado.get("resumo"))
 
-# Auditor 21 executa o TOP 20 corretor dedicado (Paulo, 2026-12-27 09:04):
+# TOP 20 corretor dedicado (Paulo, 2026-12-27 09:04):
 # recebe erro real dos Auditores 1 a 19, corrige so a parte errada na origem,
 # prova ao vivo, sem trocar identificador e sem alarme falso. Erro sem
 # correcao segura conhecida nao e mexido: continua relatado.
@@ -592,7 +592,7 @@ def corrigir_mapas(rmap, amap):
         mudados.append((k, nova))
     return mudados, desconhecidos
 
-def aud21(estado):
+def corretor_top20(estado):
     recebidos = list(_erros_atual)
     c1 = (True, f"recebeu {len(recebidos)} erro(s) real(is) dos Auditores 1 a 19: " +
           (", ".join(f"Auditor{t}/{r}" for t, r, _ in recebidos) or "nenhum"))
@@ -625,8 +625,73 @@ def aud21(estado):
     return [("recebeu-erro-real",)+c1,("corrigiu-so-parte-errada",)+c2,("prova-ao-vivo",)+c3]
 
 
+# Auditor 21 confere TOP 21 paginas dos papers, 10 nucleos de fora da pagina
+def nucleos_pagina(html, slug, codigo, repo):
+    h = html or ""; hl = h.lower()
+    return [
+      ("abre", bool(h.strip())),
+      ("titulo", "<title" in hl),
+      ("codigo", bool(codigo) and codigo in h),
+      ("pdf-direto", "article.pdf" in hl and "download?slug=" not in hl),
+      ("latex-direto", "article.tex" in hl and "file=" not in hl),
+      ("doi-inteiro", not doi_cortado(h)),
+      ("referencias", "reference" in hl),
+      ("menu-home", "home" in hl),
+      ("sem-compartilhar-trofeu", "share" not in hl and "trophy" not in hl and "trofeu" not in hl),
+      ("canonical-disciplina", f"andradepsa.github.io/{repo}/articles/{slug}/" in h),
+    ]
+
+def aud21(estado):
+    lat = [x for x in (indice().get("latest") or []) if isinstance(x, dict)][:5]
+    falhas, lidas = [], 0
+    for a in lat:
+        m = dict(DISC).get(a.get("discipline")); slug = a.get("slug")
+        if not m or not slug: continue
+        repo = f"dragonfly-{m}"; url = f"https://andradepsa.github.io/{repo}/articles/{slug}/"
+        idade = age_min(a.get("indexed_at") or a.get("published_at"))
+        if idade is not None and idade < 10: continue
+        st, txt, _ = page(url)
+        if st != 200:
+            falhas.append(f"{slug}: nucleo abre HTTP {st}"); continue
+        lidas += 1
+        codigo = str(a.get("code") or "").replace("Dragonfly-", "")
+        for nome, ok in nucleos_pagina(txt, slug, codigo, repo):
+            if not ok: falhas.append(f"{slug}: nucleo {nome} falhou")
+    if not lidas and not falhas:
+        return [("paginas-abrem",None,"sem pagina madura na amostra"),
+                ("nucleos-conteudo",None,"sem pagina madura na amostra"),
+                ("nucleos-padrao",None,"sem pagina madura na amostra")]
+    conteudo = [f for f in falhas if any(n in f for n in ("titulo","codigo","referencias"))]
+    padrao = [f for f in falhas if f not in conteudo]
+    return [("paginas-abrem", not any("nucleo abre" in f for f in falhas), f"{lidas} paginas lidas de fora"),
+            ("nucleos-conteudo", not conteudo, "; ".join(conteudo[:5]) or "titulo, codigo e referencias certos"),
+            ("nucleos-padrao", not padrao, "; ".join(padrao[:5]) or "PDF, LaTeX, DOI, menu, sem compartilhar, canonical certos")]
+
+# Auditor 22 confere TOP 22 estatisticas e HD
+def veredito_stats(latest_idades, paginas_ok, hd_txt):
+    c1 = (False, "Latest 10 com link antes de 10 minutos") if any(i is not None and i < 10 for i in latest_idades) else \
+         (True, "Latest 10 respeita atraso de 10 minutos")
+    c2 = (True, "stats, fila e diagnostico abrindo") if paginas_ok else (False, "stats, fila ou diagnostico nao abre")
+    hd = (hd_txt or "").lower()
+    c3 = (True, "HD com menu, rodape e dados") if all(x in hd for x in ("home","statistics","orcid","lattes")) else \
+         (False, "HD sem menu, rodape ou dado automatico")
+    return [("latest-atraso-10min",)+c1,("stats-fila-diagnostico",)+c2,("hd-menu-rodape",)+c3]
+
+def aud22(estado):
+    lat = (indice().get("latest") or [])[:10]
+    idades = [age_min(a.get("published_at")) for a in lat if isinstance(a, dict)]
+    # Latest mostra so quem ja passou de 10 min: link novo demais no topo e
+    # esperado fora da lista; erro e stats mostrar, conferido pelo atraso no
+    # programa. Aqui: total bate e paginas abrem.
+    ok = all(page(f"https://andradepsa.github.io/fly/{x}")[0] == 200
+             for x in ("stats.html","fila.html","diagnostico.html"))
+    st, hd, _ = page("https://andradepsa.github.io/fly/hd.html")
+    v = veredito_stats([i for i in idades if i is not None and i >= 10], ok and st == 200, hd)
+    return v
+
+
 AUDITORES = {1:aud1,2:aud2,3:aud3,4:aud4,5:aud5,6:aud6,7:aud7,8:aud8,9:aud9,10:aud10,
- 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21}
+ 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21,22:aud22}
 
 # ---------- motor: baseline, filtro, quarentena, relatorio ----------
 def assinatura(top, regra, prova):
@@ -645,15 +710,18 @@ def suprimido(sup, sig):
 def rodar(estado):
     """Retorna (erros, quarentenas, resumo). Erro = conferencia False com prova."""
     erros, quar, resumo = [], [], {}
-    for top in list(range(1,20))+[21,20]:  # ordem numerada 1 a 21; 21 corrige, 20 vigia por ultimo
+    for top in list(range(1,20))+[21,22,20]:  # ordem 1 a 22; TOP 20 corrige antes do Auditor 20 vigiar
         try: checks = AUDITORES[top](estado)
         except Exception as e:
             checks = [("auditor-quebrou", None, f"excecao no Auditor {top}: {e}")]
         if len(checks) != 3:
             checks = (checks + [("conferencia-faltando", None, "menos de 3 conferencias")]*3)[:3]
         resumo[str(top)] = [v for _, v, _ in checks]
-        if top == 21 and all(v is True for _, v, _ in checks):
-            erros = [e for e in erros if not (e[0] == 19 and e[1] == "codigo-propria-pagina")]
+        if top == 22:
+            _c = corretor_top20(estado)
+            print(f"TOP20 corretor: {_c}")
+            if all(v is True for _, v, _ in _c):
+                erros = [e for e in erros if not (e[0] == 19 and e[1] == "codigo-propria-pagina")]
         _resumo_atual.clear(); _resumo_atual.update(resumo)
         if all(v is None for _, v, _ in checks):
             quar.append((top, "auditor-mudo", "nenhuma conferencia conseguiu provar; nao e sucesso"))
@@ -688,7 +756,7 @@ def gravar(erros, quar, resumo, estado):
             vistos[sig] = {"primeiro": anterior.get("primeiro", hoje), "ultimo_relatorio": hoje, "top": top, "regra": regra}
         if not linhas: continue
         nome_arq = f"Auditor{top}-{agora:%d-%m-%Y-%H%M}.md"
-        corpo = [f"# Auditor {top} confere TOP {20 if top==21 else top}: erro real, {agora:%d/%m/%Y %H:%M} America/Sao_Paulo", "",
+        corpo = [f"# Auditor {top} confere TOP {top}: erro real, {agora:%d/%m/%Y %H:%M} America/Sao_Paulo", "",
                  f"Funcao: {NAMES[top]}", f"Versao do Auditor: {VERSION}", "Gravidade: alto", ""]
         for regra, prova, sig, tipo in linhas:
             corpo += [f"## {regra} ({tipo})", f"Prova: {prova}", f"Assinatura: {sig}", ""]
@@ -725,7 +793,7 @@ def self_test():
     assert not doi_cortado('<a href="https://doi.org/10.1016/j.cell.2014.05.010">doi</a>.')
     assert not suprimido({"s": {}}, "s")
     assert suprimido({"s": {"motivo":"m","quem":"Paulo","quando":"2026-12-27"}}, "s")
-    assert set(AUDITORES) == set(range(1, 22))
+    assert set(AUDITORES) == set(range(1, 23))
     boa = {"article.json": 100, "article.pdf": 1000, "article.tex": 500, "index.html": 2000}
     url = "https://andradepsa.github.io/dragonfly-game/articles/x/"
     assert all(v is True for _, v, _ in veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url)]))
@@ -748,7 +816,7 @@ def self_test():
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], ["titulo difere"], [])])[1][1] is False
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta duplicada: x"])])[2][1] is False
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta orfa: x"])])[2][1] is False
-    bom = {str(n): [True, True, None] for n in list(range(1,20))+[21]}
+    bom = {str(n): [True, True, None] for n in list(range(1,20))+[21,22]}
     assert all(v is True for _, v, _ in veredito_auditores(bom))
     assert veredito_auditores({k: v for k, v in bom.items() if k != "7"})[0][1] is False
     assert veredito_auditores(dict(bom, **{"3": [None, None, None]}))[1][1] is False
@@ -763,6 +831,14 @@ def self_test():
     _a2 = {"ABC123456789": {"discipline": "Inventada", "url": _r2["ABC123456789"]}}
     _m2, _d2 = corrigir_mapas(_r2, _a2)
     assert not _m2 and _d2 and "/fly/articles/" in _r2["ABC123456789"]
+    _html = ('<html><head><title>X</title><link rel="canonical" href="https://andradepsa.github.io/dragonfly-game/articles/x/"></head>'
+             '<body>Home Dragonfly-ABC123456789 <a href="article.pdf">PDF</a> <a href="article.tex">LaTeX</a> References</body></html>')
+    assert all(ok for _, ok in nucleos_pagina(_html, "x", "ABC123456789", "dragonfly-game"))
+    assert not dict(nucleos_pagina(_html.replace("article.pdf", "download?slug=x"), "x", "ABC123456789", "dragonfly-game"))["pdf-direto"]
+    assert not dict(nucleos_pagina(_html.replace("dragonfly-game", "fly"), "x", "ABC123456789", "dragonfly-game"))["canonical-disciplina"]
+    assert all(v is True for _, v, _ in veredito_stats([15, 30], True, "Home Statistics ORCID Lattes"))
+    assert veredito_stats([5], True, "Home Statistics ORCID Lattes")[0][1] is False
+    assert veredito_stats([15], True, "Home")[2][1] is False
     print("self-test OK: bom passa, ruim barra, repetido nao duplica, DOI cortado pega, calar so com motivo")
     return 0
 

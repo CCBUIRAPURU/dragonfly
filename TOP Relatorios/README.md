@@ -47,3 +47,12 @@ nao existe no fly. Correcao na origem: codigo, canonical, feed e sitemap
 apontam para a pagina da disciplina que abre, mesmo identificador, sem
 parar producao. Mapas existentes reparados pelo Auditor 21. Erro sem
 correcao segura conhecida nao e mexido e continua relatado.
+
+TOP 21 paginas dos papers (Paulo, 2026-12-27 09:09): Auditor 21 confere de
+fora, sem mexer na pagina padrao, 10 nucleos: abre, titulo, codigo, PDF
+direto, LaTeX direto, DOI inteiro, referencias, menu so Home, sem
+compartilhar e sem trofeu, canonical na disciplina. TOP 22 estatisticas e
+HD: Auditor 22 confere stats, Latest 10 com atraso de 10 minutos, fila,
+diagnostico e HD com dados automaticos, menu e rodape intactos. Auditor
+20 vigia os Auditores 1 a 22. Planejamento em TOP Relatorios/
+PLANEJAMENTO-TOP19-22-AUDITOR19-22-2026-12-27-0909.md.

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24266,
+  "catalog_total": 24268,
   "checked_total": 23983,
-  "failed": 22532,
-  "passed": 1451,
-  "remaining_never_checked": 283,
-  "updated_at": "2026-12-27T23:44:49Z"
+  "failed": 22509,
+  "passed": 1474,
+  "remaining_never_checked": 285,
+  "updated_at": "2026-12-27T23:54:43Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -241,7 +241,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T23:44:49Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -1837,15 +1837,12 @@
   },
   "a-jury-member-searching-social-media-during-a-murder-trial": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-jury-member-searching-social-media-during-a-murder-trial/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-jury-member-searching-social-media-during-a-murder-trial/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-jury-member-searching-social-media-during-a-murder-trial/"
-   ],
+   "errors": [],
    "fingerprint": "0ba6716731790816",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A jury member searching social media during a murder trial"
   },
   "a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout": {
@@ -1925,15 +1922,12 @@
   },
   "a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel/"
-   ],
+   "errors": [],
    "fingerprint": "24050d7b1c65113c",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A librarian refusing to reveal who borrowed a controversial novel"
   },
   "a-library-book-return-box-collects-anonymous-notes-about-unfinished-novels": {
@@ -2127,15 +2121,12 @@
   },
   "a-mayor-apologising-for-a-predecessor-decision-she-opposed": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-mayor-apologising-for-a-predecessor-decision-she-opposed/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-mayor-apologising-for-a-predecessor-decision-she-opposed/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-mayor-apologising-for-a-predecessor-decision-she-opposed/"
-   ],
+   "errors": [],
    "fingerprint": "3cf236c1bcdf7d8a",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A mayor apologising for a predecessor decision she opposed"
   },
   "a-mayor-signing-a-pardon-for-a-childhood-companion": {
@@ -4348,15 +4339,12 @@
   },
   "a-witness-remembering-a-face-after-seeing-a-suspect-photograph": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-witness-remembering-a-face-after-seeing-a-suspect-photograph/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-witness-remembering-a-face-after-seeing-a-suspect-photograph/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-witness-remembering-a-face-after-seeing-a-suspect-photograph/"
-   ],
+   "errors": [],
    "fingerprint": "8e8af76f26155cf3",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A witness remembering a face after seeing a suspect photograph"
   },
   "a-witness-who-saw-only-a-shadow-crossing-the-warehouse-yard": {
@@ -28821,15 +28809,12 @@
   },
   "bakery-oven-preheat-program-staggers-dawn-batches": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bakery-oven-preheat-program-staggers-dawn-batches/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bakery-oven-preheat-program-staggers-dawn-batches/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bakery-oven-preheat-program-staggers-dawn-batches/"
-   ],
+   "errors": [],
    "fingerprint": "a7d97c867ce8cd8a",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A bakery oven preheat program that staggers dawn baking batches"
   },
   "bakery-oven-preheating-temperature-curve-before-morning-bread-shift": {
@@ -38463,15 +38448,12 @@
   },
   "blacksmith-quenches-garden-hoe-blade-oil": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/blacksmith-quenches-garden-hoe-blade-oil/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/blacksmith-quenches-garden-hoe-blade-oil/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/blacksmith-quenches-garden-hoe-blade-oil/"
-   ],
+   "errors": [],
    "fingerprint": "cf589e180479484f",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blacksmith quenches a garden hoe blade in oil"
   },
   "blacksmith-tools-colonial-mining-town-mechanical-trades-history-review": {
@@ -41207,15 +41189,12 @@
   },
   "bookbinders-sew-blank-leaves-repaired-novels-future-readers": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/bookbinders-sew-blank-leaves-repaired-novels-future-readers/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/bookbinders-sew-blank-leaves-repaired-novels-future-readers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/bookbinders-sew-blank-leaves-repaired-novels-future-readers/"
-   ],
+   "errors": [],
    "fingerprint": "c995b62f962d3ad0",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bookbinders sew blank leaves into repaired novels for future readers"
   },
   "bookbinders-sew-folded-signatures-on-a-wooden-sewing-frame": {
@@ -65970,28 +65949,22 @@
   },
   "clock-repairer-reads-scratched-initials-inside-watch-cases-microfiction": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/clock-repairer-reads-scratched-initials-inside-watch-cases-microfiction/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/clock-repairer-reads-scratched-initials-inside-watch-cases-microfiction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/clock-repairer-reads-scratched-initials-inside-watch-cases-microfiction/"
-   ],
+   "errors": [],
    "fingerprint": "9a7cd92836f7f36a",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A clock repairer reads scratched initials inside watch cases as microfiction"
   },
   "clock-repairers-borrowing-mainsprings-market-arcade": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/clock-repairers-borrowing-mainsprings-market-arcade/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/clock-repairers-borrowing-mainsprings-market-arcade/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/clock-repairers-borrowing-mainsprings-market-arcade/"
-   ],
+   "errors": [],
    "fingerprint": "71da276811224051",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clock repairers borrowing mainsprings across a market arcade"
   },
   "clock-repairers-listen-for-uneven-ticks-before-opening-brass-movements": {
@@ -77599,15 +77572,12 @@
   },
   "cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland/"
-   ],
+   "errors": [],
    "fingerprint": "bbb42b9e9dcb52f1",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cork oak bark harvesters strip trunks in a dry Mediterranean woodland"
   },
   "cornelio-penna-menina-morta-slavery-house": {
@@ -96062,15 +96032,12 @@
   },
   "dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge/"
-   ],
+   "errors": [],
    "fingerprint": "89b56e6e3f0f7485",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dune slack ponds refill after winter rain behind a shifting sand ridge"
   },
   "dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr": {
@@ -112423,15 +112390,12 @@
   },
   "farrier-trims-hooves-fitting-shoes-farm-horse": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/farrier-trims-hooves-fitting-shoes-farm-horse/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/farrier-trims-hooves-fitting-shoes-farm-horse/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/farrier-trims-hooves-fitting-shoes-farm-horse/"
-   ],
+   "errors": [],
    "fingerprint": "da5a07933181cb42",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Farrier trims hooves before fitting shoes on a farm horse"
   },
   "farriers-shoeing-draught-horses-in-a-forge-yard-at-first-light": {
@@ -116100,15 +116064,12 @@
   },
   "firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk/"
-   ],
+   "errors": [],
    "fingerprint": "d85c92f82971c5c0",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Firefly flashes synchronise across dark river meadows at summer dusk"
   },
   "firefly-lanterns-flash-species-code-luciferin": {
@@ -123419,15 +123380,12 @@
   },
   "fungal-networks-trade-nutrients-beneath-old-forest-floor-litter": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/fungal-networks-trade-nutrients-beneath-old-forest-floor-litter/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/fungal-networks-trade-nutrients-beneath-old-forest-floor-litter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/fungal-networks-trade-nutrients-beneath-old-forest-floor-litter/"
-   ],
+   "errors": [],
    "fingerprint": "332810343685379b",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fungal networks trade nutrients beneath old forest floor litter"
   },
   "fungi-decomposition-mycorrhizae-networks-and-forests": {
@@ -131785,15 +131743,12 @@
   },
   "grandmother-retells-river-flood-three-kitchen-objects": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/grandmother-retells-river-flood-three-kitchen-objects/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/grandmother-retells-river-flood-three-kitchen-objects/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/grandmother-retells-river-flood-three-kitchen-objects/"
-   ],
+   "errors": [],
    "fingerprint": "16da0d2491229217",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A grandmother retells the river flood through three kitchen objects"
   },
   "grandmother-sewing-machine-manual-inherited-reading-portuguese-review": {
@@ -167070,15 +167025,12 @@
   },
   "limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale/"
-   ],
+   "errors": [],
    "fingerprint": "44f612cb34656631",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Limestone pavement clints and grikes shelter rare plants above a dale"
   },
   "limestone-powder-neutralising-acid-mine-drainage-in-a-settling-pond": {
@@ -169170,15 +169122,12 @@
   },
   "locksmith-cuts-spare-key-worn-brass-original": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/locksmith-cuts-spare-key-worn-brass-original/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/locksmith-cuts-spare-key-worn-brass-original/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/locksmith-cuts-spare-key-worn-brass-original/"
-   ],
+   "errors": [],
    "fingerprint": "f8ffeac2ca02dd79",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Locksmith cuts a spare key from a worn brass original"
   },
   "locksmiths-answering-night-callouts-from-people-locked-out-at-home": {
@@ -187543,7 +187492,7 @@
   },
   "multiplication-table-loop-printing-rows-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
-   "checked_at": "2026-12-27T23:44:49Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "leaked placeholder: >undefined<"
@@ -219115,15 +219064,12 @@
   },
   "potter-wedges-recycled-clay-throwing-breakfast-bowls": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/potter-wedges-recycled-clay-throwing-breakfast-bowls/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/potter-wedges-recycled-clay-throwing-breakfast-bowls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/potter-wedges-recycled-clay-throwing-breakfast-bowls/"
-   ],
+   "errors": [],
    "fingerprint": "ceda153b2f4648eb",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Potter wedges recycled clay before throwing breakfast bowls"
   },
   "potters-wedging-clay-in-a-shared-studio-on-a-rainy-evening": {
@@ -222012,15 +221958,12 @@
   },
   "proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier/"
-   ],
+   "errors": [],
    "fingerprint": "0ac04aa1eac31fda",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Proglacial lake sediments record meltwater pulses below a retreating glacier"
   },
   "program-slicing-for-legacy-payroll-rule-audits-in-public-agencies": {
@@ -235814,15 +235757,12 @@
   },
   "retired-miners-guiding-visitors-closed-pit-village": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/retired-miners-guiding-visitors-closed-pit-village/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/retired-miners-guiding-visitors-closed-pit-village/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/retired-miners-guiding-visitors-closed-pit-village/"
-   ],
+   "errors": [],
    "fingerprint": "2cf2cece317909cf",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Retired miners guiding visitors through a closed pit village"
   },
   "retired-miners-running-a-repair-cafe-in-a-former-union-hall": {
@@ -249401,15 +249341,12 @@
   },
   "seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents/"
-   ],
+   "errors": [],
    "fingerprint": "58c38ae5fea1bc69",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seagrass meadows shelter young fish beneath shifting tidal currents"
   },
   "seagrass-meadows-wasting-disease-nutrient-loading": {
@@ -269993,15 +269930,12 @@
   },
   "street-sweeper-collects-discarded-theatre-tickets-city-diary": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/street-sweeper-collects-discarded-theatre-tickets-city-diary/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/street-sweeper-collects-discarded-theatre-tickets-city-diary/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/street-sweeper-collects-discarded-theatre-tickets-city-diary/"
-   ],
+   "errors": [],
    "fingerprint": "32fb71fc8ce4eafb",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A street sweeper collects discarded theatre tickets as a city diary"
   },
   "street-sweeper-dawn-rounds-and-the-invisible-cleaning-of-nightlife-streets": {
@@ -276037,15 +275971,12 @@
   },
   "tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:54:43Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts/"
-   ],
+   "errors": [],
    "fingerprint": "c236374e5a3996a4",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tardigrades survive drying inside rooftop moss and lichen crusts"
   },
   "target-acquisition-time-on-a-tractor-touchscreen-used-with-work-gloves": {

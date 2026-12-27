@@ -5,7 +5,7 @@ Reserva renomada: timeapi.io. Compara as duas; divergencia >120s = alerta,
 nao disparar geracao. Sem chave/token. Uso: relogio.py [--atraso-de ISO]
 [--vigia] devolve JSON: data, greenwich, brasil, dia_semana, fuso,
 timestamp, atraso_s, proxima_rodada, fonte, alerta_divergencia."""
-import json,sys,urllib.request
+import json,sys,time,urllib.request
 from datetime import datetime,timezone,timedelta
 from zoneinfo import ZoneInfo
 DIAS=["segunda-feira","terca-feira","quarta-feira","quinta-feira","sexta-feira","sabado","domingo"]
@@ -19,7 +19,11 @@ def fonte_principal():
 def fonte_reserva():
  d=json.loads(_get("https://timeapi.io/api/time/current/zone?timeZone=UTC"))
  return datetime.fromisoformat(d["dateTime"]).replace(tzinfo=timezone.utc).timestamp()
+_cache=[0,None]
 def agora():
+ if _cache[1] and time.monotonic()-_cache[0]<60: return _cache[1]
+ r=_agora_sem_cache(); _cache[0]=time.monotonic(); _cache[1]=r; return r
+def _agora_sem_cache():
  fonte="cloudflare"; alerta=False; div=None
  try: ts=fonte_principal()
  except Exception:
@@ -69,3 +73,8 @@ def vencendo(prazo_iso,dias_alerta=7):
  prazo=datetime.strptime(prazo_iso,"%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).timestamp()
  return {"prazo":prazo_iso,"restam_s":int(prazo-ts),"vencendo":prazo-ts<=dias_alerta*86400,
   "vencido":prazo<ts,"fonte":fonte,"alerta_divergencia":alerta}
+
+def agora_ts():
+ return agora()[0]
+def agora_dt(tz=timezone.utc):
+ return datetime.fromtimestamp(agora()[0],timezone.utc).astimezone(tz)

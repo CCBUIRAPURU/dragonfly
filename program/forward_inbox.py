@@ -1,4 +1,24 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/forward_inbox.py | TOP 9 e 12 virada e publicador | Auditor confere pelo TOP
+# Resumo: encaminha inbox para pasta ativa de 1 GB.
+# Partes e funcoes, linha exata:
+#   out linha 0046
+#   fetch_volumes linha 0054
+#   api linha 0069
+#   forward_file linha 0084
+#   decide linha 0107
+#   main linha 0120
+# Entrada: article-inbox.
+# Saida: paper na pasta ativa.
+# Quem chama: publish-articles.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly volume forwarding (Paulo 2026-12-26 17:10 America/Sao_Paulo,
 andradepsageral2@gmail.com).
 

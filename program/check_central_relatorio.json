@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:15:14 -03",
+  "gerado_em": "2026-12-26 23:19:52 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23673,
+    "catalogo_total": 23689,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19599
+    "restantes": 19611
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19599",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19611",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,25 +401,10 @@
       ]
     },
     {
-      "slug": "ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient",
-      "title": "Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500",
-      "title": "Brass Astrolabes and Astronomical Tables in Islamic and Latin Europe, 1000-1500",
+      "slug": "cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000",
+      "title": "Cururu and Siriri in Cuiabá: Riverine Festival Dance and Music in Mato Grosso, 1900-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,25 +416,40 @@
       "erros": []
     },
     {
-      "slug": "kanban-card-descriptions-english-acceptance-criteria-attachments-blockers",
-      "title": "Kanban Card Descriptions in English: Acceptance Criteria, Attachments and Blockers for Remote Boards",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/kanban-card-descriptions-english-acceptance-criteria-attachments-blockers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "amide-coupling-racemisation-during-peptide-synthesis-with-base-additives",
-      "title": "Amide coupling racemisation during peptide synthesis with base additives",
+      "slug": "diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change",
+      "title": "Diels Alder endo selectivity under Lewis acid catalysis and temperature change",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/amide-coupling-racemisation-during-peptide-synthesis-with-base-additives/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cavalo-marinho-pernambuco-folk-theatre-dance-1900-2000",
+      "title": "Cavalo-Marinho in Pernambuco: Folk Theatre, Dance and Sugarcane Country, 1900-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/cavalo-marinho-pernambuco-folk-theatre-dance-1900-2000/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shan-plateau-limestone-sinkholes-and-upland-tea-gardens-near-kalaw",
+      "title": "Shan plateau limestone sinkholes and upland tea gardens near Kalaw",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/shan-plateau-limestone-sinkholes-and-upland-tea-gardens-near-kalaw/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

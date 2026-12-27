@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:15:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:19:52 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23673
+- catalogo_total: 23689
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:15:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19599
+- restantes: 19611
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19599
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19611
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:15:14 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient
-- titulo: Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient/
-- erro: nenhum
-
-### PASS brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500
-- titulo: Brass Astrolabes and Astronomical Tables in Islamic and Latin Europe, 1000-1500
+### PASS cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000
+- titulo: Cururu and Siriri in Cuiabá: Riverine Festival Dance and Music in Mato Grosso, 1900-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500/
+- url: https://andradepsa.github.io/dragonfly-history/articles/cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000/
 - erro: nenhum
 
-### PASS kanban-card-descriptions-english-acceptance-criteria-attachments-blockers
-- titulo: Kanban Card Descriptions in English: Acceptance Criteria, Attachments and Blockers for Remote Boards
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/kanban-card-descriptions-english-acceptance-criteria-attachments-blockers/
-- erro: nenhum
-
-### PASS amide-coupling-racemisation-during-peptide-synthesis-with-base-additives
-- titulo: Amide coupling racemisation during peptide synthesis with base additives
+### PASS diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change
+- titulo: Diels Alder endo selectivity under Lewis acid catalysis and temperature change
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/amide-coupling-racemisation-during-peptide-synthesis-with-base-additives/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change/
+- erro: nenhum
+
+### PASS cavalo-marinho-pernambuco-folk-theatre-dance-1900-2000
+- titulo: Cavalo-Marinho in Pernambuco: Folk Theatre, Dance and Sugarcane Country, 1900-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/cavalo-marinho-pernambuco-folk-theatre-dance-1900-2000/
+- erro: nenhum
+
+### PASS shan-plateau-limestone-sinkholes-and-upland-tea-gardens-near-kalaw
+- titulo: Shan plateau limestone sinkholes and upland tea gardens near Kalaw
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/shan-plateau-limestone-sinkholes-and-upland-tea-gardens-near-kalaw/
 - erro: nenhum

@@ -1,4 +1,31 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/volume_flip.py | TOP 9 volume 1 GB | Auditor confere pelo TOP
+# Resumo: cria pasta nova e vira volume ao bater 1 GB.
+# Partes e funcoes, linha exata:
+#   entries linha 0068
+#   vol_num linha 0074
+#   flip linha 0079
+#   token linha 0104
+#   api linha 0110
+#   get_file linha 0128
+#   put_file linha 0135
+#   plan_files linha 0156
+#   ensure_repo linha 0200
+#   update_projects linha 0248
+#   real_sizes linha 0282
+#   test linha 0293
+#   main linha 0321
+# Entrada: volumes.json e tamanho.
+# Saida: pasta nova ativa.
+# Quem chama: volume-check.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly volume flip (Paulo 2026-12-24; correcao 2026-12-26 17:10
 America/Sao_Paulo, andradepsageral2@gmail.com).
 

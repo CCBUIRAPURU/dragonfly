@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24034,
+  "catalog_total": 24038,
   "checked_total": 23983,
-  "failed": 23634,
-  "passed": 349,
-  "remaining_never_checked": 51,
-  "updated_at": "2026-12-27T16:10:57Z"
+  "failed": 23609,
+  "passed": 374,
+  "remaining_never_checked": 55,
+  "updated_at": "2026-12-27T16:16:05Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -11868,15 +11868,12 @@
   },
   "alias-quer-dizer-ou-seja-melhor-dizendo-reformulation-correction-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/alias-quer-dizer-ou-seja-melhor-dizendo-reformulation-correction-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/alias-quer-dizer-ou-seja-melhor-dizendo-reformulation-correction-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/alias-quer-dizer-ou-seja-melhor-dizendo-reformulation-correction-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "d52ec98dd5619f42",
    "published_at": "2026-12-26T22:00:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "By the Way, I Mean, In Other Words, Rather: Reformulation Markers in Brazilian Portuguese"
   },
   "alib-linguistic-atlas-lexical-questionnaire": {
@@ -22144,15 +22141,12 @@
   },
   "armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals/"
-   ],
+   "errors": [],
    "fingerprint": "fde5235e15fd7344",
    "published_at": "2026-12-26T22:06:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One fungus across a forest: Armillaria genets, rhizomorph networks and genome stability"
   },
   "armoured-algal-thecal-plates-and-red-tide-toxin-production": {
@@ -32303,15 +32297,12 @@
   },
   "batrachochytrium-dendrobatidis-skin-electrolyte-threshold-thermal-window-defence-race": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/batrachochytrium-dendrobatidis-skin-electrolyte-threshold-thermal-window-defence-race/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/batrachochytrium-dendrobatidis-skin-electrolyte-threshold-thermal-window-defence-race/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/batrachochytrium-dendrobatidis-skin-electrolyte-threshold-thermal-window-defence-race/"
-   ],
+   "errors": [],
    "fingerprint": "e509bb2325af0ee4",
    "published_at": "2026-12-26T22:06:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Skin, salt and temperature: Batrachochytrium dendrobatidis as a threshold race in amphibians"
   },
   "battery-bank-autonomy-inverter-load-hours": {
@@ -60078,15 +60069,12 @@
   },
   "chegou-chegava-preterite-imperfect-narrative-aspect-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chegou-chegava-preterite-imperfect-narrative-aspect-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/chegou-chegava-preterite-imperfect-narrative-aspect-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/chegou-chegava-preterite-imperfect-narrative-aspect-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "1cc43f71dd84b1d6",
    "published_at": "2026-12-26T22:03:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ele chegou, ele chegava: preterite, imperfect, and narrative aspect in Portuguese"
   },
   "cheguei-tarde-and-the-subject-pronoun-portuguese-happily-drops": {
@@ -89985,15 +89973,12 @@
   },
   "deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/deve-ter-chegado-epistemic-dever-inference-evidence-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "ea71e97c998a01db",
    "published_at": "2026-12-26T22:03:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ele deve ter chegado: epistemic dever, inference, and evidence in Brazilian Portuguese"
   },
   "developer-accessibility-guidelines-and-audits-checklists-consultants-and-playtesting-with-di": {
@@ -94474,15 +94459,12 @@
   },
   "donkey-anaphora-strong-weak-readings-quantifier-homogeneity-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/donkey-anaphora-strong-weak-readings-quantifier-homogeneity-english/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/donkey-anaphora-strong-weak-readings-quantifier-homogeneity-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/donkey-anaphora-strong-weak-readings-quantifier-homogeneity-english/"
-   ],
+   "errors": [],
    "fingerprint": "b1283d8fd71e3840",
    "published_at": "2026-12-26T22:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Every Farmer Who Owns a Donkey: Strong and Weak Readings in English Donkey Anaphora"
   },
   "donne-batter-my-heart-holy-sonnet-violent-grace": {
@@ -111213,15 +111195,12 @@
   },
   "external-merge-sort-fan-in-threshold-pass-count-buffer-efficiency": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/external-merge-sort-fan-in-threshold-pass-count-buffer-efficiency/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/external-merge-sort-fan-in-threshold-pass-count-buffer-efficiency/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/external-merge-sort-fan-in-threshold-pass-count-buffer-efficiency/"
-   ],
+   "errors": [],
    "fingerprint": "8cace264fc379497",
    "published_at": "2026-12-26T21:58:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "External Merge Sort Fan-In at the Threshold: Pass Count, Buffer Efficiency, and the Cost of Rounding Down"
   },
   "external-merge-sort-with-replacement-selection-for-an-oversized-council-archive": {
@@ -122641,15 +122620,12 @@
   },
   "franklin-expedition-erebus-terror-inuit-testimony-wrecks-1845": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/franklin-expedition-erebus-terror-inuit-testimony-wrecks-1845/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/franklin-expedition-erebus-terror-inuit-testimony-wrecks-1845/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/franklin-expedition-erebus-terror-inuit-testimony-wrecks-1845/"
-   ],
+   "errors": [],
    "fingerprint": "88d63bd2796ee4e3",
    "published_at": "2026-12-26T21:59:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Franklin Expedition, 1845-1848: Ice, Inuit Testimony, the Victory Point Note, and the Wrecks of Erebus and Terror"
   },
   "frankly-and-honestly-at-the-start-of-podcast-answers-about-failure": {
@@ -162464,15 +162440,12 @@
   },
   "lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/lake-ice-road-thickness-bearing-capacity-vehicle-crossing-geography/"
-   ],
+   "errors": [],
    "fingerprint": "985d3bd75aea290a",
    "published_at": "2026-12-26T22:06:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How thick must the lake be: ice road thickness, bearing capacity and vehicle crossing thresholds"
   },
   "lake-poopo-desiccation-bolivia": {
@@ -179384,15 +179357,12 @@
   },
   "meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "97f68ff14ab3170c",
    "published_at": "2026-12-26T21:59:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "More Than the Meal: Doorstep Checks, Nutrition and Loneliness in Meals on Wheels"
   },
   "mean-curvature-motion-and-shrinking-spheres-under-surface-tension-forces": {
@@ -193180,15 +193150,12 @@
   },
   "nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/nem-sequer-nem-nem-negative-additive-focus-scalar-endpoint-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "5cfe42bde32bb07a",
    "published_at": "2026-12-26T22:00:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Not Even the Director Knew: Nem, Nem Sequer, and the Denied Endpoint in Brazilian Portuguese"
   },
   "nem-tanto-and-the-praise-trimmed-back-to-a-fair-size": {
@@ -193811,15 +193778,12 @@
   },
   "neutron-reflectometry-scattering-length-density-kiessig-fringes-critical-edge-thin-films": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-reflectometry-scattering-length-density-kiessig-fringes-critical-edge-thin-films/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/neutron-reflectometry-scattering-length-density-kiessig-fringes-critical-edge-thin-films/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/neutron-reflectometry-scattering-length-density-kiessig-fringes-critical-edge-thin-films/"
-   ],
+   "errors": [],
    "fingerprint": "5db7ba28a701940b",
    "published_at": "2026-12-26T22:06:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neutron Reflectometry of Thin Films: Scattering Length Density, Kiessig Fringes and the Critical Edge"
   },
   "neutron-star-crust-cooling-after-accretion-outbursts-in-transient-binaries": {
@@ -219384,15 +219348,12 @@
   },
   "pool-weir-fish-pass-drop-height-velocity-energy-dissipation-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/pool-weir-fish-pass-drop-height-velocity-energy-dissipation-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/pool-weir-fish-pass-drop-height-velocity-energy-dissipation-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/pool-weir-fish-pass-drop-height-velocity-energy-dissipation-geography/"
-   ],
+   "errors": [],
    "fingerprint": "df9101e6ed451ca9",
    "published_at": "2026-12-26T22:06:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How high should each step be: pool drop height, velocity and energy dissipation in fish passes"
   },
   "pop-song-chorus-repetition-english-hooks-memory-singalong": {
@@ -224869,15 +224830,12 @@
   },
   "propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/propane-dehydrogenation-equilibrium-conversion-selectivity-recycle-heat-duty-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "4d117712da6b880c",
    "published_at": "2026-12-26T22:00:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Equilibrium Conversion, Selectivity and Recycle Heat Duty in Propane Dehydrogenation to Propylene"
   },
   "propane-dehydrogenation-over-platinum-tin-alumina-and-coke-growth": {
@@ -250323,15 +250281,12 @@
   },
   "school-uniform-bank-exchange-stigma-growth-cost-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-uniform-bank-exchange-stigma-growth-cost-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/school-uniform-bank-exchange-stigma-growth-cost-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/school-uniform-bank-exchange-stigma-growth-cost-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "89aeac7ab60f0871",
    "published_at": "2026-12-26T21:59:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Blazer Rail: School Uniform Banks, Stigma and the Cost of Growing Up"
   },
   "school-uniform-costs-logo-requirements-poverty-marked-gates": {
@@ -268780,15 +268735,12 @@
   },
   "spray-load-alternation-affectedness-holistic-coverage-english-argument-structure": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/spray-load-alternation-affectedness-holistic-coverage-english-argument-structure/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/spray-load-alternation-affectedness-holistic-coverage-english-argument-structure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/spray-load-alternation-affectedness-holistic-coverage-english-argument-structure/"
-   ],
+   "errors": [],
    "fingerprint": "0c0b2eb3c0338d16",
    "published_at": "2026-12-26T22:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spray the Wall or Spray Paint on It: Affectedness and the English Spray Load Alternation"
   },
   "spring-peeper-choruses-freeze-tolerance": {
@@ -269538,15 +269490,12 @@
   },
   "staircase-nim-odd-steps-cold-positions-winning-moves-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/staircase-nim-odd-steps-cold-positions-winning-moves-census/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/staircase-nim-odd-steps-cold-positions-winning-moves-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/staircase-nim-odd-steps-cold-positions-winning-moves-census/"
-   ],
+   "errors": [],
    "fingerprint": "62d3472892c0b896",
    "published_at": "2026-12-26T22:06:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Staircase Nim and the odd steps: exact cold-position census, winning-move scarcity and the irrelevant even piles"
   },
   "staircase-riser-tread-comfort-rule-renovation": {
@@ -269733,15 +269682,12 @@
   },
   "standard-playing-card-deck-five-card-hand-category-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/standard-playing-card-deck-five-card-hand-category-census/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/standard-playing-card-deck-five-card-hand-category-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/standard-playing-card-deck-five-card-hand-category-census/"
-   ],
+   "errors": [],
    "fingerprint": "7a58dae7ace886b1",
    "published_at": "2026-12-26T22:06:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two million hands sorted: standard deck five card poker category census"
   },
   "standard-young-tableaux-hook-length-census-fifteen-cells": {
@@ -273407,15 +273353,12 @@
   },
   "stride-prefetcher-confidence-threshold-degree-coverage-traffic-timeliness": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetcher-confidence-threshold-degree-coverage-traffic-timeliness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetcher-confidence-threshold-degree-coverage-traffic-timeliness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/stride-prefetcher-confidence-threshold-degree-coverage-traffic-timeliness/"
-   ],
+   "errors": [],
    "fingerprint": "7c0fe8117f9908ad",
    "published_at": "2026-12-26T21:58:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stride Prefetcher Confidence Threshold and Degree: Coverage, Traffic, and the Timeliness Axis"
   },
   "striga-hermonthica-strigolactones": {
@@ -278592,15 +278535,12 @@
   },
   "tambora-eruption-1815-year-without-summer-famine-climate": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tambora-eruption-1815-year-without-summer-famine-climate/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tambora-eruption-1815-year-without-summer-famine-climate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tambora-eruption-1815-year-without-summer-famine-climate/"
-   ],
+   "errors": [],
    "fingerprint": "e8263ddcc6eb90e2",
    "published_at": "2026-12-26T21:59:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tambora 1815 and the Year Without a Summer: Eruption, Climate Shock, Famine, and Social Response"
   },
   "tambu-school-hunger-and-nyasha-rebellion-in-nervous-conditions": {
@@ -280604,15 +280544,12 @@
   },
   "telephone-keypad-letter-mapping-t9-combination-ambiguity-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/telephone-keypad-letter-mapping-t9-combination-ambiguity-census/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/telephone-keypad-letter-mapping-t9-combination-ambiguity-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/telephone-keypad-letter-mapping-t9-combination-ambiguity-census/"
-   ],
+   "errors": [],
    "fingerprint": "02203d1f5ad3cb18",
    "published_at": "2026-12-26T22:06:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Good, home, gone or hood: telephone keypad letters and T9 ambiguity census"
   },
   "telephone-operators-switchboards-and-voices-connecting-a-town": {
@@ -282070,15 +282007,12 @@
   },
   "tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase/"
-   ],
+   "errors": [],
    "fingerprint": "96022a9a1b6994b2",
    "published_at": "2026-12-26T22:06:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two genomes in one cell: Tetrahymena thermophila, scan RNAs and programmed DNA elimination"
   },
   "tetramethylammonium-hydroxide-development-contrast-in-photoresist-lithography": {
@@ -286575,15 +286509,12 @@
   },
   "time-bank-hour-credits-reciprocity-co-production-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/time-bank-hour-credits-reciprocity-co-production-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/time-bank-hour-credits-reciprocity-co-production-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/time-bank-hour-credits-reciprocity-co-production-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "eb3dcf7a32054c7e",
    "published_at": "2026-12-26T22:02:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An Hour for an Hour: Time Bank Credits, Reciprocity and Co-Production in Neighbourhood Exchange"
   },
   "time-bank-members-exchanging-hours-instead-of-money": {
@@ -290902,15 +290833,12 @@
   },
   "treblecross-strip-three-in-a-row-cold-lengths-period-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/treblecross-strip-three-in-a-row-cold-lengths-period-census/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/treblecross-strip-three-in-a-row-cold-lengths-period-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/treblecross-strip-three-in-a-row-cold-lengths-period-census/"
-   ],
+   "errors": [],
    "fingerprint": "dac0ec348fa7566e",
    "published_at": "2026-12-26T22:00:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Treblecross Strip Three in a Row: Cold Lengths, Period Thirty-Four and Winning Openings Census"
   },
   "trebuchet-counterweight-arm-ratio-and-projectile-release-angle": {
@@ -297413,15 +297341,12 @@
   },
   "vasa-warship-stockholm-1628-stability-salvage-conservation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vasa-warship-stockholm-1628-stability-salvage-conservation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T16:16:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/vasa-warship-stockholm-1628-stability-salvage-conservation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/vasa-warship-stockholm-1628-stability-salvage-conservation/"
-   ],
+   "errors": [],
    "fingerprint": "7a796eed24b0c130",
    "published_at": "2026-12-26T21:59:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Vasa Warship at Stockholm, 1628: Stability, Royal Ambition, Salvage, and Conservation of a Seventeenth-Century Hull"
   },
   "vatican-city-and-lateran-treaty": {

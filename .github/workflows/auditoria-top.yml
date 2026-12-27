@@ -1,7 +1,7 @@
 # Auditor 1 ate Auditor 20 padrao NASA/SCRUB (Paulo, 2026-12-27): Auditor N confere TOP N,
 # 3 conferencias proprias, somente leitura, sem gastar token de IA, TOP 20 corretor dedicado pelo Auditor 21.
 # Relatorio so em erro real novo, na pasta "TOP Relatorios". Sem erro, nenhum relatorio.
-name: Auditor 1 a 23
+name: Auditor 1 a 34 nivel administrador, sem chamar Cloudflare
 on:
   schedule:
     - cron: '37 */6 * * *'
@@ -21,6 +21,7 @@ jobs:
         with:
           sparse-checkout: |
             program
+            .github/workflows
             TOP Relatorios
             resolver-map.json
             resolve-map.json

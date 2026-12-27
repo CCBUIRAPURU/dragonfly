@@ -1088,3 +1088,16 @@ Teste dois sentidos: bom passa, duplicado, orfao, destino errado e
 backup divergente barram.
 
 Quem fez: andradepsageral2@gmail.com.
+
+Analise profunda da pasta dos identificadores, 2026-12-27 09:15: erros
+possiveis conferidos um por um. Codigo malformado, campo code diferente
+da chave, URL sem https, slug da URL diferente do registro, disciplina
+diferente do repositorio de destino, destino fly/articles, URL duplicada,
+paper orfao num mapa so, backup divergente ou velho, copia do resolvedor
+publico atrasada, codigo legado sem destino, titulo ou disciplina vazios.
+Correcao recursiva: Auditor 23 barra formato, campo, slug, disciplina e
+destino errados com prova; backup velho se regenera pelo programa do
+TOP 8, nunca na mao; copia publica atrasada e atraso declarado, nao erro
+do mapa central; registro de link fora de paper nao e orfao. Verificacao
+depois: bom passa, cada ruim barra, rodada verde. Erros conhecidos desta
+pasta: zero depois do backup regenerado.

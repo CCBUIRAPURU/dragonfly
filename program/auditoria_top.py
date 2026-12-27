@@ -700,8 +700,17 @@ def veredito_codigos(rmap, amap, backup):
     dup = len(urls) - len(set(urls))
     orfaos = [k for k, v in amap.items() if isinstance(v, dict) and rmap.get(k) != v.get("url")]
     fly = [k for k, v in amap.items() if isinstance(v, dict) and "/fly/articles/" in str(v.get("url"))]
-    c1 = (False, f"{len(fly)} codigos para fly/articles 404") if fly else \
-         (True, f"codigo e URL juntos em {len(amap)} registros, nenhum fly/articles")
+    disc = dict(DISC); ruins = []
+    for k, v in amap.items():
+        if not isinstance(v, dict): ruins.append(k); continue
+        url = str(v.get("url") or "")
+        if not re.fullmatch(r"[A-Za-z0-9]{12}", str(k)): ruins.append(k)
+        if str(v.get("code") or "").replace("Dragonfly-", "") not in ("", str(k)): ruins.append(k)
+        if not url.startswith("https://"): ruins.append(k)
+        m = re.fullmatch(r"https://andradepsa\.github\.io/dragonfly-([^/]+)/articles/([^/]+)/", url)
+        if "/articles/" in url and (not m or disc.get(v.get("discipline")) != m.group(1)): ruins.append(k)
+    c1 = (False, f"{len(fly)} fly/articles, {len(set(ruins))} formato/campo/disciplina errados") if fly or ruins else \
+         (True, f"codigo e URL juntos em {len(amap)} registros, formato e disciplina certos")
     c2 = (False, f"URL duplicada {dup}, paper orfao ou divergente {len(orfaos)}") if dup or orfaos else \
          (True, "mesmo codigo mesma URL, sem duplicado, sem orfao de paper")
     if backup:
@@ -879,11 +888,13 @@ def self_test():
     assert veredito_stats([5], True, "Home Statistics ORCID Lattes")[0][1] is False
     assert veredito_stats([15], True, "Home")[2][1] is False
     _u = "https://andradepsa.github.io/dragonfly-game/articles/x/"
-    assert all(v is True for _, v, _ in veredito_codigos({"A": _u}, {"A": {"url": _u}}, [{"code": "A", "url": _u}]))
+    assert all(v is True for _, v, _ in veredito_codigos({"ABC123456789": _u}, {"ABC123456789": {"code": "ABC123456789", "discipline": "Game", "url": _u}}, [{"code": "ABC123456789", "url": _u}]))
     assert veredito_codigos({"A": _u, "B": _u}, {"A": {"url": _u}, "B": {"url": _u}}, [])[1][1] is False
     assert veredito_codigos({}, {"A": {"url": _u}}, [])[1][1] is False
     assert veredito_codigos({"A": _u}, {"A": {"url": "https://andradepsa.github.io/fly/articles/x/"}}, [])[0][1] is False
     assert veredito_codigos({"A": _u}, {"A": {"url": _u}}, [{"code": "A", "url": _u + "y/"}])[2][1] is False
+    assert veredito_codigos({"ABC123456789": _u}, {"ABC123456789": {"code": "OUTRO1234567", "discipline": "Game", "url": _u}}, [])[0][1] is False
+    assert veredito_codigos({"ABC123456789": _u}, {"ABC123456789": {"code": "ABC123456789", "discipline": "History", "url": _u}}, [])[0][1] is False
     print("self-test OK: bom passa, ruim barra, repetido nao duplica, DOI cortado pega, calar so com motivo")
     return 0
 

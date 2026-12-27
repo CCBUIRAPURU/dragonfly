@@ -1,3 +1,150 @@
 {
- "3": "88246407742ecaf9"
+ "3": "88246407742ecaf9",
+ "contadores": {
+  "codigos": 34829,
+  "papers": 23977
+ },
+ "erros": {
+  "04371af040a44413": {
+   "primeiro": "2026-12-27",
+   "regra": "codigo-propria-pagina",
+   "top": 19,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "3b4a2a4a2de4af2a": {
+   "primeiro": "2026-12-27",
+   "regra": "verificador-rodada",
+   "top": 3,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "963a68a1a22a521b": {
+   "primeiro": "2026-12-27",
+   "regra": "pages-fecha",
+   "top": 12,
+   "ultimo_relatorio": "2026-12-27"
+  }
+ },
+ "impressao": "620af0ea3bf391d0883a0012bbd7edfa9f6bfde97cbb262adf25d2304eeb1c9a",
+ "impressao_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+ "quarentena": {
+  "194aefc610d7467d": {
+   "regra": "bom-passa",
+   "top": 17
+  },
+  "19a9f05d64702a92": {
+   "regra": "sem-reserva-dependente",
+   "top": 10
+  },
+  "9159e675429133b8": {
+   "regra": "cota-dependente",
+   "top": 11
+  },
+  "cc3736706a7208ed": {
+   "regra": "generica-barra",
+   "top": 17
+  }
+ },
+ "resumo": {
+  "1": [
+   true,
+   true,
+   true
+  ],
+  "10": [
+   true,
+   true,
+   null
+  ],
+  "11": [
+   true,
+   true,
+   null
+  ],
+  "12": [
+   true,
+   false,
+   true
+  ],
+  "13": [
+   true,
+   true,
+   true
+  ],
+  "14": [
+   true,
+   true,
+   true
+  ],
+  "15": [
+   true,
+   true,
+   true
+  ],
+  "16": [
+   true,
+   true,
+   true
+  ],
+  "17": [
+   true,
+   null,
+   null
+  ],
+  "18": [
+   true,
+   true,
+   true
+  ],
+  "19": [
+   true,
+   true,
+   false
+  ],
+  "2": [
+   true,
+   true,
+   true
+  ],
+  "20": [
+   true,
+   true,
+   true
+  ],
+  "3": [
+   false,
+   true,
+   true
+  ],
+  "4": [
+   true,
+   true,
+   true
+  ],
+  "5": [
+   true,
+   true,
+   true
+  ],
+  "6": [
+   true,
+   true,
+   true
+  ],
+  "7": [
+   true,
+   true,
+   true
+  ],
+  "8": [
+   true,
+   true,
+   true
+  ],
+  "9": [
+   true,
+   true,
+   true
+  ]
+ },
+ "versao": "2026-12-27-0524-auditoria-nasa-1"
 }

@@ -569,9 +569,9 @@ var t=setInterval(function(){{i.value=s.slice(0,++n);if(n>=s.length){{clearInter
 stats_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name}: Paper Statistics</title>
 <meta name="description" content="Papers published today and total papers published on {name}.">
-<link rel="canonical" href="{base}stats.html">
+<link rel="canonical" href="https://andradepsa.github.io/fly/stats.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra_for(base + "stats.html", name + ": Paper Statistics", "Papers published today and total papers published on " + name + ".")}
+{head_extra_for("https://andradepsa.github.io/fly/stats.html", name + ": Paper Statistics", "Papers published today and total papers published on " + name + ".")}
 <style>{CSS}.cards{{display:flex;flex-wrap:wrap;gap:12px}}.card{{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;min-width:180px}}.card b{{font-size:1.8em;color:var(--gold);display:block}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}table{{border-collapse:collapse;width:100%;margin:8px 0 16px}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{color:var(--gold);font-weight:700}}</style></head>
 <body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}: Paper Statistics</h1><p>Papers published today and total papers on the site, updated automatically.</p></header>
 {nav}<main id="main">

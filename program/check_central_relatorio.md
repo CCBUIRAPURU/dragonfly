@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 19:19:54 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 19:30:12 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24250
+- catalogo_total: 24253
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 19:19:54 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 23021
+- restantes: 23000
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23021
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23000
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -28,146 +28,146 @@ Data/hora: 2026-12-27 19:19:54 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/
 - erro: raw/unrendered formula marker: raw LaTeX command
 
-### PASS cell-broadcast-emergency-alerts-warning-message-comprehension-action
-- titulo: The siren in the pocket: cell broadcast alerts, warning words and public action
+### PASS public-defibrillators-aed-placement-registration-readiness-chain
+- titulo: The cabinet is not the rescue: public defibrillators, registration, readiness and the chain of survival
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cell-broadcast-emergency-alerts-warning-message-comprehension-action/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-defibrillators-aed-placement-registration-readiness-chain/
 - erro: nenhum
 
-### PASS lost-property-offices-transit-recovery-identification-retention
-- titulo: The umbrella in the depot: lost property, identification and reunion on public transport
+### PASS lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy
+- titulo: Knowing it is a dream: lucid dreaming, moral responsibility and rehearsal of character
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy/
+- erro: nenhum
+
+### PASS street-addressing-house-numbers-postal-codes-register
+- titulo: Finding the right door: street names, house numbers, postal codes and the address register
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/lost-property-offices-transit-recovery-identification-retention/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/street-addressing-house-numbers-postal-codes-register/
 - erro: nenhum
 
-### PASS young-street-trees-watering-survival-inventory-stewardship
-- titulo: A tree planted is not a tree grown: watering, inventory and survival of young street trees
+### PASS seed-libraries-lending-return-germination-local-varieties
+- titulo: Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/young-street-trees-watering-survival-inventory-stewardship/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-libraries-lending-return-germination-local-varieties/
 - erro: nenhum
 
-### PASS b-tree-fanout-height-page-size-update-cost-scale
-- titulo: Fanout matched to the transfer unit: B-tree height, page size and update cost across scale
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-height-page-size-update-cost-scale/
+### PASS island-ferry-timetable-frequency-mainland-access-thresholds-geography
+- titulo: The last boat home: ferry frequency, waiting time and mainland access thresholds
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/island-ferry-timetable-frequency-mainland-access-thresholds-geography/
 - erro: nenhum
 
-### PASS schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration
-- titulo: Material, address and timing: Schmidtea mediterranea neoblast pluripotency and muscle positional information in regeneration
+### PASS urban-allotment-plot-size-waiting-list-food-access-geography
+- titulo: How big should a plot be: allotment size, waiting lists and urban food access
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/urban-allotment-plot-size-waiting-list-food-access-geography/
+- erro: nenhum
+
+### PASS adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer
+- titulo: Drying, shattering and repairing the genome: desiccation and DNA repair in Adineta vaga
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer/
 - erro: nenhum
 
-### PASS wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement
-- titulo: A selfish drive against dengue: Wolbachia cytoplasmic incompatibility, cifA cifB and Aedes aegypti replacement
+### PASS symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt
+- titulo: Melting snow with mitochondrial heat: thermoregulation and alternative oxidase in Symplocarpus foetidus
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt/
 - erro: nenhum
 
-### PASS attention-as-moral-perception-weil-murdoch-distraction-philosophy
-- titulo: Attention as generosity and capture: Weil, Murdoch and the ethics of seeing
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/attention-as-moral-perception-weil-murdoch-distraction-philosophy/
-- erro: nenhum
-
-### PASS nostalgia-collective-memory-historical-truth-home-philosophy
-- titulo: The grammar of home: nostalgia, collective memory and historical truth
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-collective-memory-historical-truth-home-philosophy/
-- erro: nenhum
-
-### PASS ulysses-contracts-future-self-autonomy-binding-philosophy
-- titulo: The rope that knows when to let go: Ulysses contracts, future selves and autonomy across time
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ulysses-contracts-future-self-autonomy-binding-philosophy/
-- erro: nenhum
-
-### PASS offensive-humor-jokes-moral-responsibility-teller-listener-philosophy
-- titulo: Just a joke? Offensive humor, moral responsibility and the ethics of laughing
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/offensive-humor-jokes-moral-responsibility-teller-listener-philosophy/
-- erro: nenhum
-
-### PASS kv-cache-block-size-internal-fragmentation-prefix-sharing
-- titulo: Block size is a capacity decision: KV-cache internal fragmentation, prefix sharing and block-table cost in large language model serving
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kv-cache-block-size-internal-fragmentation-prefix-sharing/
-- erro: nenhum
-
-### PASS records-random-permutations-left-to-right-maxima-stirling-distribution
-- titulo: Records arrive logarithmically: exact distribution of left-to-right maxima in random permutations
+### PASS alternating-sign-matrices-refined-enumeration-first-row-minus-ones
+- titulo: Beyond permutations: refined enumeration and minus-one counts in alternating sign matrices
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/records-random-permutations-left-to-right-maxima-stirling-distribution/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alternating-sign-matrices-refined-enumeration-first-row-minus-ones/
 - erro: nenhum
 
-### PASS town-criers-bellmen-oyez-public-information-england-1540-1914
-- titulo: Oyez in the market place: town criers, bellmen and public information in England, 1540-1914
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/town-criers-bellmen-oyez-public-information-england-1540-1914/
-- erro: nenhum
-
-### PASS loading-bay-number-occupancy-kerb-allocation-urban-freight-geography
-- titulo: How many bays are enough? Loading-bay occupancy, walking distance and kerb allocation
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/loading-bay-number-occupancy-kerb-allocation-urban-freight-geography/
-- erro: nenhum
-
-### PASS snow-fence-height-porosity-setback-road-drift-control-geography
-- titulo: Where the drift should stop: snow-fence height, porosity and setback for rural roads
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/snow-fence-height-porosity-setback-road-drift-control-geography/
-- erro: nenhum
-
-### PASS sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard
-- titulo: The sound of dispossession: broken string, axes and sale in The Cherry Orchard
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard/
-- erro: nenhum
-
-### PASS iodine-clock-production-scavenging-starch-reporting-kinetics
-- titulo: The iodine clock as production, scavenging and starch reporting: kinetics of a delayed blue flash
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/iodine-clock-production-scavenging-starch-reporting-kinetics/
-- erro: nenhum
-
-### PASS community-noticeboard-pinning-expiry-custodianship-trust-sociology
-- titulo: Pinning, expiry and custodianship: trust on the community noticeboard
+### PASS cemetery-grave-tending-tenure-expression-care-sociology
+- titulo: Tenure, expression and care: governing remembrance in the municipal cemetery
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/community-noticeboard-pinning-expiry-custodianship-trust-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cemetery-grave-tending-tenure-expression-care-sociology/
 - erro: nenhum
 
-### PASS pressure-cooker-regulator-weight-vent-pressure-saturation-temperature
-- titulo: The dancing weight: pressure cooker regulator mass, vent area and boiling temperature
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/pressure-cooker-regulator-weight-vent-pressure-saturation-temperature/
+### PASS preserved-indecision-fascicles-variants-emily-dickinson-manuscripts
+- titulo: Preserved indecision: fascicles and variants in Emily Dickinson
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/preserved-indecision-fascicles-variants-emily-dickinson-manuscripts/
 - erro: nenhum
 
-### PASS erasure-coding-stripe-shape-overhead-repair-loss-probability
-- titulo: Stripe shape before overhead: erasure coding repair fan-in, tolerance and data-loss probability
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/erasure-coding-stripe-shape-overhead-repair-loss-probability/
+### PASS spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry
+- titulo: Deep Tread, Old Rubber: Auditing a Spare Tyre by Date Code, Heat and Ozone Before an Emergency
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry/
 - erro: nenhum
 
-### PASS bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design
-- titulo: Casting the note: bell founding, mould drying, bronze tin ratio and partial tuning in a game
+### PASS fog-net-mesh-density-wind-direction-spacing-village-water-game-design
+- titulo: Catching a cloud: fog net mesh density, wind direction and spacing in a village water game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/fog-net-mesh-density-wind-direction-spacing-village-water-game-design/
 - erro: nenhum
 
-### PASS seven-riffle-shuffles-cutoff-total-variation-rising-sequences
-- titulo: What seven riffle shuffles really do: cutoff, rising sequences and total variation
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/seven-riffle-shuffles-cutoff-total-variation-rising-sequences/
+### PASS grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design
+- titulo: The right air: grain silo aeration, equilibrium moisture and hot-spot spoilage in a storage game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design/
 - erro: nenhum
 
-### PASS medicinal-leech-collectors-global-trade-wetlands-depletion
-- titulo: Pearls from the pond: medicinal leech collectors, global trade and wetland depletion
+### PASS key-handover-message-thread-infinitive-confirmation-custody-portuguese
+- titulo: Deliver the Keys by Six: Infinitive, Commitment and Confirmation in a Portuguese Work Message Thread
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/key-handover-message-thread-infinitive-confirmation-custody-portuguese/
+- erro: nenhum
+
+### PASS three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography
+- titulo: Three Signs, One Locked Door: Midnight Pharmacy Rotas and Temporal Access from the Periphery
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography/
+- erro: nenhum
+
+### PASS bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese
+- titulo: Cachorro é mamífero: bare singular generics and kind reference in Brazilian Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese/
+- erro: nenhum
+
+### PASS existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese
+- titulo: Tem or há: existential presentation, register and agreement in Brazilian Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese/
+- erro: nenhum
+
+### PASS narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer
+- titulo: Hearing the same voice on the same topic: narrow listening, repetition and comprehension transfer in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer/
+- erro: nenhum
+
+### PASS pragmatic-request-mitigation-downgraders-grounders-english-appropriateness
+- titulo: Asking without imposing: pragmatic request mitigation, downgraders and grounders in English appropriateness
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pragmatic-request-mitigation-downgraders-grounders-english-appropriateness/
+- erro: nenhum
+
+### PASS photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing
+- titulo: The bath that makes silver permanent: thiosulfate fixer, silver halide complexes and archival washing
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing/
+- erro: nenhum
+
+### PASS adhesive-tape-peel-angle-speed-kendall-force-removal
+- titulo: Fold it back and go slow: peel angle, speed and Kendall force in adhesive tape removal
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/adhesive-tape-peel-angle-speed-kendall-force-removal/
+- erro: nenhum
+
+### PASS knocker-uppers-paid-waking-industrial-britain-time-discipline
+- titulo: Knocked up at dawn: knocker-uppers, paid waking and time discipline in industrial Britain
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/medicinal-leech-collectors-global-trade-wetlands-depletion/
+- url: https://andradepsa.github.io/dragonfly-history/articles/knocker-uppers-paid-waking-industrial-britain-time-discipline/
 - erro: nenhum
 
-### PASS thames-mudlarks-foreshore-scrap-heritage-permits-london
-- titulo: From coal to context: Thames mudlarks, foreshore scrap and licensed heritage in London
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/thames-mudlarks-foreshore-scrap-heritage-permits-london/
+### PASS coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography
+- titulo: How many doors in a dune: boardwalk access spacing, trampling and vegetation recovery
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography/
 - erro: nenhum

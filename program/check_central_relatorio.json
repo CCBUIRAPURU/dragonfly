@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 19:19:54 -03",
+  "gerado_em": "2026-12-27 19:30:12 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24250,
+    "catalogo_total": 24253,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 24,
     "falharam": 1,
-    "restantes": 23021
+    "restantes": 23000
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 23021",
+    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 23000",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -40,10 +40,10 @@
       ]
     },
     {
-      "slug": "cell-broadcast-emergency-alerts-warning-message-comprehension-action",
-      "title": "The siren in the pocket: cell broadcast alerts, warning words and public action",
+      "slug": "public-defibrillators-aed-placement-registration-readiness-chain",
+      "title": "The cabinet is not the rescue: public defibrillators, registration, readiness and the chain of survival",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cell-broadcast-emergency-alerts-warning-message-comprehension-action/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-defibrillators-aed-placement-registration-readiness-chain/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -55,10 +55,25 @@
       "erros": []
     },
     {
-      "slug": "lost-property-offices-transit-recovery-identification-retention",
-      "title": "The umbrella in the depot: lost property, identification and reunion on public transport",
+      "slug": "lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy",
+      "title": "Knowing it is a dream: lucid dreaming, moral responsibility and rehearsal of character",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "street-addressing-house-numbers-postal-codes-register",
+      "title": "Finding the right door: street names, house numbers, postal codes and the address register",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lost-property-offices-transit-recovery-identification-retention/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/street-addressing-house-numbers-postal-codes-register/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -70,10 +85,10 @@
       "erros": []
     },
     {
-      "slug": "young-street-trees-watering-survival-inventory-stewardship",
-      "title": "A tree planted is not a tree grown: watering, inventory and survival of young street trees",
+      "slug": "seed-libraries-lending-return-germination-local-varieties",
+      "title": "Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/young-street-trees-watering-survival-inventory-stewardship/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-libraries-lending-return-germination-local-varieties/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -85,10 +100,10 @@
       "erros": []
     },
     {
-      "slug": "b-tree-fanout-height-page-size-update-cost-scale",
-      "title": "Fanout matched to the transfer unit: B-tree height, page size and update cost across scale",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-height-page-size-update-cost-scale/",
+      "slug": "island-ferry-timetable-frequency-mainland-access-thresholds-geography",
+      "title": "The last boat home: ferry frequency, waiting time and mainland access thresholds",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/island-ferry-timetable-frequency-mainland-access-thresholds-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -100,10 +115,25 @@
       "erros": []
     },
     {
-      "slug": "schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration",
-      "title": "Material, address and timing: Schmidtea mediterranea neoblast pluripotency and muscle positional information in regeneration",
+      "slug": "urban-allotment-plot-size-waiting-list-food-access-geography",
+      "title": "How big should a plot be: allotment size, waiting lists and urban food access",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/urban-allotment-plot-size-waiting-list-food-access-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer",
+      "title": "Drying, shattering and repairing the genome: desiccation and DNA repair in Adineta vaga",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -115,10 +145,10 @@
       "erros": []
     },
     {
-      "slug": "wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement",
-      "title": "A selfish drive against dengue: Wolbachia cytoplasmic incompatibility, cifA cifB and Aedes aegypti replacement",
+      "slug": "symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt",
+      "title": "Melting snow with mitochondrial heat: thermoregulation and alternative oxidase in Symplocarpus foetidus",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -130,85 +160,10 @@
       "erros": []
     },
     {
-      "slug": "attention-as-moral-perception-weil-murdoch-distraction-philosophy",
-      "title": "Attention as generosity and capture: Weil, Murdoch and the ethics of seeing",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/attention-as-moral-perception-weil-murdoch-distraction-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nostalgia-collective-memory-historical-truth-home-philosophy",
-      "title": "The grammar of home: nostalgia, collective memory and historical truth",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-collective-memory-historical-truth-home-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ulysses-contracts-future-self-autonomy-binding-philosophy",
-      "title": "The rope that knows when to let go: Ulysses contracts, future selves and autonomy across time",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ulysses-contracts-future-self-autonomy-binding-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "offensive-humor-jokes-moral-responsibility-teller-listener-philosophy",
-      "title": "Just a joke? Offensive humor, moral responsibility and the ethics of laughing",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/offensive-humor-jokes-moral-responsibility-teller-listener-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kv-cache-block-size-internal-fragmentation-prefix-sharing",
-      "title": "Block size is a capacity decision: KV-cache internal fragmentation, prefix sharing and block-table cost in large language model serving",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kv-cache-block-size-internal-fragmentation-prefix-sharing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "records-random-permutations-left-to-right-maxima-stirling-distribution",
-      "title": "Records arrive logarithmically: exact distribution of left-to-right maxima in random permutations",
+      "slug": "alternating-sign-matrices-refined-enumeration-first-row-minus-ones",
+      "title": "Beyond permutations: refined enumeration and minus-one counts in alternating sign matrices",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/records-random-permutations-left-to-right-maxima-stirling-distribution/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/alternating-sign-matrices-refined-enumeration-first-row-minus-ones/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -220,85 +175,10 @@
       "erros": []
     },
     {
-      "slug": "town-criers-bellmen-oyez-public-information-england-1540-1914",
-      "title": "Oyez in the market place: town criers, bellmen and public information in England, 1540-1914",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/town-criers-bellmen-oyez-public-information-england-1540-1914/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "loading-bay-number-occupancy-kerb-allocation-urban-freight-geography",
-      "title": "How many bays are enough? Loading-bay occupancy, walking distance and kerb allocation",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/loading-bay-number-occupancy-kerb-allocation-urban-freight-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "snow-fence-height-porosity-setback-road-drift-control-geography",
-      "title": "Where the drift should stop: snow-fence height, porosity and setback for rural roads",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/snow-fence-height-porosity-setback-road-drift-control-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard",
-      "title": "The sound of dispossession: broken string, axes and sale in The Cherry Orchard",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "iodine-clock-production-scavenging-starch-reporting-kinetics",
-      "title": "The iodine clock as production, scavenging and starch reporting: kinetics of a delayed blue flash",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/iodine-clock-production-scavenging-starch-reporting-kinetics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "community-noticeboard-pinning-expiry-custodianship-trust-sociology",
-      "title": "Pinning, expiry and custodianship: trust on the community noticeboard",
+      "slug": "cemetery-grave-tending-tenure-expression-care-sociology",
+      "title": "Tenure, expression and care: governing remembrance in the municipal cemetery",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/community-noticeboard-pinning-expiry-custodianship-trust-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cemetery-grave-tending-tenure-expression-care-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -310,10 +190,10 @@
       "erros": []
     },
     {
-      "slug": "pressure-cooker-regulator-weight-vent-pressure-saturation-temperature",
-      "title": "The dancing weight: pressure cooker regulator mass, vent area and boiling temperature",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pressure-cooker-regulator-weight-vent-pressure-saturation-temperature/",
+      "slug": "preserved-indecision-fascicles-variants-emily-dickinson-manuscripts",
+      "title": "Preserved indecision: fascicles and variants in Emily Dickinson",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/preserved-indecision-fascicles-variants-emily-dickinson-manuscripts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -325,10 +205,10 @@
       "erros": []
     },
     {
-      "slug": "erasure-coding-stripe-shape-overhead-repair-loss-probability",
-      "title": "Stripe shape before overhead: erasure coding repair fan-in, tolerance and data-loss probability",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/erasure-coding-stripe-shape-overhead-repair-loss-probability/",
+      "slug": "spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry",
+      "title": "Deep Tread, Old Rubber: Auditing a Spare Tyre by Date Code, Heat and Ozone Before an Emergency",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -340,10 +220,10 @@
       "erros": []
     },
     {
-      "slug": "bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design",
-      "title": "Casting the note: bell founding, mould drying, bronze tin ratio and partial tuning in a game",
+      "slug": "fog-net-mesh-density-wind-direction-spacing-village-water-game-design",
+      "title": "Catching a cloud: fog net mesh density, wind direction and spacing in a village water game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-net-mesh-density-wind-direction-spacing-village-water-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -355,10 +235,10 @@
       "erros": []
     },
     {
-      "slug": "seven-riffle-shuffles-cutoff-total-variation-rising-sequences",
-      "title": "What seven riffle shuffles really do: cutoff, rising sequences and total variation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seven-riffle-shuffles-cutoff-total-variation-rising-sequences/",
+      "slug": "grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design",
+      "title": "The right air: grain silo aeration, equilibrium moisture and hot-spot spoilage in a storage game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -370,10 +250,130 @@
       "erros": []
     },
     {
-      "slug": "medicinal-leech-collectors-global-trade-wetlands-depletion",
-      "title": "Pearls from the pond: medicinal leech collectors, global trade and wetland depletion",
+      "slug": "key-handover-message-thread-infinitive-confirmation-custody-portuguese",
+      "title": "Deliver the Keys by Six: Infinitive, Commitment and Confirmation in a Portuguese Work Message Thread",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/key-handover-message-thread-infinitive-confirmation-custody-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography",
+      "title": "Three Signs, One Locked Door: Midnight Pharmacy Rotas and Temporal Access from the Periphery",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese",
+      "title": "Cachorro é mamífero: bare singular generics and kind reference in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese",
+      "title": "Tem or há: existential presentation, register and agreement in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer",
+      "title": "Hearing the same voice on the same topic: narrow listening, repetition and comprehension transfer in English",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pragmatic-request-mitigation-downgraders-grounders-english-appropriateness",
+      "title": "Asking without imposing: pragmatic request mitigation, downgraders and grounders in English appropriateness",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pragmatic-request-mitigation-downgraders-grounders-english-appropriateness/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing",
+      "title": "The bath that makes silver permanent: thiosulfate fixer, silver halide complexes and archival washing",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adhesive-tape-peel-angle-speed-kendall-force-removal",
+      "title": "Fold it back and go slow: peel angle, speed and Kendall force in adhesive tape removal",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/adhesive-tape-peel-angle-speed-kendall-force-removal/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "knocker-uppers-paid-waking-industrial-britain-time-discipline",
+      "title": "Knocked up at dawn: knocker-uppers, paid waking and time discipline in industrial Britain",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/medicinal-leech-collectors-global-trade-wetlands-depletion/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/knocker-uppers-paid-waking-industrial-britain-time-discipline/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -385,10 +385,10 @@
       "erros": []
     },
     {
-      "slug": "thames-mudlarks-foreshore-scrap-heritage-permits-london",
-      "title": "From coal to context: Thames mudlarks, foreshore scrap and licensed heritage in London",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/thames-mudlarks-foreshore-scrap-heritage-permits-london/",
+      "slug": "coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography",
+      "title": "How many doors in a dune: boardwalk access spacing, trampling and vegetation recovery",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

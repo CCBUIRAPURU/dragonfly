@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 18:21:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 18:24:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 18:21:38 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 23146
+- restantes: 23122
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23146
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23122
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -28,146 +28,146 @@ Data/hora: 2026-12-27 18:21:38 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/
 - erro: raw/unrendered formula marker: raw LaTeX command
 
-### PASS keys-handover-message-named-actor-receipt-signature-audit-portuguese
-- titulo: Keys Handover Message Audit: Named Actor, Receipt and Signature in Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/keys-handover-message-named-actor-receipt-signature-audit-portuguese/
+### PASS captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues
+- titulo: Captcha puzzles lock out low vision readers from ticket queues
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues/
 - erro: nenhum
 
-### PASS fitness-metaphor-semantic-slide-social-darwinism-post-abolition-brazil-philosophy
-- titulo: Fitness Changes Its Passport: Auditing the Semantic Slide of Social Darwinism after Abolition
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/fitness-metaphor-semantic-slide-social-darwinism-post-abolition-brazil-philosophy/
+### PASS face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses
+- titulo: Face unlock fails for workers wearing dust masks and safety glasses
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses/
 - erro: nenhum
 
-### PASS two-pavements-one-street-shade-hours-waiting-exposure-bench-audit-geography
-- titulo: Two Pavements, One Street: Auditing Shade Hours, Waiting Exposure and Bench Use in a Tall-Building Canyon
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/two-pavements-one-street-shade-hours-waiting-exposure-bench-audit-geography/
-- erro: nenhum
-
-### PASS solvent-borne-floor-varnish-voc-reentry-bedroom-audit-chemistry
-- titulo: The Floor That Keeps Breathing Out: Auditing Solvent-Borne Varnish VOC and Bedroom Re-Entry
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-borne-floor-varnish-voc-reentry-bedroom-audit-chemistry/
-- erro: nenhum
-
-### PASS tetraethyllead-still-dosing-piston-aircraft-fuel-to-prevent-destructive-engine-knock
-- titulo: Tetraethyllead still dosing piston aircraft fuel to prevent destructive engine knock
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tetraethyllead-still-dosing-piston-aircraft-fuel-to-prevent-destructive-engine-knock/
-- erro: nenhum
-
-### PASS uv-index-eleven-sunscreen-label-beach-sign-dose-audit
-- titulo: UV Index Eleven at the Beach: Sunscreen Labels, Shade Myths and the Dose Audit
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/uv-index-eleven-sunscreen-label-beach-sign-dose-audit/
-- erro: nenhum
-
-### PASS nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells
-- titulo: Nafion membranes conducting protons while blocking gases in hydrogen fuel cells
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells/
-- erro: nenhum
-
-### PASS second-homes-standing-empty-in-a-fishing-village-while-young-families-rent-inland
-- titulo: Second homes standing empty in a fishing village while young families rent inland
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/second-homes-standing-empty-in-a-fishing-village-while-young-families-rent-inland/
-- erro: nenhum
-
-### PASS warfarin-blocking-vitamin-k-recycling-until-rodents-bleed-from-minor-injuries
-- titulo: Warfarin blocking vitamin K recycling until rodents bleed from minor injuries
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/warfarin-blocking-vitamin-k-recycling-until-rodents-bleed-from-minor-injuries/
-- erro: nenhum
-
-### PASS berlin-wall-fell-in-1989-after-crowds-crossed-bornholmer-strasse-checkpoint
-- titulo: Berlin Wall fell in 1989 after crowds crossed Bornholmer Strasse checkpoint
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/berlin-wall-fell-in-1989-after-crowds-crossed-bornholmer-strasse-checkpoint/
-- erro: nenhum
-
-### PASS factory-dormitories-inside-an-export-processing-zone-housing-workers-between-night-shifts
-- titulo: Factory dormitories inside an export processing zone housing workers between night shifts
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/factory-dormitories-inside-an-export-processing-zone-housing-workers-between-night-shifts/
-- erro: nenhum
-
-### PASS magellan-expedition-circumnavigated-the-globe-and-returned-under-elcano-in-1522
-- titulo: Magellan expedition circumnavigated the globe and returned under Elcano in 1522
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/magellan-expedition-circumnavigated-the-globe-and-returned-under-elcano-in-1522/
-- erro: nenhum
-
-### PASS secondhand-clothing-bales-sorted-in-port-warehouses-before-resale-in-inland-markets
-- titulo: Secondhand clothing bales sorted in port warehouses before resale in inland markets
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/secondhand-clothing-bales-sorted-in-port-warehouses-before-resale-in-inland-markets/
-- erro: nenhum
-
-### PASS two-pharmacies-same-corner-avenue-location-game-periphery-desert
-- titulo: Two Pharmacies on the Same Corner: An Avenue Location Game and the Periphery It Leaves Behind
+### PASS highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise
+- titulo: Highway acoustic barrier game shielding roadside homes from night traffic noise
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/two-pharmacies-same-corner-avenue-location-game-periphery-desert/
+- url: https://andradepsa.github.io/dragonfly-game/articles/highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise/
 - erro: nenhum
 
-### PASS sharing-an-inheritance-equally-with-a-sibling-who-never-visited-the-parents
-- titulo: Sharing an inheritance equally with a sibling who never visited the parents
+### PASS returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market
+- titulo: Returning extra change handed over by a tired cashier at a crowded market
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sharing-an-inheritance-equally-with-a-sibling-who-never-visited-the-parents/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market/
 - erro: nenhum
 
-### PASS oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia
-- titulo: Oil palm weevils pollinating plantation palms after introduction to Malaysia
+### PASS paved-road-monkey-groups-canopy-bridge-isolation-audit
+- titulo: A Bridge in the Canopy Is Not Yet a Corridor: Auditing Road Isolation of Monkey Groups
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/paved-road-monkey-groups-canopy-bridge-isolation-audit/
 - erro: nenhum
 
-### PASS older-adults-mobile-banking-dummy-account-scam-rehearsal-twelve-week-audit
-- titulo: Practice Without the Password: A Twelve-Week Dummy-Account and Scam-Rehearsal Audit for Older Mobile Banking Learners
+### PASS rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms
+- titulo: Rural patients keep paper referral notes when telemedicine links fail during storms
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/older-adults-mobile-banking-dummy-account-scam-rehearsal-twelve-week-audit/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms/
 - erro: nenhum
 
-### PASS families-leave-capital-jobs-empty-classroom-seats-transfer-audit
-- titulo: Families Leave for Capital Jobs: Empty Classroom Seats, Waiting Days and the Transfer Audit
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/families-leave-capital-jobs-empty-classroom-seats-transfer-audit/
+### PASS maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels
+- titulo: Maglev test track game floating a carriage above a guideway without wheels
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels/
 - erro: nenhum
 
-### PASS pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography
-- titulo: Water Every Ten Kilometres: Auditing Rest, Shade and Spacing on a Three-Hundred-Kilometre Pilgrim Route
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography/
-- erro: nenhum
-
-### PASS accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit
-- titulo: Eddington Limit, Inner Edge, and Disk Colour: A Mass-Scaling Audit of a Luminous Accretion Disk
+### PASS harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit
+- titulo: Harvest Moonrise Retardation by Latitude, Season, and Ecliptic Angle: A Geometric Audit
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit/
 - erro: nenhum
 
-### PASS mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit
-- titulo: A Crowded Mangrove Is Not Yet a Nursery: Auditing Juvenile Fish and Crab Survival and Connectivity
+### PASS sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry
+- titulo: One Orange Afternoon, Two Labels: Auditing Sunset Yellow in an Ice Lolly and a Drink for a Child
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry/
+- erro: nenhum
+
+### PASS submarine-ac-cable-capacitive-charging-current-length-limit-audit
+- titulo: The Cable That Charges Itself: Capacitive Current and the Length Limit of a Submarine AC Link
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/submarine-ac-cable-capacitive-charging-current-length-limit-audit/
+- erro: nenhum
+
+### PASS dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography
+- titulo: Red Blocks, Wrong Denominator: Auditing Raw Counts and Incidence in a Dengue Heat Map
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography/
+- erro: nenhum
+
+### PASS fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing
+- titulo: Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing/
+- erro: nenhum
+
+### PASS zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units
+- titulo: Zeolite molecular sieves trapping water vapour inside sealed double glazing units
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units/
+- erro: nenhum
+
+### PASS prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops
+- titulo: Prussian blue pigment forming from iron salts and ferrocyanide in paint workshops
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops/
+- erro: nenhum
+
+### PASS homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics
+- titulo: The Marmita Ledger: Break-Even Waste, Fees, and the Price of an Hour
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics/
+- erro: nenhum
+
+### PASS film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot
+- titulo: Film continuity assistant logs English costume notes between takes on a location shoot
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot/
+- erro: nenhum
+
+### PASS bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing
+- titulo: Bajau free divers carrying enlarged spleens for breath hold fishing
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing/
 - erro: nenhum
 
-### PASS armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia
-- titulo: Armillaria fungal clone spreading through Oregon forest roots for millennia
+### PASS greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water
+- titulo: Greenland sharks reaching maturity after more than a century in Arctic water
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water/
 - erro: nenhum
 
-### PASS autoplay-queues-keep-children-watching-after-homework-videos-end
-- titulo: Autoplay queues keep children watching after homework videos end
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/autoplay-queues-keep-children-watching-after-homework-videos-end/
+### PASS faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields
+- titulo: Faraday cage keeper game shielding sensitive instruments from stray electric fields
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields/
 - erro: nenhum
 
-### PASS battery-saver-modes-delay-family-messages-until-phones-wake
-- titulo: Battery saver modes delay family messages until phones wake
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/battery-saver-modes-delay-family-messages-until-phones-wake/
+### PASS whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs
+- titulo: Whiptail lizard lineages reproducing without males through cloned eggs
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs/
+- erro: nenhum
+
+### PASS lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit
+- titulo: Lanmodulin and the Earbud Magnet: Auditing Biological Neodymium Recovery
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/
+- erro: nenhum
+
+### PASS ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage
+- titulo: Ancient date palm seed germinating after two millennia in Masada storage
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage/
+- erro: nenhum
+
+### PASS seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit
+- titulo: Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/
+- erro: nenhum
+
+### PASS cloned-dog-not-same-dog-children-grief-identity-philosophy
+- titulo: The Cloned Puppy Is Not the Same Dog: Children, Grief and Honest Naming
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/
 - erro: nenhum

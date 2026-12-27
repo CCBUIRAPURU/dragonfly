@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24231,
   "checked_total": 23983,
-  "failed": 22887,
-  "passed": 1096,
+  "failed": 22863,
+  "passed": 1120,
   "remaining_never_checked": 248,
-  "updated_at": "2026-12-27T21:21:38Z"
+  "updated_at": "2026-12-27T21:23:50Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T21:21:38Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -15649,15 +15649,12 @@
   },
   "ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage/"
-   ],
+   "errors": [],
    "fingerprint": "5ceecfd75012192e",
    "published_at": "2026-12-26T15:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ancient date palm seed germinating after two millennia in Masada storage"
   },
   "ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design": {
@@ -28785,15 +28782,12 @@
   },
   "bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing/"
-   ],
+   "errors": [],
    "fingerprint": "c239bb4c83f5df07",
    "published_at": "2026-12-26T15:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bajau free divers carrying enlarged spleens for breath hold fishing"
   },
   "bakassi-peninsula-cameroon-nigeria-handover": {
@@ -52061,15 +52055,12 @@
   },
   "captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues/"
-   ],
+   "errors": [],
    "fingerprint": "23bb0dbcea2cf759",
    "published_at": "2026-12-26T15:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Captcha puzzles lock out low vision readers from ticket queues"
   },
   "caption-fading-schedule-video-listening-english-word-segmentation": {
@@ -66295,15 +66286,12 @@
   },
   "cloned-dog-not-same-dog-children-grief-identity-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "33b07d8bdd54e609",
    "published_at": "2026-12-26T15:17:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Cloned Puppy Is Not the Same Dog: Children, Grief and Honest Naming"
   },
   "cloning-animals-nuclear-transfer-development-and-ethics": {
@@ -87975,15 +87963,12 @@
   },
   "dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "349fc4a1e3535b57",
    "published_at": "2026-12-26T15:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Red Blocks, Wrong Denominator: Auditing Raw Counts and Incidence in a Dengue Heat Map"
   },
   "dengue-heat-maps-city-block-smoothing-visit-lists": {
@@ -111040,15 +111025,12 @@
   },
   "face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses/"
-   ],
+   "errors": [],
    "fingerprint": "e228a52a9772cb1b",
    "published_at": "2026-12-26T15:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Face unlock fails for workers wearing dust masks and safety glasses"
   },
   "facial-recognition-arrest-error-accountability": {
@@ -112257,15 +112239,12 @@
   },
   "faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields/"
-   ],
+   "errors": [],
    "fingerprint": "0b65a4a5984b91ce",
    "published_at": "2026-12-26T15:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faraday cage keeper game shielding sensitive instruments from stray electric fields"
   },
   "faraday-cage-sensitive-instruments": {
@@ -115878,15 +115857,12 @@
   },
   "film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot/"
-   ],
+   "errors": [],
    "fingerprint": "75f24723401e28a0",
    "published_at": "2026-12-26T15:23:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Film continuity assistant logs English costume notes between takes on a location shoot"
   },
   "film-extras-waiting-in-a-holding-tent-between-brief-takes": {
@@ -118543,15 +118519,12 @@
   },
   "fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing/"
-   ],
+   "errors": [],
    "fingerprint": "fc11f449b92e0fba",
    "published_at": "2026-12-26T15:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing"
   },
   "fluoride-removal-by-activated-alumina-regeneration-with-caustic-soda": {
@@ -134252,15 +134225,12 @@
   },
   "greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water/"
-   ],
+   "errors": [],
    "fingerprint": "52cb582bb85787ce",
    "published_at": "2026-12-26T15:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Greenland sharks reaching maturity after more than a century in Arctic water"
   },
   "greenwich-meridian-conference-1884-longitude-time-global-standard": {
@@ -138603,15 +138573,12 @@
   },
   "harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1a5bb5229b22184a",
    "published_at": "2026-12-26T15:31:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harvest Moonrise Retardation by Latitude, Season, and Ecliptic Angle: A Geometric Audit"
   },
   "harvesting-courgettes-young-before-seeds-harden-inside": {
@@ -141823,15 +141790,12 @@
   },
   "highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise/"
-   ],
+   "errors": [],
    "fingerprint": "49efda7aeaab6a93",
    "published_at": "2026-12-26T15:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Highway acoustic barrier game shielding roadside homes from night traffic noise"
   },
   "highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography": {
@@ -143293,15 +143257,12 @@
   },
   "homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "8b028d268427aa89",
    "published_at": "2026-12-26T15:24:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Marmita Ledger: Break-Even Waste, Fees, and the Price of an Hour"
   },
   "homemade-soap-curing-racks-and-the-fall-of-alkalinity-over-weeks": {
@@ -162360,15 +162321,12 @@
   },
   "lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ceb4fe284eb13e3d",
    "published_at": "2026-12-26T15:18:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lanmodulin and the Earbud Magnet: Auditing Biological Neodymium Recovery"
   },
   "lantern-app-asks-for-location-permission-game": {
@@ -172519,15 +172477,12 @@
   },
   "maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels/"
-   ],
+   "errors": [],
    "fingerprint": "077822bef31156a6",
    "published_at": "2026-12-26T15:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maglev test track game floating a carriage above a guideway without wheels"
   },
   "magnapinna-bigfin-squid-elbowed-arms": {
@@ -206931,15 +206886,12 @@
   },
   "paved-road-monkey-groups-canopy-bridge-isolation-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/paved-road-monkey-groups-canopy-bridge-isolation-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/paved-road-monkey-groups-canopy-bridge-isolation-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/paved-road-monkey-groups-canopy-bridge-isolation-audit/"
-   ],
+   "errors": [],
    "fingerprint": "fa1d0518c92ebb80",
    "published_at": "2026-12-26T15:35:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Bridge in the Canopy Is Not Yet a Corridor: Auditing Road Isolation of Monkey Groups"
   },
   "pavement-vendors-follow-bus-stop-shade-across-noon-street": {
@@ -224253,15 +224205,12 @@
   },
   "prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops/"
-   ],
+   "errors": [],
    "fingerprint": "0bf8053bdff114e9",
    "published_at": "2026-12-26T15:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Prussian blue pigment forming from iron salts and ferrocyanide in paint workshops"
   },
   "prussian-canton-recruitment-rolls-and-regimental-districts-at-potsdam": {
@@ -237004,15 +236953,12 @@
   },
   "returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market/"
-   ],
+   "errors": [],
    "fingerprint": "c5031542de0973ca",
    "published_at": "2026-12-26T15:38:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Returning extra change handed over by a tired cashier at a crowded market"
   },
   "reunion-photo-album-link-forwarded-beyond-the-original-guest-list": {
@@ -242643,15 +242589,12 @@
   },
   "rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms/"
-   ],
+   "errors": [],
    "fingerprint": "928ada6082d79b3f",
    "published_at": "2026-12-26T15:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rural patients keep paper referral notes when telemedicine links fail during storms"
   },
   "rural-postbox-collection-relay-scheduling-postal-game-design": {
@@ -251827,15 +251770,12 @@
   },
   "seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/"
-   ],
+   "errors": [],
    "fingerprint": "a34a48e3b208b455",
    "published_at": "2026-12-26T15:17:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse"
   },
   "seedling-greenhouse-temperature-windows-mathematics-review": {
@@ -272299,15 +272239,12 @@
   },
   "submarine-ac-cable-capacitive-charging-current-length-limit-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/submarine-ac-cable-capacitive-charging-current-length-limit-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/submarine-ac-cable-capacitive-charging-current-length-limit-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/submarine-ac-cable-capacitive-charging-current-length-limit-audit/"
-   ],
+   "errors": [],
    "fingerprint": "80c3665972bf2672",
    "published_at": "2026-12-26T15:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Cable That Charges Itself: Capacitive Current and the Length Limit of a Submarine AC Link"
   },
   "submarine-ballast-tanks-buoyancy-depth-control-review": {
@@ -273727,15 +273664,12 @@
   },
   "sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "11b9785c60d088e6",
    "published_at": "2026-12-26T15:30:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Orange Afternoon, Two Labels: Auditing Sunset Yellow in an Ice Lolly and a Drink for a Child"
   },
   "super-enhancer-mediator-transcriptional-condensates": {
@@ -302988,15 +302922,12 @@
   },
   "whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs/"
-   ],
+   "errors": [],
    "fingerprint": "6db4f06846336b86",
    "published_at": "2026-12-26T15:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whiptail lizard lineages reproducing without males through cloned eggs"
   },
   "whirligig-beetle-divided-eyes-surface-swimming": {
@@ -307789,15 +307720,12 @@
   },
   "zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:23:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units/"
-   ],
+   "errors": [],
    "fingerprint": "fa9d4c1e12dcfd49",
    "published_at": "2026-12-26T15:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zeolite molecular sieves trapping water vapour inside sealed double glazing units"
   },
   "zeolite-y-catalyst-coking-inside-catalytic-cracking-risers-at-oil-plants": {

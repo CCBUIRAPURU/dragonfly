@@ -1,0 +1,37 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 106 | dragonfly/.github/workflows/garantir-nojekyll.yml | TOP 12 | estado: usado, correcao lacunas 2026-12-27 10:57
+# Resumo: garante .nojekyll periodico
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/garantir-nojekyll.yml#P01-job | parte job | linha 0023
+#   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
+#   erro que pega: caso ruim da lacuna, com prova, nunca silencio
+#   teste: caso bom passa e caso ruim barra na rodada testes-linha
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+name: Garantir .nojekyll nos 16 repos
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: garantir-nojekyll
+  cancel-in-progress: false
+jobs:
+# INDICE-MARCA dragonfly/.github/workflows/garantir-nojekyll.yml#P01-job
+  garantir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Self-test dois sentidos antes de mexer
+        run: python3 program/garantir_nojekyll.py --self-test
+      - name: Garantir .nojekyll, corrigindo so faltante
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 program/garantir_nojekyll.py

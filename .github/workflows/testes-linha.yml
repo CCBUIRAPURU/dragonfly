@@ -1,0 +1,43 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 107 | dragonfly/.github/workflows/testes-linha.yml | TOP 20 e Auditor 20 | estado: usado, correcao lacunas 2026-12-27 10:57
+# Resumo: testes da linha em mudanca de programa
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/testes-linha.yml#P01-job | parte job | linha 0023
+#   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
+#   erro que pega: caso ruim da lacuna, com prova, nunca silencio
+#   teste: caso bom passa e caso ruim barra na rodada testes-linha
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+name: Testes da linha
+on:
+  push:
+    paths: ['program/**', '.github/workflows/testes-linha.yml']
+  pull_request:
+    paths: ['program/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+# INDICE-MARCA dragonfly/.github/workflows/testes-linha.yml#P01-job
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Testes existentes e barreiras das lacunas, sem Cloudflare
+        working-directory: program
+        run: |
+          python3 test_queue_guard.py
+          python3 test_fila_instalada.py
+          python3 garantir_nojekyll.py --self-test
+          python3 marcar_superado.py --self-test
+          python3 conferencia_top20.py --self-test
+          python3 relatorio_erro_repetido.py --self-test
+          python3 alerta_inbox.py --self-test
+          python3 estado_codigo.py --self-test
+          python3 -m unittest test_barreiras_lacunas_lote2
+          python3 testar_barreiras_lacunas_lote3.py

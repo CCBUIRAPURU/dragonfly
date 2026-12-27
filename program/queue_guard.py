@@ -1,4 +1,28 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/queue_guard.py | TOP 7 e 10 fila | Auditor confere pelo TOP
+# Resumo: vigia fila, reprovado e duplicado.
+# Partes e funcoes, linha exata:
+#   norm linha 0038
+#   similar linha 0041
+#   fetch linha 0046
+#   titles linha 0048
+#   check_similar linha 0056
+#   dedupe linha 0060
+#   rejected linha 0068
+#   sync_check linha 0077
+#   cleanup linha 0089
+#   main linha 0095
+# Entrada: fila local e Git.
+# Saida: fila limpa ou aviso.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Melhorias da fila Dragonfly (2026-12-24, andradepsageral2@gmail.com).
 Sem alterar padrao do paper nem o programa de publicacao. So leitura e
 limpeza da fila local da IA. Uso:

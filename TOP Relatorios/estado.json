@@ -10,15 +10,17 @@
    "regra": "verificador-rodada",
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
+  },
+  "e41dab0f6c4be5b0": {
+   "primeiro": "2026-12-27",
+   "regra": "indice-completo",
+   "top": 35,
+   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "8d70302b735ce193376f34f5873f3a4eb429f34afd329e8e58672218a91307cc",
- "impressao_anterior": "24b803e49f91251161e6b367816b3abe5a5f5bc6479570dc2b6ebbb6c73418e4",
+ "impressao": "0e496961418527e20e192ac197ef29f35db6105bffa2500264a957ce77d7407f",
+ "impressao_anterior": "8d70302b735ce193376f34f5873f3a4eb429f34afd329e8e58672218a91307cc",
  "quarentena": {
-  "09ab55e007f2f7c1": {
-   "regra": "pages-fecha",
-   "top": 12
-  },
   "194aefc610d7467d": {
    "regra": "bom-passa",
    "top": 17
@@ -26,10 +28,6 @@
   "19a9f05d64702a92": {
    "regra": "sem-reserva-dependente",
    "top": 10
-  },
-  "827c3a9f225f4b0b": {
-   "regra": "pages-fecha-build",
-   "top": 30
   },
   "9159e675429133b8": {
    "regra": "cota-dependente",
@@ -66,7 +64,7 @@
   ],
   "12": [
    true,
-   null,
+   true,
    true
   ],
   "13": [
@@ -167,7 +165,7 @@
   "30": [
    true,
    true,
-   null
+   true
   ],
   "31": [
    true,
@@ -192,7 +190,7 @@
   "35": [
    true,
    true,
-   true
+   false
   ],
   "4": [
    true,

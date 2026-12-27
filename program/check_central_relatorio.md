@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 00:03:08 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:07:23 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23809
+- catalogo_total: 23815
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 00:03:08 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19703
+- restantes: 19705
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19703
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19705
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-27 00:03:08 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS lambada-belem-para-dance-music-global-hit-1980-1995
-- titulo: Lambada from Belém: Amazonian Dance Music and a Global Hit, 1980-1995
+### PASS precaver-se-and-the-cautious-verb-with-missing-forms
+- titulo: Precaver-se and the cautious verb with missing forms
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/precaver-se-and-the-cautious-verb-with-missing-forms/
+- erro: nenhum
+
+### PASS cheese-calcium-lactate-crystal-growth-on-cheddar-surfaces-during-storage
+- titulo: Cheese calcium lactate crystal growth on cheddar surfaces during storage
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cheese-calcium-lactate-crystal-growth-on-cheddar-surfaces-during-storage/
+- erro: nenhum
+
+### PASS reggae-radiolas-sao-luis-maranhao-sound-systems-1970-2000
+- titulo: Reggae Radiolas in São Luís: Sound Systems, Dance Halls and Maranhão Identity, 1970-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/lambada-belem-para-dance-music-global-hit-1980-1995/
+- url: https://andradepsa.github.io/dragonfly-history/articles/reggae-radiolas-sao-luis-maranhao-sound-systems-1970-2000/
 - erro: nenhum
 
-### PASS rozella-allomycis-endoparasitism
-- titulo: Rozella allomycis: A fungus that parasitises another fungus
+### PASS sand-goanna-desert-monitor-foraging-and-burrow-refuge-use
+- titulo: Sand goanna (Varanus gouldii): desert monitor foraging and burrow refuge use in northern and central Australia
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rozella-allomycis-endoparasitism/
-- erro: nenhum
-
-### PASS sphagnum-magellanicum-peat-carbon
-- titulo: Sphagnum magellanicum: Hyaline cells that engineer acidic peatlands
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sphagnum-magellanicum-peat-carbon/
-- erro: nenhum
-
-### PASS streptomyces-griseus-streptomycin
-- titulo: Streptomyces griseus: Hyphal differentiation and streptomycin production
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-griseus-streptomycin/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sand-goanna-desert-monitor-foraging-and-burrow-refuge-use/
 - erro: nenhum

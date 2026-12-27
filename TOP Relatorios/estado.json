@@ -5,22 +5,10 @@
   "papers": 23977
  },
  "erros": {
-  "2a02274b0944f5fc": {
-   "primeiro": "2026-12-27",
-   "regra": "programas-com-indice",
-   "top": 35,
-   "ultimo_relatorio": "2026-12-27"
-  },
   "3b4a2a4a2de4af2a": {
    "primeiro": "2026-12-27",
    "regra": "verificador-rodada",
    "top": 3,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "4fcac761c1f68a14": {
-   "primeiro": "2026-12-27",
-   "regra": "indice-completo",
-   "top": 35,
    "ultimo_relatorio": "2026-12-27"
   },
   "963a68a1a22a521b": {
@@ -36,8 +24,8 @@
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "832ff2042acc250aab9f5ddd4147ea033571232a44c642079850d27909d0de6b",
- "impressao_anterior": "3aadb32ea53a5c05df632b079f55d9b0a4712b91f9d52c94616f982e540e2a43",
+ "impressao": "3ea429de42117576dee60951164289ab114597be3a7e351998b92acf4d6f3a35",
+ "impressao_anterior": "832ff2042acc250aab9f5ddd4147ea033571232a44c642079850d27909d0de6b",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -206,9 +194,9 @@
    true
   ],
   "35": [
-   false,
    true,
-   false
+   true,
+   true
   ],
   "4": [
    true,

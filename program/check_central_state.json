@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24122,
+  "catalog_total": 24139,
   "checked_total": 23983,
-  "failed": 23334,
-  "passed": 649,
-  "remaining_never_checked": 139,
-  "updated_at": "2026-12-27T17:42:01Z"
+  "failed": 23309,
+  "passed": 674,
+  "remaining_never_checked": 156,
+  "updated_at": "2026-12-27T17:50:05Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -19219,15 +19219,12 @@
   },
   "apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion/"
-   ],
+   "errors": [],
    "fingerprint": "c60b6e990b603b1f",
    "published_at": "2026-12-26T19:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A five member gut consortium digests pollen: Snodgrassella, Gilliamella and division of labour in Apis mellifera"
   },
   "aplysia-sea-hare-memory-synaptic-plasticity": {
@@ -26183,15 +26180,12 @@
   },
   "author-initiated-retraction-error-correction-scientific-integrity-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/author-initiated-retraction-error-correction-scientific-integrity-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/author-initiated-retraction-error-correction-scientific-integrity-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/author-initiated-retraction-error-correction-scientific-integrity-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "e193025f2b9cc9b1",
    "published_at": "2026-12-26T19:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Retracting your own error: author-initiated correction and scientific integrity"
   },
   "author-purpose-persuasion-detection-school-texts": {
@@ -47153,15 +47147,12 @@
   },
   "bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "248e54007cb35eef",
    "published_at": "2026-12-26T18:40:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Buses Together, Nobody Served: Bus Bunching, Passenger-Weighted Waiting Time and Headway Variance"
   },
   "bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal": {
@@ -48076,15 +48067,12 @@
   },
   "button-battery-ingestion-compartment-screws-packaging-warnings-children": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/button-battery-ingestion-compartment-screws-packaging-warnings-children/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/button-battery-ingestion-compartment-screws-packaging-warnings-children/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/button-battery-ingestion-compartment-screws-packaging-warnings-children/"
-   ],
+   "errors": [],
    "fingerprint": "80268b77d81db2ab",
    "published_at": "2026-12-26T19:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Button battery ingestion in children: compartments, packaging and warnings at home"
   },
   "butyl-rubber-cationic-polymerisation-at-low-temperature-toward-isobutylene-copolymer": {
@@ -61415,15 +61403,12 @@
   },
   "children-voting-age-competence-inclusion-protection-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/children-voting-age-competence-inclusion-protection-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/children-voting-age-competence-inclusion-protection-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/children-voting-age-competence-inclusion-protection-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "9496fcc73f268e58",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Governed before eighteen: children, voting age and democratic inclusion"
   },
   "chile-allende-coup-memory-1973": {
@@ -68261,15 +68246,12 @@
   },
   "coffee-headline-relative-risk-absolute-benefit-dose-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/coffee-headline-relative-risk-absolute-benefit-dose-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/coffee-headline-relative-risk-absolute-benefit-dose-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/coffee-headline-relative-risk-absolute-benefit-dose-audit/"
-   ],
+   "errors": [],
    "fingerprint": "11619e3aa478d2c0",
    "published_at": "2026-12-26T18:40:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twenty Percent Less, Eight in Ten Thousand: Relative Risk, Absolute Benefit and Dose in Coffee Headlines"
   },
   "coffee-patron-godfather-colonos-marriages-1920-history-review": {
@@ -71573,15 +71555,12 @@
   },
   "community-laundrettes-washing-access-cost-dignity-health": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-laundrettes-washing-access-cost-dignity-health/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-laundrettes-washing-access-cost-dignity-health/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-laundrettes-washing-access-cost-dignity-health/"
-   ],
+   "errors": [],
    "fingerprint": "da658295b829fb0b",
    "published_at": "2026-12-26T18:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clean clothes, public room: community laundrettes, washing access, cost, dignity and health"
   },
   "community-library-story-hour-mediation-circle": {
@@ -84393,15 +84372,12 @@
   },
   "dar-para-possibility-impersonal-construction-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-para-possibility-impersonal-construction-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/dar-para-possibility-impersonal-construction-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/dar-para-possibility-impersonal-construction-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "b2ce2ad750acc306",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dar para in Brazilian Portuguese: possibility, permission, and practical limits"
   },
   "dar-trabalho-and-the-old-gate-that-needs-two-hands": {
@@ -105259,15 +105235,12 @@
   },
   "english-silent-makeup-caption-layer-wait-time-step-order-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-silent-makeup-caption-layer-wait-time-step-order-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-silent-makeup-caption-layer-wait-time-step-order-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-silent-makeup-caption-layer-wait-time-step-order-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1760d443495c900b",
    "published_at": "2026-12-26T18:40:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Step 4, Wait Forty-Five Seconds: Auditing Silent Makeup Captions for Layer Order and Wait Time"
   },
   "english-skimming-scanning-timed-academic-reading-triage": {
@@ -139908,15 +139881,12 @@
   },
   "hearing-loops-public-venues-accessibility-maintenance-awareness": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/hearing-loops-public-venues-accessibility-maintenance-awareness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/hearing-loops-public-venues-accessibility-maintenance-awareness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/hearing-loops-public-venues-accessibility-maintenance-awareness/"
-   ],
+   "errors": [],
    "fingerprint": "a61db54fc85dc8a2",
    "published_at": "2026-12-26T18:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The invisible wire: hearing loops, public venues, accessibility, maintenance and awareness"
   },
   "hearing-support-teachers-english-radio-aids-caption-checks-acoustic-seating": {
@@ -154448,15 +154418,12 @@
   },
   "irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography/"
-   ],
+   "errors": [],
    "fingerprint": "2dad01043fa3b15e",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The price of salty water: leaching fraction, crop threshold, drainage volume and salt load"
   },
   "irrigation-return-flows-and-selenium-accumulation-in-the-san-joaquin-valley": {
@@ -163907,15 +163874,12 @@
   },
   "laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning/"
-   ],
+   "errors": [],
    "fingerprint": "bff47144126cf2ba",
    "published_at": "2026-12-26T19:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Laundry detergent pods and child poisoning: opaque packs, labels and eye injury"
   },
   "laundry-garment-tags-and-the-stain-notes-customers-whisper-at-the-counter": {
@@ -168909,15 +168873,12 @@
   },
   "liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors/"
-   ],
+   "errors": [],
    "fingerprint": "6dcc6096e54f11b4",
    "published_at": "2026-12-26T19:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Liquid medicine dosing labels: millilitre-only units, syringes and spoon errors"
   },
   "lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment": {
@@ -171970,15 +171931,12 @@
   },
   "lsm-tree-size-ratio-leveled-tiered-write-read-amplification": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-size-ratio-leveled-tiered-write-read-amplification/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-size-ratio-leveled-tiered-write-read-amplification/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-size-ratio-leveled-tiered-write-read-amplification/"
-   ],
+   "errors": [],
    "fingerprint": "f14209ee47011bb2",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Size ratio is not free: leveled and tiered compaction in LSM trees"
   },
   "lsm-tree-storage-engines-compaction-amplification-tradeoffs": {
@@ -190194,15 +190152,12 @@
   },
   "mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk/"
-   ],
+   "errors": [],
    "fingerprint": "e98439986000c041",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The oldest snapshot sets the bill: MVCC version retention and abort risk"
   },
   "mvcc-snapshot-reads-during-enrolment-week-at-a-music-school": {
@@ -200411,15 +200366,12 @@
   },
   "open-label-placebo-honesty-healing-ritual-deception-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/open-label-placebo-honesty-healing-ritual-deception-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/open-label-placebo-honesty-healing-ritual-deception-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/open-label-placebo-honesty-healing-ritual-deception-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "1bb89c6e5ae591f0",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Honest pills and healing rituals: open-label placebo without deception"
   },
   "open-mic-nights-english-signup-lists-hosting-audience-listening": {
@@ -220994,15 +220946,12 @@
   },
   "powerful-numbers-census-ten-million-gaps-consecutive-pairs": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/powerful-numbers-census-ten-million-gaps-consecutive-pairs/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/powerful-numbers-census-ten-million-gaps-consecutive-pairs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/powerful-numbers-census-ten-million-gaps-consecutive-pairs/"
-   ],
+   "errors": [],
    "fingerprint": "e118115dcd7a07ea",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "6,553 powerful numbers to ten million: counts, gaps and nine adjacent pairs"
   },
   "powers-dispositions-manifestation-partners": {
@@ -224058,15 +224007,12 @@
   },
   "pronoun-resolution-antecedent-distance-english-discourse-comprehension": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pronoun-resolution-antecedent-distance-english-discourse-comprehension/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pronoun-resolution-antecedent-distance-english-discourse-comprehension/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pronoun-resolution-antecedent-distance-english-discourse-comprehension/"
-   ],
+   "errors": [],
    "fingerprint": "8084f8d24b6647c0",
    "published_at": "2026-12-26T19:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who does she mean? Pronoun resolution, antecedent distance and English discourse"
   },
   "pronoun-three-lines-back-character-chronicle-anchor-distance-rival-return": {
@@ -225300,15 +225246,12 @@
   },
   "pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm/"
-   ],
+   "errors": [],
    "fingerprint": "975081b5ea4e086c",
    "published_at": "2026-12-26T18:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Building a floating niche: Pseudomonas fluorescens SBW25 wrinkly spreader radiation, cellulose mats and cheating"
   },
   "pseudoscorpion-phoresy-book-scorpions": {
@@ -233085,15 +233028,12 @@
   },
   "reduced-relative-garden-path-plausibility-english-sentence-processing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-garden-path-plausibility-english-sentence-processing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-garden-path-plausibility-english-sentence-processing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-garden-path-plausibility-english-sentence-processing/"
-   ],
+   "errors": [],
    "fingerprint": "d2ef5f54a6e5bb93",
    "published_at": "2026-12-26T19:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Led down the garden path: reduced relatives, plausibility and English sentence processing"
   },
   "reductive-lignin-depolymerisation-monomer-yield-and-catalyst-recovery": {
@@ -249768,15 +249708,12 @@
   },
   "schooling-years-by-race-table-cohort-composition-median-gap-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/schooling-years-by-race-table-cohort-composition-median-gap-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/schooling-years-by-race-table-cohort-composition-median-gap-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/schooling-years-by-race-table-cohort-composition-median-gap-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1c8e58eb77d99727",
    "published_at": "2026-12-26T18:40:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Younger Population Advantage: Cohort Composition and the Schooling Gap by Race in a Table Audit"
   },
   "schooling-years-race-gap-generations-brazil-sociology-review": {
@@ -252880,15 +252817,12 @@
   },
   "seedling-greenhouse-vent-opening-regret-minimax-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/seedling-greenhouse-vent-opening-regret-minimax-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/seedling-greenhouse-vent-opening-regret-minimax-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/seedling-greenhouse-vent-opening-regret-minimax-audit-game/"
-   ],
+   "errors": [],
    "fingerprint": "40649dd1252f9ce7",
    "published_at": "2026-12-26T18:40:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Open at Half Past Nine: Vent Timing, Heat Regret and the Minimax Audit Game in a Seedling Greenhouse"
   },
   "seedling-tray-cell-volume-and-transplant-shock-in-vegetable-nurseries": {
@@ -272009,15 +271943,12 @@
   },
   "street-photography-public-privacy-consent-visibility-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/street-photography-public-privacy-consent-visibility-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/street-photography-public-privacy-consent-visibility-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/street-photography-public-privacy-consent-visibility-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "1b548d3a43dba22c",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Visible but not available: street photography, privacy and consent"
   },
   "street-preachers-heckler-exchanges-public-claims-moral-truth": {
@@ -272783,15 +272714,12 @@
   },
   "strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network/"
-   ],
+   "errors": [],
    "fingerprint": "1d75062b6bba604d",
    "published_at": "2026-12-26T19:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Four micromeres build a skeleton: primary mesenchyme specification and spicule growth in Strongylocentrotus purpuratus"
   },
   "strontium-clock-thermal-radiation-correction-uncertainty-with-cooled-radiation-shields": {
@@ -276721,15 +276649,12 @@
   },
   "synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:50:05Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power/"
-   ],
+   "errors": [],
    "fingerprint": "da8ab094cfea8922",
    "published_at": "2026-12-26T19:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harder photons at a quartic price: critical energy, electron energy, bending radius and radiated power"
   },
   "synchrotron-cooling-breaks-in-pulsar-wind-nebulae-spectra": {

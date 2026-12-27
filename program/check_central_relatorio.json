@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 14:42:01 -03",
+  "gerado_em": "2026-12-27 14:50:06 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24122,
+    "catalogo_total": 24139,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,64 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23485
+    "restantes": 23477
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23485",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23477",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity",
-      "title": "The smallest phototroph runs an ocean: Prochlorococcus streamlined genomes, light ecotypes and microdiversity",
+      "slug": "button-battery-ingestion-compartment-screws-packaging-warnings-children",
+      "title": "Button battery ingestion in children: compartments, packaging and warnings at home",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/button-battery-ingestion-compartment-screws-packaging-warnings-children/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning",
+      "title": "Laundry detergent pods and child poisoning: opaque packs, labels and eye injury",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors",
+      "title": "Liquid medicine dosing labels: millilitre-only units, syringes and spoon errors",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion",
+      "title": "A five member gut consortium digests pollen: Snodgrassella, Gilliamella and division of labour in Apis mellifera",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "adaptive-radix-tree-node-fanout-path-compression-ordered-index",
-      "title": "Adaptive radix trees: node fanout, path compression and ordered main-memory indexing",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-radix-tree-node-fanout-path-compression-ordered-index/",
+      "slug": "pronoun-resolution-antecedent-distance-english-discourse-comprehension",
+      "title": "Who does she mean? Pronoun resolution, antecedent distance and English discourse",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pronoun-resolution-antecedent-distance-english-discourse-comprehension/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "backgammon-doubling-cube-take-point-gammon-price-match-equity-design",
-      "title": "Owning the cube: take points, gammon price, and match equity in backgammon design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/backgammon-doubling-cube-take-point-gammon-price-match-equity-design/",
+      "slug": "reduced-relative-garden-path-plausibility-english-sentence-processing",
+      "title": "Led down the garden path: reduced relatives, plausibility and English sentence processing",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-garden-path-plausibility-english-sentence-processing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,85 +113,10 @@
       "erros": []
     },
     {
-      "slug": "augmentative-ao-ona-amigao-golaco-evaluative-portuguese",
-      "title": "Amigão, golaço and chorão: the Portuguese augmentative as evaluative amplifier",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/augmentative-ao-ona-amigao-golaco-evaluative-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese",
-      "title": "Oxalá, tomara que and quem dera: grading hope with the Portuguese subjunctive",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yardang-proportion-wind-erosion-feedback-qaidam-geography",
-      "title": "Yardang proportion and spacing as wind erosion feedback in cohesive desert sediment",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/yardang-proportion-wind-erosion-feedback-qaidam-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger",
-      "title": "Hydrogen-source ledgers for levulinic acid conversion to gamma-valerolactone: mass intensity, selectivity and catalyst lifetime",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget",
-      "title": "Oxygen inventory budgets for aqueous Ti3C2Tx MXene oxidation: dissolved gas, headspace, concentration and flake edges",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming",
-      "title": "A society built by hunger: Dictyostelium discoideum aggregation, stalk altruism, cheating and bacterial farming",
+      "slug": "strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network",
+      "title": "Four micromeres build a skeleton: primary mesenchyme specification and spicule growth in Strongylocentrotus purpuratus",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "gaslighting-epistemic-self-trust-testimony-power-philosophy",
-      "title": "Gaslighting and epistemic self-trust: testimony, power and dependence",
+      "slug": "author-initiated-retraction-error-correction-scientific-integrity-philosophy",
+      "title": "Retracting your own error: author-initiated correction and scientific integrity",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/gaslighting-epistemic-self-trust-testimony-power-philosophy/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/author-initiated-retraction-error-correction-scientific-integrity-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology",
-      "title": "The yellow-sticker hour: supermarket reduction crowds, fairness, stigma and food waste",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology/",
+      "slug": "powerful-numbers-census-ten-million-gaps-consecutive-pairs",
+      "title": "6,553 powerful numbers to ten million: counts, gaps and nine adjacent pairs",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/powerful-numbers-census-ten-million-gaps-consecutive-pairs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,85 +158,10 @@
       "erros": []
     },
     {
-      "slug": "kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases",
-      "title": "Kundt tube dust heaps as a ruler: rod resonance and speed of sound in gases",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss",
-      "title": "Lee disc heat flow in poor conductors: steady state, cooling slope and edge losses",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "public-benches-rest-walking-older-adults-exclusion-design",
-      "title": "A place to sit down: public benches, rest, walking, older adults and exclusion by design",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-benches-rest-walking-older-adults-exclusion-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bottom-k-sketch-size-cardinality-jaccard-error-merging",
-      "title": "Bottom-k sketch size, cardinality and Jaccard error under merging",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bottom-k-sketch-size-cardinality-jaccard-error-merging/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "public-swimming-pools-water-air-disinfection-bathers-health",
-      "title": "Clear water, shared air: public swimming pools, disinfection, bathers and health",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-swimming-pools-water-air-disinfection-bathers-health/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ovo-ovos-metaphony-vowel-alternation-plural-portuguese",
-      "title": "Ovo and ovos: metaphony vowel alternation in Portuguese plurals",
+      "slug": "dar-para-possibility-impersonal-construction-brazilian-portuguese",
+      "title": "Dar para in Brazilian Portuguese: possibility, permission, and practical limits",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ovo-ovos-metaphony-vowel-alternation-plural-portuguese/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-para-possibility-impersonal-construction-brazilian-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +173,25 @@
       "erros": []
     },
     {
-      "slug": "oxbow-lake-cutoff-meander-neck-width-migration-rate-slope-advantage-geography",
-      "title": "How long until the loop is abandoned: neck width, migration and slope advantage in oxbow cutoff",
+      "slug": "synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power",
+      "title": "Harder photons at a quartic price: critical energy, electron energy, bending radius and radiated power",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography",
+      "title": "The price of salty water: leaching fraction, crop threshold, drainage volume and salt load",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lake-cutoff-meander-neck-width-migration-rate-slope-advantage-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "rural-demand-responsive-transport-booking-lead-time-pooling-occupancy-geography",
-      "title": "Pooling thin demand: booking lead time, occupancy and cost in rural demand-responsive transport",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/rural-demand-responsive-transport-booking-lead-time-pooling-occupancy-geography/",
+      "slug": "children-voting-age-competence-inclusion-protection-philosophy",
+      "title": "Governed before eighteen: children, voting age and democratic inclusion",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/children-voting-age-competence-inclusion-protection-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +218,115 @@
       "erros": []
     },
     {
-      "slug": "outdoor-gym-park-equipment-age-territory-sociability-sociology",
-      "title": "Eight machines on a rubber mat: territory, age, and sociability at the park outdoor gym",
+      "slug": "open-label-placebo-honesty-healing-ritual-deception-philosophy",
+      "title": "Honest pills and healing rituals: open-label placebo without deception",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/open-label-placebo-honesty-healing-ritual-deception-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "street-photography-public-privacy-consent-visibility-philosophy",
+      "title": "Visible but not available: street photography, privacy and consent",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/street-photography-public-privacy-consent-visibility-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lsm-tree-size-ratio-leveled-tiered-write-read-amplification",
+      "title": "Size ratio is not free: leveled and tiered compaction in LSM trees",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-size-ratio-leveled-tiered-write-read-amplification/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk",
+      "title": "The oldest snapshot sets the bill: MVCC version retention and abort risk",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "community-laundrettes-washing-access-cost-dignity-health",
+      "title": "Clean clothes, public room: community laundrettes, washing access, cost, dignity and health",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-laundrettes-washing-access-cost-dignity-health/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hearing-loops-public-venues-accessibility-maintenance-awareness",
+      "title": "The invisible wire: hearing loops, public venues, accessibility, maintenance and awareness",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/hearing-loops-public-venues-accessibility-maintenance-awareness/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm",
+      "title": "Building a floating niche: Pseudomonas fluorescens SBW25 wrinkly spreader radiation, cellulose mats and cheating",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "schooling-years-by-race-table-cohort-composition-median-gap-audit",
+      "title": "The Younger Population Advantage: Cohort Composition and the Schooling Gap by Race in a Table Audit",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/outdoor-gym-park-equipment-age-territory-sociability-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/schooling-years-by-race-table-cohort-composition-median-gap-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "village-pantomime-rehearsal-casting-ritual-belonging-sociology",
-      "title": "The dame, the chorus, and the raffle: village pantomime as a ritual of belonging",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/village-pantomime-rehearsal-casting-ritual-belonging-sociology/",
+      "slug": "coffee-headline-relative-risk-absolute-benefit-dose-audit",
+      "title": "Twenty Percent Less, Eight in Ten Thousand: Relative Risk, Absolute Benefit and Dose in Coffee Headlines",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/coffee-headline-relative-risk-absolute-benefit-dose-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,40 +353,10 @@
       "erros": []
     },
     {
-      "slug": "waking-night-carer-handover-log-vigilance-intimacy-sociology",
-      "title": "Staying awake so others can sleep: the waking-night carer, the handover log, and guarded rest",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/waking-night-carer-handover-log-vigilance-intimacy-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kiss-on-lips-silent-prisoner-grand-inquisitor-karamazov-dostoevsky",
-      "title": "The kiss that interrupts the system: silence and freedom in the Grand Inquisitor",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/kiss-on-lips-silent-prisoner-grand-inquisitor-karamazov-dostoevsky/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "binding-promise-tokens-negotiation-trade-enforcement-board-game-design",
-      "title": "What a promise costs: bonds, memory, and credible negotiation in board games",
+      "slug": "seedling-greenhouse-vent-opening-regret-minimax-audit-game",
+      "title": "Open at Half Past Nine: Vent Timing, Heat Regret and the Minimax Audit Game in a Seedling Greenhouse",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/binding-promise-tokens-negotiation-trade-enforcement-board-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/seedling-greenhouse-vent-opening-regret-minimax-audit-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +368,25 @@
       "erros": []
     },
     {
-      "slug": "tactile-shape-texture-coding-blind-players-board-game-components-accessibility-design",
-      "title": "Telling tokens by touch: shape, texture, and category limits in board games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/tactile-shape-texture-coding-blind-players-board-game-components-accessibility-design/",
+      "slug": "bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics",
+      "title": "Two Buses Together, Nobody Served: Bus Bunching, Passenger-Weighted Waiting Time and Headway Variance",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-silent-makeup-caption-layer-wait-time-step-order-audit",
+      "title": "Step 4, Wait Forty-Five Seconds: Auditing Silent Makeup Captions for Layer Order and Wait Time",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-silent-makeup-caption-layer-wait-time-step-order-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

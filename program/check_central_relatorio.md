@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 14:42:01 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 14:50:06 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24122
+- catalogo_total: 24139
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 14:42:01 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23485
+- restantes: 23477
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23485
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23477
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity
-- titulo: The smallest phototroph runs an ocean: Prochlorococcus streamlined genomes, light ecotypes and microdiversity
+### PASS button-battery-ingestion-compartment-screws-packaging-warnings-children
+- titulo: Button battery ingestion in children: compartments, packaging and warnings at home
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/button-battery-ingestion-compartment-screws-packaging-warnings-children/
+- erro: nenhum
+
+### PASS laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning
+- titulo: Laundry detergent pods and child poisoning: opaque packs, labels and eye injury
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-detergent-pods-child-resistant-packaging-hazard-labels-poisoning/
+- erro: nenhum
+
+### PASS liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors
+- titulo: Liquid medicine dosing labels: millilitre-only units, syringes and spoon errors
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/liquid-medicine-dosing-labels-millilitre-syringe-kitchen-spoon-errors/
+- erro: nenhum
+
+### PASS apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion
+- titulo: A five member gut consortium digests pollen: Snodgrassella, Gilliamella and division of labour in Apis mellifera
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/apis-mellifera-gut-microbiota-snodgrassella-gilliamella-pollen-digestion/
 - erro: nenhum
 
-### PASS adaptive-radix-tree-node-fanout-path-compression-ordered-index
-- titulo: Adaptive radix trees: node fanout, path compression and ordered main-memory indexing
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-radix-tree-node-fanout-path-compression-ordered-index/
+### PASS pronoun-resolution-antecedent-distance-english-discourse-comprehension
+- titulo: Who does she mean? Pronoun resolution, antecedent distance and English discourse
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/pronoun-resolution-antecedent-distance-english-discourse-comprehension/
 - erro: nenhum
 
-### PASS backgammon-doubling-cube-take-point-gammon-price-match-equity-design
-- titulo: Owning the cube: take points, gammon price, and match equity in backgammon design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/backgammon-doubling-cube-take-point-gammon-price-match-equity-design/
+### PASS reduced-relative-garden-path-plausibility-english-sentence-processing
+- titulo: Led down the garden path: reduced relatives, plausibility and English sentence processing
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/reduced-relative-garden-path-plausibility-english-sentence-processing/
 - erro: nenhum
 
-### PASS augmentative-ao-ona-amigao-golaco-evaluative-portuguese
-- titulo: Amigão, golaço and chorão: the Portuguese augmentative as evaluative amplifier
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/augmentative-ao-ona-amigao-golaco-evaluative-portuguese/
-- erro: nenhum
-
-### PASS oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese
-- titulo: Oxalá, tomara que and quem dera: grading hope with the Portuguese subjunctive
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese/
-- erro: nenhum
-
-### PASS yardang-proportion-wind-erosion-feedback-qaidam-geography
-- titulo: Yardang proportion and spacing as wind erosion feedback in cohesive desert sediment
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/yardang-proportion-wind-erosion-feedback-qaidam-geography/
-- erro: nenhum
-
-### PASS levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger
-- titulo: Hydrogen-source ledgers for levulinic acid conversion to gamma-valerolactone: mass intensity, selectivity and catalyst lifetime
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger/
-- erro: nenhum
-
-### PASS ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget
-- titulo: Oxygen inventory budgets for aqueous Ti3C2Tx MXene oxidation: dissolved gas, headspace, concentration and flake edges
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget/
-- erro: nenhum
-
-### PASS dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming
-- titulo: A society built by hunger: Dictyostelium discoideum aggregation, stalk altruism, cheating and bacterial farming
+### PASS strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network
+- titulo: Four micromeres build a skeleton: primary mesenchyme specification and spicule growth in Strongylocentrotus purpuratus
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/strongylocentrotus-purpuratus-micromere-skeletogenesis-primary-mesenchyme-network/
 - erro: nenhum
 
-### PASS gaslighting-epistemic-self-trust-testimony-power-philosophy
-- titulo: Gaslighting and epistemic self-trust: testimony, power and dependence
+### PASS author-initiated-retraction-error-correction-scientific-integrity-philosophy
+- titulo: Retracting your own error: author-initiated correction and scientific integrity
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gaslighting-epistemic-self-trust-testimony-power-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/author-initiated-retraction-error-correction-scientific-integrity-philosophy/
 - erro: nenhum
 
-### PASS supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology
-- titulo: The yellow-sticker hour: supermarket reduction crowds, fairness, stigma and food waste
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology/
+### PASS powerful-numbers-census-ten-million-gaps-consecutive-pairs
+- titulo: 6,553 powerful numbers to ten million: counts, gaps and nine adjacent pairs
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/powerful-numbers-census-ten-million-gaps-consecutive-pairs/
 - erro: nenhum
 
-### PASS kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases
-- titulo: Kundt tube dust heaps as a ruler: rod resonance and speed of sound in gases
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases/
-- erro: nenhum
-
-### PASS lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss
-- titulo: Lee disc heat flow in poor conductors: steady state, cooling slope and edge losses
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss/
-- erro: nenhum
-
-### PASS public-benches-rest-walking-older-adults-exclusion-design
-- titulo: A place to sit down: public benches, rest, walking, older adults and exclusion by design
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-benches-rest-walking-older-adults-exclusion-design/
-- erro: nenhum
-
-### PASS bottom-k-sketch-size-cardinality-jaccard-error-merging
-- titulo: Bottom-k sketch size, cardinality and Jaccard error under merging
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bottom-k-sketch-size-cardinality-jaccard-error-merging/
-- erro: nenhum
-
-### PASS public-swimming-pools-water-air-disinfection-bathers-health
-- titulo: Clear water, shared air: public swimming pools, disinfection, bathers and health
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-swimming-pools-water-air-disinfection-bathers-health/
-- erro: nenhum
-
-### PASS ovo-ovos-metaphony-vowel-alternation-plural-portuguese
-- titulo: Ovo and ovos: metaphony vowel alternation in Portuguese plurals
+### PASS dar-para-possibility-impersonal-construction-brazilian-portuguese
+- titulo: Dar para in Brazilian Portuguese: possibility, permission, and practical limits
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ovo-ovos-metaphony-vowel-alternation-plural-portuguese/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-para-possibility-impersonal-construction-brazilian-portuguese/
 - erro: nenhum
 
-### PASS oxbow-lake-cutoff-meander-neck-width-migration-rate-slope-advantage-geography
-- titulo: How long until the loop is abandoned: neck width, migration and slope advantage in oxbow cutoff
+### PASS synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power
+- titulo: Harder photons at a quartic price: critical energy, electron energy, bending radius and radiated power
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/synchrotron-bending-magnet-critical-energy-electron-energy-radius-radiated-power/
+- erro: nenhum
+
+### PASS irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography
+- titulo: The price of salty water: leaching fraction, crop threshold, drainage volume and salt load
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lake-cutoff-meander-neck-width-migration-rate-slope-advantage-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/irrigation-leaching-fraction-water-salinity-crop-threshold-drainage-salt-load-geography/
 - erro: nenhum
 
-### PASS rural-demand-responsive-transport-booking-lead-time-pooling-occupancy-geography
-- titulo: Pooling thin demand: booking lead time, occupancy and cost in rural demand-responsive transport
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/rural-demand-responsive-transport-booking-lead-time-pooling-occupancy-geography/
+### PASS children-voting-age-competence-inclusion-protection-philosophy
+- titulo: Governed before eighteen: children, voting age and democratic inclusion
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/children-voting-age-competence-inclusion-protection-philosophy/
 - erro: nenhum
 
-### PASS outdoor-gym-park-equipment-age-territory-sociability-sociology
-- titulo: Eight machines on a rubber mat: territory, age, and sociability at the park outdoor gym
+### PASS open-label-placebo-honesty-healing-ritual-deception-philosophy
+- titulo: Honest pills and healing rituals: open-label placebo without deception
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/open-label-placebo-honesty-healing-ritual-deception-philosophy/
+- erro: nenhum
+
+### PASS street-photography-public-privacy-consent-visibility-philosophy
+- titulo: Visible but not available: street photography, privacy and consent
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/street-photography-public-privacy-consent-visibility-philosophy/
+- erro: nenhum
+
+### PASS lsm-tree-size-ratio-leveled-tiered-write-read-amplification
+- titulo: Size ratio is not free: leveled and tiered compaction in LSM trees
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lsm-tree-size-ratio-leveled-tiered-write-read-amplification/
+- erro: nenhum
+
+### PASS mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk
+- titulo: The oldest snapshot sets the bill: MVCC version retention and abort risk
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mvcc-snapshot-duration-version-retention-hot-key-chains-abort-risk/
+- erro: nenhum
+
+### PASS community-laundrettes-washing-access-cost-dignity-health
+- titulo: Clean clothes, public room: community laundrettes, washing access, cost, dignity and health
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-laundrettes-washing-access-cost-dignity-health/
+- erro: nenhum
+
+### PASS hearing-loops-public-venues-accessibility-maintenance-awareness
+- titulo: The invisible wire: hearing loops, public venues, accessibility, maintenance and awareness
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/hearing-loops-public-venues-accessibility-maintenance-awareness/
+- erro: nenhum
+
+### PASS pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm
+- titulo: Building a floating niche: Pseudomonas fluorescens SBW25 wrinkly spreader radiation, cellulose mats and cheating
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/pseudomonas-fluorescens-sbw25-wrinkly-spreader-adaptive-radiation-biofilm/
+- erro: nenhum
+
+### PASS schooling-years-by-race-table-cohort-composition-median-gap-audit
+- titulo: The Younger Population Advantage: Cohort Composition and the Schooling Gap by Race in a Table Audit
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/outdoor-gym-park-equipment-age-territory-sociability-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/schooling-years-by-race-table-cohort-composition-median-gap-audit/
 - erro: nenhum
 
-### PASS village-pantomime-rehearsal-casting-ritual-belonging-sociology
-- titulo: The dame, the chorus, and the raffle: village pantomime as a ritual of belonging
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/village-pantomime-rehearsal-casting-ritual-belonging-sociology/
+### PASS coffee-headline-relative-risk-absolute-benefit-dose-audit
+- titulo: Twenty Percent Less, Eight in Ten Thousand: Relative Risk, Absolute Benefit and Dose in Coffee Headlines
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/coffee-headline-relative-risk-absolute-benefit-dose-audit/
 - erro: nenhum
 
-### PASS waking-night-carer-handover-log-vigilance-intimacy-sociology
-- titulo: Staying awake so others can sleep: the waking-night carer, the handover log, and guarded rest
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/waking-night-carer-handover-log-vigilance-intimacy-sociology/
-- erro: nenhum
-
-### PASS kiss-on-lips-silent-prisoner-grand-inquisitor-karamazov-dostoevsky
-- titulo: The kiss that interrupts the system: silence and freedom in the Grand Inquisitor
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/kiss-on-lips-silent-prisoner-grand-inquisitor-karamazov-dostoevsky/
-- erro: nenhum
-
-### PASS binding-promise-tokens-negotiation-trade-enforcement-board-game-design
-- titulo: What a promise costs: bonds, memory, and credible negotiation in board games
+### PASS seedling-greenhouse-vent-opening-regret-minimax-audit-game
+- titulo: Open at Half Past Nine: Vent Timing, Heat Regret and the Minimax Audit Game in a Seedling Greenhouse
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/binding-promise-tokens-negotiation-trade-enforcement-board-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/seedling-greenhouse-vent-opening-regret-minimax-audit-game/
 - erro: nenhum
 
-### PASS tactile-shape-texture-coding-blind-players-board-game-components-accessibility-design
-- titulo: Telling tokens by touch: shape, texture, and category limits in board games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/tactile-shape-texture-coding-blind-players-board-game-components-accessibility-design/
+### PASS bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics
+- titulo: Two Buses Together, Nobody Served: Bus Bunching, Passenger-Weighted Waiting Time and Headway Variance
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bus-bunching-passenger-weighted-waiting-time-headway-variance-audit-mathematics/
+- erro: nenhum
+
+### PASS english-silent-makeup-caption-layer-wait-time-step-order-audit
+- titulo: Step 4, Wait Forty-Five Seconds: Auditing Silent Makeup Captions for Layer Order and Wait Time
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-silent-makeup-caption-layer-wait-time-step-order-audit/
 - erro: nenhum

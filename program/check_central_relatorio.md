@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 02:38:54 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 02:51:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23925
+- catalogo_total: 23928
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 02:38:54 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19640
+- restantes: 19618
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19640
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19618
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS earthworm-survey-facilitators-english-mustard-extraction-soil-pits
-- titulo: Earthworm Survey Facilitators in English: Mustard Extraction, Soil Pits and Species Sorting
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/earthworm-survey-facilitators-english-mustard-extraction-soil-pits/
-- erro: nenhum
-
-### PASS feature-flag-beta-announcements-english-rollout-access-feedback
-- titulo: Announcing Feature Flag Betas in English: Rollout Access, Limits and Feedback Routes
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/feature-flag-beta-announcements-english-rollout-access-feedback/
-- erro: nenhum
-
-### PASS file-upload-progress-messages-english-failures-resume-retries
-- titulo: Writing File Upload Progress Messages in English: Failures, Resuming and Safe Retries
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/file-upload-progress-messages-english-failures-resume-retries/
-- erro: nenhum
-
-### PASS indoor-cycling-instructors-english-cadence-resistance-music-cues
-- titulo: Indoor cycling instructors in English: cadence, resistance and music cues
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/indoor-cycling-instructors-english-cadence-resistance-music-cues/
-- erro: nenhum
-
-### PASS judo-referee-english-penalty-explanations-contest-commands
-- titulo: Judo referees in English: penalty explanations and contest commands
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/judo-referee-english-penalty-explanations-contest-commands/
-- erro: nenhum
-
-### PASS keyboard-shortcut-help-panels-english-discoverability-reminders
-- titulo: Writing Keyboard Shortcut Help Panels in English: Discoverability, Practice and Reminders
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/keyboard-shortcut-help-panels-english-discoverability-reminders/
-- erro: nenhum
-
-### PASS maintenance-window-notices-english-time-zones-downtime-preparation
-- titulo: Writing Maintenance Window Notices in English: Time Zones, Downtime and Preparation
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/maintenance-window-notices-english-time-zones-downtime-preparation/
-- erro: nenhum
-
-### PASS native-seed-collectors-english-mother-trees-ripeness-tests
-- titulo: Native Seed Collectors in English: Mother Trees, Ripeness Tests and Provenance Labels
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/native-seed-collectors-english-mother-trees-ripeness-tests/
-- erro: nenhum
-
-### PASS pilates-reformer-group-classes-english-spring-settings-breath-cues
-- titulo: Pilates reformer group classes in English: spring settings and breath cues
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pilates-reformer-group-classes-english-spring-settings-breath-cues/
-- erro: nenhum
-
-### PASS pollinator-transect-recorders-english-timed-walks-bee-groups
-- titulo: Pollinator Transect Recorders in English: Timed Walks, Bee Groups and Weather Limits
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pollinator-transect-recorders-english-timed-walks-bee-groups/
-- erro: nenhum
-
-### PASS pond-dipping-session-leaders-english-net-safety-tray-identification
-- titulo: Pond Dipping Session Leaders in English: Net Safety, Tray Identification and Returning Animals
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pond-dipping-session-leaders-english-net-safety-tray-identification/
-- erro: nenhum
-
-### PASS rowing-coxswain-calls-english-race-plans-steering-rhythm
-- titulo: Rowing coxswain calls in English: race plans, steering and rhythm
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/rowing-coxswain-calls-english-race-plans-steering-rhythm/
-- erro: nenhum
-
-### PASS shore-based-dolphin-watchers-english-scan-sectors-surfacing-times
-- titulo: Shore-Based Dolphin Watchers in English: Scan Sectors, Surfacing Times and Boat Disturbance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/shore-based-dolphin-watchers-english-scan-sectors-surfacing-times/
-- erro: nenhum
-
-### PASS sideline-concussion-assessment-english-physiotherapists-removal-decisions
-- titulo: Sideline concussion assessment in English: physiotherapists and removal decisions
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sideline-concussion-assessment-english-physiotherapists-removal-decisions/
-- erro: nenhum
-
-### PASS tennis-chair-umpire-english-score-calls-overrules-crowd-control
-- titulo: Tennis chair umpires in English: score calls, overrules and crowd control
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tennis-chair-umpire-english-score-calls-overrules-crowd-control/
-- erro: nenhum
-
-### PASS trail-photo-point-monitors-english-fixed-frames-erosion-pins
-- titulo: Trail Photo-Point Monitors in English: Fixed Frames, Erosion Pins and Repeat Images
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/trail-photo-point-monitors-english-fixed-frames-erosion-pins/
-- erro: nenhum
-
-### PASS workspace-invite-emails-english-roles-permissions-expiry-links
-- titulo: Writing Workspace Invite Emails in English: Roles, Permissions and Expiring Links
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/workspace-invite-emails-english-roles-permissions-expiry-links/
-- erro: nenhum
-
-### PASS bromate-generation-during-ozonation-of-bromide-rich-source-water
-- titulo: Bromate generation during ozonation of bromide rich source water
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bromate-generation-during-ozonation-of-bromide-rich-source-water/
-- erro: nenhum
-
-### PASS aden-rasulid-customs-horses-monsoon-port-1229-1454
-- titulo: Aden Customs, Horse Ships and Monsoon Timing in the Rasulid Indian Ocean Port, 1229-1454
+### PASS carlos-chagas-national-department-public-health-reform-1920-1926
+- titulo: Carlos Chagas and the National Department of Public Health Reform, 1920-1926
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/aden-rasulid-customs-horses-monsoon-port-1229-1454/
+- url: https://andradepsa.github.io/dragonfly-history/articles/carlos-chagas-national-department-public-health-reform-1920-1926/
 - erro: nenhum
 
-### PASS aix-la-chapelle-congress-1818-french-occupation-quintuple-alliance
-- titulo: Aix-la-Chapelle in 1818: Ending the Occupation of France and Admitting It to the Concert
+### PASS castor-bean-husking-irece-dryland-bahia-1940-2000
+- titulo: Husking Castor Beans around Irece: Dryland Smallholders, Oil Buyers and Drought in Bahia, 1940-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/aix-la-chapelle-congress-1818-french-occupation-quintuple-alliance/
+- url: https://andradepsa.github.io/dragonfly-history/articles/castor-bean-husking-irece-dryland-bahia-1940-2000/
 - erro: nenhum
 
-### PASS apple-orchards-fraiburgo-cold-storage-santa-catarina-1962-2005
-- titulo: Apple Orchards and Cold Stores at Fraiburgo: Gala, Fuji and Wage Labour in Santa Catarina, 1962-2005
+### PASS chan-chan-chimu-textiles-spondylus-markets-900-1470
+- titulo: Chan Chan Textiles, Spondylus Shell and Chimu Markets on the Peruvian Coast, 900-1470
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/apple-orchards-fraiburgo-cold-storage-santa-catarina-1962-2005/
+- url: https://andradepsa.github.io/dragonfly-history/articles/chan-chan-chimu-textiles-spondylus-markets-900-1470/
 - erro: nenhum
 
-### PASS belisario-penna-rural-sanitation-pro-sanitation-league-1918-1920
-- titulo: Belisario Penna, Rural Sanitation and the Pro-Sanitation League, 1918-1920
+### PASS cholera-epidemic-brazil-quarantine-burial-crisis-1855-1856
+- titulo: Cholera Reaches Brazil: Epidemic Routes, Quarantine and Burial Crisis, 1855-1856
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/belisario-penna-rural-sanitation-pro-sanitation-league-1918-1920/
+- url: https://andradepsa.github.io/dragonfly-history/articles/cholera-epidemic-brazil-quarantine-burial-crisis-1855-1856/
 - erro: nenhum
 
-### PASS black-pepper-vines-japanese-colonists-tome-acu-para-1933-1985
-- titulo: Black Pepper Vines at Tome-Acu: Japanese Colonists, Cooperatives and Fusarium Wilt in Para, 1933-1985
+### PASS constantinople-conference-1876-1877-ottoman-reforms-failure
+- titulo: The Constantinople Conference of 1876-1877: Ottoman Reforms, Bulgarian Atrocities, and Failed Coercion
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/black-pepper-vines-japanese-colonists-tome-acu-para-1933-1985/
+- url: https://andradepsa.github.io/dragonfly-history/articles/constantinople-conference-1876-1877-ottoman-reforms-failure/
 - erro: nenhum
 
-### PASS brasilia-university-founding-1961-darcy-ribeiro-project
-- titulo: Founding the University of Brasilia in 1961: An Integrated Campus Project
+### PASS delhi-alauddin-price-controls-grain-markets-1296-1316
+- titulo: Delhi Price Controls, Grain Markets and Horse Imports under Alauddin Khalji, 1296-1316
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/brasilia-university-founding-1961-darcy-ribeiro-project/
+- url: https://andradepsa.github.io/dragonfly-history/articles/delhi-alauddin-price-controls-grain-markets-1296-1316/
 - erro: nenhum
 
-### PASS buffalo-cheese-marajo-island-herds-para-1900-2005
-- titulo: Buffalo Cheese on Marajo Island: Wetland Herds, Boat Milk and Family Dairies in Para, 1900-2005
+### PASS dende-palm-oil-mortars-reconcavo-bahia-1900-1990
+- titulo: Pounding Dende Palm Fruit in the Reconcavo: Mortars, Market Women and Oil Mills in Bahia, 1900-1990
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/buffalo-cheese-marajo-island-herds-para-1900-2005/
+- url: https://andradepsa.github.io/dragonfly-history/articles/dende-palm-oil-mortars-reconcavo-bahia-1900-1990/
+- erro: nenhum
+
+### PASS eighth-national-health-conference-creation-sus-brazil-1986-1990
+- titulo: The Eighth National Health Conference and the Creation of the SUS, 1986-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/eighth-national-health-conference-creation-sus-brazil-1986-1990/
+- erro: nenhum
+
+### PASS emilio-ribas-state-sanitary-campaigns-campinas-santos-1896-1917
+- titulo: Emilio Ribas and State Sanitary Campaigns in Campinas and Santos, 1896-1917
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/emilio-ribas-state-sanitary-campaigns-campinas-santos-1896-1917/
+- erro: nenhum
+
+### PASS flint-sit-down-strike-1936-1937-general-motors-uaw
+- titulo: Flint 1936-1937: Sit-Down Strikes and Union Recognition at General Motors
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/flint-sit-down-strike-1936-1937-general-motors-uaw/
+- erro: nenhum
+
+### PASS gdansk-august-1980-solidarity-independent-unions-poland
+- titulo: Gdansk August 1980: Solidarity and the Legalisation of Independent Unions in Poland
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/gdansk-august-1980-solidarity-independent-unions-poland/
+- erro: nenhum
+
+### PASS guarana-seed-roasting-satere-mawe-maues-amazonas-1900-2000
+- titulo: Roasting Guarana Seed in Maues: Satere-Mawe Knowledge, River Trade and Soft Drink Factories, 1900-2000
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/guarana-seed-roasting-satere-mawe-maues-amazonas-1900-2000/
+- erro: nenhum
+
+### PASS hampi-vijayanagara-bazaars-horse-trade-1336-1500
+- titulo: Hampi Bazaars, Temple Markets and the Horse Trade in Vijayanagara, 1336-1500
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/hampi-vijayanagara-bazaars-horse-trade-1336-1500/
+- erro: nenhum
+
+### PASS homestead-steel-strike-1892-pinkerton-amalgamated-association
+- titulo: Homestead 1892: Steel, Private Guards and the Defeat of the Amalgamated Association
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/homestead-steel-strike-1892-pinkerton-amalgamated-association/
+- erro: nenhum
+
+### PASS irrigated-mango-grape-petrolina-juazeiro-1968-2005
+- titulo: Irrigated Mango and Grape at Petrolina and Juazeiro: River Pumps, Export Packing and Seasonal Work, 1968-2005
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/irrigated-mango-grape-petrolina-juazeiro-1968-2005/
+- erro: nenhum
+
+### PASS jenne-djenno-niger-floodplain-trade-800-1400
+- titulo: Jenne-Djenno and Niger Floodplain Trade before the Great Mosque, 800-1400
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/jenne-djenno-niger-floodplain-trade-800-1400/
+- erro: nenhum
+
+### PASS jute-malva-fibre-floodplain-parintins-amazonas-1930-1990
+- titulo: Jute and Malva Fibre on the Floodplain: Cutting, Retting and Sack Mills around Parintins, 1930-1990
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/jute-malva-fibre-floodplain-parintins-amazonas-1930-1990/
+- erro: nenhum
+
+### PASS liceu-artes-oficios-rio-1856-artisan-education-brazil
+- titulo: The Lyceum of Arts and Trades in Rio, 1856, and Artisan Education
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/liceu-artes-oficios-rio-1856-artisan-education-brazil/
+- erro: nenhum
+
+### PASS london-conference-1830-1839-belgian-independence-neutrality
+- titulo: The London Conference and Belgian Independence: Protocols, Neutrality, and the Scheldt, 1830-1839
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/london-conference-1830-1839-belgian-independence-neutrality/
+- erro: nenhum
+
+### PASS meningococcal-meningitis-epidemic-mass-vaccination-brazil-1974-1975
+- titulo: Meningococcal Meningitis Epidemic and Emergency Mass Vaccination in Brazil, 1974-1975
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/meningococcal-meningitis-epidemic-mass-vaccination-brazil-1974-1975/
+- erro: nenhum
+
+### PASS mogadishu-cloth-ivory-monsoon-port-1200-1500
+- titulo: Mogadishu Cloth, Ivory and Sultanate Customs on the Somali Coast, 1200-1500
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/mogadishu-cloth-ivory-monsoon-port-1200-1500/
+- erro: nenhum
+
+### PASS national-polio-vaccination-days-ze-gotinha-campaign-1980-1994
+- titulo: National Polio Vaccination Days and the Ze Gotinha Campaign, 1980-1994
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/national-polio-vaccination-days-ze-gotinha-campaign-1980-1994/
+- erro: nenhum
+
+### PASS onion-growers-ituporanga-grading-sheds-santa-catarina-1950-2005
+- titulo: Onion Growers of Ituporanga: Grading Sheds, Seed Bulbs and Truck Markets in Santa Catarina, 1950-2005
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/onion-growers-ituporanga-grading-sheds-santa-catarina-1950-2005/
+- erro: nenhum
+
+### PASS ouro-preto-school-of-mines-1876-engineering-education-brazil
+- titulo: The Ouro Preto School of Mines, 1876, and Engineering Education in Brazil
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ouro-preto-school-of-mines-1876-engineering-education-brazil/
+- erro: nenhum
+
+### PASS paquime-casas-grandes-turquoise-macaw-trade-1200-1450
+- titulo: Paquime Turquoise, Scarlet Macaws and Desert Trade at Casas Grandes, 1200-1450
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/paquime-casas-grandes-turquoise-macaw-trade-1200-1450/
 - erro: nenhum

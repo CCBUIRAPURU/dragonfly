@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 22:02:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 22:13:16 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23556
+- catalogo_total: 23577
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 22:02:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19522
+- restantes: 19539
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19522
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19539
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 22:02:04 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS sable-antelope-curved-horns-woodland-grazing-and-herd-defence
-- titulo: Sable antelope curved horns, woodland grazing and herd defence
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sable-antelope-curved-horns-woodland-grazing-and-herd-defence/
+### PASS sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance
+- titulo: Why a sourdough starter rises, falls and turns tangy: yeast gas, bacterial acids and the gluten that holds them
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance/
 - erro: nenhum
 
-### PASS serengeti-lion-canine-distemper-dog-vaccination
-- titulo: Canine distemper in Serengeti lions: domestic dog vaccination as wildlife protection
+### PASS serendipita-indica-root-endophyte-growth-promotion-in-barley
+- titulo: Serendipita indica root endophyte growth promotion in barley
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/serengeti-lion-canine-distemper-dog-vaccination/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/serendipita-indica-root-endophyte-growth-promotion-in-barley/
 - erro: nenhum
 
-### PASS ross-seal-siren-calls-antarctic-pack-ice-and-squid-hunting
-- titulo: Ross seal siren calls, Antarctic pack ice and squid hunting
+### PASS ribbon-seal-banded-coat-ice-edge-breeding-and-bering-sea-diving
+- titulo: Ribbon seal banded coat, ice-edge breeding and Bering Sea diving
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ross-seal-siren-calls-antarctic-pack-ice-and-squid-hunting/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ribbon-seal-banded-coat-ice-edge-breeding-and-bering-sea-diving/
 - erro: nenhum
 
-### PASS llanos-gallery-forests-and-dry-season-cattle-lagoons-in-apure-plains
-- titulo: Llanos gallery forests and dry season cattle lagoons in Apure plains
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/llanos-gallery-forests-and-dry-season-cattle-lagoons-in-apure-plains/
+### PASS streptococcus-mutans-glucan-biofilms-and-dental-caries-formation
+- titulo: Streptococcus mutans glucan biofilms and dental caries formation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-mutans-glucan-biofilms-and-dental-caries-formation/
 - erro: nenhum

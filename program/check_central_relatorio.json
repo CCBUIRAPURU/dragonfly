@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 22:02:04 -03",
+  "gerado_em": "2026-12-26 22:13:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23556,
+    "catalogo_total": 23577,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19522
+    "restantes": 19539
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19522",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19539",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "sable-antelope-curved-horns-woodland-grazing-and-herd-defence",
-      "title": "Sable antelope curved horns, woodland grazing and herd defence",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sable-antelope-curved-horns-woodland-grazing-and-herd-defence/",
+      "slug": "sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance",
+      "title": "Why a sourdough starter rises, falls and turns tangy: yeast gas, bacterial acids and the gluten that holds them",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "serengeti-lion-canine-distemper-dog-vaccination",
-      "title": "Canine distemper in Serengeti lions: domestic dog vaccination as wildlife protection",
+      "slug": "serendipita-indica-root-endophyte-growth-promotion-in-barley",
+      "title": "Serendipita indica root endophyte growth promotion in barley",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/serengeti-lion-canine-distemper-dog-vaccination/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/serendipita-indica-root-endophyte-growth-promotion-in-barley/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "ross-seal-siren-calls-antarctic-pack-ice-and-squid-hunting",
-      "title": "Ross seal siren calls, Antarctic pack ice and squid hunting",
+      "slug": "ribbon-seal-banded-coat-ice-edge-breeding-and-bering-sea-diving",
+      "title": "Ribbon seal banded coat, ice-edge breeding and Bering Sea diving",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ross-seal-siren-calls-antarctic-pack-ice-and-squid-hunting/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ribbon-seal-banded-coat-ice-edge-breeding-and-bering-sea-diving/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "llanos-gallery-forests-and-dry-season-cattle-lagoons-in-apure-plains",
-      "title": "Llanos gallery forests and dry season cattle lagoons in Apure plains",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/llanos-gallery-forests-and-dry-season-cattle-lagoons-in-apure-plains/",
+      "slug": "streptococcus-mutans-glucan-biofilms-and-dental-caries-formation",
+      "title": "Streptococcus mutans glucan biofilms and dental caries formation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-mutans-glucan-biofilms-and-dental-caries-formation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

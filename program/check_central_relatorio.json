@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 03:02:08 -03",
+  "gerado_em": "2026-12-27 03:12:30 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23933,
+    "catalogo_total": 23940,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,259 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19598
+    "restantes": 19580
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19598",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19580",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "peach-canning-colonies-pelotas-rio-grande-do-sul-1920-1990",
-      "title": "Canning Peaches near Pelotas: Colony Orchards, Tinplate and Seasonal Women Workers, 1920-1990",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/peach-canning-colonies-pelotas-rio-grande-do-sul-1920-1990/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "planasa-national-sanitation-plan-water-sewerage-brazil-1971-1986",
-      "title": "PLANASA and the Financing of Water and Sewerage Networks in Brazil, 1971-1986",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/planasa-national-sanitation-plan-water-sewerage-brazil-1971-1986/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pullman-strike-1894-federal-power-american-railways",
-      "title": "The Pullman Strike of 1894 and Federal Power over American Railways",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/pullman-strike-1894-federal-power-american-railways/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "samarkand-timurid-bazaars-artisans-caravans-1370-1500",
-      "title": "Samarkand Bazaars, Deported Artisans and Caravan Trade under Timur and the Timurids, 1370-1500",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/samarkand-timurid-bazaars-artisans-caravans-1370-1500/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tabriz-ilkhanid-mint-silk-caravans-ghazan-1256-1335",
-      "title": "Tabriz Mint, Gilan Silk and Caravan Customs under the Ilkhanid Mongols, 1256-1335",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tabriz-ilkhanid-mint-silk-caravans-ghazan-1256-1335/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "university-of-brazil-1920-federal-university-rio-founding",
-      "title": "Creating the University of Brazil in 1920: Federation without a Campus",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/university-of-brazil-1920-federal-university-rio-founding/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "verona-congress-1822-spanish-intervention-concert-europe",
-      "title": "The Congress of Verona in 1822: Spain, Greece, and the Fracture of the Concert",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/verona-congress-1822-spanish-intervention-concert-europe/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "yellow-fever-17d-vaccine-mass-campaigns-brazil-1937-1955",
-      "title": "The 17D Yellow Fever Vaccine and Mass Vaccination Campaigns in Brazil, 1937-1955",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/yellow-fever-17d-vaccine-mass-campaigns-brazil-1937-1955/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "genoa-conference-1922-european-reconstruction-soviet-debts",
-      "title": "The Genoa Conference of 1922: Reconstruction, Soviet Debts, and the Shock of Rapallo",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/genoa-conference-1922-european-reconstruction-soviet-debts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "montevideo-conference-1933-good-neighbor-nonintervention",
-      "title": "The Montevideo Conference of 1933: Non-Intervention, Statehood, and the Good Neighbor Turn",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/montevideo-conference-1933-good-neighbor-nonintervention/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "world-economic-conference-london-1933-currency-trade-failure",
-      "title": "The World Economic Conference in London, 1933: Currency Stabilisation and the Roosevelt Bombshell",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/world-economic-conference-london-1933-currency-trade-failure/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "persuasion-and-a-letter-withheld-until-its-reader-can-bear-the-truth-in-austen",
-      "title": "Persuasion and a letter withheld until its reader can bear the truth in Austen",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/persuasion-and-a-letter-withheld-until-its-reader-can-bear-the-truth-in-austen/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "qanat-tunnel-galleries-and-oasis-gardens-near-the-yazd-desert-fringe",
-      "title": "Qanat tunnel galleries and oasis gardens near the Yazd desert fringe",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/qanat-tunnel-galleries-and-oasis-gardens-near-the-yazd-desert-fringe/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "self-plagiarism-text-recycling-scholarship",
-      "title": "Self-Plagiarism and Text Recycling: Reusing Your Own Words Without Deceit",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/self-plagiarism-text-recycling-scholarship/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "com-licenca-and-the-doorway-phrase-that-asks-passage-politely",
-      "title": "Com licenca and the doorway phrase that asks passage politely",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/com-licenca-and-the-doorway-phrase-that-asks-passage-politely/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shen-buhai-technique-rule-administrative-philosophy-china",
-      "title": "Shen Buhai and the technique of rule: administrative philosophy in early China",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shen-buhai-technique-rule-administrative-philosophy-china/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spinoloricus-cinziae-anoxic-loriciferan",
-      "title": "Spinoloricus cinziae loriciferans living without oxygen in deep brine basins",
+      "slug": "caecilian-mothers-feeding-young-with-nutrient-rich-outer-skin",
+      "title": "Caecilian mothers feeding young with nutrient rich outer skin",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spinoloricus-cinziae-anoxic-loriciferan/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/caecilian-mothers-feeding-young-with-nutrient-rich-outer-skin/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +38,235 @@
       "erros": []
     },
     {
-      "slug": "why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase",
-      "title": "Why Cut Grass Smells Green: Green Leaf Volatiles, cis-3-Hexenal and the Lipoxygenase Pathway",
+      "slug": "power-of-two-choices-load-balancing-sampling-queues-before-assignment",
+      "title": "Power of two choices load balancing sampling queues before assignment",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/power-of-two-choices-load-balancing-sampling-queues-before-assignment/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "streptomyces-avermitilis-avermectin-soil-actinobacteria",
+      "title": "Streptomyces avermitilis avermectin biosynthesis, filamentous growth and antiparasitic drug discovery",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-avermitilis-avermectin-soil-actinobacteria/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sarcoscypha-coccinea-scarlet-elf-cup",
+      "title": "Sarcoscypha coccinea cups, spore discharge and woodland decay",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sarcoscypha-coccinea-scarlet-elf-cup/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vixe-and-the-northeastern-exclamation-of-alarm-and-wonder",
+      "title": "Vixe and the northeastern exclamation of alarm and wonder",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vixe-and-the-northeastern-exclamation-of-alarm-and-wonder/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cavefish-eye-degeneration-alongside-enhanced-taste-and-vibration-senses",
+      "title": "Cave species eye degeneration alongside enhanced taste and vibration senses",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cavefish-eye-degeneration-alongside-enhanced-taste-and-vibration-senses/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "flp-impossibility-results-limiting-deterministic-consensus-under-one-crash",
+      "title": "Consensus impossibility results limiting deterministic consensus under one crash",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flp-impossibility-results-limiting-deterministic-consensus-under-one-crash/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sridhara-nyaya-vaisesika-categories-knowledge-india",
+      "title": "Sridhara and the Nyaya-Vaisesika synthesis: categories, atoms and knowledge",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sridhara-nyaya-vaisesika-categories-knowledge-india/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salmonella-enterica-foodborne-typhoid-serovars",
+      "title": "Salmonella enterica serovars, food safety and typhoid",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/salmonella-enterica-foodborne-typhoid-serovars/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "percentages-agreement-moscow-1944-balkans-spheres-influence",
+      "title": "The Percentages Agreement in Moscow, 1944: Balkan Spheres and Wartime Bargaining",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/percentages-agreement-moscow-1944-balkans-spheres-influence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anglerfish-males-fusing-permanently-to-much-larger-females",
+      "title": "Angler species males joining permanently to much larger females",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/anglerfish-males-fusing-permanently-to-much-larger-females/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "streblospio-benedicti-poecilogony-larval-development",
+      "title": "Streblospio benedicti spionid worms and poecilogony in estuaries",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streblospio-benedicti-poecilogony-larval-development/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "linearizability-histories-admitting-a-sequential-order-respecting-real-time",
+      "title": "Linearizability histories admitting a sequential order respecting real time",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/linearizability-histories-admitting-a-sequential-order-respecting-real-time/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bah-and-the-gaucho-interjection-that-colours-a-whole-sentence",
+      "title": "Bah and the gaucho interjection that colours a whole sentence",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bah-and-the-gaucho-interjection-that-colours-a-whole-sentence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "makgadikgadi-salt-pan-crusts-and-zebra-migration-crossings",
+      "title": "Makgadikgadi salt pan crusts and zebra migration crossings",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/makgadikgadi-salt-pan-crusts-and-zebra-migration-crossings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "staphylococcus-aureus-skin-mrsa-virulence",
+      "title": "Staphylococcus aureus colonisation, virulence and MRSA",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/staphylococcus-aureus-skin-mrsa-virulence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat",
+      "title": "Why Milk Curdles in Hot Coffee or Lemon Tea: Casein Micelles, the Isoelectric Point, Acid and Heat",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/why-cut-grass-smells-green-leaf-volatiles-hexenal-lipoxygenase/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +278,10 @@
       "erros": []
     },
     {
-      "slug": "why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere",
-      "title": "Why the Sky Is Blue and Sunsets Are Red: Rayleigh Scattering, Optical Path and Aerosols in the Atmosphere",
+      "slug": "sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind",
+      "title": "Why a Sailboat Can Sail Upwind by Tacking: Sail Lift, Keel Grip, Apparent Wind and VMG",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/why-sky-is-blue-sunsets-red-rayleigh-scattering-atmosphere/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,40 +293,10 @@
       "erros": []
     },
     {
-      "slug": "wadi-flash-flood-channels-and-acacia-terraces-in-negev-highlands",
-      "title": "Wadi sudden surge channels and acacia terraces in Negev highlands",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/wadi-flash-flood-channels-and-acacia-terraces-in-negev-highlands/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "robot-taxes-automation-funds",
-      "title": "Robot Taxes: Charging Machines to Cushion Displaced Workers",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/robot-taxes-automation-funds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "smooth-fronted-caiman-terrestrial-wandering-and-stream-ambush-in-amazonia",
-      "title": "Smooth-fronted caiman terrestrial wandering and stream ambush in Amazonia",
+      "slug": "stigonema-ocellatum-lichen-cyanobiont-branching",
+      "title": "Stigonema ocellatum true branching, heterocysts and cyanobiont roles in foliose lichens",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/smooth-fronted-caiman-terrestrial-wandering-and-stream-ambush-in-amazonia/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stigonema-ocellatum-lichen-cyanobiont-branching/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "valeu-and-the-thanks-that-sounds-like-a-handshake",
-      "title": "Valeu and the thanks that sounds like a handshake",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/valeu-and-the-thanks-that-sounds-like-a-handshake/",
+      "slug": "ic3-property-directed-reachability-generalising-inductive-invariants-from-frames",
+      "title": "IC3 property directed reachability generalising inductive invariants from frames",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ic3-property-directed-reachability-generalising-inductive-invariants-from-frames/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph",
-      "title": "Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph/",
+      "slug": "state-lotteries-regressive-revenue",
+      "title": "State Lotteries: Governments Selling Hope to the Poor",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/state-lotteries-regressive-revenue/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +338,55 @@
       "erros": []
     },
     {
-      "slug": "paris-peace-treaties-1947-italy-finland-romania-bulgaria-hungary",
-      "title": "The Paris Peace Treaties of 1947: Settlements for Italy, Finland and the Balkan States",
+      "slug": "ropefish-air-breathing-finlets-and-swamp-walking-in-west-african-rivers",
+      "title": "Ropefish air breathing, finlets and swamp walking in West African rivers",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ropefish-air-breathing-finlets-and-swamp-walking-in-west-african-rivers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nyon-conference-1937-mediterranean-patrols-submarine-piracy",
+      "title": "The Nyon Conference of 1937: Mediterranean Patrols and the Diplomacy of Submarine Piracy",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/paris-peace-treaties-1947-italy-finland-romania-bulgaria-hungary/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/nyon-conference-1937-mediterranean-patrols-submarine-piracy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salp-chains-jet-propelling-through-plankton-rich-surface-waters",
+      "title": "Salp chains jet propelling through plankton rich surface waters",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/salp-chains-jet-propelling-through-plankton-rich-surface-waters/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bounded-model-checking-unrolling-transition-relations-to-hunt-counterexamples",
+      "title": "Bounded model checking unrolling transition relations to hunt counterexamples",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bounded-model-checking-unrolling-transition-relations-to-hunt-counterexamples/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

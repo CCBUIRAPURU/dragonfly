@@ -1343,3 +1343,20 @@ editar o organograma na mao volta a duplicar, Auditor 25 documentacao
 pega numero e nome faltando.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 27. Conferencia completa da documentacao e AUX, 2026-12-27 09:42 America/Sao_Paulo
+
+Ordem de Paulo: conferir toda a documentacao se falta alguma coisa,
+auxiliares AUX 1 em diante, atualizar organograma a partir da fonte unica.
+Planejamento: conferir TOP 1 a 35, Auditor 1 a 35, 98 auxiliares, 14
+disciplinas, dgfly, Central, ORCID, Lattes, PORTO SEGURO, 1 GB, cota
+Cloudflare 100 mil sem chamar, cache, livros, TikTok, Chat K10, Udemy,
+ENEM, Hibernar, fila de um milhao, stats, HD, fila, diagnostico, sitemap,
+OAI, feed, robots, nojekyll, queue_guard, refunil desativado, vendor e
+indice padrao. Falta achada entra so no README completo. Auxiliar ganha
+numero AUX na ordem da tabela, AUX 1 em diante, numero nunca troca.
+Organograma continua viewer, so versao e sinonimo AUX. Melhoria recursiva:
+numero AUX repetido ou buraco reprova no teste, nome de auxiliar faltando
+reprova, TOP ou Auditor sem nome explicito reprova.
+
+Quem fez: andradepsageral2@gmail.com.

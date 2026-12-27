@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 22:57:18 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:04:43 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23646
+- catalogo_total: 23660
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 22:57:18 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19584
+- restantes: 19594
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19584
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19594
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 22:57:18 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS accademia-del-cimento-florence-experiment-1657-1667
-- titulo: The Accademia del Cimento in Florence and the Culture of Experiment, 1657-1667
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/accademia-del-cimento-florence-experiment-1657-1667/
-- erro: nenhum
-
-### PASS diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits
-- titulo: Diazotisation thermal hazard control through nitrite dosing accumulation limits
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits/
-- erro: nenhum
-
-### PASS padua-anatomy-theatre-fabrici-dissection-1594-1650
-- titulo: The Padua Anatomy Theatre, Fabrici and Public Dissection, 1594-1650
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/padua-anatomy-theatre-fabrici-dissection-1594-1650/
-- erro: nenhum
-
-### PASS renormalization-group-flow-and-universality-classes-explanation
-- titulo: Renormalization Group Flow and Universality Classes Explanation
+### PASS richardson-effect-and-scale-dependent-length-measurement
+- titulo: Richardson Effect and Scale Dependent Length Measurement
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/renormalization-group-flow-and-universality-classes-explanation/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/richardson-effect-and-scale-dependent-length-measurement/
+- erro: nenhum
+
+### PASS ross-paradox-and-permission-disjunction-introduction
+- titulo: Ross Paradox and Permission Disjunction Introduction
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ross-paradox-and-permission-disjunction-introduction/
+- erro: nenhum
+
+### PASS skolem-paradox-and-countable-models-of-set-theory
+- titulo: Skolem Paradox and Countable Models of Set Theory
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/skolem-paradox-and-countable-models-of-set-theory/
+- erro: nenhum
+
+### PASS sloppy-models-and-eigenvalue-spectra-in-parameter-space
+- titulo: Sloppy Models and Eigenvalue Spectra in Parameter Space
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sloppy-models-and-eigenvalue-spectra-in-parameter-space/
 - erro: nenhum

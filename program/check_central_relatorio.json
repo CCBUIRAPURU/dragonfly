@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 22:57:18 -03",
+  "gerado_em": "2026-12-26 23:04:43 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23646,
+    "catalogo_total": 23660,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19584
+    "restantes": 19594
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19584",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19594",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,55 +401,55 @@
       ]
     },
     {
-      "slug": "accademia-del-cimento-florence-experiment-1657-1667",
-      "title": "The Accademia del Cimento in Florence and the Culture of Experiment, 1657-1667",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/accademia-del-cimento-florence-experiment-1657-1667/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits",
-      "title": "Diazotisation thermal hazard control through nitrite dosing accumulation limits",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "padua-anatomy-theatre-fabrici-dissection-1594-1650",
-      "title": "The Padua Anatomy Theatre, Fabrici and Public Dissection, 1594-1650",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/padua-anatomy-theatre-fabrici-dissection-1594-1650/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "renormalization-group-flow-and-universality-classes-explanation",
-      "title": "Renormalization Group Flow and Universality Classes Explanation",
+      "slug": "richardson-effect-and-scale-dependent-length-measurement",
+      "title": "Richardson Effect and Scale Dependent Length Measurement",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/renormalization-group-flow-and-universality-classes-explanation/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/richardson-effect-and-scale-dependent-length-measurement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ross-paradox-and-permission-disjunction-introduction",
+      "title": "Ross Paradox and Permission Disjunction Introduction",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ross-paradox-and-permission-disjunction-introduction/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "skolem-paradox-and-countable-models-of-set-theory",
+      "title": "Skolem Paradox and Countable Models of Set Theory",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/skolem-paradox-and-countable-models-of-set-theory/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sloppy-models-and-eigenvalue-spectra-in-parameter-space",
+      "title": "Sloppy Models and Eigenvalue Spectra in Parameter Space",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sloppy-models-and-eigenvalue-spectra-in-parameter-space/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 11:09:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 11:20:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23985
+- catalogo_total: 20601
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 8
-- falharam: 17
-- restantes: 23916
+- passaram: 7
+- falharam: 18
+- restantes: 20529
 
 ## Prova
-- resultado: RESULT: 8/25 passed, 17 failed, remaining needing check: 23916
+- resultado: RESULT: 7/25 passed, 18 failed, remaining needing check: 20529
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -100,41 +100,11 @@ Data/hora: 2026-12-27 11:09:57 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-literature/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/
 
-### PASS aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry
-- titulo: The Ninety-Five Percent Can: Energy Boundary and Yield Chain Audit for Aluminium Recycling
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry/
-- erro: nenhum
-
-### FAIL tree-volatile-warning-neighbour-priming-distance-dilution-audit
-- titulo: A Warning That Fades in Metres: Auditing Volatile Priming Between Neighbouring Trees
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/
-- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/
-
 ### FAIL odd-even-transposition-parallel-card-pairs-round-audit-game
 - titulo: Everyone Swaps at Once: Odd-Even Card Pairs, Parallel Rounds and Idle Hands
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/
-
-### FAIL swan-neck-flask-particle-settling-diffusion-air-entry-audit
-- titulo: Air Enters, Dust Falls: Auditing Settling and Diffusion in the Swan-Neck Flask
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/
-- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/
-
-### PASS coronel-medicine-eve-election-ledger-timing-naming-conditionality-audit-history
-- titulo: Medicine on the Eve, Votes in the Ledger: Timing, Naming and Conditionality in a Coronel Audit
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/coronel-medicine-eve-election-ledger-timing-naming-conditionality-audit-history/
-- erro: nenhum
-
-### PASS copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry
-- titulo: Copper Wire Beyond Conductivity: Equal Resistance Mass, Ductility and Joint Heat Audit
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry/
-- erro: nenhum
 
 ### FAIL night-school-sarau-printed-programme-order-recall-discussion-audit
 - titulo: Listed First, Remembered Longer: How a Printed Programme Orders Attention at a Night-School Poetry Sarau
@@ -142,32 +112,62 @@ Data/hora: 2026-12-27 11:09:57 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/
 
-### PASS quote-reporting-verb-stance-said-claimed-admitted-credibility-audit
-- titulo: Said, Claimed, Admitted: Auditing Reporting-Verb Stance Around Quoted Voices
+### PASS square-monument-one-sided-plaque-names-events-visibility-audit
+- titulo: One Side in Bronze: Auditing Names, Events and Visibility on a Town-Square Monument Plaque
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/quote-reporting-verb-stance-said-claimed-admitted-credibility-audit/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/square-monument-one-sided-plaque-names-events-visibility-audit/
 - erro: nenhum
 
-### PASS port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography
-- titulo: The Warehouse Between Ship and Train: Buffer Stock, Wagon Turnaround and Village-to-City Growth
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography/
+### PASS remote-class-school-closed-login-continuity-shared-device-audit
+- titulo: Logged In, Left Behind? Login Counts, Shared Devices and Real Continuity in a Remote Class
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/remote-class-school-closed-login-continuity-shared-device-audit/
 - erro: nenhum
 
-### PASS harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit
-- titulo: The Late Opening: Shallow-Water Overtide Asymmetry and the Safe Window over a Harbour Sill
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit/
+### PASS delivery-courier-refusal-rotation-group-chat-penalty-sharing-audit-sociology
+- titulo: Taking Turns Saying No: Refusal Rotation, Screenshot Groups and Penalty Sharing among Delivery Couriers
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/delivery-courier-refusal-rotation-group-chat-penalty-sharing-audit-sociology/
 - erro: nenhum
 
-### PASS bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics
-- titulo: After the Oven Swap: Normalising a Bakery Electricity Bill by Days, Loaves and Gas
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics/
-- erro: nenhum
-
-### PASS bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese
-- titulo: Suggests Old Infiltration: Auditing Hedge, Timeline and Source Claims in a Portuguese Bathroom Inspection Report
+### PASS bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese
+- titulo: Left of Whom? Auditing Viewer Frame, Mirror Diagrams and Part Reference in a Portuguese Bookshelf Manual
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese/
 - erro: nenhum
+
+### FAIL presidential-weekly-live-chat-question-selection-correction-latency-audit-history
+- titulo: The Questions Not Read Aloud: Chat Selection, Enemy Mentions and Correction Latency in a Presidential Weekly Live
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/
+
+### PASS preprint-version-drift-headline-update-correction-exposure-audit
+- titulo: The Headline Stayed, the Number Moved: Preprint Version Drift and Correction Exposure
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/preprint-version-drift-headline-update-correction-exposure-audit/
+- erro: nenhum
+
+### FAIL fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese
+- titulo: Today, but Which Today? Auditing Deictic Expiry and Softened Imperatives in a Portuguese Fridge Note
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/
+
+### PASS coffee-picker-piece-rate-litre-slope-cup-price-share-audit-geography
+- titulo: Two Cents at the Counter: Piece Rates, Slope and Picker Pay in a Specialty Coffee Chain
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/coffee-picker-piece-rate-litre-slope-cup-price-share-audit-geography/
+- erro: nenhum
+
+### PASS indigenous-bilingual-textbook-vocabulary-elder-review-printing-audit-history
+- titulo: Written in Two Tongues: Vocabulary, Elder Review and Printing Costs in an Indigenous Bilingual Textbook Audit
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/indigenous-bilingual-textbook-vocabulary-elder-review-printing-audit-history/
+- erro: nenhum
+
+### FAIL vaccine-interview-credential-adjacency-relevance-disclosure-label-audit
+- titulo: The Borrowed White Coat: Credential Adjacency, Disclosure Labels and Vaccine Interviews
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/

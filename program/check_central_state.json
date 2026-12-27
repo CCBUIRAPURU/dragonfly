@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23985,
+  "catalog_total": 20601,
   "checked_total": 23983,
-  "failed": 23919,
-  "passed": 64,
-  "remaining_never_checked": 2,
-  "updated_at": "2026-12-27T14:09:57Z"
+  "failed": 23912,
+  "passed": 71,
+  "remaining_never_checked": 0,
+  "updated_at": "2026-12-27T14:20:33Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -41911,15 +41911,12 @@
   },
   "bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/bookshelf-manual-left-panel-viewer-frame-mirror-diagram-label-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "2907243bb544b37b",
    "published_at": "2026-12-27T01:45:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Left of Whom? Auditing Viewer Frame, Mirror Diagrams and Part Reference in a Portuguese Bookshelf Manual"
   },
   "bookshop-returns-trolley-sorted-by-section-before-the-morning-delivery-arrives": {
@@ -68605,15 +68602,12 @@
   },
   "coffee-picker-piece-rate-litre-slope-cup-price-share-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/coffee-picker-piece-rate-litre-slope-cup-price-share-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/coffee-picker-piece-rate-litre-slope-cup-price-share-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/coffee-picker-piece-rate-litre-slope-cup-price-share-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "b2f93193f1590089",
    "published_at": "2026-12-27T01:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Cents at the Counter: Piece Rates, Slope and Picker Pay in a Specialty Coffee Chain"
   },
   "coffee-pulp-compost-returns-hillside-plots-harvest": {
@@ -88054,15 +88048,12 @@
   },
   "delivery-courier-refusal-rotation-group-chat-penalty-sharing-audit-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/delivery-courier-refusal-rotation-group-chat-penalty-sharing-audit-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/delivery-courier-refusal-rotation-group-chat-penalty-sharing-audit-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/delivery-courier-refusal-rotation-group-chat-penalty-sharing-audit-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "926236c0ecd54280",
    "published_at": "2026-12-27T01:49:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Taking Turns Saying No: Refusal Rotation, Screenshot Groups and Penalty Sharing among Delivery Couriers"
   },
   "delivery-couriers-restaurant-doorways-waiting-without-a-workplace": {
@@ -123818,11 +123809,10 @@
   },
   "fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Portuguese",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/"
    ],
    "fingerprint": "41095530aca4d5c6",
    "published_at": "2026-12-27T01:32:42Z",
@@ -132831,7 +132821,7 @@
   },
   "graduation-fund-assurance-contract-sponsor-match-threshold-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/"
@@ -147570,7 +147560,7 @@
   },
   "hundred-squares-loop-heading-drift-closure-gap-audit-computer-science": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/"
@@ -151206,15 +151196,12 @@
   },
   "indigenous-bilingual-textbook-vocabulary-elder-review-printing-audit-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/indigenous-bilingual-textbook-vocabulary-elder-review-printing-audit-history/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/indigenous-bilingual-textbook-vocabulary-elder-review-printing-audit-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/indigenous-bilingual-textbook-vocabulary-elder-review-printing-audit-history/"
-   ],
+   "errors": [],
    "fingerprint": "0ca1f2beb32a1ebe",
    "published_at": "2026-12-27T01:21:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Written in Two Tongues: Vocabulary, Elder Review and Printing Costs in an Indigenous Bilingual Textbook Audit"
   },
   "indigenous-elders-land-acknowledgements-tokenism-public-ceremonies": {
@@ -167118,7 +167105,7 @@
   },
   "lesson-video-caption-reading-speed-resegmentation-dwell-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/"
@@ -193284,7 +193271,7 @@
   },
   "neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/"
@@ -195724,7 +195711,7 @@
   },
   "night-school-sarau-printed-programme-order-recall-discussion-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/"
@@ -199506,7 +199493,7 @@
   },
   "odd-even-transposition-parallel-card-pairs-round-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/"
@@ -202879,7 +202866,7 @@
   },
   "ordered-shelf-duplicate-copies-leftmost-binary-search-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/"
@@ -222831,15 +222818,12 @@
   },
   "preprint-version-drift-headline-update-correction-exposure-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/preprint-version-drift-headline-update-correction-exposure-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/preprint-version-drift-headline-update-correction-exposure-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/preprint-version-drift-headline-update-correction-exposure-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b3052985d5f74f6b",
    "published_at": "2026-12-27T01:34:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Headline Stayed, the Number Moved: Preprint Version Drift and Correction Exposure"
   },
   "preprint-without-peer-review-reported-certainty-review": {
@@ -223169,11 +223153,10 @@
   },
   "presidential-weekly-live-chat-question-selection-correction-latency-audit-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly History",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/"
    ],
    "fingerprint": "bd915e3da470de29",
    "published_at": "2026-12-27T01:35:47Z",
@@ -236072,15 +236055,12 @@
   },
   "remote-class-school-closed-login-continuity-shared-device-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/remote-class-school-closed-login-continuity-shared-device-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/remote-class-school-closed-login-continuity-shared-device-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/remote-class-school-closed-login-continuity-shared-device-audit/"
-   ],
+   "errors": [],
    "fingerprint": "6495a1c056d4eaa1",
    "published_at": "2026-12-27T01:49:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Logged In, Left Behind? Login Counts, Shared Devices and Real Continuity in a Remote Class"
   },
   "remote-desktop-support-sessions-english-consent-cursor-control-session-closing": {
@@ -248192,7 +248172,7 @@
   },
   "satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Geography",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/"
@@ -252338,7 +252318,7 @@
   },
   "sea-poem-reply-reversed-rhyme-words-answer-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/"
@@ -252987,7 +252967,7 @@
   },
   "seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Geography",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/"
@@ -257442,7 +257422,7 @@
   },
   "shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/"
@@ -269694,15 +269674,12 @@
   },
   "square-monument-one-sided-plaque-names-events-visibility-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/square-monument-one-sided-plaque-names-events-visibility-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/square-monument-one-sided-plaque-names-events-visibility-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/square-monument-one-sided-plaque-names-events-visibility-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1aab7c2d2b4037c1",
    "published_at": "2026-12-27T02:01:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Side in Bronze: Auditing Names, Events and Visibility on a Town-Square Monument Plaque"
   },
   "squash-ball-warm-up-bounce-and-rubber-temperature-on-court": {
@@ -270981,7 +270958,7 @@
   },
   "stationery-notebook-stock-rival-shops-newsvendor-competition-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/"
@@ -273073,7 +273050,7 @@
   },
   "streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/"
@@ -274447,7 +274424,7 @@
   },
   "student-council-poll-sample-turnout-bandwagon-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/student-council-poll-sample-turnout-bandwagon-audit-game/"
@@ -281709,7 +281686,7 @@
   },
   "ten-swing-pendulum-miscount-turning-point-timing-audit-physics": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/",
-   "checked_at": "2026-12-27T14:09:57Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/"
@@ -297340,11 +297317,10 @@
   },
   "vaccine-interview-credential-adjacency-relevance-disclosure-label-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:20:33Z",
    "discipline": "Dragonfly General Knowledge",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/"
    ],
    "fingerprint": "0306f3333464322f",
    "published_at": "2026-12-27T01:20:51Z",

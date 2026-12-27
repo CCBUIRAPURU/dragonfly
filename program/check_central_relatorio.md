@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:51:19 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:55:47 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23763
+- catalogo_total: 23808
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:51:19 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19665
+- restantes: 19706
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19665
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19706
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:51:19 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS oktoberfest-blumenau-german-immigrant-festival-1984-2000
-- titulo: Oktoberfest in Blumenau: German Immigrant Heritage, Beer and Tourism, 1984-2000
+### PASS swedish-east-india-company-gothenburg-canton-1731-1800
+- titulo: The Swedish East India Company, Gothenburg and Canton Voyages, 1731-1800
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/oktoberfest-blumenau-german-immigrant-festival-1984-2000/
+- url: https://andradepsa.github.io/dragonfly-history/articles/swedish-east-india-company-gothenburg-canton-1731-1800/
 - erro: nenhum
 
-### PASS pondicherry-french-compagnie-indes-1674-1761
-- titulo: Pondicherry and the French Compagnie des Indes, 1674-1761
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pondicherry-french-compagnie-indes-1674-1761/
+### PASS walnut-oil-hexanal-generation-during-cold-pressed-oil-storage-in-clear-bottles
+- titulo: Walnut oil hexanal generation during cold pressed oil storage in clear bottles
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/walnut-oil-hexanal-generation-during-cold-pressed-oil-storage-in-clear-bottles/
 - erro: nenhum
 
-### PASS royal-african-company-gold-coast-forts-1672-1750
-- titulo: The Royal African Company and Gold Coast Forts, 1672-1750
+### PASS festa-peao-barretos-rodeo-cattle-festival-1955-2000
+- titulo: Festa do Peão de Barretos: Rodeo, Cattle Culture and Festival Industry, 1955-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/royal-african-company-gold-coast-forts-1672-1750/
+- url: https://andradepsa.github.io/dragonfly-history/articles/festa-peao-barretos-rodeo-cattle-festival-1955-2000/
 - erro: nenhum
 
-### PASS seville-casa-contratacion-fleet-system-1503-1717
-- titulo: Seville, the Casa de Contratacion and the Spanish Fleet System, 1503-1717
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/seville-casa-contratacion-fleet-system-1503-1717/
+### PASS maple-syrup-calcium-malate-sand-precipitation-during-evaporation-stages
+- titulo: Maple syrup calcium malate sand precipitation during evaporation stages
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/maple-syrup-calcium-malate-sand-precipitation-during-evaporation-stages/
 - erro: nenhum

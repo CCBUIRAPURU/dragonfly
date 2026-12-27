@@ -1071,3 +1071,20 @@ Restante fora desta frente, relatado e nao escondido: rodada vermelha
 antiga do verificador TOP 3 apontada pelo Auditor 3.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 20. TOP 23 pasta dos codigos identificador, 2026-12-27 09:14 America/Sao_Paulo
+
+Ordem de Paulo: auditoria na pasta dos codigos identificador.
+Planejamento neste documento primeiro, depois codigo.
+
+TOP 23 pasta dos codigos identificador. Auditor 23 confere os mapas
+resolver-map.json e resolve-map.json e a pasta data do resolvedor:
+codigo e URL juntos, mesmo codigo mesma URL, sem URL duplicada com
+codigos diferentes, sem paper orfao num mapa so, sem destino
+fly/articles com 404, resolvendo certo na amostra ao vivo e backup de
+codigos batendo com o mapa. Codigo de link registrado fora de paper,
+presente so no resolver-map, nao e orfao. Auditor 20 vigia ate 23.
+Teste dois sentidos: bom passa, duplicado, orfao, destino errado e
+backup divergente barram.
+
+Quem fez: andradepsageral2@gmail.com.

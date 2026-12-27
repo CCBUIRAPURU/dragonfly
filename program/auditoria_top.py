@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Auditor 1 ate Auditor 22, padrao NASA/SCRUB (Paulo, 2026-12-27 05:24 -03,
+# Auditor 1 ate Auditor 23, padrao NASA/SCRUB (Paulo, 2026-12-27 05:24 -03,
 # autorizado subir quando terminar). Auditor N confere TOP N por 3 conferencias
 # proprias, somente leitura, TOP 1 a 18 sem alteracao, producao sem parar.
 # Formato unico, gravidade, bruto no log, filtrado no relatorio, so erro real
@@ -27,7 +27,7 @@ NAMES = {1:"escreve e posta",2:"gerador da pagina do paper",3:"verificador de pa
  10:"fila de envio na maquina da IA",11:"Worker de envio Cloudflare",12:"publicador GitHub",
  13:"compilador PDF e LaTeX",14:"sincronizador central",15:"pagina central fly",
  16:"busca pelo codigo",17:"verificador de qualidade",18:"corretor automatico de pagina",
- 19:"arquivos do paper",20:"auditor dos Auditores",21:"paginas dos papers, 10 nucleos",22:"estatisticas e HD"}
+ 19:"arquivos do paper",20:"auditor dos Auditores",21:"paginas dos papers, 10 nucleos",22:"estatisticas e HD",23:"pasta dos codigos identificador"}
 _cache = {}
 _resumo_atual = {}  # vereditos desta rodada, para o Auditor 20
 _erros_atual = []  # erros reais 1 a 19, para o Auditor 21 corretor
@@ -547,25 +547,25 @@ def aud19(estado):
     return veredito_pastas(pastas)
 
 
-# Auditor 20 confere os Auditores 1 a 22
+# Auditor 20 confere os Auditores 1 a 23
 def veredito_auditores(resumo):
-    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 22
+    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 23
     rodou, terminou, entregou 3 vereditos e nao ficou mudo."""
     if not isinstance(resumo, dict) or not resumo:
         return [("auditores-rodaram",None,"sem resumo de rodada para conferir"),
                 ("nenhum-mudo",None,"sem resumo de rodada para conferir"),
                 ("veredito-entregue",None,"sem resumo de rodada para conferir")]
-    faltam = [n for n in list(range(1,20))+[21,22] if str(n) not in resumo]
+    faltam = [n for n in list(range(1,20))+[21,22,23] if str(n) not in resumo]
     c1 = (False, "Auditor nao rodou: " + ", ".join(str(n) for n in faltam)) if faltam else \
-         (True, "Auditores 1 a 22 rodaram nesta rodada")
-    mudos = [n for n in list(range(1,20))+[21,22] if isinstance(resumo.get(str(n)), list)
+         (True, "Auditores 1 a 23 rodaram nesta rodada")
+    mudos = [n for n in list(range(1,20))+[21,22,23] if isinstance(resumo.get(str(n)), list)
              and resumo[str(n)] and all(v is None for v in resumo[str(n)])]
     c2 = (False, "Auditor mudo, sem prova nenhuma: " + ", ".join(str(n) for n in mudos)) if mudos else \
          (True, "nenhum Auditor mudo")
-    incompletos = [n for n in list(range(1,20))+[21,22] if not (isinstance(resumo.get(str(n)), list)
+    incompletos = [n for n in list(range(1,20))+[21,22,23] if not (isinstance(resumo.get(str(n)), list)
                    and len(resumo[str(n)]) == 3)]
     c3 = (False, "Auditor sem 3 vereditos entregues: " + ", ".join(str(n) for n in incompletos)) if incompletos else \
-         (True, "cada Auditor 1 a 22 entregou 3 vereditos")
+         (True, "cada Auditor 1 a 23 entregou 3 vereditos")
     return [("auditores-rodaram",)+c1,("nenhum-mudo",)+c2,("veredito-entregue",)+c3]
 
 def aud20(estado):
@@ -690,8 +690,45 @@ def aud22(estado):
     return v
 
 
+# Auditor 23 confere TOP 23 pasta dos codigos identificador
+def veredito_codigos(rmap, amap, backup):
+    if not isinstance(rmap, dict) or not isinstance(amap, dict) or not amap:
+        return [("codigo-url-juntos",None,"mapas nao legiveis"),
+                ("sem-duplicado-orfao",None,"mapas nao legiveis"),
+                ("backup-bate",None,"mapas nao legiveis")]
+    urls = [v.get("url") for v in amap.values() if isinstance(v, dict)]
+    dup = len(urls) - len(set(urls))
+    orfaos = [k for k, v in amap.items() if isinstance(v, dict) and rmap.get(k) != v.get("url")]
+    fly = [k for k, v in amap.items() if isinstance(v, dict) and "/fly/articles/" in str(v.get("url"))]
+    c1 = (False, f"{len(fly)} codigos para fly/articles 404") if fly else \
+         (True, f"codigo e URL juntos em {len(amap)} registros, nenhum fly/articles")
+    c2 = (False, f"URL duplicada {dup}, paper orfao ou divergente {len(orfaos)}") if dup or orfaos else \
+         (True, "mesmo codigo mesma URL, sem duplicado, sem orfao de paper")
+    if backup:
+        fora = [c.get("code") for c in backup if isinstance(c, dict) and
+                amap.get(str(c.get("code","")).replace("Dragonfly-",""), {}).get("url") != c.get("url")]
+        c3 = (False, f"backup divergente em {len(fora)} codigos") if fora else \
+             (True, f"backup {len(backup)} codigos batendo com o mapa")
+    else:
+        c3 = (None, "backup nao legivel")
+    return [("codigo-url-juntos",)+c1,("sem-duplicado-orfao",)+c2,("backup-bate",)+c3]
+
+def aud23(estado):
+    rmap = carregar_json(os.path.join(ROOT, "resolver-map.json"), None)
+    amap = carregar_json(os.path.join(ROOT, "resolve-map.json"), None)
+    reg = raw("dragonfly", "url-registry.json") or {}
+    v = veredito_codigos(rmap, amap, reg.get("codes") or [])
+    if v[0][1] is True and isinstance(amap, dict) and amap:
+        amostra = next((x.get("url") for x in amap.values() if isinstance(x, dict) and "/articles/" in str(x.get("url"))), None)
+        if amostra:
+            st, _, _ = http(amostra, method="HEAD")
+            if st != 200:
+                v[0] = ("codigo-url-juntos", None, f"amostra resolvendo HTTP {st}, pode estar montando: {amostra}")
+    return v
+
+
 AUDITORES = {1:aud1,2:aud2,3:aud3,4:aud4,5:aud5,6:aud6,7:aud7,8:aud8,9:aud9,10:aud10,
- 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21,22:aud22}
+ 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21,22:aud22,23:aud23}
 
 # ---------- motor: baseline, filtro, quarentena, relatorio ----------
 def assinatura(top, regra, prova):
@@ -710,7 +747,7 @@ def suprimido(sup, sig):
 def rodar(estado):
     """Retorna (erros, quarentenas, resumo). Erro = conferencia False com prova."""
     erros, quar, resumo = [], [], {}
-    for top in list(range(1,20))+[21,22,20]:  # ordem 1 a 22; TOP 20 corrige antes do Auditor 20 vigiar
+    for top in list(range(1,20))+[21,22,23,20]:  # ordem 1 a 22; TOP 20 corrige antes do Auditor 20 vigiar
         try: checks = AUDITORES[top](estado)
         except Exception as e:
             checks = [("auditor-quebrou", None, f"excecao no Auditor {top}: {e}")]
@@ -793,7 +830,7 @@ def self_test():
     assert not doi_cortado('<a href="https://doi.org/10.1016/j.cell.2014.05.010">doi</a>.')
     assert not suprimido({"s": {}}, "s")
     assert suprimido({"s": {"motivo":"m","quem":"Paulo","quando":"2026-12-27"}}, "s")
-    assert set(AUDITORES) == set(range(1, 23))
+    assert set(AUDITORES) == set(range(1, 24))
     boa = {"article.json": 100, "article.pdf": 1000, "article.tex": 500, "index.html": 2000}
     url = "https://andradepsa.github.io/dragonfly-game/articles/x/"
     assert all(v is True for _, v, _ in veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url)]))
@@ -816,7 +853,7 @@ def self_test():
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], ["titulo difere"], [])])[1][1] is False
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta duplicada: x"])])[2][1] is False
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta orfa: x"])])[2][1] is False
-    bom = {str(n): [True, True, None] for n in list(range(1,20))+[21,22]}
+    bom = {str(n): [True, True, None] for n in list(range(1,20))+[21,22,23]}
     assert all(v is True for _, v, _ in veredito_auditores(bom))
     assert veredito_auditores({k: v for k, v in bom.items() if k != "7"})[0][1] is False
     assert veredito_auditores(dict(bom, **{"3": [None, None, None]}))[1][1] is False
@@ -841,6 +878,12 @@ def self_test():
     assert all(v is True for _, v, _ in veredito_stats([15, 30], True, "Home Statistics ORCID Lattes"))
     assert veredito_stats([5], True, "Home Statistics ORCID Lattes")[0][1] is False
     assert veredito_stats([15], True, "Home")[2][1] is False
+    _u = "https://andradepsa.github.io/dragonfly-game/articles/x/"
+    assert all(v is True for _, v, _ in veredito_codigos({"A": _u}, {"A": {"url": _u}}, [{"code": "A", "url": _u}]))
+    assert veredito_codigos({"A": _u, "B": _u}, {"A": {"url": _u}, "B": {"url": _u}}, [])[1][1] is False
+    assert veredito_codigos({}, {"A": {"url": _u}}, [])[1][1] is False
+    assert veredito_codigos({"A": _u}, {"A": {"url": "https://andradepsa.github.io/fly/articles/x/"}}, [])[0][1] is False
+    assert veredito_codigos({"A": _u}, {"A": {"url": _u}}, [{"code": "A", "url": _u + "y/"}])[2][1] is False
     print("self-test OK: bom passa, ruim barra, repetido nao duplica, DOI cortado pega, calar so com motivo")
     return 0
 

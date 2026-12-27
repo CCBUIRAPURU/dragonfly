@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24256,
+  "catalog_total": 24259,
   "checked_total": 23983,
-  "failed": 22647,
-  "passed": 1336,
-  "remaining_never_checked": 273,
-  "updated_at": "2026-12-27T23:00:05Z"
+  "failed": 22624,
+  "passed": 1359,
+  "remaining_never_checked": 276,
+  "updated_at": "2026-12-27T23:05:27Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T23:00:05Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -17161,15 +17161,12 @@
   },
   "anonymous-sticky-note-shared-class-whiteboard-attribution-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anonymous-sticky-note-shared-class-whiteboard-attribution-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/anonymous-sticky-note-shared-class-whiteboard-attribution-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/anonymous-sticky-note-shared-class-whiteboard-attribution-audit/"
-   ],
+   "errors": [],
    "fingerprint": "4ac047c3ab7f9c51",
    "published_at": "2026-12-26T12:12:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Sticky Note That Moved Itself: Auditing Anonymous Edits on a Shared Class Whiteboard"
   },
   "anopheles-gambiae-eradication-ceara-malaria-campaign-1930-1940": {
@@ -31000,15 +30997,12 @@
   },
   "baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release/"
-   ],
+   "errors": [],
    "fingerprint": "05e227dca346c36f",
    "published_at": "2026-12-26T12:22:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Empty Pulpit: Baroque Antithesis in a Contemporary Sermon-Poem of Address, Accusation, Consolation, and Release"
   },
   "baroreceptors-reset-their-set-point-during-chronic-hypertension": {
@@ -59695,15 +59689,12 @@
   },
   "chemical-equation-drawing-fifty-two-tokens-younger-pupils-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/chemical-equation-drawing-fifty-two-tokens-younger-pupils-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/chemical-equation-drawing-fifty-two-tokens-younger-pupils-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/chemical-equation-drawing-fifty-two-tokens-younger-pupils-game/"
-   ],
+   "errors": [],
    "fingerprint": "6406eb381a5f1e91",
    "published_at": "2026-12-26T11:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fifty-Two Tokens Survive the Drawing: A Cooperative Game Auditing a Chemical Equation Picture for Younger Pupils"
   },
   "chemical-equilibrium-shift-petroleum-reservoir-interference-effects": {
@@ -60567,15 +60558,12 @@
   },
   "chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "a679e3f73d220224",
    "published_at": "2026-12-26T12:30:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Chicken Coop Door That Opens at Dawn: Auditing Light Sensors, Hysteresis, and the Hen Never Trapped Claim"
   },
   "chicken-coop-run-layout-with-a-triangular-shade-sail-over-the-dust-bath": {
@@ -64359,15 +64347,12 @@
   },
   "class-wiki-edit-count-collaboration-proven-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/class-wiki-edit-count-collaboration-proven-badge-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/class-wiki-edit-count-collaboration-proven-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/class-wiki-edit-count-collaboration-proven-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "9e8ed6ae67d6ed66",
    "published_at": "2026-12-26T11:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Class Wiki Full of Edits Is Not Collaboration Proven: Auditing School Software Before It Awards a Collaborative Learning Badge"
   },
   "classic-maya-obsidian-networks-el-chayal-ixtepeque-250-900": {
@@ -69010,15 +68995,12 @@
   },
   "colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply/"
-   ],
+   "errors": [],
    "fingerprint": "fe405ace1b8234e6",
    "published_at": "2026-12-26T12:08:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Cork Noticeboard: Reading Colonial Satire and the City Hall Meme by Pin, Caption, Laugh, and Reply"
   },
   "colonial-satire-remixed-internet-meme-governor-decree": {
@@ -75677,15 +75659,12 @@
   },
   "contributor-badge-counted-bots-open-source-maintenance-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/contributor-badge-counted-bots-open-source-maintenance-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/contributor-badge-counted-bots-open-source-maintenance-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/contributor-badge-counted-bots-open-source-maintenance-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "d823b9d0aa490736",
    "published_at": "2026-12-26T12:20:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Contributor Badge That Counted Bots: Auditing Maintenance Claims in an Open Source Project"
   },
   "control-groups-selection-memory-real-time-strategy-design": {
@@ -95316,15 +95295,12 @@
   },
   "drought-novel-rain-gauge-notebook-millimetre-mark-message-ration": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/drought-novel-rain-gauge-notebook-millimetre-mark-message-ration/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/drought-novel-rain-gauge-notebook-millimetre-mark-message-ration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/drought-novel-rain-gauge-notebook-millimetre-mark-message-ration/"
-   ],
+   "errors": [],
    "fingerprint": "562f5188af269613",
    "published_at": "2026-12-26T12:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Rain Gauge Notebook: Reading the Drought Novel by Millimetre, Mark, Message, and Ration"
   },
   "drought-refugee-concentration-camps-ceara-brazil-1915-1932": {
@@ -98892,15 +98868,12 @@
   },
   "egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "f61abf698e548a1d",
    "published_at": "2026-12-26T12:35:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Egg Incubator That Never Cooks or Chills: Auditing Temperature Sensors, Hysteresis, and Heater Control Claims"
   },
   "egg-weight-classes-tray-packing-grading-counts": {
@@ -101484,15 +101457,12 @@
   },
   "embroidery-sampler-stitch-motif-border-signature": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/embroidery-sampler-stitch-motif-border-signature/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/embroidery-sampler-stitch-motif-border-signature/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/embroidery-sampler-stitch-motif-border-signature/"
-   ],
+   "errors": [],
    "fingerprint": "797873308bc1577c",
    "published_at": "2026-12-26T11:40:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Embroidery Sampler: Reading Derivative Creation by Stitch, Motif, Border, and Signature"
   },
   "embryo-development-gastrulation-organs-signals-and-form": {
@@ -109833,15 +109803,12 @@
   },
   "exothermic-peak-between-two-samples-thermometer-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/exothermic-peak-between-two-samples-thermometer-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/exothermic-peak-between-two-samples-thermometer-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/exothermic-peak-between-two-samples-thermometer-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3eee498a27cc4ff4",
    "published_at": "2026-12-26T11:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Peak Between Two Samples: Auditing Thermometer Software Before It Certifies an Exothermic Reaction as Never Hot"
   },
   "exotic-pasture-grass-invading-native-cerrado-review": {
@@ -116283,15 +116250,12 @@
   },
   "firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral/"
-   ],
+   "errors": [],
    "fingerprint": "1490b95971525985",
    "published_at": "2026-12-26T12:36:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Firefly Nightwatch: Glow, Rest, and Shared Light in a Contemporary Fable"
   },
   "firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design": {
@@ -133560,15 +133524,12 @@
   },
   "green-circle-centre-pivot-river-safe-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/green-circle-centre-pivot-river-safe-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/green-circle-centre-pivot-river-safe-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/green-circle-centre-pivot-river-safe-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "998499e944da11c9",
    "published_at": "2026-12-26T11:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Green Circle Is Not a River Kept Whole: Auditing Irrigation Software Before It Certifies a Centre-Pivot as River-Safe"
   },
   "green-hydrogen-coastal-wind-power-chemistry-review": {
@@ -140612,15 +140573,12 @@
   },
   "herbarium-sheet-label-pressing-locality-reply": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/herbarium-sheet-label-pressing-locality-reply/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/herbarium-sheet-label-pressing-locality-reply/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/herbarium-sheet-label-pressing-locality-reply/"
-   ],
+   "errors": [],
    "fingerprint": "a26e1874ea44a230",
    "published_at": "2026-12-26T11:36:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Herbarium Sheet: Reading Intertextual Dialogue by Label, Pressing, Locality, and Reply"
   },
   "herbicide-drift-neighbouring-vegetable-crop-chemistry-review": {
@@ -153383,15 +153341,12 @@
   },
   "irradiated-strawberries-preserved-taste-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/irradiated-strawberries-preserved-taste-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/irradiated-strawberries-preserved-taste-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/irradiated-strawberries-preserved-taste-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ae71eee3c32fb390",
    "published_at": "2026-12-26T11:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Irradiated Strawberries Are Not Taste Preserved Proven: Auditing Food Software Before It Labels a Batch Fresh"
   },
   "irradiated-strawberry-crates-travel-farther-when-cold-chain-cards-hold": {
@@ -166009,15 +165964,12 @@
   },
   "library-due-date-slip-stamp-interval-trace-handover": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/library-due-date-slip-stamp-interval-trace-handover/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/library-due-date-slip-stamp-interval-trace-handover/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/library-due-date-slip-stamp-interval-trace-handover/"
-   ],
+   "errors": [],
    "fingerprint": "9544ccd9a912d40d",
    "published_at": "2026-12-26T11:30:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Library Due-Date Slip: Reading Shared Meanings by Stamp, Interval, Trace, and Handover"
   },
   "library-ebook-lending-queues-and-the-licences-that-limit-simultaneous-readers": {
@@ -187759,11 +187711,10 @@
   },
   "multiplication-table-loop-printing-rows-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/"
+    "leaked placeholder: >undefined<"
    ],
    "fingerprint": "7c4f50ef1d61b24d",
    "published_at": "2026-12-26T12:28:24Z",
@@ -206588,15 +206539,12 @@
   },
   "pawnshop-pledge-ticket-object-sum-date-return": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/pawnshop-pledge-ticket-object-sum-date-return/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/pawnshop-pledge-ticket-object-sum-date-return/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/pawnshop-pledge-ticket-object-sum-date-return/"
-   ],
+   "errors": [],
    "fingerprint": "4d3ca7af7f54c567",
    "published_at": "2026-12-26T11:26:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Pawnshop Pledge Ticket: Reading Micro-Narratives by Object, Sum, Date, and Return"
   },
   "paxos-ballot-contention-for-airport-baggage-sorter-controller-elections-during-peak-departures": {
@@ -210645,15 +210593,12 @@
   },
   "phone-in-bed-school-night-forty-eight-tokens-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/phone-in-bed-school-night-forty-eight-tokens-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/phone-in-bed-school-night-forty-eight-tokens-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/phone-in-bed-school-night-forty-eight-tokens-game/"
-   ],
+   "errors": [],
    "fingerprint": "60c91a5ecda9e41b",
    "published_at": "2026-12-26T11:53:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forty-Eight Tokens Remain: A Cooperative Game Auditing the Claim That a Phone in Bed Costs a Teenager No School-Night Sleep"
   },
   "phone-keyboard-autocomplete-word-prediction-review": {
@@ -221809,15 +221754,12 @@
   },
   "private-window-untracked-badge-shared-school-computer-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/private-window-untracked-badge-shared-school-computer-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/private-window-untracked-badge-shared-school-computer-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/private-window-untracked-badge-shared-school-computer-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "645c23b5ac9a5d6f",
    "published_at": "2026-12-26T12:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Private Window That Still Leaves Witnesses: Auditing an Untracked Badge on a Shared School Computer"
   },
   "privileged-access-reviewers-english-standing-rights-attestation": {
@@ -230782,15 +230724,12 @@
   },
   "recommendation-algorithm-same-topic-videos-fifty-one-tokens-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/recommendation-algorithm-same-topic-videos-fifty-one-tokens-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/recommendation-algorithm-same-topic-videos-fifty-one-tokens-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/recommendation-algorithm-same-topic-videos-fifty-one-tokens-game/"
-   ],
+   "errors": [],
    "fingerprint": "4667cfff3610c02a",
    "published_at": "2026-12-26T11:45:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fifty-One Tokens Hold: A Cooperative Game Auditing the Claim That a Recommendation Algorithm Only Shows Same-Topic Videos"
   },
   "recommendation-algorithm-similar-videos-diversity-review": {
@@ -238501,15 +238440,12 @@
   },
   "river-myth-prompt-book-cue-margin-voice-return": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/river-myth-prompt-book-cue-margin-voice-return/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/river-myth-prompt-book-cue-margin-voice-return/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/river-myth-prompt-book-cue-margin-voice-return/"
-   ],
+   "errors": [],
    "fingerprint": "1ed648a2b1c7b58e",
    "published_at": "2026-12-26T11:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The River Myth Prompt Book: Reading Adaptation by Cue, Margin, Voice, and Return"
   },
   "river-pilot-tells-flood-story-changing-every-crossing": {
@@ -245506,15 +245442,12 @@
   },
   "saved-badge-cloud-document-editor-offline-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/saved-badge-cloud-document-editor-offline-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/saved-badge-cloud-document-editor-offline-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/saved-badge-cloud-document-editor-offline-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "5de57d2bc6561bc5",
    "published_at": "2026-12-26T12:06:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Green Saved Badge That Had Not Reached the Server: Auditing Autosave in a School Cloud Document"
   },
   "saving-for-a-bicycle-with-irregular-weekend-income-deposits-withdrawals-and-a-target-date": {
@@ -279083,15 +279016,12 @@
   },
   "terrace-chant-classic-verse-banner-drum-voice-reply": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/terrace-chant-classic-verse-banner-drum-voice-reply/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:05:27Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/terrace-chant-classic-verse-banner-drum-voice-reply/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/terrace-chant-classic-verse-banner-drum-voice-reply/"
-   ],
+   "errors": [],
    "fingerprint": "2f5893f32fa78297",
    "published_at": "2026-12-26T11:55:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Terrace Chant and the Classic Verse: Reading Quotation by Banner, Drum, Voice, and Reply"
   },
   "terrace-rice-bunds-and-contour-hedgerows-in-cordillera-highland-villages": {

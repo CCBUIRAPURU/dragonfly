@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24231,
   "checked_total": 23983,
-  "failed": 22863,
-  "passed": 1120,
+  "failed": 22839,
+  "passed": 1144,
   "remaining_never_checked": 248,
-  "updated_at": "2026-12-27T21:23:50Z"
+  "updated_at": "2026-12-27T21:42:03Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T21:23:50Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -12377,15 +12377,12 @@
   },
   "allotment-gardeners-defending-shared-plots-against-a-new-ring-road": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/allotment-gardeners-defending-shared-plots-against-a-new-ring-road/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/allotment-gardeners-defending-shared-plots-against-a-new-ring-road/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/allotment-gardeners-defending-shared-plots-against-a-new-ring-road/"
-   ],
+   "errors": [],
    "fingerprint": "59459810304d9b1a",
    "published_at": "2026-12-26T15:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Allotment gardeners defending shared plots against a new ring road"
   },
   "allotment-gardeners-sharing-a-water-butt-during-a-dry-july": {
@@ -79672,15 +79669,12 @@
   },
   "cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "32448ba7750933c8",
    "published_at": "2026-12-26T15:14:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cozy, but How Wide? A Tape-Measure Audit of a Portuguese House Listing"
   },
   "cp-violation-matter-antimatter": {
@@ -87410,15 +87404,12 @@
   },
   "delivery-motorcycle-repair-early-settlement-present-value-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/delivery-motorcycle-repair-early-settlement-present-value-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/delivery-motorcycle-repair-early-settlement-present-value-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/delivery-motorcycle-repair-early-settlement-present-value-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "0dacd3b41a04c415",
    "published_at": "2026-12-26T15:04:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paying Early Without Overpaying: Present Value and the Delivery Motorcycle Repair Loan"
   },
   "delivery-receipt-signature-damaged-goods-proof-claims": {
@@ -117715,15 +117706,12 @@
   },
   "flint-knapper-strikes-flakes-from-a-prepared-stone-core": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/flint-knapper-strikes-flakes-from-a-prepared-stone-core/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/flint-knapper-strikes-flakes-from-a-prepared-stone-core/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/flint-knapper-strikes-flakes-from-a-prepared-stone-core/"
-   ],
+   "errors": [],
    "fingerprint": "a57e8e109529042c",
    "published_at": "2026-12-26T15:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flint knapper strikes flakes from a prepared stone core"
   },
   "flint-sit-down-strike-1936-1937-general-motors-uaw": {
@@ -119791,15 +119779,12 @@
   },
   "football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums/"
-   ],
+   "errors": [],
    "fingerprint": "db2a9b2f0972636d",
    "published_at": "2026-12-26T15:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Football supporters collect spare tickets for unemployed fans outside stadiums"
   },
   "football-supporters-rewrite-club-anthem-women-players-win-regional-cup": {
@@ -120103,15 +120088,12 @@
   },
   "foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit/"
-   ],
+   "errors": [],
    "fingerprint": "6e0163e0b159c2d9",
    "published_at": "2026-12-26T15:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Measure in Centimetres: Reading a Foreign Shoe Size Chart in English Before Checkout"
   },
   "foreign-website-english-checkout-size-delivery-returns-audit": {
@@ -129757,15 +129739,12 @@
   },
   "globe-maker-pastes-printed-gores-onto-a-hollow-sphere": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/globe-maker-pastes-printed-gores-onto-a-hollow-sphere/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/globe-maker-pastes-printed-gores-onto-a-hollow-sphere/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/globe-maker-pastes-printed-gores-onto-a-hollow-sphere/"
-   ],
+   "errors": [],
    "fingerprint": "891a1b01fc78fb7b",
    "published_at": "2026-12-26T15:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Globe maker pastes printed gores onto a hollow sphere"
   },
   "globigerina-foraminifera-shells-paleoclimate-archives": {
@@ -149272,15 +149251,12 @@
   },
   "incarceration-statistics-young-black-schooling-denominator-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/incarceration-statistics-young-black-schooling-denominator-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/incarceration-statistics-young-black-schooling-denominator-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/incarceration-statistics-young-black-schooling-denominator-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b1a4079e0e63ea43",
    "published_at": "2026-12-26T15:05:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting the Majority Inside: Incarceration, Youth, Race and Schooling Denominators"
   },
   "incarceration-young-black-men-low-schooling-sociology-review": {
@@ -198909,15 +198885,12 @@
   },
   "one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "db4c23d35b29b5a0",
    "published_at": "2026-12-26T15:10:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Low Breach Drains the Hillside: Contour Bund Continuity, Storm Runoff and Soil Loss"
   },
   "one-more-video-phone-in-bed-sleep-displacement-audit-game": {
@@ -213216,15 +213189,12 @@
   },
   "pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine/"
-   ],
+   "errors": [],
    "fingerprint": "fa5f9d9a88a380f4",
    "published_at": "2026-12-26T15:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pilgrim hostels stringing overnight stops along a long walking route to a shrine"
   },
   "pilgrim-inn-bed-occupancy-price-gradient-distance-sanctuary-audit-geography": {
@@ -218707,15 +218677,12 @@
   },
   "portuguese-birth-announcement-card-names-newborn-weight-visiting-hours": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-birth-announcement-card-names-newborn-weight-visiting-hours/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-birth-announcement-card-names-newborn-weight-visiting-hours/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-birth-announcement-card-names-newborn-weight-visiting-hours/"
-   ],
+   "errors": [],
    "fingerprint": "4aa1e4139d487aa8",
    "published_at": "2026-12-26T15:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portuguese birth announcement card names newborn weight and visiting hours"
   },
   "portuguese-church-bell-pattern-wedding-funeral-signal": {
@@ -218967,15 +218934,12 @@
   },
   "portuguese-reading-log-records-nightly-pages-parent-signature": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-reading-log-records-nightly-pages-parent-signature/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-reading-log-records-nightly-pages-parent-signature/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-reading-log-records-nightly-pages-parent-signature/"
-   ],
+   "errors": [],
    "fingerprint": "e49edaf83c1b6b9f",
    "published_at": "2026-12-26T15:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portuguese reading log records nightly pages and parent signature"
   },
   "portuguese-sports-radio-commentary-historical-present": {
@@ -235714,15 +235678,12 @@
   },
   "resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams/"
-   ],
+   "errors": [],
    "fingerprint": "1b9601e0d01bc057",
    "published_at": "2026-12-26T15:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Resident drawn bus maps recording informal stops missing from official network diagrams"
   },
   "residential-lift-lobby-button-pressing-mirrored-avoidance-sociology": {
@@ -253944,15 +253905,12 @@
   },
   "seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map/"
-   ],
+   "errors": [],
    "fingerprint": "a01db19bb9532e89",
    "published_at": "2026-12-26T15:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seven bridges of Konigsberg traced as a graph on a museum map"
   },
   "seven-riffle-shuffles-cutoff-total-variation-rising-sequences": {
@@ -255367,15 +255325,12 @@
   },
   "shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices/"
-   ],
+   "errors": [],
    "fingerprint": "02be3e3ccc8db86f",
    "published_at": "2026-12-26T15:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shea butter cooperatives bargaining with cosmetic buyers over harvest prices"
   },
   "shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees": {
@@ -256180,15 +256135,12 @@
   },
   "shop-window-rotation-cost-per-wear-garment-life-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-rotation-cost-per-wear-garment-life-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-rotation-cost-per-wear-garment-life-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-rotation-cost-per-wear-garment-life-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ce2fce95c79dcdb7",
    "published_at": "2026-12-26T15:11:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Window Moved, the Shirt Did Not: Weekly Display Rotation and Cost per Wear"
   },
   "shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit": {
@@ -262631,15 +262583,12 @@
   },
   "sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "c20b9e5142091248",
    "published_at": "2026-12-26T15:05:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sold Out but Dark: Occupancy Nights and Empty Towers in a Housing Audit"
   },
   "soldering-a-small-led-circuit-board-for-a-desk-lamp": {
@@ -267546,15 +267495,12 @@
   },
   "stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "a289b757af88d23f",
    "published_at": "2026-12-26T15:05:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Brown Rings on a Stainless Sink: Auditing a Wet Pan, a Bleach Soak and the Difference Between Deposit and Pitting"
   },
   "stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater": {
@@ -271471,15 +271417,12 @@
   },
   "string-art-curves-emerging-from-straight-chords-pinned-around-a-circle": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/string-art-curves-emerging-from-straight-chords-pinned-around-a-circle/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/string-art-curves-emerging-from-straight-chords-pinned-around-a-circle/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/string-art-curves-emerging-from-straight-chords-pinned-around-a-circle/"
-   ],
+   "errors": [],
    "fingerprint": "544d0f53fdf77aba",
    "published_at": "2026-12-26T15:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "String art curves emerging from straight chords pinned around a circle"
   },
   "stringing-a-badminton-racket-with-gut-at-a-sports-shop": {
@@ -279049,15 +278992,12 @@
   },
   "tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves/"
-   ],
+   "errors": [],
    "fingerprint": "f4130f544e4c198a",
    "published_at": "2026-12-26T15:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tenants organise checking rotas for elderly neighbours during heatwaves"
   },
   "tenants-organizing-a-rota-to-clean-a-shared-stairwell-nobody-owns": {
@@ -289931,15 +289871,12 @@
   },
   "tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "1cb521e6f5cda82d",
    "published_at": "2026-12-26T15:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Each or for the Pair? Agreement, Unit Price and Checkout Dispute in a Portuguese T-Shirt Poster"
   },
   "tsunami-propagation-coastal-inundation": {
@@ -295851,15 +295788,12 @@
   },
   "venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e2761597bb611eb4",
    "published_at": "2026-12-26T15:05:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How Long Does Venus Stay After Sunset? Setting Lag, Ecliptic Angle, and the Twilight Visibility Window"
   },
   "venus-evening-star-after-sunset-elongation-phase-game": {
@@ -298756,15 +298690,12 @@
   },
   "voting-for-a-candidate-whose-policies-one-expects-to-fail": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/voting-for-a-candidate-whose-policies-one-expects-to-fail/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/voting-for-a-candidate-whose-policies-one-expects-to-fail/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/voting-for-a-candidate-whose-policies-one-expects-to-fail/"
-   ],
+   "errors": [],
    "fingerprint": "fd6c8cfde068dfd3",
    "published_at": "2026-12-26T15:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Voting for a candidate whose policies one expects to fail"
   },
   "voting-queue-elderly-polling-sociology-review": {
@@ -303319,15 +303250,12 @@
   },
   "white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:42:03Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit/"
-   ],
+   "errors": [],
    "fingerprint": "771074481ee520eb",
    "published_at": "2026-12-26T15:11:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How Fast Does a White Classroom Roof Stop Being White? Soiling, Albedo Decay, and the Repaint Interval"
   },
   "white-rot-fungi-lignin-degradation-wood": {

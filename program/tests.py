@@ -1,4 +1,26 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/tests.py | teste geral | Auditor confere pelo TOP
+# Resumo: testes do projeto Dragonfly.
+# Partes e funcoes, linha exata:
+#   check linha 0029
+#   skip linha 0031
+#   lcheck linha 0041
+#   pcheck linha 0044
+#   _find_latex linha 0047
+#   _mini_pdf linha 0243
+#   _listing_formula linha 0394
+#   _seo_ok linha 0428
+# Entrada: casos de teste.
+# Saida: passou ou falhou.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 import subprocess,sys,pathlib,json,shutil,os
 PATTERN=pathlib.Path(__file__).resolve().parent.parent
 R=pathlib.Path(os.environ.get("DRAGONFLY_ROOT") or PATTERN).resolve()

@@ -1,4 +1,24 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/audit.py | TOP 31 programa velho | Auditor confere pelo TOP
+# Resumo: auditoria antiga, conferir se ainda usa antes de mexer.
+# Partes e funcoes, linha exata:
+#   check linha 0033
+#   skip linha 0036
+#   h linha 0038
+#   pcheck linha 0055
+#   _listing_ok linha 0131
+#   _seo_ok linha 0205
+# Entrada: arquivos do repo.
+# Saida: relatorio de auditoria antiga.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly complete audit (read-only): central folder, 14 thin discipline
 projects on the single central pattern, standard page pattern, automatic publishing wiring,
 identifier registry integrity, archived articles, statistics wiring and

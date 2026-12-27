@@ -159,6 +159,7 @@ Usage:
 topics.json: [{"discipline":"Mathematics","topic":"...","bncc":"EM13MAT507",
                "article_type":"review"}]
 Stdlib only. English only. Quality gate is never bypassed."""
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import argparse,datetime,hashlib,json,os,pathlib,re,shutil,subprocess,sys,time,urllib.request,urllib.error
 sys.path.insert(0,str(pathlib.Path(__file__).parent))
 from common import R,CFG,PATTERN,slugify
@@ -205,7 +206,7 @@ def normalize(a):
     a.setdefault("orcid",CFG.get("author_orcid"))
     a.setdefault("language","en")
     if not a.get("published_at"):
-        a["published_at"]=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        a["published_at"]=relogio.agora_dt().strftime("%Y-%m-%dT%H:%M:%SZ")
     return a
 
 # INDICE-MARCA dragonfly/program/glm_bridge.py#P04-target-root
@@ -280,7 +281,7 @@ def _push_allowed(root):
     wait=int(CFG.get("publishing",{}).get("min_minutes_between_pushes",10))*60
     try: last=float(stamp.read_text().strip())
     except Exception: last=0
-    return (time.time()-last>=wait),stamp
+    return (relogio.agora_ts()-last>=wait),stamp
 
 # INDICE-MARCA dragonfly/program/glm_bridge.py#P10-publish-roots
 def publish_roots(roots,git_push=False,reports=None):
@@ -320,7 +321,7 @@ def publish_roots(roots,git_push=False,reports=None):
                 if g is not None:
                     info["git_push_returncode"]=g.returncode
                     if g.returncode==0:
-                        try: stamp.write_text(str(time.time()))
+                        try: stamp.write_text(str(relogio.agora_ts()))
                         except Exception as ex: info["git_stamp_error"]=str(ex)[:200]
         out[str(root)]=info
         for report in (reports or []):
@@ -356,7 +357,7 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
             f.unlink()  # slim: approved JSON not kept as a processed copy;
             # archive is LaTeX+PDF+page, anti-repetition lives in registry
         led[h]={"slug":rep.get("slug"),"status":rep["status"],
-                "at":datetime.datetime.now(datetime.timezone.utc).isoformat()}
+                "at":relogio.agora_dt().isoformat()}
         results.append(rep)
     if publish:
         roots=[pathlib.Path(r["routed_to"]).parent.parent for r in results if r.get("routed_to")]

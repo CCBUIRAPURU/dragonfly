@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 20:28:57 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 20:44:49 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24264
+- catalogo_total: 24266
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 20:28:57 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 23
 - falharam: 2
-- restantes: 22846
+- restantes: 22825
 
 ## Prova
-- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 22846
+- resultado: RESULT: 23/25 passed, 2 failed, remaining needing check: 22825
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -34,140 +34,140 @@ Data/hora: 2026-12-27 20:28:57 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/
 - erro: leaked placeholder: >undefined<
 
-### PASS garden-centre-labels-teach-english-countable-nouns-weekend-shoppers
-- titulo: Garden centre labels teach English countable nouns to weekend shoppers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/garden-centre-labels-teach-english-countable-nouns-weekend-shoppers/
-- erro: nenhum
-
-### PASS night-train-conductor-collects-lost-bookmarks-reader-journeys
-- titulo: A night train conductor collects lost bookmarks and reconstructs reader journeys
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/night-train-conductor-collects-lost-bookmarks-reader-journeys/
-- erro: nenhum
-
-### PASS orchard-pruner-carves-line-verse-wooden-gatepost
-- titulo: An orchard pruner carves one line of verse into each wooden gatepost
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/orchard-pruner-carves-line-verse-wooden-gatepost/
-- erro: nenhum
-
-### PASS puppet-maker-stitches-proverbs-lining-festival-coats
-- titulo: A puppet maker stitches proverbs into the lining of festival coats
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/puppet-maker-stitches-proverbs-lining-festival-coats/
-- erro: nenhum
-
-### PASS market-florist-arranges-unsold-bouquets-chapters-weekday-novel
-- titulo: A market florist arranges unsold bouquets as chapters of a weekday novel
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/market-florist-arranges-unsold-bouquets-chapters-weekday-novel/
-- erro: nenhum
-
-### PASS abandoned-railway-embankments-shelter-orchids-across-a-limestone-plain
-- titulo: Abandoned railway embankments shelter orchids across a limestone plain
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/abandoned-railway-embankments-shelter-orchids-across-a-limestone-plain/
-- erro: nenhum
-
-### PASS students-board-game-adventure-novel-map-token-card-rule
-- titulo: The Student Board Game: Reading an Adventure Novel by Map, Token, Card, and Rule
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/students-board-game-adventure-novel-map-token-card-rule/
-- erro: nenhum
-
-### PASS aquifer-recharge-pumping-water-table-badge-audit
-- titulo: A Well That Refills Overnight: Auditing Aquifer Recharge, Pumping and Water Table Recovery Before Software Calls Groundwater Sustainable
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/aquifer-recharge-pumping-water-table-badge-audit/
-- erro: nenhum
-
-### PASS milliner-steams-felt-wooden-block-winter-hat
-- titulo: Milliner steams felt over a wooden block for a winter hat
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/milliner-steams-felt-wooden-block-winter-hat/
-- erro: nenhum
-
-### PASS bakery-chalkboard-apologises-late-sourdough-delivery
-- titulo: Bakery chalkboard apologises for a late sourdough delivery
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-chalkboard-apologises-late-sourdough-delivery/
-- erro: nenhum
-
-### PASS recaman-sequence-leaps-backward-to-numbers-not-yet-visited
-- titulo: Recaman sequence leaps backward to numbers not yet visited
+### PASS collatz-sequences-from-small-starting-numbers-climb-before-reaching-one
+- titulo: Collatz sequences from small starting numbers climb before reaching one
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/recaman-sequence-leaps-backward-to-numbers-not-yet-visited/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-sequences-from-small-starting-numbers-climb-before-reaching-one/
 - erro: nenhum
 
-### PASS cooper-raises-oak-staves-iron-hoops-barrel
-- titulo: Cooper raises oak staves inside iron hoops for a storage barrel
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooper-raises-oak-staves-iron-hoops-barrel/
+### PASS prime-sieve-marking-multiples-on-a-number-grid-up-to-two-hundred
+- titulo: Prime sieve marking multiples on a number grid up to two hundred
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/prime-sieve-marking-multiples-on-a-number-grid-up-to-two-hundred/
 - erro: nenhum
 
-### PASS plant-flower-opening-darkness-circadian-badge-audit
-- titulo: A Flower Opening in Total Darkness: Auditing Light Leaks, Temperature and Period Before Software Calls It a Circadian Clock
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/plant-flower-opening-darkness-circadian-badge-audit/
+### PASS tracing-a-knight-tour-across-a-chessboard-without-revisiting-any-square
+- titulo: Tracing a knight tour across a chessboard without revisiting any square
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tracing-a-knight-tour-across-a-chessboard-without-revisiting-any-square/
 - erro: nenhum
 
-### PASS radio-weather-script-hill-walkers-fog-noon
-- titulo: Radio weather script warns hill walkers about fog before noon
+### PASS cycling-club-route-sheet-gravel-descent-caution
+- titulo: Cycling club route sheet marks a gravel descent with caution
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/radio-weather-script-hill-walkers-fog-noon/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cycling-club-route-sheet-gravel-descent-caution/
 - erro: nenhum
 
-### PASS forearm-radiograph-shielding-dosimeter-badge-audit
-- titulo: A Lead Apron Beside a Forearm Radiograph: Auditing Geometry, Coverage and Dose Before Software Calls a Companion Fully Shielded
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/forearm-radiograph-shielding-dosimeter-badge-audit/
-- erro: nenhum
-
-### PASS lamplighter-old-square-chronicle-reading
-- titulo: The Lamplighter: Reading an Old-Square Chronicle by Ladder, Wick, Match, and Glow
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/lamplighter-old-square-chronicle-reading/
-- erro: nenhum
-
-### PASS vineyard-worker-ties-dormant-canes-trellis-wires
-- titulo: Vineyard worker ties dormant canes to trellis wires before budburst
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/vineyard-worker-ties-dormant-canes-trellis-wires/
-- erro: nenhum
-
-### PASS community-hall-notice-objections-late-music-licence
-- titulo: Community hall notice invites objections to a late music licence
+### PASS plant-nursery-label-seedlings-shade-transplanting
+- titulo: Plant nursery label warns seedlings need shade after transplanting
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/community-hall-notice-objections-late-music-licence/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/plant-nursery-label-seedlings-shade-transplanting/
 - erro: nenhum
 
-### PASS mangrove-pneumatophores-trap-drifting-bottles-along-a-tidal-creek
-- titulo: Mangrove pneumatophores trap drifting bottles along a tidal creek
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mangrove-pneumatophores-trap-drifting-bottles-along-a-tidal-creek/
-- erro: nenhum
-
-### PASS basket-weaver-soaks-willow-rods-market-basket
-- titulo: Basket weaver soaks willow rods before weaving a market basket
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/basket-weaver-soaks-willow-rods-market-basket/
-- erro: nenhum
-
-### PASS world-energy-anamorphosis-rich-swell-poor-shrink-fifty-seven-tokens-game
-- titulo: Fifty-Seven Tokens Hold: A Cooperative Game Auditing a World Energy Anamorphosis Where Rich Countries Swell
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/world-energy-anamorphosis-rich-swell-poor-shrink-fifty-seven-tokens-game/
-- erro: nenhum
-
-### PASS pharmacy-dosage-leaflet-morning-evening-tablets
-- titulo: Pharmacy dosage leaflet separates morning and evening tablets
+### PASS train-platform-sign-bicycles-rear-carriage
+- titulo: Train platform sign directs bicycles to the rear carriage
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pharmacy-dosage-leaflet-morning-evening-tablets/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/train-platform-sign-bicycles-rear-carriage/
 - erro: nenhum
 
-### PASS solar-box-cooker-rice-cooked-badge-audit
-- titulo: Foil in a Backyard Solar Box: Auditing Irradiance, Rice Core Temperature and Holding Before Software Calls Rice Cooked
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/solar-box-cooker-rice-cooked-badge-audit/
+### PASS cookery-class-handout-substitutions-buttermilk
+- titulo: Cookery class handout lists substitutions for buttermilk
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cookery-class-handout-substitutions-buttermilk/
+- erro: nenhum
+
+### PASS bus-depot-noticeboards-teach-english-future-forms-new-drivers
+- titulo: Bus depot noticeboards teach English future forms to new drivers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bus-depot-noticeboards-teach-english-future-forms-new-drivers/
+- erro: nenhum
+
+### PASS museum-audio-guides-pause-paintings-teach-english-listening
+- titulo: Museum audio guides pause before paintings to teach English listening
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/museum-audio-guides-pause-paintings-teach-english-listening/
+- erro: nenhum
+
+### PASS night-market-stall-signs-teach-english-prepositions-delivery-riders
+- titulo: Night market stall signs teach English prepositions to delivery riders
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/night-market-stall-signs-teach-english-prepositions-delivery-riders/
+- erro: nenhum
+
+### PASS referee-whistle-cards-teach-english-modal-verbs-youth-football
+- titulo: Referee whistle cards teach English modal verbs during youth football
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/referee-whistle-cards-teach-english-modal-verbs-youth-football/
+- erro: nenhum
+
+### PASS candle-flame-shrinking-and-dying-under-an-upturned-glass-jar
+- titulo: Candle flame shrinking and dying under an upturned glass jar
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/candle-flame-shrinking-and-dying-under-an-upturned-glass-jar/
+- erro: nenhum
+
+### PASS dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table
+- titulo: Dry ice fog spilling over a punch bowl across a party table
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table/
+- erro: nenhum
+
+### PASS oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain
+- titulo: Oil droplets beading on a waxed car bonnet after light rain
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain/
+- erro: nenhum
+
+### PASS salt-crust-forming-on-a-clay-pot-left-filled-with-seawater
+- titulo: Salt crust forming on a clay pot left filled with seawater
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/salt-crust-forming-on-a-clay-pot-left-filled-with-seawater/
+- erro: nenhum
+
+### PASS a-freezer-door-resisting-opening-seconds-after-it-closes
+- titulo: A freezer door resisting opening seconds after it closes
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/a-freezer-door-resisting-opening-seconds-after-it-closes/
+- erro: nenhum
+
+### PASS a-guitar-string-harmonic-touched-lightly-at-its-midpoint
+- titulo: A guitar string harmonic touched lightly at its midpoint
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/a-guitar-string-harmonic-touched-lightly-at-its-midpoint/
+- erro: nenhum
+
+### PASS a-prism-splitting-sunlight-across-a-classroom-wall
+- titulo: A prism splitting sunlight across a classroom wall
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/a-prism-splitting-sunlight-across-a-classroom-wall/
+- erro: nenhum
+
+### PASS a-water-droplet-beading-on-a-freshly-waxed-car-bonnet
+- titulo: A water droplet beading on a freshly waxed car bonnet
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/a-water-droplet-beading-on-a-freshly-waxed-car-bonnet/
+- erro: nenhum
+
+### PASS roman-fullers-treading-woollen-cloth-in-urine-vats-at-a-laundry
+- titulo: Roman fullers treading woollen cloth in urine vats at a laundry
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/roman-fullers-treading-woollen-cloth-in-urine-vats-at-a-laundry/
+- erro: nenhum
+
+### PASS signalmen-exchanging-single-line-tokens-with-drivers-on-a-rural-railway
+- titulo: Signalmen exchanging single line tokens with drivers on a rural railway
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/signalmen-exchanging-single-line-tokens-with-drivers-on-a-rural-railway/
+- erro: nenhum
+
+### PASS viking-traders-weighing-cut-silver-pieces-on-folding-balance-scales
+- titulo: Viking traders weighing cut silver pieces on folding balance scales
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/viking-traders-weighing-cut-silver-pieces-on-folding-balance-scales/
+- erro: nenhum
+
+### PASS ancient-greek-athletes-scraping-olive-oil-from-skin-with-bronze-strigils
+- titulo: Ancient Greek athletes scraping olive oil from skin with bronze strigils
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ancient-greek-athletes-scraping-olive-oil-from-skin-with-bronze-strigils/
 - erro: nenhum

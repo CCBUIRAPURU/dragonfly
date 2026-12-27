@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 21:11:34 -03",
+  "gerado_em": "2026-12-26 21:20:10 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23457,
+    "catalogo_total": 23463,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19449
+    "restantes": 19450
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19449",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19450",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,10 @@
       ]
     },
     {
-      "slug": "rhoa-rock-actomyosin-contractility-cytoskeleton",
-      "title": "RhoA and ROCK signalling in actomyosin contractility control",
+      "slug": "seychelles-warbler-cousin-island-cooperative-breeding-mhc",
+      "title": "Seychelles warblers on Cousin Island: cooperative breeding, territory saturation and immunity",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhoa-rock-actomyosin-contractility-cytoskeleton/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seychelles-warbler-cousin-island-cooperative-breeding-mhc/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "rna-polymerase-ii-ctd-phosphorylation-code-transcription",
-      "title": "RNA polymerase II carboxy-terminal domain phosphorylation code in transcription",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rna-polymerase-ii-ctd-phosphorylation-code-transcription/",
+      "slug": "low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days",
+      "title": "Why low-dose aspirin outlasts its plasma life: irreversible COX-1 acetylation in anucleate platelets",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -413,10 +413,25 @@
       "erros": []
     },
     {
-      "slug": "mamluk-iqta-assignments-and-nile-flood-tax-assessments",
-      "title": "Mamluk iqta assignments and Nile surge tax assessments",
+      "slug": "spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought",
+      "title": "Spondias tuberosa umbu xylopodium water storage in caatinga drought",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "byzantine-pronoia-grants-and-soldier-farmer-tax-registers",
+      "title": "Byzantine pronoia grants and soldier farmer tax registers",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/mamluk-iqta-assignments-and-nile-flood-tax-assessments/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/byzantine-pronoia-grants-and-soldier-farmer-tax-registers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,25 +443,10 @@
       "erros": []
     },
     {
-      "slug": "rufus-ephesus-melancholy-medicine-philosophy",
-      "title": "Rufus of Ephesus on melancholy: medicine, mood and the examined life",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rufus-ephesus-melancholy-medicine-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "somali-xeer-customary-law-elders-compensation",
-      "title": "Somali xeer: customary law, elders and negotiated compensation",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/somali-xeer-customary-law-elders-compensation/",
+      "slug": "soapberry-bug-host-shift-beak-length-balloon-vine",
+      "title": "Soapberry bugs and host shifts: beak length evolution on introduced seed plants",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/soapberry-bug-host-shift-beak-length-balloon-vine/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

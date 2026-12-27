@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:11:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:20:10 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23457
+- catalogo_total: 23463
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 21:11:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19449
+- restantes: 19450
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19449
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19450
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 21:11:34 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS rhoa-rock-actomyosin-contractility-cytoskeleton
-- titulo: RhoA and ROCK signalling in actomyosin contractility control
+### PASS seychelles-warbler-cousin-island-cooperative-breeding-mhc
+- titulo: Seychelles warblers on Cousin Island: cooperative breeding, territory saturation and immunity
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rhoa-rock-actomyosin-contractility-cytoskeleton/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/seychelles-warbler-cousin-island-cooperative-breeding-mhc/
 - erro: nenhum
 
-### PASS rna-polymerase-ii-ctd-phosphorylation-code-transcription
-- titulo: RNA polymerase II carboxy-terminal domain phosphorylation code in transcription
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rna-polymerase-ii-ctd-phosphorylation-code-transcription/
+### PASS low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days
+- titulo: Why low-dose aspirin outlasts its plasma life: irreversible COX-1 acetylation in anucleate platelets
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days/
 - erro: nenhum
 
-### PASS mamluk-iqta-assignments-and-nile-flood-tax-assessments
-- titulo: Mamluk iqta assignments and Nile surge tax assessments
+### PASS spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought
+- titulo: Spondias tuberosa umbu xylopodium water storage in caatinga drought
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought/
+- erro: nenhum
+
+### PASS byzantine-pronoia-grants-and-soldier-farmer-tax-registers
+- titulo: Byzantine pronoia grants and soldier farmer tax registers
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mamluk-iqta-assignments-and-nile-flood-tax-assessments/
+- url: https://andradepsa.github.io/dragonfly-history/articles/byzantine-pronoia-grants-and-soldier-farmer-tax-registers/
 - erro: nenhum
 
-### PASS rufus-ephesus-melancholy-medicine-philosophy
-- titulo: Rufus of Ephesus on melancholy: medicine, mood and the examined life
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rufus-ephesus-melancholy-medicine-philosophy/
-- erro: nenhum
-
-### PASS somali-xeer-customary-law-elders-compensation
-- titulo: Somali xeer: customary law, elders and negotiated compensation
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/somali-xeer-customary-law-elders-compensation/
+### PASS soapberry-bug-host-shift-beak-length-balloon-vine
+- titulo: Soapberry bugs and host shifts: beak length evolution on introduced seed plants
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/soapberry-bug-host-shift-beak-length-balloon-vine/
 - erro: nenhum

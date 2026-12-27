@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/estenotipia/esteno.py | fora da linha, pausado
+# Resumo: estenotipia economia de token, pausada e guardada.
+# Partes e funcoes, linha exata:
+#   expandir linha 0032
+#   medir linha 0049
+# Entrada: texto repetido.
+# Saida: texto curto.
+# Quem chama: manual, pausado.
+# Erro que pega: nenhum em producao, fora da linha.
+# Teste: manual em sombra.
+# Dependencia: dicionario local.
+# Cloudflare: proibido chamar, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git.
+# =====================================================================
 """Estenotipia Dragonfly: igual ao aparelho do tribunal.
 
 A IA escreve so o acorde curto (poucas letras juntas, como apertar

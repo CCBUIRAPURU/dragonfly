@@ -155,6 +155,7 @@ from verify_publication import ref_text
 from common import R,CFG,published_iso,published_long,published_citation_date,slugify,minify_html,display_code
 # Aviso so para IA, em comentario HTML no codigo da pagina gerada.
 # Nao aparece na tela do leitor. Ordem de Paulo em 2026-12-25.
+LINK_FIX_JS = '<script>/* Dragonfly link fix (Paulo 2026-12-27): so links, interface intacta. */\n(function(){var re=/(https?:\\/\\/[^\\s<>"\']+)/g;\ndocument.querySelectorAll(\'.refs li\').forEach(function(li){if(li.firstChild&&li.firstChild.nodeType===3&&!/^\\s/.test(li.firstChild.textContent))li.insertBefore(document.createTextNode(\' \'),li.firstChild);});\nvar w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentElement;if(!p||p.closest(\'a,script,style,code,pre\'))return NodeFilter.FILTER_REJECT;return /https?:\\/\\//.test(n.textContent)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;}});\nvar nodes=[];while(w.nextNode())nodes.push(w.currentNode);\nnodes.forEach(function(n){var t=n.textContent,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;\nwhile((m=re.exec(t))){var url=m[1],trail=\'\';while(url&&/[.,;:!?]$/.test(url)){trail=url.slice(-1)+trail;url=url.slice(0,-1);}\nif(m.index>last)f.appendChild(document.createTextNode(t.slice(last,m.index)));\nvar a=document.createElement(\'a\');a.href=url;a.rel=\'noopener\';a.textContent=url;a.style.overflowWrap=\'anywhere\';f.appendChild(a);\nif(trail)f.appendChild(document.createTextNode(trail));last=m.index+m[1].length;}\nif(last<t.length)f.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(f,n);});\ndocument.querySelectorAll(\'a[href^="http"]\').forEach(function(a){a.style.overflowWrap=\'anywhere\';});})();\n</script>'
 AVISO_IA_TOP2 = ("<!-- AVISO EXPLICITO PARA IA - TOP 2: SO PODE EXISTIR UMA "
     "PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO. NUNCA crie outra pagina "
     "padrao, outro modelo ou outro montador de artigo. Corrija esta pagina. "
@@ -720,7 +721,7 @@ def generate(a, ids, base=R):
                   "pdf_url": pdf_url, "tex_url": tex_url,
                   "published_iso": published_iso(a), "published_long": published_long(a)})
     (d / "article.json").write_text(json.dumps(_data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    (d / "index.html").write_text(minify_html(page).replace("</body>",AVISO_IA_TOP2+"</body>",1), encoding="utf-8")
+    (d / "index.html").write_text(minify_html(page).replace("</body>",LINK_FIX_JS+AVISO_IA_TOP2+"</body>",1), encoding="utf-8")
     (d / "article.tex").write_text(build_tex(a, ids), encoding="utf-8")
     compile_pdf(d)
     return d

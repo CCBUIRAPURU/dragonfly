@@ -765,3 +765,7 @@ Falta: prova Pages propagada ao vivo.
 ## Item 142 schema_version 2026-12-27 America/Sao_Paulo
 
 Quem fez: andradepsageral3@gmail.com, Paulo confirmou SIM. JSON paper nasce com "schema_version": 1 primeira chave ao publicar (generate_article.py carimba mesmo entrada antiga); pre_test_article.py aceita ausente como legado para nao barrar a fila guardada e barra presente diferente de inteiro 1 com erro exato. Exemplo atualizado. Teste local: 1 APPROVED, 0/999/"1" REJECTED, ausente APPROVED. Estado: pendente prova ao vivo no proximo paper publicado pela fila; nada fechado sem prova ao vivo (Paulo).
+
+## Programinha links pagina 2026-12-27 America/Sao_Paulo
+
+Quem fez: andradepsageral3@gmail.com, Paulo confirmou SIM. Script leve LINK_FIX_JS no gerador TOP2 (generate_article.py): converte endereco em texto para link na propria pagina, href igual texto visivel inteiro, pontuacao final fora do link, quebra de link longo sem colar, espaco apos numero da referencia. Interface, aviso, menu e rodape intactos, so links por tras. Amostra Game attunement para Paulo aprovar antes de espalhar. Estado: pendente prova ao vivo e aprovacao da amostra; nada fechado sem prova ao vivo (Paulo).

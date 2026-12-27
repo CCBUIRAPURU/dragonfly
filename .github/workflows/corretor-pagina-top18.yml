@@ -26,29 +26,27 @@ concurrency:
   group: top18-corretor-pagina
   cancel-in-progress: false
 jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      repos: ${{ steps.l.outputs.repos }}
+    steps:
+      - id: l
+        env:
+          REPO_IN: ${{ inputs.repo }}
+        run: |
+          ALL='["dragonfly-mathematics","dragonfly-portuguese","dragonfly-english","dragonfly-chemistry","dragonfly-physics","dragonfly-history","dragonfly-geography","dragonfly-biology","dragonfly-philosophy","dragonfly-sociology","dragonfly-literature","dragonfly-general-knowledge","dragonfly-computer-science","dragonfly-game"]'
+          if [ -z "$REPO_IN" ] || [ "$REPO_IN" = "all" ]; then echo "repos=$ALL" >> "$GITHUB_OUTPUT";
+          else echo "repos=[\"$REPO_IN\"]" >> "$GITHUB_OUTPUT"; fi
   corrigir:
-    if: ${{ github.event_name == 'schedule' || inputs.repo == 'all' || inputs.repo == matrix.repo }}
+    needs: lista
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 1
       matrix:
-        repo:
-          - dragonfly-mathematics
-          - dragonfly-portuguese
-          - dragonfly-english
-          - dragonfly-chemistry
-          - dragonfly-physics
-          - dragonfly-history
-          - dragonfly-geography
-          - dragonfly-biology
-          - dragonfly-philosophy
-          - dragonfly-sociology
-          - dragonfly-literature
-          - dragonfly-general-knowledge
-          - dragonfly-computer-science
-          - dragonfly-game
+        repo: ${{ fromJSON(needs.lista.outputs.repos) }}
     steps:
       - name: Checkout central (programa TOP18)
         uses: actions/checkout@v4

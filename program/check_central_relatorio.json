@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 00:41:18 -03",
+  "gerado_em": "2026-12-27 01:04:44 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23914,
+    "catalogo_total": 23916,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 4,
-    "falharam": 21,
-    "restantes": 19780
+    "passaram": 23,
+    "falharam": 2,
+    "restantes": 19778
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19780",
+    "resultado": "RESULT: 23/25 passed, 2 failed, remaining needing check: 19778",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -27,7 +27,7 @@
       "title": "A Vault at the End of the World: The Svalbard Global Seed Vault, 2008-2020",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -35,17 +35,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1049/e",
-        "malformed DOI: 10.1049/e"
-      ]
+      "erros": []
     },
     {
       "slug": "vocabulary-size-testing-receptive-productive-gap-english-learners",
       "title": "Vocabulary Size Testing in English: Measuring the Gap Between Receptive Recognition and Productive Use",
       "discipline": "Dragonfly English",
       "url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -53,17 +50,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1075/i",
-        "malformed DOI: 10.1075/i"
-      ]
+      "erros": []
     },
     {
       "slug": "gutta-percha-collectors-singapore-submarine-cables-1843-1900",
       "title": "Insulating the Oceans: Gutta-Percha Collectors, Singapore Traders and Submarine Cables, 1843-1900",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -71,17 +65,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.7312/m",
-        "malformed DOI: 10.7312/m"
-      ]
+      "erros": []
     },
     {
       "slug": "mohenjo-daro-drainage-wells-indus-city-life",
       "title": "Mohenjo-daro Drains and Wells: Indus City Life in Brick",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -89,17 +80,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1524/o",
-        "malformed DOI: 10.1524/o"
-      ]
+      "erros": []
     },
     {
       "slug": "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning",
       "title": "The Good Friday Agreement of 1998: Power-Sharing and Decommissioning in Northern Ireland",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -107,17 +95,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1353/s",
-        "malformed DOI: 10.1353/s"
-      ]
+      "erros": []
     },
     {
       "slug": "golden-law-1888-abolition-compensation-landowners-brazil",
       "title": "The Golden Law of 1888: Abolition Without Compensation and the Fall of the Monarchy",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -125,17 +110,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1017/c",
-        "malformed DOI: 10.1017/c"
-      ]
+      "erros": []
     },
     {
       "slug": "vessel-traffic-service-operators-english-berthing-movements-tidal-windows",
       "title": "Vessel Traffic Service Operators in English: Berthing Movements and Tidal Windows",
       "discipline": "Dragonfly English",
       "url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -143,17 +125,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1049/i",
-        "malformed DOI: 10.1049/i"
-      ]
+      "erros": []
     },
     {
       "slug": "crispr-cas9-genome-editing-discovery-2012-2020",
       "title": "CRISPR-Cas9 Genome Editing from Bacterial Immunity to Programmable Tool, 2012-2020",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -161,17 +140,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.7554/e",
-        "malformed DOI: 10.7554/e"
-      ]
+      "erros": []
     },
     {
       "slug": "construction-method-statements-in-english-sequence-plant-and-hold-points",
       "title": "Construction Method Statements in English: Sequence, Plant and Hold Points",
       "discipline": "Dragonfly English",
       "url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -179,17 +155,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.5539/e",
-        "malformed DOI: 10.5539/e"
-      ]
+      "erros": []
     },
     {
       "slug": "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980",
       "title": "Sisal Rope Makers and Twisted Fibre in Bahia, Brazil, 1900-1980",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -197,17 +170,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.4000/e",
-        "malformed DOI: 10.4000/e"
-      ]
+      "erros": []
     },
     {
       "slug": "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980",
       "title": "Secondhand Bookshops and the Sebistas Who Kept Books Moving in Brazil, 1900-1980",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -215,17 +185,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.4000/e",
-        "malformed DOI: 10.4000/e"
-      ]
+      "erros": []
     },
     {
       "slug": "firework-makers-june-festival-nights-brazilian-towns-1880-1970",
       "title": "Firework Makers and June Festival Nights in Brazilian Towns, 1880-1970",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -233,17 +200,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.4000/e",
-        "malformed DOI: 10.4000/e"
-      ]
+      "erros": []
     },
     {
       "slug": "radon-testing-english-home-kits-ventilation-action-levels",
       "title": "Radon Testing in English: Home Kits, Ventilation and Action Levels",
       "discipline": "Dragonfly English",
       "url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -251,17 +215,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.3390/a",
-        "malformed DOI: 10.3390/a"
-      ]
+      "erros": []
     },
     {
       "slug": "transcribing-breath-punctuation-pause-and-the-remaking-of-oral",
       "title": "Transcribing Breath: Punctuation, Pause, and the Remaking of Oral Narrative on the Printed Page",
       "discipline": "Dragonfly Literature",
       "url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -269,17 +230,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1525/j",
-        "malformed DOI: 10.1525/j"
-      ]
+      "erros": []
     },
     {
       "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
       "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
       "discipline": "Dragonfly Chemistry",
       "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -287,17 +245,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.1194/j",
-        "malformed DOI: 10.1194/j"
-      ]
+      "erros": []
     },
     {
       "slug": "sao-francisco-river-irrigation-settlements-1948-1988",
       "title": "Irrigation Settlements and Water Politics along the Sao Francisco River, 1948-1988",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -305,17 +260,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.3390/a",
-        "malformed DOI: 10.3390/a"
-      ]
+      "erros": []
     },
     {
       "slug": "sertao-drought-migration-retirantes-roads-1877-1932",
       "title": "Drought Migration and Retirantes on the Roads of the Brazilian Sertao, 1877-1932",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -323,17 +275,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.3390/a",
-        "malformed DOI: 10.3390/a"
-      ]
+      "erros": []
     },
     {
       "slug": "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development",
       "title": "Henna dyeing: lawsone naphthoquinone binding to keratin, stain colour development and fading",
       "discipline": "Dragonfly Chemistry",
       "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -341,17 +290,14 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.3390/p",
-        "malformed DOI: 10.3390/p"
-      ]
+      "erros": []
     },
     {
       "slug": "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980",
       "title": "The Corner Kiosk: Newsstand Vendors, Newspapers and Street Reading in Brazil, 1900-1980",
       "discipline": "Dragonfly History",
       "url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
         "pagina": "PASS",
         "json": "PASS",
@@ -359,10 +305,7 @@
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "malformed DOI: 10.4000/e",
-        "malformed DOI: 10.4000/e"
-      ]
+      "erros": []
     },
     {
       "slug": "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle",
@@ -401,10 +344,10 @@
       ]
     },
     {
-      "slug": "prever-beside-prover-and-the-future-seen-against-supplies-provided",
-      "title": "Prever beside prover and the future seen against supplies provided",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/prever-beside-prover-and-the-future-seen-against-supplies-provided/",
+      "slug": "animation-storyboard-artists-english-panels-pitch-timing-notes",
+      "title": "Animation Storyboard Artists in English: Panels, Pitches and Timing Notes",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/animation-storyboard-artists-english-panels-pitch-timing-notes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +359,10 @@
       "erros": []
     },
     {
-      "slug": "tea-stains-mug-polyphenol-oxidation-iron-complex-film",
-      "title": "Why tea stains a mug: polyphenol oxidation, iron complexes and the ceramic film",
+      "slug": "mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification",
+      "title": "Why hot mozzarella stretches into strands: casein fibres, calcium and the pasta filata network",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tea-stains-mug-polyphenol-oxidation-iron-complex-film/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mozzarella-stretching-hot-pizza-casein-fibres-calcium-phosphate-acidification/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +374,10 @@
       "erros": []
     },
     {
-      "slug": "paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage",
-      "title": "Paper acid hydrolysis cellulose depolymerisation in archive storage",
+      "slug": "stone-black-crust-gypsum-sulphation-on-limestone-cathedral-facades",
+      "title": "Stone black crust gypsum sulphation on limestone cathedral facades",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stone-black-crust-gypsum-sulphation-on-limestone-cathedral-facades/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +389,10 @@
       "erros": []
     },
     {
-      "slug": "eloy-chaves-law-railway-pensions-brazil-1923-1930",
-      "title": "The Eloy Chaves Law and Railway Workers Pensions in Brazil, 1923-1930",
+      "slug": "railway-gauge-diversity-break-of-gauge-brazil-1854-1957",
+      "title": "Gauge Diversity and the Break of Gauge in Brazilian Railways, 1854-1957",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/eloy-chaves-law-railway-pensions-brazil-1923-1930/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/railway-gauge-diversity-break-of-gauge-brazil-1854-1957/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

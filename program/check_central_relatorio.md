@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 15:12:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 15:24:41 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24141
+- catalogo_total: 24144
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 15:12:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23429
+- restantes: 23407
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23429
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23407
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS card-drafting-pick-pass-signals-denial-wheel-board-game-design
-- titulo: Take One, Pass the Message: Signals, Denial, and the Wheel in Pick-and-Pass Card Drafting
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/card-drafting-pick-pass-signals-denial-wheel-board-game-design/
-- erro: nenhum
-
-### PASS engine-building-conversion-chains-compounding-upkeep-runaway-design
-- titulo: The Machine That Knows When to Stop: Conversion Chains, Compounding, and Upkeep in Engine-Building Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/engine-building-conversion-chains-compounding-upkeep-runaway-design/
-- erro: nenhum
-
-### PASS london-restaurant-english-order-allergy-bill-request-audit
-- titulo: One Tomato Soup, No Nuts: Ordering Food in English with Allergy, Confirmation and Bill Safeguards
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/london-restaurant-english-order-allergy-bill-request-audit/
-- erro: nenhum
-
-### PASS family-budget-food-share-poor-households-price-rise-audit
-- titulo: The Price of Dinner: A Family Budget Audit of Food Shares and Unequal Inflation
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/family-budget-food-share-poor-households-price-rise-audit/
-- erro: nenhum
-
-### PASS fabry-perot-etalon-finesse-free-spectral-range-linewidth-reflectivity
-- titulo: Two mirrors, a comb of light: Fabry-Perot finesse, free spectral range and linewidth versus reflectivity
+### PASS scanning-tunneling-microscope-current-gap-distance-work-function-bias-voltage
+- titulo: An exponential ruler at the surface: scanning tunneling microscope current, gap distance, work function and bias voltage
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/fabry-perot-etalon-finesse-free-spectral-range-linewidth-reflectivity/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/scanning-tunneling-microscope-current-gap-distance-work-function-bias-voltage/
 - erro: nenhum
 
-### PASS submarine-power-cable-burial-depth-anchor-drag-fishing-risk-geography
-- titulo: Burying the link deeper: submarine power cable burial depth, anchor drag and fishing risk
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/submarine-power-cable-burial-depth-anchor-drag-fishing-risk-geography/
-- erro: nenhum
-
-### PASS wildland-firebreak-width-ember-spotting-fuel-break-settlement-geography
-- titulo: How wide is wide enough: wildland firebreak width, ember spotting and settlement protection
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/wildland-firebreak-width-ember-spotting-fuel-break-settlement-geography/
-- erro: nenhum
-
-### PASS harbour-breakwater-gap-width-wave-diffraction-berth-tranquility-geography
-- titulo: Opening the harbour mouth: breakwater gap width, wave diffraction and berth tranquility
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/harbour-breakwater-gap-width-wave-diffraction-berth-tranquility-geography/
-- erro: nenhum
-
-### PASS neutrino-oscillation-baseline-energy-ratio-survival-probability-phase
-- titulo: Distance divided by energy: neutrino oscillation phase, baseline choice and survival probability from reactors to accelerators
+### PASS white-dwarf-degeneracy-pressure-mass-radius-relation-chandrasekhar-limit-composition
+- titulo: Heavier means smaller: white dwarf degeneracy pressure, mass-radius relation, Chandrasekhar limit and composition
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/neutrino-oscillation-baseline-energy-ratio-survival-probability-phase/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-degeneracy-pressure-mass-radius-relation-chandrasekhar-limit-composition/
 - erro: nenhum
 
-### PASS strasbourg-dancing-plague-frau-troffea-saint-vitus-1518
-- titulo: The Strasbourg Dancing Plague of 1518: Frau Troffea, Saint Vitus and a City That Prescribed Music
+### PASS operation-mincemeat-corpse-deception-sicily-greece-1943
+- titulo: The Corpse Who Carried a Lie: Operation Mincemeat, Deception and the Road to Sicily in 1943
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/strasbourg-dancing-plague-frau-troffea-saint-vitus-1518/
+- url: https://andradepsa.github.io/dragonfly-history/articles/operation-mincemeat-corpse-deception-sicily-greece-1943/
 - erro: nenhum
 
-### PASS center-pivot-corner-arm-reach-dry-wedge-land-use-geography
-- titulo: Reaching into the corner: center pivot corner arm reach, dry wedges and water demand
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/center-pivot-corner-arm-reach-dry-wedge-land-use-geography/
+### PASS tulip-mania-contracts-honour-myth-netherlands-1636-1637
+- titulo: Broken Promises, Not a Broken Economy: Tulip Contracts, Honour and Myth in the Netherlands, 1636-1637
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tulip-mania-contracts-honour-myth-netherlands-1636-1637/
 - erro: nenhum
 
-### PASS groyne-spacing-length-ratio-longshore-drift-shoreline-crenulation-geography
-- titulo: Spacing the scallops: groyne length, spacing ratio, littoral drift and shoreline crenulation
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/groyne-spacing-length-ratio-longshore-drift-shoreline-crenulation-geography/
-- erro: nenhum
-
-### PASS runway-orientation-wind-rose-crosswind-usability-airport-geography
-- titulo: Aligning with the wind rose: runway heading, crosswind limits and airport usability
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/runway-orientation-wind-rose-crosswind-usability-airport-geography/
-- erro: nenhum
-
-### PASS carsonella-ruddii-psyllid-endosymbiont-genome-reduction-organelle-like-status
-- titulo: A Genome of 160 Kilobases: Carsonella ruddii, Psyllid Endosymbiosis and the Boundary Between Bacterium and Organelle
+### PASS halicephalobus-mephisto-deep-subsurface-nematode-heat-genome-aquifer
+- titulo: Animal Life in Hot Darkness: Halicephalobus mephisto in the Deep Subsurface
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/carsonella-ruddii-psyllid-endosymbiont-genome-reduction-organelle-like-status/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/halicephalobus-mephisto-deep-subsurface-nematode-heat-genome-aquifer/
 - erro: nenhum
 
-### PASS rational-hope-low-probability-agency-uncertainty-philosophy
-- titulo: Hoping Against the Odds: Rational Hope, Low Probability, and Agency under Uncertainty
+### PASS captured-attention-consent-salience-autonomy-philosophy
+- titulo: Captured Attention: Consent, Salience, and Autonomy in the Attention Economy
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rational-hope-low-probability-agency-uncertainty-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/captured-attention-consent-salience-autonomy-philosophy/
 - erro: nenhum
 
-### PASS night-bus-driver-informal-guardianship-sleep-safety-sociology
-- titulo: The Driver Keeps the Light On: Informal Guardianship, Sleep and Safety on the Night Bus
+### PASS overheard-white-hart-listening-constancy-second-chance-persuasion-austen
+- titulo: Overheard at the White Hart: listening, constancy and the second chance in Persuasion
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/overheard-white-hart-listening-constancy-second-chance-persuasion-austen/
+- erro: nenhum
+
+### PASS sentence-before-verdict-rules-nonsense-logic-trial-alice-wonderland
+- titulo: Sentence before verdict: rules, nonsense logic and the trial in Alice in Wonderland
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sentence-before-verdict-rules-nonsense-logic-trial-alice-wonderland/
+- erro: nenhum
+
+### PASS dry-stone-terrace-riser-height-bench-width-moisture-stability-geography
+- titulo: Higher wall, wider bench: dry-stone terrace riser height, soil moisture and stability
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/dry-stone-terrace-riser-height-bench-width-moisture-stability-geography/
+- erro: nenhum
+
+### PASS tidal-creek-spacing-salt-marsh-drainage-waterlogging-zonation-geography
+- titulo: Creeks close enough to drain: tidal creek spacing, waterlogging and marsh zonation
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/tidal-creek-spacing-salt-marsh-drainage-waterlogging-zonation-geography/
+- erro: nenhum
+
+### PASS allotment-garden-waiting-list-plot-succession-stewardship-sociology
+- titulo: The Name Moves Up the List: Waiting, Plot Succession and Stewardship in the Allotment Garden
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/night-bus-driver-informal-guardianship-sleep-safety-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/allotment-garden-waiting-list-plot-succession-stewardship-sociology/
 - erro: nenhum
 
-### PASS public-toilets-opening-hours-cleaning-accessibility-city-centres
-- titulo: Open, clean and findable: public toilets, opening hours, cleaning and accessibility in city centres
+### PASS self-service-laundromat-territorial-claims-folding-tables-care-sociology
+- titulo: Watching the Drum: Territorial Claims, Folding Tables and Care Work in the Self-Service Laundromat
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/self-service-laundromat-territorial-claims-folding-tables-care-sociology/
+- erro: nenhum
+
+### PASS community-gardens-allotments-food-soil-tenure-social-cohesion-neighbourhoods
+- titulo: A plot, a tap and a promise: community gardens, allotments, food, soil, tenure and social cohesion
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-toilets-opening-hours-cleaning-accessibility-city-centres/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-gardens-allotments-food-soil-tenure-social-cohesion-neighbourhoods/
 - erro: nenhum
 
-### PASS tactile-paving-dropped-kerbs-audible-signals-pedestrian-crossings-accessibility
-- titulo: Reading the kerb by foot: tactile paving, dropped kerbs and audible signals at pedestrian crossings
+### PASS urban-tree-canopy-shade-heat-planting-maintenance-equity-neighbourhoods
+- titulo: Shade where people walk: urban tree canopy, heat, planting, maintenance and neighbourhood equity
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tactile-paving-dropped-kerbs-audible-signals-pedestrian-crossings-accessibility/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/urban-tree-canopy-shade-heat-planting-maintenance-equity-neighbourhoods/
 - erro: nenhum
 
-### PASS length-limited-huffman-package-merge-code-length-cap-skewed-alphabet
-- titulo: Length-limited Huffman coding: how a code-length cap taxes skewed alphabets
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/length-limited-huffman-package-merge-code-length-cap-skewed-alphabet/
+### PASS street-party-road-closure-neighbour-recognition-temporary-commons-sociology
+- titulo: Tables in the Road: Neighbour Recognition and the Temporary Commons of the Street Party
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-party-road-closure-neighbour-recognition-temporary-commons-sociology/
 - erro: nenhum
 
-### PASS weighted-astar-heuristic-inflation-expansions-suboptimality-grid-obstacles
-- titulo: Weighted A* heuristic inflation: expansions saved versus path suboptimality on obstacle grids
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/weighted-astar-heuristic-inflation-expansions-suboptimality-grid-obstacles/
+### PASS busking-pitch-rotation-licence-audience-tipping-street-music-sociology
+- titulo: The Pitch Is Borrowed: Rotation, Licensing and the Tipping Audience in Street Music Busking
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/busking-pitch-rotation-licence-audience-tipping-street-music-sociology/
 - erro: nenhum
 
-### PASS tcp-aimd-additive-increase-multiplicative-decrease-fairness-rtt-heterogeneity
-- titulo: AIMD congestion control under round-trip-time heterogeneity: fairness, decrease factor and offered load
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tcp-aimd-additive-increase-multiplicative-decrease-fairness-rtt-heterogeneity/
+### PASS coisa-alguma-postnominal-algum-emphatic-negation-portuguese
+- titulo: Nothing at all: postnominal algum and emphatic negation in Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/coisa-alguma-postnominal-algum-emphatic-negation-portuguese/
 - erro: nenhum
 
-### PASS i-cut-you-choose-division-fairness-envy-board-game-design
-- titulo: I Cut, You Choose: Division Fairness, Envy, and Bundle Design in Board Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/i-cut-you-choose-division-fairness-envy-board-game-design/
+### PASS centre-embedding-nested-relative-clause-memory-interference-english-comprehension
+- titulo: The rat the cat the dog bit: centre-embedding, similarity and retrieval in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/centre-embedding-nested-relative-clause-memory-interference-english-comprehension/
 - erro: nenhum
 
-### PASS bag-building-draw-odds-token-composition-risk-game-design
-- titulo: The Bag Remembers: Draw Odds, Token Composition, and Risk in Bag-Building Games
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bag-building-draw-odds-token-composition-risk-game-design/
+### PASS again-ambiguity-repetitive-restitutive-presupposition-english-interpretation
+- titulo: Opened again, or open again: repetitive and restitutive readings of English again
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/again-ambiguity-repetitive-restitutive-presupposition-english-interpretation/
 - erro: nenhum
 
-### PASS zeckendorf-summands-gaps-census-two-million
-- titulo: Summands and gaps in Zeckendorf expansions: an exact census to two million
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/zeckendorf-summands-gaps-census-two-million/
+### PASS comparative-illusion-more-than-deletion-plausibility-english-acceptability
+- titulo: More people than I have: the comparative illusion, plausibility and speeded judgement in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/comparative-illusion-more-than-deletion-plausibility-english-acceptability/
 - erro: nenhum
 
-### PASS magnesium-oxychloride-sorel-cement-phase-five-chloride-leaching-water-resistance
-- titulo: Magnesium oxychloride Sorel cement: phase 5 inventory, chloride leaching and water resistance
+### PASS sodium-borohydride-hydrolysis-borate-precipitation-catalyst-fouling-inventory
+- titulo: Sodium borohydride hydrolysis: borate precipitation, catalyst fouling and inventory limits
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-oxychloride-sorel-cement-phase-five-chloride-leaching-water-resistance/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-borohydride-hydrolysis-borate-precipitation-catalyst-fouling-inventory/
+- erro: nenhum
+
+### PASS bipolar-membrane-electrodialysis-water-splitting-voltage-acid-base-recovery
+- titulo: Bipolar membrane electrodialysis: water splitting voltage and acid base recovery limits
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bipolar-membrane-electrodialysis-water-splitting-voltage-acid-base-recovery/
+- erro: nenhum
+
+### PASS dead-sea-scrolls-qumran-caves-biblical-plurality-sectarian-library
+- titulo: A Damaged Library: Qumran Caves, Biblical Plurality and the Dead Sea Scrolls
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dead-sea-scrolls-qumran-caves-biblical-plurality-sectarian-library/
+- erro: nenhum
+
+### PASS piltdown-man-forgery-dawson-woodward-fluorine-exposure-1912
+- titulo: A Forged Ancestor: Dawson, Woodward and the Fluorine Exposure of Piltdown Man
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/piltdown-man-forgery-dawson-woodward-fluorine-exposure-1912/
+- erro: nenhum
+
+### PASS voynich-manuscript-unread-codex-provenance-cipher-hoax-evidence
+- titulo: The Unread Codex: Provenance, Cipher and Hoax Evidence in the Voynich Manuscript
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/voynich-manuscript-unread-codex-provenance-cipher-hoax-evidence/
 - erro: nenhum

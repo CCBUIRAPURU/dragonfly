@@ -158,6 +158,7 @@ Usage:
   python3 program/verify_code.py --all            # offline, every code
   python3 program/verify_code.py Dragonfly-<code> --live
 Root: $DRAGONFLY_ROOT or cwd (discipline repo or central)."""
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import argparse,concurrent.futures,json,os,pathlib,re,sys,time,urllib.request,urllib.error
 RESOLVER="https://andradepsa.github.io/fly"
 CODE_RE=re.compile(r"^[A-Za-z0-9]{12}$")
@@ -329,7 +330,7 @@ def check_github_map(entries,repo,retries=1,delay=30,fetch=_get,sleep=time.sleep
     for attempt in range(max(1,retries)):
         errors=[]; maps={}
         for name in ("resolver-map.json","resolve-map.json"):
-            url=f"https://raw.githubusercontent.com/{repo}/main/{name}?v={int(time.time())}"
+            url=f"https://raw.githubusercontent.com/{repo}/main/{name}?v={int(relogio.agora_ts())}"
             try:
                 st,_,body=fetch(url,timeout=60); maps[name]=json.loads(body)
                 if st!=200 or not isinstance(maps[name],dict): raise ValueError(f"HTTP {st}")

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:19:52 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:26:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23689
+- catalogo_total: 23719
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:19:52 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19611
+- restantes: 19637
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19611
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19637
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:19:52 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000
-- titulo: Cururu and Siriri in Cuiabá: Riverine Festival Dance and Music in Mato Grosso, 1900-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cururu-siriri-cuiaba-mato-grosso-festival-dance-1900-2000/
-- erro: nenhum
-
-### PASS diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change
-- titulo: Diels Alder endo selectivity under Lewis acid catalysis and temperature change
+### PASS grignard-reagent-initiation-through-magnesium-surface-oxide-activation
+- titulo: Grignard reagent initiation through magnesium surface oxide activation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-reagent-initiation-through-magnesium-surface-oxide-activation/
 - erro: nenhum
 
-### PASS cavalo-marinho-pernambuco-folk-theatre-dance-1900-2000
-- titulo: Cavalo-Marinho in Pernambuco: Folk Theatre, Dance and Sugarcane Country, 1900-2000
+### PASS ciranda-itamaraca-pernambuco-circle-dance-lia-1900-2000
+- titulo: Ciranda in Itamaracá: Fishing Communities, Song Leadership and Lia, 1900-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/cavalo-marinho-pernambuco-folk-theatre-dance-1900-2000/
+- url: https://andradepsa.github.io/dragonfly-history/articles/ciranda-itamaraca-pernambuco-circle-dance-lia-1900-2000/
 - erro: nenhum
 
-### PASS shan-plateau-limestone-sinkholes-and-upland-tea-gardens-near-kalaw
-- titulo: Shan plateau limestone sinkholes and upland tea gardens near Kalaw
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/shan-plateau-limestone-sinkholes-and-upland-tea-gardens-near-kalaw/
+### PASS richard-rolle-fire-love-song-solitude
+- titulo: Richard Rolle: fire of love, song and the authority of solitude
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/richard-rolle-fire-love-song-solitude/
+- erro: nenhum
+
+### PASS resemblance-nominalism-universals-replaced-by-similarity-among-particulars
+- titulo: Resemblance Nominalism: Universals Replaced by Similarity Among Particulars
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/resemblance-nominalism-universals-replaced-by-similarity-among-particulars/
 - erro: nenhum

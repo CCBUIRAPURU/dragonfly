@@ -11,11 +11,12 @@
 # INDICE-MARCAS-FIM
 # Patch TOP 24: alerta de inbox parada e fila.json velho
 # Entrada: fila.json da fly. Saida: lista de alertas, vazia se saudavel.
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 from datetime import datetime, timezone
 IDADE_MAX_HORAS=2
 # INDICE-MARCA dragonfly/program/alerta_inbox.py#P01-alertas
 def alertas(fila, agora=None):
-    agora=agora or datetime.now(timezone.utc)
+    agora=agora or relogio.agora_dt()
     out=[]
     gerado=fila.get("generated_at","")
     try:

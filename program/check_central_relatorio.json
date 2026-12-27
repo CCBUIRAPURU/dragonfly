@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 11:46:03 -03",
+  "gerado_em": "2026-12-27 11:51:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -12,83 +12,21 @@
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 21,
-    "falharam": 4,
-    "restantes": 23897
+    "passaram": 25,
+    "falharam": 0,
+    "restantes": 23876
   },
   "prova": {
-    "resultado": "RESULT: 21/25 passed, 4 failed, remaining needing check: 23897",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23876",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "ordered-shelf-duplicate-copies-leftmost-binary-search-audit",
-      "title": "Found Is Not First: Auditing Leftmost-Copy Binary Search Among Duplicate Copies on an Ordered Library Shelf",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "stationery-notebook-stock-rival-shops-newsvendor-competition-game",
       "title": "The Notebook Shelf That Grew Too Tall: Rival Stationery Shops and the Back-to-School Stocking Game",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/"
-      ]
-    },
-    {
-      "slug": "graduation-fund-assurance-contract-sponsor-match-threshold-game",
-      "title": "The Graduation Fund That Waits for Everyone: Assurance Contracts, Sponsor Matching and a Threshold Game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lesson-video-caption-reading-speed-resegmentation-dwell-audit",
-      "title": "Too Fast to Read: Auditing Caption Reading Speed, Dwell and Resegmentation in a Lesson Video",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature",
-      "title": "A Name, a Street, a Nickname: Byline Attribution in a Neighbourhood Fanzine",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -104,38 +42,6 @@
       "title": "The Poll That Elects Its Own Leader: Sampling, Turnout and Mobilization in a Student Council Election",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/student-council-poll-sample-turnout-bandwagon-audit-game/"
-      ]
-    },
-    {
-      "slug": "ten-swing-pendulum-miscount-turning-point-timing-audit-physics",
-      "title": "Ten Swings, One Miscount: Turning-Point Timing and Cycle-Count Slips in a Simple Pendulum",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hundred-squares-loop-heading-drift-closure-gap-audit-computer-science",
-      "title": "One Hundred Turtle Squares That Do Not Close: Heading Drift, Closure Gap and Floating-Point Arithmetic",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -151,40 +57,21 @@
       "title": "Six Fresh Rows Are Enough: Threshold, Free Riding and Rotation in a Shared Market Price Spreadsheet Game",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit",
       "title": "Four Payers, Two Screens: Refusal, Rotation and Fair Access in a Shared Streaming Game",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/"
-      ]
-    },
-    {
-      "slug": "sea-poem-reply-reversed-rhyme-words-answer-audit",
-      "title": "The Sea Answers Backwards: Reversed Rhyme Words in a Reply Poem Audit",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -196,205 +83,310 @@
       "erros": []
     },
     {
-      "slug": "tree-volatile-warning-neighbour-priming-distance-dilution-audit",
-      "title": "A Warning That Fades in Metres: Auditing Volatile Priming Between Neighbouring Trees",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "odd-even-transposition-parallel-card-pairs-round-audit-game",
-      "title": "Everyone Swaps at Once: Odd-Even Card Pairs, Parallel Rounds and Idle Hands",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "swan-neck-flask-particle-settling-diffusion-air-entry-audit",
-      "title": "Air Enters, Dust Falls: Auditing Settling and Diffusion in the Swan-Neck Flask",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "night-school-sarau-printed-programme-order-recall-discussion-audit",
-      "title": "Listed First, Remembered Longer: How a Printed Programme Orders Attention at a Night-School Poetry Sarau",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "xylem-p50-stomatal-safety-margin-drought-mortality-audit",
-      "title": "Closing in Time: Auditing the Xylem Safety Margin Between Stomata and Drought Death",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/xylem-p50-stomatal-safety-margin-drought-mortality-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vaccine-interview-credential-adjacency-relevance-disclosure-label-audit",
-      "title": "The Borrowed White Coat: Credential Adjacency, Disclosure Labels and Vaccine Interviews",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "guessing-game-even-interval-midpoint-tie-break-cost-audit",
-      "title": "Fifty or Fifty-One: The Free Tie-Break That Decides Which Secrets Are Lucky in the Higher-or-Lower Guessing Game",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit",
-      "title": "Two Lines Rising Together: Ice-Cream Sales, Drowning Incidents, Heatwave Lag and Weekend Exposure",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy",
-      "title": "The Threat That Edits the News: Militia Intimidation, Courage, and Source Protection",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hub-dynamo-low-speed-led-flicker-drag-power-audit",
-      "title": "Pulses at Walking Pace: Low-Speed Flicker, Smoothing and Drag in a Hub Dynamo LED Lamp Audit",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hub-dynamo-low-speed-led-flicker-drag-power-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "family-group-rumor-correction-race-branching-lag-audit-game",
-      "title": "The Correction Arrived After the Rumor Had Won: Branching, Lag and Seeding in the Family-Group Correction Race Audit",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/family-group-rumor-correction-race-branching-lag-audit-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics",
-      "title": "One Squad, Several Silhouettes: Bin Width, Bin Origin and Rounding in a Basketball Height Histogram",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "piano-tuner-front-room-visit-household-silence-musical-value-sociology",
-      "title": "The tuner in the front room: piano tuning visits, household silence and the maintenance of musical value",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/piano-tuner-front-room-visit-household-silence-musical-value-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese",
-      "title": "Then, So and Well Then: Então as Sequencing, Inference and Repair in Brazilian Portuguese",
+      "slug": "tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese",
+      "title": "Tudo, Todos and the Whole: Quantification, Agreement and Definiteness in Brazilian Portuguese",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tudo-todos-todas-whole-everything-everyone-quantification-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "haitian-remittance-fee-exchange-school-classroom-cost-audit-geography",
+      "title": "What Arrives at the Classroom: Haitian Remittance Fees, Exchange Margins and School Cost",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/haitian-remittance-fee-exchange-school-classroom-cost-audit-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology",
+      "title": "Playlist Repetition and the Recommendation Loop: How Streaming Narrows Cultural Taste",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "flashlight-app-location-permission-consent-fatigue-game-audit",
+      "title": "The Flashlight That Asked for a Map: Location Permission, Consent Fatigue and the Consent Game Audit",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/flashlight-app-location-permission-consent-fatigue-game-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit",
+      "title": "The Unclosed Parenthesis: Bracket-Depth Stack Traces and Ranked Recovery Points",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/unclosed-parenthesis-bracket-depth-stack-trace-recovery-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry",
+      "title": "Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census",
+      "title": "Manacher mirror reuse and the separator baseline: a comparison census by repetitiveness",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/manacher-mirror-reuse-separator-baseline-repetitiveness-comparison-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty",
+      "title": "Förster resonance energy transfer as a nanometre ruler: sixth-power distance sensitivity, orientation factor and uncertainty",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/forster-resonance-energy-transfer-distance-sixth-power-orientation-factor-uncertainty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eighty-eight-constellations-iau-boundaries-area-figure-types-census",
+      "title": "The eighty-eight constellations: a census of IAU boundaries, areas and figure types",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/eighty-eight-constellations-iau-boundaries-area-figure-types-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census",
+      "title": "The Mohs hardness scale: a census of ten minerals, scratch tests and ordinal ranking",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mohs-hardness-scale-ten-minerals-scratch-test-ordinal-ranking-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen",
+      "title": "Graceful permutations of paths: exact census, symmetry orbits and endpoint laws to fifteen vertices",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graceful-permutations-paths-exact-census-symmetry-endpoints-fifteen/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty",
+      "title": "Binary irreducible and primitive polynomials: exact census, weights and trinomial degrees to sixty",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/binary-irreducible-primitive-polynomials-census-weights-trinomials-sixty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger",
+      "title": "Van Deemter plate height and optimum velocity: particle size, pressure and the real cost of faster chromatography",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent",
+      "title": "Andean rain shadow formation through orographic lifting, moisture depletion and leeward descent",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/andean-rain-shadow-orographic-lifting-moisture-depletion-leeward-descent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese",
+      "title": "No Brasil, em Portugal: the definite article with toponyms and the contraction cascade in Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/no-brasil-em-portugal-definite-article-toponyms-contraction-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese",
+      "title": "Lavei as mãos, quebrei o braço: the definite article, body parts and inalienable possession in Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/lavei-as-maos-definite-article-body-parts-inalienable-possession-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting",
+      "title": "Neutron lifetime bottle and beam discrepancy from ultracold storage and proton counting",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/neutron-lifetime-bottle-beam-discrepancy-ultracold-storage-proton-counting/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "strassen-recursion-depth-leaf-size-addition-cost-crossover",
+      "title": "Strassen recursion depth and leaf size: addition cost and the practical crossover",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/strassen-recursion-depth-leaf-size-addition-cost-crossover/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy",
+      "title": "Nudging and libertarian paternalism: autonomy, manipulation and transparency in choice architecture",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nudging-libertarian-paternalism-autonomy-manipulation-transparency-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "meaningful-work-pointless-jobs-dignity-social-contribution-philosophy",
+      "title": "Meaningful work and pointless jobs: dignity, autonomy and social contribution",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/meaningful-work-pointless-jobs-dignity-social-contribution-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy",
+      "title": "Dogwhistles and coded speech: plausible deniability, manipulation and democratic discourse",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dogwhistles-coded-speech-plausible-deniability-democratic-discourse-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

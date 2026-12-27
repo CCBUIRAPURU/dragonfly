@@ -26,19 +26,19 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard | parte guard | linha 0071
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard | parte guard | linha 0079
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main | parte main | linha 0081
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main | parte main | linha 0091
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P04-main | parte main | linha 0115
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P04-main | parte main | linha 0125
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -61,11 +61,19 @@ DOI_CUT = re.compile(
     r'([A-Za-z0-9][A-Za-z0-9._\-/():;]*[A-Za-z0-9)])')
 
 # INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links
-def fix_doi_links(s):
+def fix_doi_links(s, slug=""):
     def _m(m):
         url = m.group(1) + m.group(3)
         return f'<a href="{url}"{m.group(2)}>{url}</a>'
-    return DOI_CUT.sub(_m, s)
+    s = DOI_CUT.sub(_m, s)
+    # Link velho fly/articles/<slug>/ da 404: trocar pela pagina da
+    # disciplina, achada no link direto do PDF da propria pagina.
+    if slug:
+        m = re.search(r"https://andradepsa\.github\.io/(dragonfly-[a-z-]+)/articles/" + re.escape(slug) + r"/article\.pdf", s)
+        if m:
+            s = s.replace("https://andradepsa.github.io/fly/articles/" + slug + "/",
+                          "https://andradepsa.github.io/" + m.group(1) + "/articles/" + slug + "/")
+    return s
 
 # INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard
 def guard(old, new):
@@ -75,6 +83,8 @@ def guard(old, new):
             return f'guard: {pat} mudou'
     if DOI_CUT.search(new):
         return 'guard: DOI cortado restou'
+    if 'fly/articles/' in new:
+        return 'guard: link fly/articles restou'
     return ''
 
 # INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main
@@ -93,7 +103,7 @@ def main():
     for f in files:
         scanned += 1
         s = f.read_text(encoding='utf-8', errors='ignore')
-        new = fix_doi_links(s)
+        new = fix_doi_links(s, f.parent.name)
         if new == s:
             continue
         if changed >= a.limite:

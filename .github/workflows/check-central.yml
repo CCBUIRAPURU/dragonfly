@@ -112,10 +112,26 @@ jobs:
           fi
           git config user.name 'dragonfly-check-central'
           git config user.email 'check-central@users.noreply.github.com'
-          git add program/check_central_state.json program/check_central_relatorio.json program/check_central_relatorio.md
-          git commit -m 'check-central: update check history [skip ci]'
+          # Redundancia sem conflito (2026-12-27): rebase em relatorio que
+          # outra rodada ja salvou conflitava e a nova tentativa repetia o
+          # conflito sem abortar. Agora guarda o relatorio gerado, volta
+          # para o main atual, reaplica por cima e tenta de novo; se o
+          # relatorio ja salvo for mais novo, nao sobrescreve.
+          mkdir -p /tmp/check-history
+          cp program/check_central_state.json program/check_central_relatorio.json program/check_central_relatorio.md /tmp/check-history/
           for i in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
+            git fetch origin main || { sleep 5; continue; }
+            git show origin/main:program/check_central_relatorio.json > /tmp/check-history/origin.json 2>/dev/null || echo '{}' > /tmp/check-history/origin.json
+            if python3 -c "import json,sys; o=json.load(open('/tmp/check-history/origin.json')).get('gerado_em',''); n=json.load(open('/tmp/check-history/check_central_relatorio.json')).get('gerado_em',''); sys.exit(0 if o>n else 1)"; then
+              echo 'Relatorio ja salvo e mais novo: nao sobrescreve.'
+              exit 0
+            fi
+            git reset --hard origin/main
+            cp /tmp/check-history/check_central_state.json /tmp/check-history/check_central_relatorio.json /tmp/check-history/check_central_relatorio.md program/
+            git add program/check_central_state.json program/check_central_relatorio.json program/check_central_relatorio.md
+            if git diff --cached --quiet; then echo 'History unchanged: nothing to commit.'; exit 0; fi
+            git commit -m 'check-central: update check history [skip ci]'
+            git push && exit 0
             echo "push attempt $i failed; retrying"
             sleep 5
           done

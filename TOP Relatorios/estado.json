@@ -5,27 +5,15 @@
   "papers": 23977
  },
  "erros": {
-  "04371af040a44413": {
-   "primeiro": "2026-12-27",
-   "regra": "codigo-propria-pagina",
-   "top": 19,
-   "ultimo_relatorio": "2026-12-27"
-  },
   "3b4a2a4a2de4af2a": {
    "primeiro": "2026-12-27",
    "regra": "verificador-rodada",
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
-  },
-  "963a68a1a22a521b": {
-   "primeiro": "2026-12-27",
-   "regra": "pages-fecha",
-   "top": 12,
-   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "620af0ea3bf391d0883a0012bbd7edfa9f6bfde97cbb262adf25d2304eeb1c9a",
- "impressao_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+ "impressao": "509893f9ec76d91cd2c764c437d8b07f38f51f29a4e16b32eac5c3e785e61d60",
+ "impressao_anterior": "620af0ea3bf391d0883a0012bbd7edfa9f6bfde97cbb262adf25d2304eeb1c9a",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -62,7 +50,7 @@
   ],
   "12": [
    true,
-   false,
+   true,
    true
   ],
   "13": [
@@ -106,6 +94,11 @@
    true
   ],
   "20": [
+   true,
+   true,
+   true
+  ],
+  "21": [
    true,
    true,
    true

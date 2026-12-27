@@ -1,4 +1,21 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/corretor_pagina_top18.py | TOP 18 corretor de pagina | Auditor confere pelo TOP
+# Resumo: corrige pagina velha regenerando no padrao certo.
+# Partes e funcoes, linha exata:
+#   fix_doi_links linha 0034
+#   guard linha 0040
+#   main linha 0049
+# Entrada: paginas publicadas.
+# Saida: pagina corrigida.
+# Quem chama: corretor-pagina-top18.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """TOP 18 corretor automatico de pagina (Paulo, 2026-12-27).
 
 Separado do reenvio/refunil, que segue desativado. Corrige so erro de

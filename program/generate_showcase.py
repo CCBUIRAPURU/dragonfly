@@ -1,4 +1,29 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/generate_showcase.py | TOP 15, 22 e 32 vitrine | Auditor confere pelo TOP
+# Resumo: gera home, stats, sitemap, feed, OAI e robots.
+# Partes e funcoes, linha exata:
+#   _long_date linha 0100
+#   _extend12 linha 0154
+#   _light linha 0228
+#   head_extra_for linha 0261
+#   _sb_old_enough linha 0544
+#   _md_inline linha 0634
+#   _md_to_html linha 0651
+#   _page_url linha 0769
+#   _page_href linha 0771
+#   _pagination linha 0775
+#   _write_sitemap linha 0950
+# Entrada: indice central.
+# Saida: paginas da vitrine e SEO.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Regenerate showcase to international scholarly-publishing standard.
 
 Emits index.html + scoreboard.html + sources.html (theoretical base subpage) + policies.html + robots.txt + sitemap.xml + oai.xml

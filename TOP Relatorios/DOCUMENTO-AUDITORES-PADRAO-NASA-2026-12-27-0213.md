@@ -1282,3 +1282,20 @@ a partir das funcoes reais do codigo, nao de memoria, para nao apodrecer;
 se funcao mudar de linha, indice se regenera e confere de novo.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 25. TOP programas identificados um por um e Auditor 35, 2026-12-27 09:31 America/Sao_Paulo
+
+Ordem de Paulo: TOP programas identificar um por um, todos os programas
+com o mesmo padrao de indice no inicio, depois Auditor.
+
+Feito: 36 programas Python em program/, mais worker.js do TOP 11 e
+estenotipia/esteno.py, cada um com indice no inicio no mesmo padrao do
+Auditor: programa e TOP identificado, resumo, partes e funcoes com linha
+exata, entrada, saida, quem chama, erro que pega ou evita, teste,
+dependencia, proibicao de chamar Cloudflare com cota de 100 mil e volta
+atras. Excecoes declaradas: github_direct.py e PORTO SEGURO intocavel,
+nao foi mexido; vendor e codigo de terceiro. Auditor 35 confere TOP 35
+programas identificados um por um: todos com indice, excecoes declaradas
+e indice completo. Auditor 20 vigia 1 a 35.
+
+Quem fez: andradepsageral2@gmail.com.

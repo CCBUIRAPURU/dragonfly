@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 22:52:31 -03",
+  "gerado_em": "2026-12-26 22:57:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23638,
+    "catalogo_total": 23646,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19580
+    "restantes": 19584
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19580",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19584",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,40 +401,10 @@
       ]
     },
     {
-      "slug": "rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin",
-      "title": "Rodrigues flying fox (Pteropus rodricensis): a fox-like face large eyes and wings of skin and conservation in native forest remnants",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery",
-      "title": "Gas chromatography inlet liner active site adsorption and pesticide recovery",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fahrenheit-celsius-thermometers-temperature-scales-1714-1742",
-      "title": "Fahrenheit, Celsius and the Standardization of Thermometer Scales, 1714-1742",
+      "slug": "accademia-del-cimento-florence-experiment-1657-1667",
+      "title": "The Accademia del Cimento in Florence and the Culture of Experiment, 1657-1667",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fahrenheit-celsius-thermometers-temperature-scales-1714-1742/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/accademia-del-cimento-florence-experiment-1657-1667/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +416,40 @@
       "erros": []
     },
     {
-      "slug": "nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation",
-      "title": "Nitration aromatic regioselectivity under mixed acid water content variation",
+      "slug": "diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits",
+      "title": "Diazotisation thermal hazard control through nitrite dosing accumulation limits",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "padua-anatomy-theatre-fabrici-dissection-1594-1650",
+      "title": "The Padua Anatomy Theatre, Fabrici and Public Dissection, 1594-1650",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/padua-anatomy-theatre-fabrici-dissection-1594-1650/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "renormalization-group-flow-and-universality-classes-explanation",
+      "title": "Renormalization Group Flow and Universality Classes Explanation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/renormalization-group-flow-and-universality-classes-explanation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

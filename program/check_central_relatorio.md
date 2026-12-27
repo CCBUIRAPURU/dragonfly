@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 22:52:31 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 22:57:18 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23638
+- catalogo_total: 23646
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 22:52:31 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19580
+- restantes: 19584
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19580
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19584
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 22:52:31 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin
-- titulo: Rodrigues flying fox (Pteropus rodricensis): a fox-like face large eyes and wings of skin and conservation in native forest remnants
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin/
-- erro: nenhum
-
-### PASS gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery
-- titulo: Gas chromatography inlet liner active site adsorption and pesticide recovery
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery/
-- erro: nenhum
-
-### PASS fahrenheit-celsius-thermometers-temperature-scales-1714-1742
-- titulo: Fahrenheit, Celsius and the Standardization of Thermometer Scales, 1714-1742
+### PASS accademia-del-cimento-florence-experiment-1657-1667
+- titulo: The Accademia del Cimento in Florence and the Culture of Experiment, 1657-1667
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/fahrenheit-celsius-thermometers-temperature-scales-1714-1742/
+- url: https://andradepsa.github.io/dragonfly-history/articles/accademia-del-cimento-florence-experiment-1657-1667/
 - erro: nenhum
 
-### PASS nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation
-- titulo: Nitration aromatic regioselectivity under mixed acid water content variation
+### PASS diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits
+- titulo: Diazotisation thermal hazard control through nitrite dosing accumulation limits
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diazotisation-thermal-hazard-control-through-nitrite-dosing-accumulation-limits/
+- erro: nenhum
+
+### PASS padua-anatomy-theatre-fabrici-dissection-1594-1650
+- titulo: The Padua Anatomy Theatre, Fabrici and Public Dissection, 1594-1650
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/padua-anatomy-theatre-fabrici-dissection-1594-1650/
+- erro: nenhum
+
+### PASS renormalization-group-flow-and-universality-classes-explanation
+- titulo: Renormalization Group Flow and Universality Classes Explanation
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/renormalization-group-flow-and-universality-classes-explanation/
 - erro: nenhum

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 05:30:45 -03",
+  "gerado_em": "2026-12-27 05:51:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23955,
+    "catalogo_total": 23957,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19470
+    "restantes": 19447
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19470",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19447",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "tls-zero-round-trip-resumption-replay-risks-for-early-application-data",
-      "title": "TLS zero round trip resumption replay risks for early application data",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tls-zero-round-trip-resumption-replay-risks-for-early-application-data/",
+      "slug": "rosy-boa-slow-nocturnal-hunting-along-rock-crevices-canyon-walls-boulder-piles-and-desert-scrub",
+      "title": "How the rosy boa combines heat-sensitive labial pits guiding strikes with slow nocturnal hunting along rock crevices",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rosy-boa-slow-nocturnal-hunting-along-rock-crevices-canyon-walls-boulder-piles-and-desert-scrub/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "rosen-modal-fictionalism-and-the-ersatzist-challenge",
-      "title": "Rosen Modal Fictionalism and the Ersatzist Challenge",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rosen-modal-fictionalism-and-the-ersatzist-challenge/",
+      "slug": "species-distribution-model-transferability-extrapolation-and-sampling-bias",
+      "title": "Species distribution model transferability extrapolation and sampling bias",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/species-distribution-model-transferability-extrapolation-and-sampling-bias/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,40 +53,10 @@
       "erros": []
     },
     {
-      "slug": "gracas-a-and-the-grateful-cause-that-credits-a-helper",
-      "title": "Gracas a and the grateful cause that credits a helper",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/gracas-a-and-the-grateful-cause-that-credits-a-helper/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "honey-crystallising-in-the-jar-glucose-supersaturation-nucleation",
-      "title": "Why Honey Crystallises in the Jar: Glucose Supersaturation, Nucleation, Sugar Ratios, Temperature and Controlled Setting",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/honey-crystallising-in-the-jar-glucose-supersaturation-nucleation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "support-chat-macros-english-troubleshooting-empathy-closing-tickets",
-      "title": "Support Chat Macros in English: Troubleshooting Steps, Empathy Lines and Closing Resolved Tickets",
+      "slug": "all-hands-recap-notes-english-decisions-questions-unanswered-items",
+      "title": "All-Hands Recap Notes in English: Decisions, Questions and Unanswered Items",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/support-chat-macros-english-troubleshooting-empathy-closing-tickets/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/all-hands-recap-notes-english-decisions-questions-unanswered-items/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,100 +68,10 @@
       "erros": []
     },
     {
-      "slug": "flea-resilin-springs-storing-elastic-energy-for-explosive-jumps",
-      "title": "Jumping insect resilin springs storing elastic energy for explosive jumps",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/flea-resilin-springs-storing-elastic-energy-for-explosive-jumps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "thread-border-routers-bridging-mesh-devices-to-a-home-network",
-      "title": "Thread border routers bridging mesh devices to a home network",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/thread-border-routers-bridging-mesh-devices-to-a-home-network/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rhizanthella-gardneri-underground-orchid-fungi",
-      "title": "Rhizanthella gardneri underground orchid, fungal feeding and shrubland flowering below soil",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhizanthella-gardneri-underground-orchid-fungi/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dado-que-and-the-formal-cause-clause-that-treats-facts-as-given",
-      "title": "Dado que and the formal cause clause that treats facts as given",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dado-que-and-the-formal-cause-clause-that-treats-facts-as-given/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bluetooth-low-energy-coded-physical-layer-extending-range-at-lower-rates",
-      "title": "Bluetooth low energy coded physical layer extending range at lower rates",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bluetooth-low-energy-coded-physical-layer-extending-range-at-lower-rates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spongilla-lacustris-freshwater-sponge-gemmules",
-      "title": "Spongilla lacustris freshwater sponges and gemmule survival in ponds",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spongilla-lacustris-freshwater-sponge-gemmules/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "terrace-rice-bunds-and-contour-hedgerows-in-cordillera-highland-villages",
-      "title": "Terrace rice bunds and contour hedgerows in Cordillera highland villages",
+      "slug": "drakensberg-basalt-escarpment-and-montane-grassland-fire-breaks",
+      "title": "Drakensberg basalt escarpment and montane grassland burn breaks",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/terrace-rice-bunds-and-contour-hedgerows-in-cordillera-highland-villages/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/drakensberg-basalt-escarpment-and-montane-grassland-fire-breaks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "buller-drop-catapult-launching-basidiospores-from-mushroom-gills",
-      "title": "Buller drop catapult launching basidiospores from mushroom gills",
+      "slug": "rubber-boa-coiling-with-the-blunt-tail-presented-as-a-false-head-moist-woodland-grassland-and-s",
+      "title": "Rubber boa feeding on nestling rodents, shrews and small birds and facing habitat disturbance and collection by enthusiasts",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/buller-drop-catapult-launching-basidiospores-from-mushroom-gills/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rubber-boa-coiling-with-the-blunt-tail-presented-as-a-false-head-moist-woodland-grassland-and-s/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,55 +98,10 @@
       "erros": []
     },
     {
-      "slug": "mqtt-retained-messages-greeting-late-subscribers-with-the-last-known-state",
-      "title": "MQTT retained messages greeting late subscribers with the last known state",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/mqtt-retained-messages-greeting-late-subscribers-with-the-last-known-state/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "double-acting-baking-powder-second-rise-heat-activated-acid",
-      "title": "Double-Acting Baking Powder and the Second Rise in the Oven: Fast Acid, Heat-Activated Acid, Carbon Dioxide and pH Balance",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/double-acting-baking-powder-second-rise-heat-activated-acid/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heating-pipes-ticking-thermal-expansion-stick-slip-supports",
-      "title": "Why Heating Pipes Tick as They Warm and Cool: Thermal Expansion, Stick-Slip Supports, and Water Hammer",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/heating-pipes-ticking-thermal-expansion-stick-slip-supports/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ectomycorrhizal-hartig-net-exchanging-nutrients-between-fungus-and-pine-roots",
-      "title": "Ectomycorrhizal Hartig net exchanging nutrients between fungus and pine roots",
+      "slug": "scavenger-guilds-carrion-removal-disease-regulation-ecosystems",
+      "title": "Scavenger guilds, carrion removal and disease regulation across terrestrial ecosystems",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ectomycorrhizal-hartig-net-exchanging-nutrients-between-fungus-and-pine-roots/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scavenger-guilds-carrion-removal-disease-regulation-ecosystems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +113,25 @@
       "erros": []
     },
     {
-      "slug": "kafka-cooperative-sticky-assignors-reducing-partition-movement-during-rebalances",
-      "title": "Kafka cooperative sticky assignors reducing partition movement during rebalances",
+      "slug": "myxobacteria-building-fruiting-bodies-through-cooperative-cell-movement",
+      "title": "Myxobacteria building fruiting bodies through cooperative cell movement",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/myxobacteria-building-fruiting-bodies-through-cooperative-cell-movement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "postgresql-heap-only-tuple-updates-avoiding-index-churn-on-hot-rows",
+      "title": "PostgreSQL heap only tuple updates avoiding index churn on hot rows",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kafka-cooperative-sticky-assignors-reducing-partition-movement-during-rebalances/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/postgresql-heap-only-tuple-updates-avoiding-index-churn-on-hot-rows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,25 +143,10 @@
       "erros": []
     },
     {
-      "slug": "version-history-english-restoring-drafts-naming-shared-documents",
-      "title": "Version History in English: Restoring Drafts, Naming Files and Comparing Changes in Shared Documents",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/version-history-english-restoring-drafts-naming-shared-documents/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portanto-and-the-formal-connector-that-draws-a-consequence",
-      "title": "Portanto and the formal connector that draws a consequence",
+      "slug": "resumindo-and-the-gerund-that-promises-a-shorter-version",
+      "title": "Resumindo and the gerund that promises a shorter version",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portanto-and-the-formal-connector-that-draws-a-consequence/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/resumindo-and-the-gerund-that-promises-a-shorter-version/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +158,55 @@
       "erros": []
     },
     {
-      "slug": "redis-cluster-hash-slots-migrating-keys-between-nodes-during-resharding",
-      "title": "Redis cluster hash slots migrating keys between nodes during resharding",
+      "slug": "document-comments-english-suggestions-questions-resolving-threads",
+      "title": "Document Comments in English: Suggestions, Questions and Resolving Threads in Collaborative Editing",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/document-comments-english-suggestions-questions-resolving-threads/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ichneumon-wasp-ovipositors-drilling-wood-to-reach-hidden-larvae",
+      "title": "Ichneumon wasp ovipositors drilling wood to reach hidden larvae",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ichneumon-wasp-ovipositors-drilling-wood-to-reach-hidden-larvae/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rhopalura-ophiocomae-orthonectid-parasites-brittle-stars",
+      "title": "Rhopalura ophiocomae and orthonectid parasitism inside brittle star gonads",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhopalura-ophiocomae-orthonectid-parasites-brittle-stars/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "key-value-separation-moving-large-values-out-of-a-log-structured-tree",
+      "title": "Key value separation moving large values out of a log structured tree",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/redis-cluster-hash-slots-migrating-keys-between-nodes-during-resharding/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/key-value-separation-moving-large-values-out-of-a-log-structured-tree/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "slow-worm-sheltering-under-stones-and-basking-beneath-warm-cover-meadow-edges-compost-heaps-and",
-      "title": "Slow worm: a legless bronze body with smooth glossy scales and life in meadow edges, compost heaps and open woodland",
+      "slug": "koala-eucalyptus-detoxification-by-expanded-cytochrome-p450-families",
+      "title": "Koala eucalyptus detoxification by expanded cytochrome P450 families",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/slow-worm-sheltering-under-stones-and-basking-beneath-warm-cover-meadow-edges-compost-heaps-and/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/koala-eucalyptus-detoxification-by-expanded-cytochrome-p450-families/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "sheltopusik-crushing-snail-shells-with-blunt-rear-teeth-steppe-scrub-rocky-slopes-and-field-mar",
-      "title": "Sheltopusik ecology, crushing snail shells with blunt rear teeth and conservation in dry grasslands from the Balkans to Central Asia",
+      "slug": "nudibranch-cerata-storing-stinging-nematocysts-stolen-from-prey",
+      "title": "Nudibranch cerata storing stinging nematocysts stolen from prey",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sheltopusik-crushing-snail-shells-with-blunt-rear-teeth-steppe-scrub-rocky-slopes-and-field-mar/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nudibranch-cerata-storing-stinging-nematocysts-stolen-from-prey/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "bdellovibrio-predatory-bacteria-invading-gram-negative-prey-cells",
-      "title": "Bdellovibrio predatory bacteria invading Gram negative prey cells",
+      "slug": "source-sink-metapopulations-rescue-effects-and-patch-occupancy-dynamics",
+      "title": "Source sink metapopulations rescue effects and patch occupancy dynamics",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-predatory-bacteria-invading-gram-negative-prey-cells/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/source-sink-metapopulations-rescue-effects-and-patch-occupancy-dynamics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +263,130 @@
       "erros": []
     },
     {
-      "slug": "innodb-doublewrite-buffer-guarding-pages-against-torn-writes-at-crash",
-      "title": "InnoDB doublewrite store guarding pages against torn writes at crash",
+      "slug": "reverse-inference-and-cognitive-ontology-in-neuroimaging",
+      "title": "Reverse Inference and Cognitive Ontology in Neuroimaging",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/reverse-inference-and-cognitive-ontology-in-neuroimaging/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "species-area-relationships-reserve-design-extinction-estimates",
+      "title": "Species-area relationships in reserve design and extinction rate estimation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/species-area-relationships-reserve-design-extinction-estimates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "melhor-dizendo-and-the-self-repair-that-chooses-a-fairer-word",
+      "title": "Melhor dizendo and the self repair that chooses a fairer word",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/melhor-dizendo-and-the-self-repair-that-chooses-a-fairer-word/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trichoplax-placozoan-feeding-without-nerves-muscles-or-gut",
+      "title": "Trichoplax placozoan feeding without nerves muscles or gut",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/trichoplax-placozoan-feeding-without-nerves-muscles-or-gut/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spanish-ribbed-newt-pushing-sharp-rib-tips-through-the-skin-when-threatened-temporary-ponds-wel",
+      "title": "The spanish ribbed newt in temporary ponds, wells and slow streams: behaviour, reproduction and threats",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spanish-ribbed-newt-pushing-sharp-rib-tips-through-the-skin-when-threatened-temporary-ponds-wel/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "canterbury-braided-rivers-and-shingle-island-bird-colonies-on-the-waimakariri",
+      "title": "Canterbury braided rivers and shingle island bird colonies on the Waimakariri",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/canterbury-braided-rivers-and-shingle-island-bird-colonies-on-the-waimakariri/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trap-jaw-ant-mandible-strikes-powered-by-latch-mediated-spring-actuation",
+      "title": "Trap jaw ant mandible strikes powered by latch mediated spring actuation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/trap-jaw-ant-mandible-strikes-powered-by-latch-mediated-spring-actuation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anammox-bacteria-oxidising-ammonium-without-oxygen-in-sediments",
+      "title": "Anammox bacteria oxidising ammonium without oxygen in sediments",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/anammox-bacteria-oxidising-ammonium-without-oxygen-in-sediments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zfs-adaptive-replacement-cache-balancing-recency-against-frequency-ghosts",
+      "title": "ZFS adaptive replacement cache balancing recency against frequency ghosts",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/innodb-doublewrite-buffer-guarding-pages-against-torn-writes-at-crash/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zfs-adaptive-replacement-cache-balancing-recency-against-frequency-ghosts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

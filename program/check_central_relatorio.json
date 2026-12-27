@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 21:20:10 -03",
+  "gerado_em": "2026-12-26 21:30:01 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23463,
+    "catalogo_total": 23482,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 5,
-    "falharam": 20,
-    "restantes": 19450
+    "passaram": 4,
+    "falharam": 21,
+    "restantes": 19464
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19450",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19464",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,10 +383,25 @@
       ]
     },
     {
-      "slug": "seychelles-warbler-cousin-island-cooperative-breeding-mhc",
-      "title": "Seychelles warblers on Cousin Island: cooperative breeding, territory saturation and immunity",
+      "slug": "relevance-logic-and-the-requirement-that-premises-matter",
+      "title": "Relevance Logic and the Requirement That Premises Matter",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/relevance-logic-and-the-requirement-that-premises-matter/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology",
+      "title": "Schinus terebinthifolia aroeira berries and coastal restinga ecology",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seychelles-warbler-cousin-island-cooperative-breeding-mhc/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -398,25 +413,10 @@
       "erros": []
     },
     {
-      "slug": "low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days",
-      "title": "Why low-dose aspirin outlasts its plasma life: irreversible COX-1 acetylation in anucleate platelets",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought",
-      "title": "Spondias tuberosa umbu xylopodium water storage in caatinga drought",
+      "slug": "russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep",
+      "title": "Russian tortoise steppe burrows, spring ephemerals and long sleep",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,25 +428,10 @@
       "erros": []
     },
     {
-      "slug": "byzantine-pronoia-grants-and-soldier-farmer-tax-registers",
-      "title": "Byzantine pronoia grants and soldier farmer tax registers",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/byzantine-pronoia-grants-and-soldier-farmer-tax-registers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "soapberry-bug-host-shift-beak-length-balloon-vine",
-      "title": "Soapberry bugs and host shifts: beak length evolution on introduced seed plants",
+      "slug": "side-blotched-lizard-rock-paper-scissors-morph-cycles",
+      "title": "Side-blotched lizards and rock-paper-scissors morphs: frequency-dependent mating games",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/soapberry-bug-host-shift-beak-length-balloon-vine/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/side-blotched-lizard-rock-paper-scissors-morph-cycles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -456,6 +441,24 @@
         "indexador": "PASS"
       },
       "erros": []
+    },
+    {
+      "slug": "shmt2-mitochondrial-serine-catabolism-glycine-production",
+      "title": "SHMT2 mitochondrial serine catabolism and glycine production",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "malformed DOI: 10.7554/e",
+        "malformed DOI: 10.7554/e"
+      ]
     }
   ]
 }

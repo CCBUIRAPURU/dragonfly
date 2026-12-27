@@ -1,23 +1,23 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:20:10 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:30:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23463
+- catalogo_total: 23482
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 5
-- falharam: 20
-- restantes: 19450
+- passaram: 4
+- falharam: 21
+- restantes: 19464
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19450
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19464
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,33 @@ Data/hora: 2026-12-26 21:20:10 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS seychelles-warbler-cousin-island-cooperative-breeding-mhc
-- titulo: Seychelles warblers on Cousin Island: cooperative breeding, territory saturation and immunity
+### PASS relevance-logic-and-the-requirement-that-premises-matter
+- titulo: Relevance Logic and the Requirement That Premises Matter
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/relevance-logic-and-the-requirement-that-premises-matter/
+- erro: nenhum
+
+### PASS schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology
+- titulo: Schinus terebinthifolia aroeira berries and coastal restinga ecology
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/seychelles-warbler-cousin-island-cooperative-breeding-mhc/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/schinus-terebinthifolia-aroeira-berries-and-coastal-restinga-ecology/
 - erro: nenhum
 
-### PASS low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days
-- titulo: Why low-dose aspirin outlasts its plasma life: irreversible COX-1 acetylation in anucleate platelets
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/low-dose-aspirin-platelets-cox1-acetylation-ser529-thromboxane-days/
-- erro: nenhum
-
-### PASS spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought
-- titulo: Spondias tuberosa umbu xylopodium water storage in caatinga drought
+### PASS russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep
+- titulo: Russian tortoise steppe burrows, spring ephemerals and long sleep
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spondias-tuberosa-umbu-xylopodium-water-storage-in-caatinga-drought/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/russian-tortoise-steppe-burrows-spring-ephemerals-and-long-sleep/
 - erro: nenhum
 
-### PASS byzantine-pronoia-grants-and-soldier-farmer-tax-registers
-- titulo: Byzantine pronoia grants and soldier farmer tax registers
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/byzantine-pronoia-grants-and-soldier-farmer-tax-registers/
-- erro: nenhum
-
-### PASS soapberry-bug-host-shift-beak-length-balloon-vine
-- titulo: Soapberry bugs and host shifts: beak length evolution on introduced seed plants
+### PASS side-blotched-lizard-rock-paper-scissors-morph-cycles
+- titulo: Side-blotched lizards and rock-paper-scissors morphs: frequency-dependent mating games
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/soapberry-bug-host-shift-beak-length-balloon-vine/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/side-blotched-lizard-rock-paper-scissors-morph-cycles/
 - erro: nenhum
+
+### FAIL shmt2-mitochondrial-serine-catabolism-glycine-production
+- titulo: SHMT2 mitochondrial serine catabolism and glycine production
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/
+- erro: malformed DOI: 10.7554/e
+- erro: malformed DOI: 10.7554/e

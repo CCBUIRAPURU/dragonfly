@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 04:39:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 05:11:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23951
+- catalogo_total: 23954
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 04:39:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19516
+- restantes: 19494
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19516
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19494
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS lithium-brine-evaporation-magnesium-removal-by-lime-precipitation
-- titulo: Lithium brine evaporation magnesium removal by lime precipitation
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-brine-evaporation-magnesium-removal-by-lime-precipitation/
-- erro: nenhum
-
-### PASS meat-curing-nitrite-depletion-and-cured-colour-formation
-- titulo: Meat curing nitrite depletion and cured colour formation
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/meat-curing-nitrite-depletion-and-cured-colour-formation/
-- erro: nenhum
-
-### PASS milk-powder-caking-from-lactose-crystallisation-in-humid-storage
-- titulo: Milk powder caking from lactose crystallisation in humid storage
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/milk-powder-caking-from-lactose-crystallisation-in-humid-storage/
-- erro: nenhum
-
-### PASS nickel-laterite-leaching-silica-gel-formation-in-pressure-autoclaves
-- titulo: Nickel laterite leaching silica gel formation in pressure autoclaves
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-laterite-leaching-silica-gel-formation-in-pressure-autoclaves/
-- erro: nenhum
-
-### PASS paint-film-blistering-by-osmotic-salts-under-marine-coatings
-- titulo: Paint film blistering by osmotic salts under marine coatings
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/paint-film-blistering-by-osmotic-salts-under-marine-coatings/
-- erro: nenhum
-
-### PASS paper-sizing-rosin-emulsion-retention-on-cellulose-fibres
-- titulo: Paper sizing rosin emulsion retention on cellulose fibres
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/paper-sizing-rosin-emulsion-retention-on-cellulose-fibres/
-- erro: nenhum
-
-### PASS platinum-group-metal-recovery-from-spent-autocatalysts-by-chloride-leaching
-- titulo: Platinum group metal recovery from spent autocatalysts by chloride leaching
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/platinum-group-metal-recovery-from-spent-autocatalysts-by-chloride-leaching/
-- erro: nenhum
-
-### PASS polylactic-acid-hydrolysis-during-composting-and-soil-burial
-- titulo: Polylactic acid hydrolysis during composting and soil burial
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polylactic-acid-hydrolysis-during-composting-and-soil-burial/
-- erro: nenhum
-
-### PASS polyvinyl-chloride-dehydrochlorination-during-thermal-recycling
-- titulo: Polyvinyl chloride dehydrochlorination during thermal recycling
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-dehydrochlorination-during-thermal-recycling/
-- erro: nenhum
-
-### PASS reverse-osmosis-membrane-biofouling-by-extracellular-polymeric-substances
-- titulo: Reverse osmosis membrane biofouling by extracellular polymeric substances
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reverse-osmosis-membrane-biofouling-by-extracellular-polymeric-substances/
-- erro: nenhum
-
-### PASS single-atom-catalyst-agglomeration-during-oxidative-regeneration
-- titulo: Single atom catalyst agglomeration during oxidative regeneration
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/single-atom-catalyst-agglomeration-during-oxidative-regeneration/
-- erro: nenhum
-
-### PASS solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes
-- titulo: Solid state lithium battery interface resistance at garnet electrolytes
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes/
-- erro: nenhum
-
-### PASS sugar-crystallisation-mother-liquor-viscosity-and-massecuite-circulation
-- titulo: Sugar crystallisation mother liquor viscosity and massecuite circulation
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sugar-crystallisation-mother-liquor-viscosity-and-massecuite-circulation/
-- erro: nenhum
-
-### PASS supercapacitor-self-discharge-through-redox-impurities-in-carbon-pores
-- titulo: Supercapacitor self discharge through redox impurities in carbon pores
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/supercapacitor-self-discharge-through-redox-impurities-in-carbon-pores/
-- erro: nenhum
-
-### PASS textile-reactive-dye-hydrolysis-and-effluent-colour-removal
-- titulo: Textile reactive dye hydrolysis and effluent colour removal
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/textile-reactive-dye-hydrolysis-and-effluent-colour-removal/
-- erro: nenhum
-
-### PASS ultrafiltration-membrane-pore-blocking-during-whey-protein-concentration
-- titulo: Ultrafiltration membrane pore blocking during whey protein concentration
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ultrafiltration-membrane-pore-blocking-during-whey-protein-concentration/
-- erro: nenhum
-
-### PASS vitamin-c-degradation-in-fortified-juices-under-light-exposure
-- titulo: Vitamin C degradation in fortified juices under light exposure
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vitamin-c-degradation-in-fortified-juices-under-light-exposure/
-- erro: nenhum
-
-### PASS wastewater-nitrification-inhibition-by-free-ammonia-in-cold-climates
-- titulo: Wastewater nitrification inhibition by free ammonia in cold climates
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wastewater-nitrification-inhibition-by-free-ammonia-in-cold-climates/
-- erro: nenhum
-
-### PASS wine-tartrate-stabilisation-by-electrodialysis-and-cold-treatment
-- titulo: Wine tartrate stabilisation by electrodialysis and cold treatment
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wine-tartrate-stabilisation-by-electrodialysis-and-cold-treatment/
-- erro: nenhum
-
-### PASS zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures
-- titulo: Zeolite membrane pervaporation dehydration of isopropanol mixtures
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures/
-- erro: nenhum
-
-### PASS zinc-bromide-flow-battery-bromine-crossover-through-microporous-separators
-- titulo: Zinc bromide flow battery bromine crossover through microporous separators
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-bromide-flow-battery-bromine-crossover-through-microporous-separators/
-- erro: nenhum
-
-### PASS agadir-crisis-1911-panther-gunboat-morocco-compensation-congo
-- titulo: The Agadir Crisis of 1911: Gunboat Diplomacy, Morocco and Congo Compensation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/agadir-crisis-1911-panther-gunboat-morocco-compensation-congo/
-- erro: nenhum
-
-### PASS solemya-velum-awning-clam-chemosymbiosis
-- titulo: Solemya velum awning clams and sulphur-oxidising symbionts in mud
+### PASS short-tailed-chinchilla-rock-hopping-and-dust-bathing-in-dry-volcanic-ash-rocky-puna-slopes-wit
+- titulo: Short-tailed chinchilla feeding on grasses, herbs, seeds and cactus fruits and facing historic fur trapping and mining disturbance
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/solemya-velum-awning-clam-chemosymbiosis/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/short-tailed-chinchilla-rock-hopping-and-dust-bathing-in-dry-volcanic-ash-rocky-puna-slopes-wit/
 - erro: nenhum
 
-### PASS bulletproofs-inner-product-arguments-compressing-range-proof-transcripts
-- titulo: Bulletproofs inner product arguments compressing range proof transcripts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bulletproofs-inner-product-arguments-compressing-range-proof-transcripts/
+### PASS a-base-de-and-the-composition-phrase-on-menus-and-labels
+- titulo: A base de and the composition phrase on menus and labels
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-base-de-and-the-composition-phrase-on-menus-and-labels/
 - erro: nenhum
 
-### PASS groth16-trusted-setup-ceremonies-generating-structured-reference-strings
-- titulo: Groth16 trusted setup ceremonies generating structured reference strings
+### PASS south-african-springhare-kangaroo-like-hopping-with-sudden-zigzag-escapes-sandy-plains-with-sho
+- titulo: The south african springhare in sandy plains with short grass and scattered shrubs: behaviour, reproduction and threats
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/south-african-springhare-kangaroo-like-hopping-with-sudden-zigzag-escapes-sandy-plains-with-sho/
+- erro: nenhum
+
+### PASS yeti-crabs-farming-chemosynthetic-bacteria-on-hairy-claws
+- titulo: Yeti crabs farming chemosynthetic bacteria on hairy claws
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/yeti-crabs-farming-chemosynthetic-bacteria-on-hairy-claws/
+- erro: nenhum
+
+### PASS sphincs-plus-hash-based-signatures-trading-size-for-conservative-assumptions
+- titulo: SPHINCS plus hash based signatures trading size for conservative assumptions
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/groth16-trusted-setup-ceremonies-generating-structured-reference-strings/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sphincs-plus-hash-based-signatures-trading-size-for-conservative-assumptions/
+- erro: nenhum
+
+### PASS source-incompatibilism-leeway-incompatibilism-and-control
+- titulo: Source Incompatibilism Leeway Incompatibilism and Control
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/source-incompatibilism-leeway-incompatibilism-and-control/
+- erro: nenhum
+
+### PASS glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps
+- titulo: Glow-in-the-dark stars on a bedroom ceiling storing daylight and releasing it slowly at night
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps/
+- erro: nenhum
+
+### PASS popcorn-kernels-popping-pericarp-steam-pressure-starch-foam
+- titulo: Why Popcorn Kernels Pop: Pericarp Strength, Superheated Water, Steam Flashing and the Setting of a Starch Foam
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/popcorn-kernels-popping-pericarp-steam-pressure-starch-foam/
+- erro: nenhum
+
+### PASS candle-flame-points-up-teardrop-buoyancy-convection-microgravity
+- titulo: Why a Candle Flame Points Up: Buoyancy, Convection, and the Teardrop Shape
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/candle-flame-points-up-teardrop-buoyancy-convection-microgravity/
+- erro: nenhum
+
+### PASS diving-bell-spiders-storing-air-in-underwater-silk-domes
+- titulo: Diving bell spiders storing air in underwater silk domes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/diving-bell-spiders-storing-air-in-underwater-silk-domes/
+- erro: nenhum
+
+### PASS ml-kem-module-lattice-encapsulation-resisting-quantum-search-attacks
+- titulo: ML KEM module lattice encapsulation resisting quantum search attacks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ml-kem-module-lattice-encapsulation-resisting-quantum-search-attacks/
+- erro: nenhum
+
+### PASS streptococcus-thermophilus-milk-fermentation-phage-defence
+- titulo: Streptococcus thermophilus milk fermentation, CRISPR phage defence and starter culture performance
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-thermophilus-milk-fermentation-phage-defence/
+- erro: nenhum
+
+### PASS planthopper-nymph-leg-gears-synchronizing-hind-leg-jumps
+- titulo: Planthopper nymph leg gears synchronizing hind leg jumps
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/planthopper-nymph-leg-gears-synchronizing-hind-leg-jumps/
+- erro: nenhum
+
+### PASS treekem-group-key-agreement-updating-path-secrets-after-member-changes
+- titulo: TreeKEM group key agreement updating path secrets after member changes
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/treekem-group-key-agreement-updating-path-secrets-after-member-changes/
+- erro: nenhum
+
+### PASS spinozist-substance-monism-attributes-and-modes
+- titulo: Spinozist Substance Monism Attributes and Modes
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/spinozist-substance-monism-attributes-and-modes/
+- erro: nenhum
+
+### PASS gall-wasps-inducing-oak-marble-galls-that-shelter-larvae
+- titulo: Gall wasps inducing oak marble galls that shelter larvae
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/gall-wasps-inducing-oak-marble-galls-that-shelter-larvae/
+- erro: nenhum
+
+### PASS signal-double-ratchet-chains-refreshing-keys-after-every-message-exchange
+- titulo: Signal double ratchet chains refreshing keys after every message exchange
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/signal-double-ratchet-chains-refreshing-keys-after-every-message-exchange/
+- erro: nenhum
+
+### PASS scarlet-chested-sunbird-hovering-briefly-before-perching-to-probe-blossoms-acacia-savanna-garde
+- titulo: Scarlet-chested sunbird ecology, hovering briefly before perching to probe blossoms and conservation in savannas of sub-Saharan Africa
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/scarlet-chested-sunbird-hovering-briefly-before-perching-to-probe-blossoms-acacia-savanna-garde/
+- erro: nenhum
+
+### PASS rietdijk-putnam-argument-and-relativistic-becoming
+- titulo: Rietdijk Putnam Argument and Relativistic Becoming
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rietdijk-putnam-argument-and-relativistic-becoming/
+- erro: nenhum
+
+### PASS serpula-vermicularis-calcareous-tube-worm-reefs
+- titulo: Serpula vermicularis calcareous tube worms and small reef formation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/serpula-vermicularis-calcareous-tube-worm-reefs/
+- erro: nenhum
+
+### PASS spider-ballooning-silk-threads-riding-atmospheric-electric-fields
+- titulo: Spider ballooning silk threads riding atmospheric electric gradients
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spider-ballooning-silk-threads-riding-atmospheric-electric-fields/
+- erro: nenhum
+
+### PASS ethiopian-highland-enset-groves-and-homestead-manure-rings
+- titulo: Ethiopian highland enset groves and homestead manure rings
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-enset-groves-and-homestead-manure-rings/
+- erro: nenhum
+
+### PASS spirodela-polyrhiza-greater-duckweed-frond-growth
+- titulo: Spirodela polyrhiza greater duckweed fronds, turion dormancy and rapid nutrient uptake on still waters
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spirodela-polyrhiza-greater-duckweed-frond-growth/
+- erro: nenhum
+
+### PASS steinernema-carpocapsae-entomopathogenic-nematode-biocontrol
+- titulo: Steinernema carpocapsae nematodes and bacterial partnerships for biocontrol
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/steinernema-carpocapsae-entomopathogenic-nematode-biocontrol/
+- erro: nenhum
+
+### PASS fire-ant-rafts-floating-whole-colonies-through-flood-waters
+- titulo: Red ant rafts carrying whole colonies through inundation waters
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/fire-ant-rafts-floating-whole-colonies-through-flood-waters/
 - erro: nenhum

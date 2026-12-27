@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 04:39:39 -03",
+  "gerado_em": "2026-12-27 05:11:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23951,
+    "catalogo_total": 23954,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,349 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19516
+    "restantes": 19494
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19516",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19494",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "lithium-brine-evaporation-magnesium-removal-by-lime-precipitation",
-      "title": "Lithium brine evaporation magnesium removal by lime precipitation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-brine-evaporation-magnesium-removal-by-lime-precipitation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meat-curing-nitrite-depletion-and-cured-colour-formation",
-      "title": "Meat curing nitrite depletion and cured colour formation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/meat-curing-nitrite-depletion-and-cured-colour-formation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "milk-powder-caking-from-lactose-crystallisation-in-humid-storage",
-      "title": "Milk powder caking from lactose crystallisation in humid storage",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/milk-powder-caking-from-lactose-crystallisation-in-humid-storage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nickel-laterite-leaching-silica-gel-formation-in-pressure-autoclaves",
-      "title": "Nickel laterite leaching silica gel formation in pressure autoclaves",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-laterite-leaching-silica-gel-formation-in-pressure-autoclaves/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paint-film-blistering-by-osmotic-salts-under-marine-coatings",
-      "title": "Paint film blistering by osmotic salts under marine coatings",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/paint-film-blistering-by-osmotic-salts-under-marine-coatings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paper-sizing-rosin-emulsion-retention-on-cellulose-fibres",
-      "title": "Paper sizing rosin emulsion retention on cellulose fibres",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/paper-sizing-rosin-emulsion-retention-on-cellulose-fibres/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "platinum-group-metal-recovery-from-spent-autocatalysts-by-chloride-leaching",
-      "title": "Platinum group metal recovery from spent autocatalysts by chloride leaching",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/platinum-group-metal-recovery-from-spent-autocatalysts-by-chloride-leaching/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polylactic-acid-hydrolysis-during-composting-and-soil-burial",
-      "title": "Polylactic acid hydrolysis during composting and soil burial",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polylactic-acid-hydrolysis-during-composting-and-soil-burial/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polyvinyl-chloride-dehydrochlorination-during-thermal-recycling",
-      "title": "Polyvinyl chloride dehydrochlorination during thermal recycling",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-dehydrochlorination-during-thermal-recycling/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reverse-osmosis-membrane-biofouling-by-extracellular-polymeric-substances",
-      "title": "Reverse osmosis membrane biofouling by extracellular polymeric substances",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/reverse-osmosis-membrane-biofouling-by-extracellular-polymeric-substances/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "single-atom-catalyst-agglomeration-during-oxidative-regeneration",
-      "title": "Single atom catalyst agglomeration during oxidative regeneration",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/single-atom-catalyst-agglomeration-during-oxidative-regeneration/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes",
-      "title": "Solid state lithium battery interface resistance at garnet electrolytes",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sugar-crystallisation-mother-liquor-viscosity-and-massecuite-circulation",
-      "title": "Sugar crystallisation mother liquor viscosity and massecuite circulation",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sugar-crystallisation-mother-liquor-viscosity-and-massecuite-circulation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "supercapacitor-self-discharge-through-redox-impurities-in-carbon-pores",
-      "title": "Supercapacitor self discharge through redox impurities in carbon pores",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/supercapacitor-self-discharge-through-redox-impurities-in-carbon-pores/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "textile-reactive-dye-hydrolysis-and-effluent-colour-removal",
-      "title": "Textile reactive dye hydrolysis and effluent colour removal",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/textile-reactive-dye-hydrolysis-and-effluent-colour-removal/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ultrafiltration-membrane-pore-blocking-during-whey-protein-concentration",
-      "title": "Ultrafiltration membrane pore blocking during whey protein concentration",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ultrafiltration-membrane-pore-blocking-during-whey-protein-concentration/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vitamin-c-degradation-in-fortified-juices-under-light-exposure",
-      "title": "Vitamin C degradation in fortified juices under light exposure",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/vitamin-c-degradation-in-fortified-juices-under-light-exposure/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wastewater-nitrification-inhibition-by-free-ammonia-in-cold-climates",
-      "title": "Wastewater nitrification inhibition by free ammonia in cold climates",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wastewater-nitrification-inhibition-by-free-ammonia-in-cold-climates/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wine-tartrate-stabilisation-by-electrodialysis-and-cold-treatment",
-      "title": "Wine tartrate stabilisation by electrodialysis and cold treatment",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wine-tartrate-stabilisation-by-electrodialysis-and-cold-treatment/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures",
-      "title": "Zeolite membrane pervaporation dehydration of isopropanol mixtures",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zinc-bromide-flow-battery-bromine-crossover-through-microporous-separators",
-      "title": "Zinc bromide flow battery bromine crossover through microporous separators",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-bromide-flow-battery-bromine-crossover-through-microporous-separators/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "agadir-crisis-1911-panther-gunboat-morocco-compensation-congo",
-      "title": "The Agadir Crisis of 1911: Gunboat Diplomacy, Morocco and Congo Compensation",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/agadir-crisis-1911-panther-gunboat-morocco-compensation-congo/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solemya-velum-awning-clam-chemosymbiosis",
-      "title": "Solemya velum awning clams and sulphur-oxidising symbionts in mud",
+      "slug": "short-tailed-chinchilla-rock-hopping-and-dust-bathing-in-dry-volcanic-ash-rocky-puna-slopes-wit",
+      "title": "Short-tailed chinchilla feeding on grasses, herbs, seeds and cactus fruits and facing historic fur trapping and mining disturbance",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/solemya-velum-awning-clam-chemosymbiosis/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/short-tailed-chinchilla-rock-hopping-and-dust-bathing-in-dry-volcanic-ash-rocky-puna-slopes-wit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "bulletproofs-inner-product-arguments-compressing-range-proof-transcripts",
-      "title": "Bulletproofs inner product arguments compressing range proof transcripts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bulletproofs-inner-product-arguments-compressing-range-proof-transcripts/",
+      "slug": "a-base-de-and-the-composition-phrase-on-menus-and-labels",
+      "title": "A base de and the composition phrase on menus and labels",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-base-de-and-the-composition-phrase-on-menus-and-labels/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +53,340 @@
       "erros": []
     },
     {
-      "slug": "groth16-trusted-setup-ceremonies-generating-structured-reference-strings",
-      "title": "Groth16 trusted setup ceremonies generating structured reference strings",
+      "slug": "south-african-springhare-kangaroo-like-hopping-with-sudden-zigzag-escapes-sandy-plains-with-sho",
+      "title": "The south african springhare in sandy plains with short grass and scattered shrubs: behaviour, reproduction and threats",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/south-african-springhare-kangaroo-like-hopping-with-sudden-zigzag-escapes-sandy-plains-with-sho/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "yeti-crabs-farming-chemosynthetic-bacteria-on-hairy-claws",
+      "title": "Yeti crabs farming chemosynthetic bacteria on hairy claws",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/yeti-crabs-farming-chemosynthetic-bacteria-on-hairy-claws/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sphincs-plus-hash-based-signatures-trading-size-for-conservative-assumptions",
+      "title": "SPHINCS plus hash based signatures trading size for conservative assumptions",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/groth16-trusted-setup-ceremonies-generating-structured-reference-strings/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sphincs-plus-hash-based-signatures-trading-size-for-conservative-assumptions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "source-incompatibilism-leeway-incompatibilism-and-control",
+      "title": "Source Incompatibilism Leeway Incompatibilism and Control",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/source-incompatibilism-leeway-incompatibilism-and-control/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps",
+      "title": "Glow-in-the-dark stars on a bedroom ceiling storing daylight and releasing it slowly at night",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "popcorn-kernels-popping-pericarp-steam-pressure-starch-foam",
+      "title": "Why Popcorn Kernels Pop: Pericarp Strength, Superheated Water, Steam Flashing and the Setting of a Starch Foam",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/popcorn-kernels-popping-pericarp-steam-pressure-starch-foam/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "candle-flame-points-up-teardrop-buoyancy-convection-microgravity",
+      "title": "Why a Candle Flame Points Up: Buoyancy, Convection, and the Teardrop Shape",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/candle-flame-points-up-teardrop-buoyancy-convection-microgravity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diving-bell-spiders-storing-air-in-underwater-silk-domes",
+      "title": "Diving bell spiders storing air in underwater silk domes",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/diving-bell-spiders-storing-air-in-underwater-silk-domes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ml-kem-module-lattice-encapsulation-resisting-quantum-search-attacks",
+      "title": "ML KEM module lattice encapsulation resisting quantum search attacks",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ml-kem-module-lattice-encapsulation-resisting-quantum-search-attacks/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "streptococcus-thermophilus-milk-fermentation-phage-defence",
+      "title": "Streptococcus thermophilus milk fermentation, CRISPR phage defence and starter culture performance",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-thermophilus-milk-fermentation-phage-defence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "planthopper-nymph-leg-gears-synchronizing-hind-leg-jumps",
+      "title": "Planthopper nymph leg gears synchronizing hind leg jumps",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/planthopper-nymph-leg-gears-synchronizing-hind-leg-jumps/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "treekem-group-key-agreement-updating-path-secrets-after-member-changes",
+      "title": "TreeKEM group key agreement updating path secrets after member changes",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/treekem-group-key-agreement-updating-path-secrets-after-member-changes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spinozist-substance-monism-attributes-and-modes",
+      "title": "Spinozist Substance Monism Attributes and Modes",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/spinozist-substance-monism-attributes-and-modes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gall-wasps-inducing-oak-marble-galls-that-shelter-larvae",
+      "title": "Gall wasps inducing oak marble galls that shelter larvae",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/gall-wasps-inducing-oak-marble-galls-that-shelter-larvae/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "signal-double-ratchet-chains-refreshing-keys-after-every-message-exchange",
+      "title": "Signal double ratchet chains refreshing keys after every message exchange",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/signal-double-ratchet-chains-refreshing-keys-after-every-message-exchange/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "scarlet-chested-sunbird-hovering-briefly-before-perching-to-probe-blossoms-acacia-savanna-garde",
+      "title": "Scarlet-chested sunbird ecology, hovering briefly before perching to probe blossoms and conservation in savannas of sub-Saharan Africa",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/scarlet-chested-sunbird-hovering-briefly-before-perching-to-probe-blossoms-acacia-savanna-garde/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rietdijk-putnam-argument-and-relativistic-becoming",
+      "title": "Rietdijk Putnam Argument and Relativistic Becoming",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rietdijk-putnam-argument-and-relativistic-becoming/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "serpula-vermicularis-calcareous-tube-worm-reefs",
+      "title": "Serpula vermicularis calcareous tube worms and small reef formation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/serpula-vermicularis-calcareous-tube-worm-reefs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spider-ballooning-silk-threads-riding-atmospheric-electric-fields",
+      "title": "Spider ballooning silk threads riding atmospheric electric gradients",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spider-ballooning-silk-threads-riding-atmospheric-electric-fields/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ethiopian-highland-enset-groves-and-homestead-manure-rings",
+      "title": "Ethiopian highland enset groves and homestead manure rings",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-enset-groves-and-homestead-manure-rings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spirodela-polyrhiza-greater-duckweed-frond-growth",
+      "title": "Spirodela polyrhiza greater duckweed fronds, turion dormancy and rapid nutrient uptake on still waters",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spirodela-polyrhiza-greater-duckweed-frond-growth/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steinernema-carpocapsae-entomopathogenic-nematode-biocontrol",
+      "title": "Steinernema carpocapsae nematodes and bacterial partnerships for biocontrol",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/steinernema-carpocapsae-entomopathogenic-nematode-biocontrol/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fire-ant-rafts-floating-whole-colonies-through-flood-waters",
+      "title": "Red ant rafts carrying whole colonies through inundation waters",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/fire-ant-rafts-floating-whole-colonies-through-flood-waters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

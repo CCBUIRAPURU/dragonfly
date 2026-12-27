@@ -1,18 +1,244 @@
 #!/usr/bin/env python3
-# Auditor 1 ate Auditor 23, padrao NASA/SCRUB (Paulo, 2026-12-27 05:24 -03,
-# autorizado subir quando terminar). Auditor N confere TOP N por 3 conferencias
-# proprias, somente leitura, TOP 1 a 18 sem alteracao, producao sem parar.
-# Formato unico, gravidade, bruto no log, filtrado no relatorio, so erro real
-# novo (baseline em estado.json), calar so com motivo/quem/quando em
-# supressoes.json, sem prova = quarentena (nunca ok silencioso), Auditor mudo
-# relatado, impressao digital encadeada, mesma entrada mesmo veredito.
-# Nao chama Cloudflare: Auditor 10 e 11 sao dependentes declarados, relato e
-# codigo, nunca chamada vazia ou de teste. Cancelado, rodando, fila esperando
-# e atraso de lote nao sao erro. 404 novo espera 10 min e reconfere.
+# =====================================================================
+# INDICE DO AUDITOR PARA IAS (Paulo, 2026-12-27 09:28 e 09:30 -03)
+# Analise profunda do indice: cada TOP com linha, entrada, saida,
+# quem chama, erro que pega, teste, dependencia, proibicao Cloudflare
+# e volta atras. Leia antes de mexer. Um programa so, Auditor 1 a 34,
+# Auditor N confere TOP N com 3 conferencias, Auditor 20 vigia todos
+# e roda por ultimo, TOP 20 e corretor dedicado. Relatorio so em erro
+# real novo na pasta TOP Relatorios. Sem prova: quarentena, nunca ok
+# silencioso. Producao sem parar, padrao, home fly e PORTO SEGURO
+# intactos. Numero novo entra no fim, nunca trocar numero existente.
+# PROIBICAO GERAL: nenhuma chamada a endereco Cloudflare, cota de
+# 100 mil intacta, nada vazio, de teste ou codigo por codigo. So
+# arquivo pronto no GitHub e pagina github.io. Auditor 26 prova isso
+# lendo este codigo. VOLTA ATRAS GERAL: desligar o workflow
+# auditoria-top.yml ou voltar este arquivo a versao anterior no Git;
+# relatorio e estado ficam, producao nao depende do Auditor.
+# PARTES: 1 constantes DISC NAMES cache; 2 leitura http api raw page
+# cache_control workflow arquivo; 3 coletores indice amostra mapa
+# inbox relatorios doi; 4 Auditor 1 a 18; 5 Auditor 19 e corretor
+# TOP 20; 6 Auditor 20 vigia; 7 Auditor 21 a 23; 8 Auditor 24 a 34
+# nivel administrador; 9 motor AUDITORES assinatura rodar gravar;
+# 10 self_test bom passa ruim barra e main dry-run ou rodada normal.
+# QUEM CHAMA GERAL: workflow auditoria-top.yml a cada 6 horas e
+# manual, roda --self-test e depois a rodada; rodar() chama cada
+# Auditor na ordem numerada, corretor TOP 20 depois do Auditor 23,
+# Auditor 20 por ultimo; gravar() so escreve relatorio novo e estado.
+# TOP 1 escreve e posta | linha 0435 aud1() | chama: rodar() na ordem numerada
+#   entrada: rodadas publish das 14, inbox, indice
+#   saida: 3 vereditos (fila-14-contada, formato-paper-novo, publicacao-sem-falha-repetida), True passa False erro com prova None quarentena
+#   erro que pega: publicacao vermelha, fila ilegivel, formato novo quebrado
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 2 gerador da pagina do paper | linha 0446 aud2() | chama: rodar() na ordem numerada
+#   entrada: pagina amostra github.io, PDF e LaTeX diretos
+#   saida: 3 vereditos (doi-completo, pagina-gerada-inteira, pdf-latex-diretos), True passa False erro com prova None quarentena
+#   erro que pega: pagina 404 madura, PDF ou LaTeX indireto, DOI cortado
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 3 verificador de pagina | linha 0465 aud3() | chama: rodar() na ordem numerada
+#   entrada: workflow check-central, pagina e article.json amostra
+#   saida: 3 vereditos (doi-caminho-separado, origem-pagina-bate, verificador-rodada), True passa False erro com prova None quarentena
+#   erro que pega: verificador vermelho, origem diferente da pagina, DOI fora
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 4 resolvedor de identificador | linha 0482 aud4() | chama: rodar() na ordem numerada
+#   entrada: mapa de codigos bruto, pagina resolvedor github.io
+#   saida: 3 vereditos (codigo-conhecido-resolve, resolvedor-abre, total-codigos-andando), True passa False erro com prova None quarentena
+#   erro que pega: codigo nao resolve certo, resolvedor fora, total caindo
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 5 indexador central | linha 0497 aud5() | chama: rodar() na ordem numerada
+#   entrada: articles-index.json central
+#   saida: 3 vereditos (disciplina-soma-total, total-andando, ultimo-lote-recente), True passa False erro com prova None quarentena
+#   erro que pega: total caindo, soma disciplinas diferente, lote parado
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 6 vigia do compilador | linha 0516 aud6() | chama: rodar() na ordem numerada
+#   entrada: programa vigia local, rodadas publish
+#   saida: 3 vereditos (cancelado-separado, falha-relatada, vigia-presente), True passa False erro com prova None quarentena
+#   erro que pega: falha compilacao sem recuperacao, vigia sumido
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 7 vigia da fila e reprovados | linha 0526 aud7() | chama: rodar() na ordem numerada
+#   entrada: inbox das 14, latest-report.json das disciplinas
+#   saida: 3 vereditos (aprovado-nunca-exclui, fila-contada, reprovado-nao-acumula), True passa False erro com prova None quarentena
+#   erro que pega: reprovado preso, aprovado na exclusao
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 8 backup de identificadores | linha 0547 aud8() | chama: rodar() na ordem numerada
+#   entrada: workflow backup, url-registry.json, mapa
+#   saida: 3 vereditos (backup-rodada, copia-mapa-bate, impressao-digital), True passa False erro com prova None quarentena
+#   erro que pega: backup vermelho, copia fora do mapa, impressao diferente
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 9 volume de 1 GB | linha 0562 aud9() | chama: rodar() na ordem numerada
+#   entrada: volumes.json, tamanho dos repos, workflow volume
+#   saida: 3 vereditos (ativa-abaixo-1gb, vigia-volume-rodada, volumes-estrutura), True passa False erro com prova None quarentena
+#   erro que pega: pasta cheia sem virar, volumes quebrados, vigia parado
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 10 fila de envio na maquina da IA | linha 0587 aud10() | chama: rodar() na ordem numerada
+#   entrada: programa fila local, rodadas publish
+#   saida: 3 vereditos (fila-instalada-presente, postagem-chegando, sem-reserva-dependente), True passa False erro com prova None quarentena
+#   erro que pega: fila instalada sumida, postagem nao chegando
+#   teste: self_test e rodada real, amostra declarada | dependencia: dependente declarado, relato de maquina sem prova independente
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 11 Worker de envio Cloudflare | linha 0596 aud11() | chama: rodar() na ordem numerada
+#   entrada: codigo worker.js local, sem chamar servidor
+#   saida: 3 vereditos (barra-reprovado-422, cota-dependente, worker-presente), True passa False erro com prova None quarentena
+#   erro que pega: worker sumido ou sem barrar 422
+#   teste: self_test e rodada real, amostra declarada | dependencia: dependente declarado, cota nao conferida sem chamada
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 12 publicador GitHub | linha 0604 aud12() | chama: rodar() na ordem numerada
+#   entrada: rodadas publish, builds Pages, amostra completa
+#   saida: 3 vereditos (pages-fecha, paper-completo, publica-14), True passa False erro com prova None quarentena
+#   erro que pega: publicador vermelho, Pages sem fechar, paper incompleto
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 13 compilador PDF e LaTeX | linha 0622 aud13() | chama: rodar() na ordem numerada
+#   entrada: amostra pagina, PDF, LaTeX e JSON
+#   saida: 3 vereditos (compilou-juntos, latex-completo, pdf-abre), True passa False erro com prova None quarentena
+#   erro que pega: PDF ou LaTeX nao abre, compilacao incompleta
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 14 sincronizador central | linha 0634 aud14() | chama: rodar() na ordem numerada
+#   entrada: workflow sync, dispatch_gate local, indice
+#   saida: 3 vereditos (central-bate, sync-verde, trava-anti-rajada-presente), True passa False erro com prova None quarentena
+#   erro que pega: sync vermelho, trava sumida, central diferente
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 15 pagina central fly | linha 0643 aud15() | chama: rodar() na ordem numerada
+#   entrada: paginas fly github.io, generate_showcase local
+#   saida: 3 vereditos (paginas-abrem, rodape-presente, stats-atraso-600s), True passa False erro com prova None quarentena
+#   erro que pega: pagina central fora, atraso stats quebrado, rodape sumido
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 16 busca pelo codigo | linha 0660 aud16() | chama: rodar() na ordem numerada
+#   entrada: mapa de codigos, pagina resolver github.io
+#   saida: 3 vereditos (busca-abre, codigo-certo-acha, codigo-errado-nao-acha), True passa False erro com prova None quarentena
+#   erro que pega: codigo certo nao acha, errado acha, busca fora
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 17 verificador de qualidade | linha 0671 aud17() | chama: rodar() na ordem numerada
+#   entrada: quality_check local, relatorios disciplinas
+#   saida: 3 vereditos (bom-passa, generica-barra, qualidade-presente), True passa False erro com prova None quarentena
+#   erro que pega: qualidade sumida, generica passando, bom barrado
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 18 corretor automatico de pagina | linha 0687 aud18() | chama: rodar() na ordem numerada
+#   entrada: workflow corretor, amostra, workflow reenvio bruto
+#   saida: 3 vereditos (amostra-sem-erro-velho, corretor-rodada, reenvio-desativado), True passa False erro com prova None quarentena
+#   erro que pega: corretor parado, erro velho na amostra, reenvio religado
+#   teste: self_test e rodada real, amostra declarada | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 19 arquivos do paper | linha 0742 aud19() | chama: rodar() na ordem numerada; erro dele alimenta o corretor TOP 20
+#   entrada: latest do indice, pastas via API, mapas locais
+#   saida: 3 vereditos (codigo-propria-pagina, pasta-json-pdf, pasta-tex-index, utf-8), True passa False erro com prova None quarentena
+#   erro que pega: arquivo faltando vazio corrompido, titulo disciplina slug codigo diferentes, orfa duplicada
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 20 auditor dos Auditores | linha 0815 aud20() | chama: rodar() por ultimo, depois de todos
+#   entrada: resumo da rodada atual
+#   saida: 3 vereditos (auditores-rodaram, nenhum-mudo, veredito-entregue), True passa False erro com prova None quarentena
+#   erro que pega: Auditor nao rodou, mudo ou sem 3 vereditos
+#   teste: self_test veredito bom passa ruim barra | dependencia: depende do resumo dos outros, roda por ultimo
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 21 paginas dos papers, 10 nucleos | linha 0888 aud21() | chama: rodar() na ordem numerada
+#   entrada: 5 paginas recentes github.io, indice
+#   saida: 3 vereditos (nucleos-conteudo, nucleos-padrao, paginas-abrem), True passa False erro com prova None quarentena
+#   erro que pega: nucleo de pagina falhando, canonical errado, compartilhar ou trofeu
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 22 estatisticas e HD | linha 0924 aud22() | chama: rodar() na ordem numerada
+#   entrada: indice latest, stats fila diagnostico e HD github.io
+#   saida: 3 vereditos (), True passa False erro com prova None quarentena
+#   erro que pega: Latest antes de 10 min, stats fila diagnostico fora, HD sem menu rodape
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 23 pasta dos codigos identificador | linha 0969 aud23() | chama: rodar() na ordem numerada
+#   entrada: resolver-map e resolve-map locais, backup bruto
+#   saida: 3 vereditos (codigo-url-juntos), True passa False erro com prova None quarentena
+#   erro que pega: duplicado, orfao, formato campo disciplina errados, backup divergente
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 24 fila de entrada | linha 1003 aud24() | chama: rodar() na ordem numerada
+#   entrada: inbox das 14 disciplinas
+#   saida: 3 vereditos (fila-legivel-14, nome-padrao-sem-duplicado, sem-rajada), True passa False erro com prova None quarentena
+#   erro que pega: fila ilegivel, nome quebrado, duplicado, rajada
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 25 documentacao README e organograma | linha 1016 aud25() | chama: rodar() na ordem numerada
+#   entrada: README completo e organograma brutos, README da pasta
+#   saida: 3 vereditos (organograma-atual, pasta-relatorios-readme, readme-completo-atual), True passa False erro com prova None quarentena
+#   erro que pega: documento velho sem o ultimo numero
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 26 cache e endereco Cloudflare | linha 1043 aud26() | chama: rodar() na ordem numerada
+#   entrada: arquivos _headers brutos, codigo deste Auditor, cache github.io
+#   saida: 3 vereditos (cache-pagina-github, dragonfly-resolver, headers-cache-curto, sem-chamada-cloudflare), True passa False erro com prova None quarentena
+#   erro que pega: cache errado, chamada Cloudflare no Auditor, cache pagina errado
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 27 temas repetidos | linha 1076 aud27() | chama: rodar() na ordem numerada
+#   entrada: resolve-map local, titulos latest, total e shards indice
+#   saida: 3 vereditos (shards-batem-total, slug-sem-duplicado, titulo-sem-repetido), True passa False erro com prova None quarentena
+#   erro que pega: slug duplicado, titulo repetido ou quase igual, shards diferentes
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 28 equilibrio das disciplinas | linha 1101 aud28() | chama: rodar() na ordem numerada
+#   entrada: by_discipline do indice, falhas publicacao
+#   saida: 3 vereditos (nenhuma-vermelha-escondida, quatorze-com-paper, razao-menor-maior), True passa False erro com prova None quarentena
+#   erro que pega: disciplina zerada, razao acima de 3, vermelha escondida
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 29 chave vencendo | linha 1120 aud29() | chama: rodar() na ordem numerada
+#   entrada: nome e data de segredo via API, documento token, programas locais
+#   saida: 3 vereditos (chave-nome-data, documento-token, sem-valor-no-codigo), True passa False erro com prova None quarentena
+#   erro que pega: chave velha ou ausente, documento sumido, valor no codigo
+#   teste: self_test veredito bom passa ruim barra | dependencia: sem permissao de listar segredo vira quarentena
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 30 limite do GitHub | linha 1151 aud30() | chama: rodar() na ordem numerada
+#   entrada: rate_limit GitHub, tamanho repo central, builds Pages
+#   saida: 3 vereditos (cota-github, pages-fecha-build, repo-abaixo-1gb), True passa False erro com prova None quarentena
+#   erro que pega: cota baixa, repo perto de 1 GB, Pages sem fechar
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 31 programa velho sem uso | linha 1172 aud31() | chama: rodar() na ordem numerada
+#   entrada: workflows locais, ultima rodada de cada um, programas citados
+#   saida: 3 vereditos (agendado-rodando, citado-existe, velho-para-decisao), True passa False erro com prova None quarentena
+#   erro que pega: agendado parado, citado sumido, velho para decisao
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 32 SEO sitemap feed OAI | linha 1202 aud32() | chama: rodar() na ordem numerada
+#   entrada: sitemap feed OAI robots central github.io, links stats e HD
+#   saida: 3 vereditos (link-seo-resolve, robots-sitemap, seo-arquivos-abrem), True passa False erro com prova None quarentena
+#   erro que pega: arquivo SEO fora, robots errado, link SEO 404
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 33 rodape ORCID Lattes perene | linha 1237 aud33() | chama: rodar() na ordem numerada
+#   entrada: stats e HD github.io, so o rodape
+#   saida: 3 vereditos (rodape-hd-perene, rodape-stats-perene, sem-social-pago), True passa False erro com prova None quarentena
+#   erro que pega: rodape sem perene, rede social ou pago no rodape
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 34 home unica e pagina padrao unica | linha 1256 aud34() | chama: rodar() na ordem numerada
+#   entrada: home fly bruta, generate_article local, pagina amostra
+#   saida: 3 vereditos (amostra-padrao-unico, gerador-unico-aviso, home-unica-aviso), True passa False erro com prova None quarentena
+#   erro que pega: home ou gerador sem aviso de unico, amostra fora do padrao
+#   teste: self_test veredito bom passa ruim barra | dependencia: GitHub arquivo pronto e pagina github.io, sem Cloudflare
+#   Cloudflare: proibido chamar, cota 100 mil | volta atras: desligar workflow ou versao anterior, sem apagar relatorio
+# TOP 20 corretor dedicado | linha 0839 corretor_top20() | chama: rodar() depois do Auditor 23
+#   entrada: erros reais 1 a 19 e mapas locais | saida: recebeu, corrigiu so parte errada, prova ao vivo
+#   erro que pega: codigo para fly/articles 404, disciplina desconhecida nao mexe
+#   teste: self_test corrigir_mapas bom, repetido e desconhecido | dependencia: mapas no checkout
+#   Cloudflare: proibido chamar | volta atras: mapas pelo Git, mesmo identificador sempre
+# =====================================================================
 import hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2026-12-27-0524-auditoria-nasa-1"
+VERSION = "2026-12-27-0922-auditoria-administrador-34"
 TZ = timezone(timedelta(hours=-3))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASTA = os.path.join(ROOT, "TOP Relatorios")
@@ -27,7 +253,11 @@ NAMES = {1:"escreve e posta",2:"gerador da pagina do paper",3:"verificador de pa
  10:"fila de envio na maquina da IA",11:"Worker de envio Cloudflare",12:"publicador GitHub",
  13:"compilador PDF e LaTeX",14:"sincronizador central",15:"pagina central fly",
  16:"busca pelo codigo",17:"verificador de qualidade",18:"corretor automatico de pagina",
- 19:"arquivos do paper",20:"auditor dos Auditores",21:"paginas dos papers, 10 nucleos",22:"estatisticas e HD",23:"pasta dos codigos identificador"}
+ 19:"arquivos do paper",20:"auditor dos Auditores",21:"paginas dos papers, 10 nucleos",22:"estatisticas e HD",23:"pasta dos codigos identificador",
+ 24:"fila de entrada",25:"documentacao README e organograma",26:"cache e endereco Cloudflare",
+ 27:"temas repetidos",28:"equilibrio das disciplinas",29:"chave vencendo",30:"limite do GitHub",
+ 31:"programa velho sem uso",32:"SEO sitemap feed OAI",33:"rodape ORCID Lattes perene",
+ 34:"home unica e pagina padrao unica"}
 _cache = {}
 _resumo_atual = {}  # vereditos desta rodada, para o Auditor 20
 _erros_atual = []  # erros reais 1 a 19, para o Auditor 21 corretor
@@ -67,6 +297,20 @@ def raw(repo, path):
 def page(url):
     st, body, final = http(url)
     return st, body.decode("utf-8", "replace"), final
+
+def raw_text(repo, path):
+    st, body, _ = http(f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{path}")
+    return body.decode("utf-8", "replace") if st == 200 else None
+
+def cache_control(url):
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent":"auditoria-top-nasa"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status, (r.headers.get("Cache-Control") or "")
+    except urllib.error.HTTPError as e:
+        return e.code, (e.headers.get("Cache-Control") or "") if e.headers else ""
+    except Exception:
+        return 0, ""
 
 def parse_dt(s):
     try: return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
@@ -547,25 +791,25 @@ def aud19(estado):
     return veredito_pastas(pastas)
 
 
-# Auditor 20 confere os Auditores 1 a 23
+# Auditor 20 confere os Auditores 1 a 34
 def veredito_auditores(resumo):
-    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 23
+    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 34
     rodou, terminou, entregou 3 vereditos e nao ficou mudo."""
     if not isinstance(resumo, dict) or not resumo:
         return [("auditores-rodaram",None,"sem resumo de rodada para conferir"),
                 ("nenhum-mudo",None,"sem resumo de rodada para conferir"),
                 ("veredito-entregue",None,"sem resumo de rodada para conferir")]
-    faltam = [n for n in list(range(1,20))+[21,22,23] if str(n) not in resumo]
+    faltam = [n for n in [n for n in range(1,35) if n != 20] if str(n) not in resumo]
     c1 = (False, "Auditor nao rodou: " + ", ".join(str(n) for n in faltam)) if faltam else \
-         (True, "Auditores 1 a 23 rodaram nesta rodada")
-    mudos = [n for n in list(range(1,20))+[21,22,23] if isinstance(resumo.get(str(n)), list)
+         (True, "Auditores 1 a 34 rodaram nesta rodada")
+    mudos = [n for n in [n for n in range(1,35) if n != 20] if isinstance(resumo.get(str(n)), list)
              and resumo[str(n)] and all(v is None for v in resumo[str(n)])]
     c2 = (False, "Auditor mudo, sem prova nenhuma: " + ", ".join(str(n) for n in mudos)) if mudos else \
          (True, "nenhum Auditor mudo")
-    incompletos = [n for n in list(range(1,20))+[21,22,23] if not (isinstance(resumo.get(str(n)), list)
+    incompletos = [n for n in [n for n in range(1,35) if n != 20] if not (isinstance(resumo.get(str(n)), list)
                    and len(resumo[str(n)]) == 3)]
     c3 = (False, "Auditor sem 3 vereditos entregues: " + ", ".join(str(n) for n in incompletos)) if incompletos else \
-         (True, "cada Auditor 1 a 23 entregou 3 vereditos")
+         (True, "cada Auditor 1 a 34 entregou 3 vereditos")
     return [("auditores-rodaram",)+c1,("nenhum-mudo",)+c2,("veredito-entregue",)+c3]
 
 def aud20(estado):
@@ -736,8 +980,290 @@ def aud23(estado):
     return v
 
 
+# ---------- Nivel administrador, TOP 24 a 34 (Paulo, 2026-12-27 09:22) ----------
+# Regra dura: nenhuma chamada a endereco Cloudflare. So arquivo pronto no
+# GitHub, pagina github.io e API do GitHub. Sem prova: quarentena.
+def veredito_fila(ib):
+    if not isinstance(ib, dict) or not ib:
+        return [("fila-legivel-14",None,"fila nao legivel"),("nome-padrao-sem-duplicado",None,"fila nao legivel"),
+                ("sem-rajada",None,"fila nao legivel")]
+    lidos = [v for v in ib.values() if v is not None]
+    c1 = (True, f"fila de entrada legivel nas 14: {sum(len(v) for v in lidos)} esperando") if len(lidos) == 14 else \
+         (None, f"fila legivel em {len(lidos)}/14 disciplinas")
+    nomes = [n for v in lidos for n in v]
+    ruins = [n for n in nomes if not re.fullmatch(r"[a-z0-9][a-z0-9-]*\.json", n)]
+    dup = len(nomes) - len(set(nomes))
+    c2 = (False, f"nome fora do padrao {ruins[:5]} duplicado {dup}") if ruins or dup else \
+         (True, "nome slug.json certo, sem duplicado entre disciplinas")
+    total = sum(len(v) for v in lidos)
+    c3 = (False, f"rajada na fila do GitHub: {total} esperando, risco de bloqueio") if total > 500 else \
+         (True, f"fila sem rajada: {total} esperando, ritmo devagar")
+    return [("fila-legivel-14",)+c1,("nome-padrao-sem-duplicado",)+c2,("sem-rajada",)+c3]
+
+def aud24(estado):
+    return veredito_fila(inbox())
+
+def veredito_documentacao(readme, organograma, pasta_readme, ultimo):
+    def tem(txt, marca): return isinstance(txt, str) and marca in txt
+    c1 = (True, f"README completo lista ate Auditor {ultimo}") if tem(readme, f"Auditor {ultimo}") else \
+         ((False, f"README completo sem Auditor {ultimo}, documento velho") if readme else (None, "README completo nao legivel"))
+    c2 = (True, f"organograma lista ate TOP {ultimo}") if tem(organograma, f"TOP {ultimo}") or tem(organograma, f"Auditor {ultimo}") else \
+         ((False, f"organograma sem TOP {ultimo}, documento velho") if organograma else (None, "organograma nao legivel"))
+    c3 = (True, f"README da pasta TOP Relatorios ate {ultimo}") if tem(pasta_readme, str(ultimo)) else \
+         ((False, f"README da pasta sem {ultimo}") if pasta_readme else (None, "README da pasta nao legivel"))
+    return [("readme-completo-atual",)+c1,("organograma-atual",)+c2,("pasta-relatorios-readme",)+c3]
+
+def aud25(estado):
+    ultimo = max(AUDITORES)
+    pasta = ""
+    try: pasta = open(os.path.join(PASTA, "README.md"), encoding="utf-8", errors="replace").read()
+    except Exception: pasta = ""
+    return veredito_documentacao(raw_text("MATEMATICO10", "relatorios/README-COMPLETO.md"),
+                                  raw_text("MATEMATICO10", "relatorios/index.html"), pasta, ultimo)
+
+def veredito_cache(headers_lista, codigo_auditor, cache_pagina):
+    lista = headers_lista if isinstance(headers_lista, list) else [headers_lista]
+    lidos = [t for t in lista if t]
+    junto = "\n".join(lidos)
+    if len(lidos) < len(lista):
+        c1 = (None, f"_headers legivel em {len(lidos)}/{len(lista)}, sem prova completa de cache")
+    elif "max-age=600" in junto and "max-age=300" in junto:
+        c1 = (True, "cache principal curto 600 e dado curto 300 nos _headers do GitHub")
+    else:
+        c1 = (False, "_headers sem cache curto de pagina ou de dado")
+    chamavel = [u for u in re.findall(r"https?://[^\s\"']+", codigo_auditor or "")
+                if "pages" + ".dev" in u or "workers" + ".dev" in u]
+    c2 = (False, "Auditor chamando Cloudflare, gasta cota de 100 mil: " + ",".join(chamavel)) if chamavel else \
+         (True, "nenhuma chamada Cloudflare no Auditor, cota de 100 mil intacta")
+    c3 = (True, f"pagina github.io com cache curto: {cache_pagina}") if "max-age=600" in (cache_pagina or "") else \
+         ((None, "cache da pagina github.io nao legivel") if not cache_pagina else
+          (False, f"cache da pagina github.io fora do curto: {cache_pagina}"))
+    return [("headers-cache-curto",)+c1,("sem-chamada-cloudflare",)+c2,("cache-pagina-github",)+c3]
+
+def aud26(estado):
+    txt = [raw_text("dragonfly", "_headers"), raw_text("dragonfly", "dfly-site/_headers"),
+           raw_text("dragonfly-resolver", "_headers")]
+    try: codigo = open(os.path.abspath(__file__), encoding="utf-8", errors="replace").read()
+    except Exception: codigo = ""
+    st, cc = cache_control("https://andradepsa.github.io/fly/stats.html")
+    return veredito_cache(txt, codigo, cc if st == 200 else "")
+
+def veredito_temas(slugs, titulos, total, shards):
+    if not slugs:
+        return [("slug-sem-duplicado",None,"mapa nao legivel"),("titulo-sem-repetido",None,"sem amostra"),
+                ("shards-batem-total",None,"indice nao legivel")]
+    dup = len(slugs) - len(set(slugs))
+    c1 = (False, f"slug duplicado no mapa inteiro: {dup}") if dup else \
+         (True, f"nenhum slug duplicado em {len(slugs)} papers do mapa")
+    norm = [_norm(t) for t in titulos if t]
+    repetidos = [t for t in set(norm) if norm.count(t) > 1]
+    parecidos = []
+    conjuntos = [set(t.split()) for t in norm]
+    for i in range(len(norm)):
+        for j in range(i + 1, len(norm)):
+            a, b = conjuntos[i], conjuntos[j]
+            if a and b and len(a & b) / max(len(a | b), 1) >= 0.85 and norm[i] != norm[j]:
+                parecidos.append(norm[i][:60])
+    c2 = (False, f"titulo repetido ou quase igual na amostra: {(repetidos + parecidos)[:3]}") if repetidos or parecidos else \
+         (True, f"nenhum titulo repetido ou quase igual nos {len(norm)} mais recentes, amostra declarada")
+    if isinstance(total, int) and isinstance(shards, int) and shards > 0:
+        c3 = (True, f"{shards} shards para {total} papers") if (shards - 1) * 1000 < total <= shards * 1000 else \
+             (False, f"shards {shards} nao batem com total {total}")
+    else:
+        c3 = (None, "total ou shards nao legivel")
+    return [("slug-sem-duplicado",)+c1,("titulo-sem-repetido",)+c2,("shards-batem-total",)+c3]
+
+def aud27(estado):
+    amap = carregar_json(os.path.join(ROOT, "resolve-map.json"), None)
+    slugs = []
+    if isinstance(amap, dict):
+        for v in amap.values():
+            if isinstance(v, dict):
+                m = re.search(r"/articles/([^/]+)/", str(v.get("url") or ""))
+                if m: slugs.append(m.group(1))
+    idx = indice(); lat = [x for x in (idx.get("latest") or []) if isinstance(x, dict)]
+    return veredito_temas(slugs, [x.get("title") for x in lat], idx.get("total"), len(idx["shards"]) if isinstance(idx.get("shards"), list) else idx.get("shards"))
+
+def veredito_equilibrio(by, vermelhas):
+    if not isinstance(by, dict) or len(by) != 14:
+        return [("quatorze-com-paper",None,"totais nao legiveis"),("razao-menor-maior",None,"totais nao legiveis"),
+                ("nenhuma-vermelha-escondida",None,"publicacao nao legivel")]
+    zeros = [k for k, v in by.items() if not isinstance(v, int) or v <= 0]
+    c1 = (False, "disciplina sem paper: " + ",".join(zeros)) if zeros else (True, "14 disciplinas com paper")
+    menor = min(by, key=by.get); maior = max(by, key=by.get)
+    razao = by[maior] / max(by[menor], 1)
+    c2 = (False, f"desequilibrio razao {razao:.2f}: maior {maior} {by[maior]}, menor {menor} {by[menor]}") if razao > 3 else \
+         (True, f"equilibrio razao {razao:.2f}: maior {maior} {by[maior]}, menor {menor} {by[menor]}")
+    c3 = (False, "publicacao vermelha aberta: " + "; ".join(vermelhas)) if vermelhas else \
+         (True, "nenhuma disciplina com publicacao vermelha aberta")
+    return [("quatorze-com-paper",)+c1,("razao-menor-maior",)+c2,("nenhuma-vermelha-escondida",)+c3]
+
+def aud28(estado):
+    ruins, _ = falhas_publicacao()
+    return veredito_equilibrio(indice().get("by_discipline") or {}, ruins)
+
+def veredito_chave(segredos, doc_token, valores_no_codigo):
+    # segredos: lista de (nome, idade_dias) ou None sem permissao. Valor nunca entra.
+    if segredos is None:
+        c1 = (None, "dependente: sem permissao para listar nome e data de segredo, validade nao provada")
+    elif not segredos:
+        c1 = (False, "nenhum segredo registrado onde a automacao espera chave")
+    else:
+        velhos = [n for n, d in segredos if d is not None and d > 365]
+        c1 = (False, "chave sem renovar ha mais de 1 ano, conferir validade: " + ",".join(velhos)) if velhos else \
+             (True, "chaves registradas por nome e data: " + ",".join(n for n, _ in segredos))
+    c2 = (True, "documento de token presente, sem valor") if doc_token else (False, "documento de token sumiu")
+    c3 = (False, "valor de chave escrito em programa: " + ",".join(valores_no_codigo)) if valores_no_codigo else \
+         (True, "nenhum valor de chave escrito nos programas")
+    return [("chave-nome-data",)+c1,("documento-token",)+c2,("sem-valor-no-codigo",)+c3]
+
+def aud29(estado):
+    d = api("dragonfly/actions/secrets")
+    segredos = None
+    if isinstance(d, dict) and isinstance(d.get("secrets"), list):
+        segredos = [(s.get("name",""), (age_min(s.get("updated_at")) or 0) / 1440)
+                    for s in d["secrets"] if isinstance(s, dict)]
+    valores = []
+    prog = os.path.join(ROOT, "program")
+    padrao = re.compile(r"(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|gho_[A-Za-z0-9]{20,})")
+    if os.path.isdir(prog):
+        for nome in sorted(os.listdir(prog)):
+            if nome.endswith((".py", ".js", ".yml", ".md")):
+                try: txt = open(os.path.join(prog, nome), encoding="utf-8", errors="replace").read()
+                except Exception: continue
+                if padrao.search(txt): valores.append(nome)
+    return veredito_chave(segredos, os.path.isfile(os.path.join(prog, "TOKEN-GITHUB.md")), valores)
+
+def veredito_limite(restante, tamanho_mb, builds):
+    c1 = (None, "cota GitHub nao legivel") if restante is None else \
+         ((False, f"cota GitHub baixa: {restante} restantes, risco de bloqueio") if restante < 100 else
+          (True, f"cota GitHub folgada: {restante} restantes"))
+    c2 = (None, "tamanho do repo central nao legivel") if tamanho_mb is None else \
+         ((False, f"repo central {tamanho_mb:.0f} MB perto ou acima de 1 GB") if tamanho_mb >= 950 else
+          (True, f"repo central {tamanho_mb:.0f} MB abaixo de 1 GB"))
+    if not builds:
+        c3 = (None, "builds do Pages nao legiveis")
+    else:
+        c3 = (True, "Pages fechando build recente") if "built" in builds else \
+             (False, f"Pages sem build fechado recente: {builds}")
+    return [("cota-github",)+c1,("repo-abaixo-1gb",)+c2,("pages-fecha-build",)+c3]
+
+def aud30(estado):
+    st, body, _ = http("https://api.github.com/rate_limit")
+    restante = None
+    if st == 200:
+        try: restante = json.loads(body)["resources"]["core"]["remaining"]
+        except Exception: restante = None
+    d = api("dragonfly")
+    tamanho = d["size"] / 1000 if isinstance(d, dict) and isinstance(d.get("size"), int) else None
+    builds = api("dragonfly/pages/builds?per_page=5")
+    status = [b.get("status") for b in builds if isinstance(b, dict)] if isinstance(builds, list) else []
+    return veredito_limite(restante, tamanho, status)
+
+def veredito_velho(agendados_parados, manuais_antigos, citados_sumidos):
+    c1 = (False, "workflow agendado sem rodada no prazo: " + ",".join(agendados_parados)) if agendados_parados else \
+         (True, "nenhum workflow agendado parado")
+    c2 = (None, "programa velho ou manual para decisao, nunca apagar sozinho: " + ",".join(manuais_antigos)) if manuais_antigos else \
+         (True, "nenhum programa velho sem uso achado")
+    c3 = (False, "workflow cita programa sumido: " + ",".join(citados_sumidos)) if citados_sumidos else \
+         (True, "todo programa citado por workflow existe")
+    return [("agendado-rodando",)+c1,("velho-para-decisao",)+c2,("citado-existe",)+c3]
+
+def aud31(estado):
+    wf_dir = os.path.join(ROOT, ".github", "workflows")
+    agendados_parados, manuais, citados = [], [], []
+    if os.path.isdir(wf_dir):
+        for nome in sorted(os.listdir(wf_dir)):
+            if not nome.endswith((".yml", ".yaml")): continue
+            try: txt = open(os.path.join(wf_dir, nome), encoding="utf-8", errors="replace").read()
+            except Exception: continue
+            for prog in re.findall(r"program/([A-Za-z0-9_.-]+\.py)", txt):
+                if not os.path.isfile(os.path.join(ROOT, "program", prog)):
+                    cit = f"{nome}:{prog}"
+                    if cit not in citados: citados.append(cit)
+            w = workflow("dragonfly", nome)
+            idade_dias = (w[1] / 1440) if w and w[1] is not None else None
+            if "schedule:" in txt and (idade_dias is None or idade_dias > 8):
+                agendados_parados.append(nome)
+            elif "schedule:" not in txt and nome.startswith("tmp-"):
+                manuais.append(nome)
+    return veredito_velho(agendados_parados, manuais, citados)
+
+def veredito_seo(arquivos, robots, links_quebrados):
+    faltam = [n for n, ok in arquivos.items() if not ok]
+    c1 = (False, "SEO arquivo nao abre: " + ",".join(faltam)) if faltam else \
+         (True, "sitemap, feed Atom, OAI e robots abrindo na central")
+    c2 = (True, "robots aponta o sitemap certo") if robots and "sitemap" in robots.lower() else \
+         ((False, "robots sem apontar sitemap") if robots else (None, "robots nao legivel"))
+    c3 = (False, "link SEO quebrado em pagina publicada: " + ",".join(links_quebrados)) if links_quebrados else \
+         (True, "link de sitemap, feed e OAI nas paginas resolvendo")
+    return [("seo-arquivos-abrem",)+c1,("robots-sitemap",)+c2,("link-seo-resolve",)+c3]
+
+def aud32(estado):
+    base = "https://andradepsa.github.io/dragonfly/"
+    arquivos = {}
+    for nome in ("sitemap.xml", "feed.xml", "oai.xml", "robots.txt"):
+        st, _, _ = http(base + nome, method="HEAD")
+        arquivos[nome] = (st == 200)
+    st, robots, _ = page(base + "robots.txt")
+    quebrados = []
+    for pagina in ("https://andradepsa.github.io/fly/stats.html", "https://andradepsa.github.io/fly/hd.html"):
+        st, txt, _ = page(pagina)
+        if st != 200: continue
+        for href in re.findall(r'href="([^"]*(?:sitemap|feed|oai)[^"]*)"', txt, re.I):
+            alvo = href if href.startswith("http") else urllib.request.urljoin(pagina, href)
+            if "pages" + ".dev" in alvo: continue  # nunca chamar Cloudflare
+            s2, _, _ = http(alvo, method="HEAD")
+            if s2 == 404: quebrados.append(f"{pagina} -> {alvo} 404")
+    return veredito_seo(arquivos, robots if st == 200 else "", quebrados)
+
+def veredito_rodape(stats, hd):
+    def confere(txt):
+        t = (txt or "").lower()
+        return all(x in t for x in ("orcid.org/0009-0007-6299-2008", "lattes", "andradepsa.github.io/matematico10"))
+    c1 = (True, "rodape stats ORCID, Lattes e Matematico 10 GitHub Pages") if confere(stats) else \
+         ((False, "rodape stats sem ORCID, Lattes ou Matematico 10 perene") if stats else (None, "stats nao legivel"))
+    c2 = (True, "rodape HD ORCID, Lattes e Matematico 10 GitHub Pages") if confere(hd) else \
+         ((False, "rodape HD sem ORCID, Lattes ou Matematico 10 perene") if hd else (None, "HD nao legivel"))
+    def rodape(txt):
+        t = (txt or "").lower(); i = t.rfind("<footer")
+        return t[i:] if i >= 0 else t
+    junto = rodape(stats) + rodape(hd)
+    sociais = [n for n in ("linkedin.com", "instagram.com", "facebook.com", "matematico10.com.br") if n in junto]
+    c3 = (False, "rede social ou endereco pago no rodape: " + ",".join(sociais)) if sociais else \
+         (True, "rodape sem rede social e sem endereco pago, so perene")
+    return [("rodape-stats-perene",)+c1,("rodape-hd-perene",)+c2,("sem-social-pago",)+c3]
+
+def aud33(estado):
+    _, stats, _ = page("https://andradepsa.github.io/fly/stats.html")
+    _, hd, _ = page("https://andradepsa.github.io/fly/hd.html")
+    return veredito_rodape(stats, hd)
+
+def veredito_unico(home, gerador, amostra_html):
+    h = (home or "").lower()
+    c1 = (True, "home da fly unica, com aviso no codigo para nao criar outra") if \
+         "pagina unica inicial" in h or "nao criar outra pagina inicial" in h else \
+         ((False, "home da fly sem aviso de pagina unica") if home else (None, "home nao legivel"))
+    g = (gerador or "").lower()
+    c2 = (True, "gerador da pagina padrao unico, com aviso no codigo") if \
+         "uma pagina padrao" in g else \
+         ((None, "aviso de padrao unico nao achado no gerador, conferir na mao") if gerador else (None, "gerador nao legivel"))
+    c3 = (True, "amostra no padrao unico, menu Home e Dragonfly no final") if \
+         amostra_html and "home" in amostra_html.lower() else \
+         ((False, "amostra fora do padrao unico") if amostra_html else (None, "amostra nao legivel"))
+    return [("home-unica-aviso",)+c1,("gerador-unico-aviso",)+c2,("amostra-padrao-unico",)+c3]
+
+def aud34(estado):
+    home = raw_text("fly", "index.html") or ""
+    gerador = ""
+    try: gerador = open(os.path.join(ROOT, "program", "generate_article.py"), encoding="utf-8", errors="replace").read()
+    except Exception: gerador = ""
+    _, html, st = sample_page()
+    return veredito_unico(home, gerador, html if st == 200 else "")
+
+
 AUDITORES = {1:aud1,2:aud2,3:aud3,4:aud4,5:aud5,6:aud6,7:aud7,8:aud8,9:aud9,10:aud10,
- 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21,22:aud22,23:aud23}
+ 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21,22:aud22,23:aud23,24:aud24,25:aud25,26:aud26,27:aud27,28:aud28,29:aud29,30:aud30,31:aud31,32:aud32,33:aud33,34:aud34}
 
 # ---------- motor: baseline, filtro, quarentena, relatorio ----------
 def assinatura(top, regra, prova):
@@ -756,14 +1282,14 @@ def suprimido(sup, sig):
 def rodar(estado):
     """Retorna (erros, quarentenas, resumo). Erro = conferencia False com prova."""
     erros, quar, resumo = [], [], {}
-    for top in list(range(1,20))+[21,22,23,20]:  # ordem 1 a 22; TOP 20 corrige antes do Auditor 20 vigiar
+    for top in [n for n in range(1,35) if n != 20]+[20]:  # ordem numerada; TOP 20 corrige antes do Auditor 20 vigiar todos
         try: checks = AUDITORES[top](estado)
         except Exception as e:
             checks = [("auditor-quebrou", None, f"excecao no Auditor {top}: {e}")]
         if len(checks) != 3:
             checks = (checks + [("conferencia-faltando", None, "menos de 3 conferencias")]*3)[:3]
         resumo[str(top)] = [v for _, v, _ in checks]
-        if top == 22:
+        if top == 23:
             _c = corretor_top20(estado)
             print(f"TOP20 corretor: {_c}")
             if all(v is True for _, v, _ in _c):
@@ -839,7 +1365,7 @@ def self_test():
     assert not doi_cortado('<a href="https://doi.org/10.1016/j.cell.2014.05.010">doi</a>.')
     assert not suprimido({"s": {}}, "s")
     assert suprimido({"s": {"motivo":"m","quem":"Paulo","quando":"2026-12-27"}}, "s")
-    assert set(AUDITORES) == set(range(1, 24))
+    assert set(AUDITORES) == set(range(1, 35))
     boa = {"article.json": 100, "article.pdf": 1000, "article.tex": 500, "index.html": 2000}
     url = "https://andradepsa.github.io/dragonfly-game/articles/x/"
     assert all(v is True for _, v, _ in veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url)]))
@@ -862,7 +1388,7 @@ def self_test():
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], ["titulo difere"], [])])[1][1] is False
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta duplicada: x"])])[2][1] is False
     assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta orfa: x"])])[2][1] is False
-    bom = {str(n): [True, True, None] for n in list(range(1,20))+[21,22,23]}
+    bom = {str(n): [True, True, None] for n in [n for n in range(1,35) if n != 20]}
     assert all(v is True for _, v, _ in veredito_auditores(bom))
     assert veredito_auditores({k: v for k, v in bom.items() if k != "7"})[0][1] is False
     assert veredito_auditores(dict(bom, **{"3": [None, None, None]}))[1][1] is False
@@ -895,6 +1421,51 @@ def self_test():
     assert veredito_codigos({"A": _u}, {"A": {"url": _u}}, [{"code": "A", "url": _u + "y/"}])[2][1] is False
     assert veredito_codigos({"ABC123456789": _u}, {"ABC123456789": {"code": "OUTRO1234567", "discipline": "Game", "url": _u}}, [])[0][1] is False
     assert veredito_codigos({"ABC123456789": _u}, {"ABC123456789": {"code": "ABC123456789", "discipline": "History", "url": _u}}, [])[0][1] is False
+
+    # nivel administrador 24 a 34: bom passa, ruim barra, sem prova quarentena
+    _ib = {n: [] for n, _ in DISC}; _ib["Game"] = ["paper-bom.json"]
+    assert all(v is True for _, v, _ in veredito_fila(_ib))
+    assert veredito_fila(dict(_ib, Game=["Nome Ruim.json"]))[1][1] is False
+    assert veredito_fila(dict(_ib, Game=["x.json"] * 501))[2][1] is False
+    assert veredito_fila({})[0][1] is None
+    assert all(v is True for _, v, _ in veredito_documentacao("Auditor 34", "TOP 34", "ate 34", 34))
+    assert veredito_documentacao("Auditor 23", "TOP 34", "ate 34", 34)[0][1] is False
+    assert veredito_documentacao("", "TOP 34", "ate 34", 34)[0][1] is None
+    assert all(v is True for _, v, _ in veredito_cache(["max-age=600", "max-age=300"], "sem nuvem", "public, max-age=600"))
+    assert veredito_cache(["max-age=600 max-age=300"], "https://x.pages" + ".dev/", "max-age=600")[1][1] is False
+    assert veredito_cache([None], "sem nuvem", "")[0][1] is None
+    assert all(v is True for _, v, _ in veredito_temas(["a", "b"], ["Tema um", "Outro tema"], 1500, 2))
+    assert veredito_temas(["a", "a"], ["Tema um"], 1500, 2)[0][1] is False
+    assert veredito_temas(["a"], ["Tema um", "Tema um"], 1500, 2)[1][1] is False
+    assert veredito_temas(["a"], ["Tema um"], 2500, 2)[2][1] is False
+    _by = {n: 1000 for n, _ in DISC}
+    assert all(v is True for _, v, _ in veredito_equilibrio(_by, []))
+    assert veredito_equilibrio(dict(_by, Game=0), [])[0][1] is False
+    assert veredito_equilibrio(dict(_by, Biology=4000), [])[1][1] is False
+    assert veredito_equilibrio(_by, ["Game: url"])[2][1] is False
+    assert all(v is True for _, v, _ in veredito_chave([("CHAVE_A", 10)], True, []))
+    assert veredito_chave(None, True, [])[0][1] is None
+    assert veredito_chave([("CHAVE_A", 400)], True, [])[0][1] is False
+    assert veredito_chave([("CHAVE_A", 10)], True, ["program/x.py"])[2][1] is False
+    assert all(v is True for _, v, _ in veredito_limite(4000, 800, ["built"]))
+    assert veredito_limite(50, 800, ["built"])[0][1] is False
+    assert veredito_limite(4000, 990, ["built"])[1][1] is False
+    assert veredito_limite(None, None, [])[0][1] is None
+    assert all(v is True for _, v, _ in veredito_velho([], [], []))
+    assert veredito_velho(["x.yml"], [], [])[0][1] is False
+    assert veredito_velho([], ["tmp-x.yml"], [])[1][1] is None
+    assert veredito_velho([], [], ["x.yml:sumiu.py"])[2][1] is False
+    _seo = {"sitemap.xml": True, "feed.xml": True, "oai.xml": True, "robots.txt": True}
+    assert all(v is True for _, v, _ in veredito_seo(_seo, "Sitemap: x", []))
+    assert veredito_seo(dict(_seo, **{"feed.xml": False}), "Sitemap: x", [])[0][1] is False
+    assert veredito_seo(_seo, "Sitemap: x", ["stats -> feed 404"])[2][1] is False
+    _rod = "orcid.org/0009-0007-6299-2008 lattes andradepsa.github.io/MATEMATICO10"
+    assert all(v is True for _, v, _ in veredito_rodape(_rod, _rod))
+    assert veredito_rodape("sem rodape", _rod)[0][1] is False
+    assert veredito_rodape(_rod + " linkedin.com", _rod)[2][1] is False
+    assert all(v is True for _, v, _ in veredito_unico("pagina unica inicial", "uma pagina padrao", "Home"))
+    assert veredito_unico("home qualquer", "uma pagina padrao", "Home")[0][1] is False
+    assert veredito_unico("", "", "")[0][1] is None
     print("self-test OK: bom passa, ruim barra, repetido nao duplica, DOI cortado pega, calar so com motivo")
     return 0
 

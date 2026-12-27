@@ -1,4 +1,19 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/generate_projects.py | TOP 15 pagina central | Auditor confere pelo TOP
+# Resumo: gera lista de projetos e disciplinas.
+# Partes e funcoes, linha exata:
+#   sem funcao no topo, script direto
+# Entrada: projects.json.
+# Saida: paginas de projeto.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Generate one THIN project/repository per discipline (13 + Game = 14) under
 projects/: own articles/inbox/registry only (about 1 GB), NO program copies.
 SINGLE PATTERN (Paulo 2026-12-20): all logic lives in the central pattern;

@@ -20,6 +20,59 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 46 | dragonfly/program/central_codes.py | TOP 4 e 23 | estado: usado
+# Resumo: registra codigo de atividades e papers
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/central_codes.py#P01-url-paper | parte url_paper | linha 0099
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P02-codigo | parte codigo | linha 0107
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P03-eh-atividade | parte eh_atividade | linha 0114
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P04-atividades | parte atividades | linha 0118
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P05-papers | parte papers | linha 0125
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P06-cadastrar | parte cadastrar | linha 0144
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P07-main | parte main | linha 0167
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/central_codes.py#P08-main | parte main | linha 0199
+#   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Sentinela dos codigos: Central de Estudos + papers Dragonfly.
 
 Um programa so, rodando a cada 5 minutos (Paulo 2026-12-21):
@@ -42,6 +95,7 @@ A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 BASE = "https://www.matematico10.com.br/projetos/B/"
 SITEMAP = "https://www.matematico10.com.br/sitemap.xml"
 DISC = {"Mathematics":"mathematics","Portuguese":"portuguese","English":"english","Chemistry":"chemistry","Physics":"physics","History":"history","Geography":"geography","Biology":"biology","Philosophy":"philosophy","Sociology":"sociology","Literature":"literature","General Knowledge":"general-knowledge","Computer Science":"computer-science","Game":"game"}
+# INDICE-MARCA dragonfly/program/central_codes.py#P01-url-paper
 def url_paper(d, slug):
     pdf = str(d.get("pdf_url") or "")
     if "/articles/" in pdf: return pdf.split("/article.pdf")[0] + "/"
@@ -49,21 +103,25 @@ def url_paper(d, slug):
     return f"https://andradepsa.github.io/dragonfly-{m}/articles/{slug}/" if m else ""
 ROOT = Path(__file__).resolve().parent.parent
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P02-codigo
 def codigo(url):
     n = int.from_bytes(hashlib.sha256(url.encode()).digest()[:8], "big"); s = ""
     for _ in range(12):
         s = A[n % 62] + s; n //= 62
     return "Dragonfly-" + s
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P03-eh-atividade
 def eh_atividade(slug):
     return (slug.startswith("trilha-") or slug.endswith("-no-enem")) and "/" not in slug
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P04-atividades
 def atividades():
     req = urllib.request.Request(SITEMAP, headers={"User-Agent": "Mozilla/5.0"})
     xml = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
     urls = sorted(set(re.findall(r"<loc>(" + re.escape(BASE) + r"[^<]+)</loc>", xml)))
     return [u for u in urls if eh_atividade(u[len(BASE):].strip("/"))]
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P05-papers
 def papers():
     """(codigo, url_central, titulo, disciplina) de cada JSON em data/."""
     out = []
@@ -82,6 +140,7 @@ def papers():
                     d.get("discipline") or ""))
     return out
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P06-cadastrar
 def cadastrar(rmap, amap, cod, url, titulo, disciplina, erros):
     """Cadastra se falta; se ja esta certo, nao mexe; se esta errado, erro."""
     k = cod[10:] if cod.startswith("Dragonfly-") else cod
@@ -104,6 +163,7 @@ def cadastrar(rmap, amap, cod, url, titulo, disciplina, erros):
                         "discipline": disciplina, "url": url})
     return "novo"
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P07-main
 def main():
     limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else 0
     check = "--check" in sys.argv
@@ -135,5 +195,6 @@ def main():
     # dos corretos nem o commit dos mapas.
     return 0
 
+# INDICE-MARCA dragonfly/program/central_codes.py#P08-main
 if __name__ == "__main__":
     sys.exit(main())

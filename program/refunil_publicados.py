@@ -19,6 +19,53 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 76 | dragonfly/program/refunil_publicados.py | reenvio desativado | estado: desativado, nao religar sem ordem
+# Resumo: reenvio publicados lote 1000 anti-loop
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P01-similarity-errors | parte similarity_errors | linha 0101
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P02-fetch | parte fetch | linha 0127
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P03-aviso-html | parte aviso_html | linha 0132
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P04-artefatos-erros | parte artefatos_erros | linha 0146
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P05-aplicar-local | parte aplicar_local | linha 0168
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P06-main | parte main | linha 0248
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P07-main | parte main | linha 0403
+#   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Refunil de papers ja publicados (Paulo, 2026-12-26 10:33).
 
 Programa unico das tres contas: nao para producao, nao mexe home fly,
@@ -50,6 +97,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from pre_test_article import validate, fingerprint, normalize_fingerprint
 from common import norm, sim
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P01-similarity-errors
 def similarity_errors(a, anteriores):
     # mesma regra do publish_batch (TOP 17 tema): titulo >=40% ou
     # resumo >=0.50 contra publicado antes; serie repetida idem.
@@ -75,10 +123,12 @@ def similarity_errors(a, anteriores):
     # num repo com milhares (ex.: "The most...", "Heart rate...").
     return erros
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P02-fetch
 def fetch(url):
     with urllib.request.urlopen(url, timeout=60) as r:
         return json.load(r)
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P03-aviso-html
 def aviso_html(r):
     code = html.escape(str(r.get("code") or ""))
     slug = html.escape(r["slug"])
@@ -92,6 +142,7 @@ def aviso_html(r):
             "resolve to this notice instead of a broken link.</p>"
             "</body></html>\n")
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P04-artefatos-erros
 def artefatos_erros(root, a, full):
     # CORRECAO: aprovado exige pagina/PDF/LaTeX/codigo integros, nao
     # so article.json valido.
@@ -113,6 +164,7 @@ def artefatos_erros(root, a, full):
         erros.append("article.tex ausente/vazio")
     return erros
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P05-aplicar-local
 def aplicar_local(root, repo, resultado, estado, novos=()):
     aprovados = {r["slug"] for r in resultado if r["veredito"] == "aprovado"}
     barrados = [r for r in resultado if r["veredito"] == "barrado"]
@@ -192,6 +244,7 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
     return {"registry_antes": antes, "registry_depois": len(reg.get("articles", {})),
             "removidos": removidos}
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P06-main
 def main():
     # Interface do workflow central: --limite N --sem-loop, rodando na
     # raiz do checkout da disciplina (lista/estado NESTE repo, nunca
@@ -346,5 +399,6 @@ def main():
                                  "aviso": "sem --local: nada apagado, lista gravada"}
     print(json.dumps(relatorio, ensure_ascii=False, indent=1))
 
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P07-main
 if __name__ == "__main__":
     main()

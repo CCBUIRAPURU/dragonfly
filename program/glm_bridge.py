@@ -28,6 +28,107 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 64 | dragonfly/program/glm_bridge.py | TOP 31 velho | estado: pausado, nao usar nos papers
+# Resumo: ponte GLM antiga
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P01-ensure-dirs | parte ensure_dirs | linha 0175
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P02-extract-json | parte extract_json | linha 0180
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P03-normalize | parte normalize | linha 0200
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P04-target-root | parte target_root | linha 0212
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P05-ledger-load | parte ledger_load | linha 0222
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P06-ledger-save | parte ledger_save | linha 0227
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P07-fix-prompt | parte fix_prompt | linha 0231
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P08-process-article | parte process_article | linha 0238
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P09-push-allowed | parte _push_allowed | linha 0277
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P10-publish-roots | parte publish_roots | linha 0286
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P11-process-inbox | parte process_inbox | linha 0337
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P12-build-prompt | parte build_prompt | linha 0371
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P13-glm-api | parte glm_api | linha 0415
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P14-produce | parte produce | linha 0435
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P15-main | parte main | linha 0464
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P16-main | parte main | linha 0488
+#   entrada: pedido GLM | saida: resposta GLM | quem chama: ninguem em producao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly GLM bridge: GLM produces, the line does everything else.
 
 No Muse in the loop, no rework, no paid API. Two ways in, same gates:
@@ -70,10 +171,12 @@ ALIASES={"Matemática":"Mathematics","Português":"Portuguese","Inglês":"Englis
 "Filosofia":"Philosophy","Sociologia":"Sociology","Literatura":"Literature",
 "Conhecimentos Gerais":"General Knowledge","Informática":"Computer Science","Game":"Game"}
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P01-ensure-dirs
 def ensure_dirs(inbox=INBOX):
     for sub in ("rejected","prompts"):
         (inbox/sub).mkdir(parents=True,exist_ok=True)
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P02-extract-json
 def extract_json(text):
     """Accept raw JSON, ```json fences, or prose around one JSON object."""
     text=re.sub(r"```(?:json)?","",text)
@@ -93,6 +196,7 @@ def extract_json(text):
             if depth==0: return json.loads(text[start:i+1])
     raise ValueError("unbalanced JSON object")
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P03-normalize
 def normalize(a):
     """Fill ONLY fixed metadata; never invent article content."""
     a=dict(a)
@@ -104,6 +208,7 @@ def normalize(a):
         a["published_at"]=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     return a
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P04-target-root
 def target_root(discipline):
     """Central folder routes to the discipline project; a discipline project
     (single-discipline config) publishes into itself."""
@@ -113,19 +218,23 @@ def target_root(discipline):
             return R/"projects"/p["repository"]
     return None  # never fall back to central: a paper belongs to its discipline
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P05-ledger-load
 def ledger_load(inbox):
     f=inbox/"ledger.json"
     try: return json.loads(f.read_text(encoding="utf-8"))
     except Exception: return {}
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P06-ledger-save
 def ledger_save(inbox,led):
     (inbox/"ledger.json").write_text(json.dumps(led,ensure_ascii=False,indent=2),encoding="utf-8")
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P07-fix-prompt
 def fix_prompt(errors,quality):
     return ("Fix this Dragonfly article JSON. Return ONLY the corrected complete JSON, "
             "no prose, no code fence. Problems to fix:\n- "+"\n- ".join(errors)+
             f"\nContent quality: {quality['score']}/100 (minimum 85, every criterion >=80% of its max; "
             f"weak: {', '.join(quality['weak_criteria']) or 'none'}). Keep 4,900-8,600 words, English only.")
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P08-process-article
 def process_article(a,source_name,inbox=INBOX,publish=False,git_push=False,target_override=None):
     a=normalize(a)
     errors=validate(a); q=quality_report(a)
@@ -164,6 +273,7 @@ def process_article(a,source_name,inbox=INBOX,publish=False,git_push=False,targe
         publish_roots([root],git_push,[report])
     return report
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P09-push-allowed
 def _push_allowed(root):
     """GitHub safety: >=10 min between pushes per repo (max 6/hour)."""
     stamp=(root/".git"/"dragonfly-last-push") if (root/".git").exists() else (root/".dragonfly-last-push")
@@ -172,6 +282,7 @@ def _push_allowed(root):
     except Exception: last=0
     return (time.time()-last>=wait),stamp
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P10-publish-roots
 def publish_roots(roots,git_push=False,reports=None):
     """Publish ONCE per discipline root: up to 500 articles = 1 batch =
     1 commit/push. Never one push per article (GitHub limit safety)."""
@@ -222,6 +333,7 @@ def publish_roots(roots,git_push=False,reports=None):
                 report["status"]="published" if report.get("slug") in approved and _live else "approved_not_published"
     return out
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P11-process-inbox
 def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None):
     ensure_dirs(inbox); led=ledger_load(inbox); results=[]
     for f in sorted(inbox.iterdir()):
@@ -255,6 +367,7 @@ def process_inbox(inbox=INBOX,publish=False,git_push=False,target_override=None)
     ledger_save(inbox,led)
     return results
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P12-build-prompt
 def build_prompt(discipline,topic,bncc="",article_type="review"):
     discipline=ALIASES.get(discipline,discipline)
     secs=" > ".join(expected_sections(article_type))
@@ -298,6 +411,7 @@ Hard rules (automatic pre-test + quality checker reject anything else):
   besides); write clearly; title and abstract must match the content; citations
   precise (every [n] points to a real, non-duplicated reference, no future dates)."""
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P13-glm-api
 def glm_api(prompt):
     """Free GLM Flash via api.z.ai (OpenAI-compatible). Key from env only."""
     key=os.environ.get("ZAI_API_KEY") or os.environ.get("GLM_API_KEY")
@@ -317,6 +431,7 @@ def glm_api(prompt):
             raise
     return None
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P14-produce
 def produce(topics,inbox=INBOX,publish=False,git_push=False):
     ensure_dirs(inbox); results=[]
     for t in topics:
@@ -345,6 +460,7 @@ def produce(topics,inbox=INBOX,publish=False,git_push=False):
         if roots: publish_roots(roots,git_push,results)
     return results
 
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P15-main
 def main():
     ap=argparse.ArgumentParser(description="Dragonfly GLM bridge (no Muse, no paid API)")
     ap.add_argument("--once",action="store_true",help="process glm-inbox/ once")
@@ -368,4 +484,5 @@ def main():
                 print(json.dumps(r,ensure_ascii=False),flush=True)
             time.sleep(max(5,args.watch))
     print(json.dumps(process_inbox(inbox,args.publish,args.git_push),ensure_ascii=False,indent=2))
+# INDICE-MARCA dragonfly/program/glm_bridge.py#P16-main
 if __name__=="__main__": main()

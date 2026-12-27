@@ -26,6 +26,95 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 88 | dragonfly/program/volume_flip.py | TOP 9 | estado: usado, virada real ainda nao ocorreu
+# Resumo: cria pasta nova e vira volume a 1 GB
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/volume_flip.py#P01-entries | parte entries | linha 0158
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P02-vol-num | parte vol_num | linha 0165
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P03-flip | parte flip | linha 0171
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P04-token | parte token | linha 0197
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P05-api | parte api | linha 0204
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P06-get-file | parte get_file | linha 0223
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P07-put-file | parte put_file | linha 0231
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P08-plan-files | parte plan_files | linha 0253
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P09-ensure-repo | parte ensure_repo | linha 0298
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P10-update-projects | parte update_projects | linha 0347
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P11-real-sizes | parte real_sizes | linha 0382
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P12-test | parte test | linha 0394
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P13-main | parte main | linha 0423
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/volume_flip.py#P14-main | parte main | linha 0454
+#   entrada: tamanho pasta ativa | saida: active novo e seguinte preparada | quem chama: volume-check.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly volume flip (Paulo 2026-12-24; correcao 2026-12-26 17:10
 America/Sao_Paulo, andradepsageral2@gmail.com).
 
@@ -65,17 +154,20 @@ CODES = {"Mathematics": "mat", "Portuguese": "por", "English": "eng",
          "General Knowledge": "gen", "Computer Science": "com", "Game": "gam"}
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P01-entries
 def entries(vol):
     yield "central", vol["central"]
     for name in sorted(vol["disciplines"]):
         yield name, vol["disciplines"][name]
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P02-vol-num
 def vol_num(repo):
     tail = repo.rsplit("-", 1)[-1]
     return int(tail) if tail.isdigit() else 1
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P03-flip
 def flip(vol, sizes):
     """Pure logic. sizes: repo -> bytes. Returns (new_vol, flips, missing)."""
     vol = copy.deepcopy(vol); flips = []; missing = []
@@ -101,12 +193,14 @@ def flip(vol, sizes):
     return vol, flips, missing
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P04-token
 def token():
     return (os.environ.get("DRAGONFLY_VOLUME_TOKEN")
             or os.environ.get("GH_TOKEN")
             or os.environ.get("CENTRAL_SYNC_TOKEN") or "")
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P05-api
 def api(method, path, body=None, tok=None):
     req = urllib.request.Request(
         "https://api.github.com" + path, method=method,
@@ -125,6 +219,7 @@ def api(method, path, body=None, tok=None):
             return e.code, {}
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P06-get-file
 def get_file(repo, path):
     status, resp = api("GET", f"/repos/{OWNER}/{repo}/contents/{path}")
     if status == 200 and resp.get("content") is not None:
@@ -132,6 +227,7 @@ def get_file(repo, path):
     return None
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P07-put-file
 def put_file(repo, path, content, overwrite=False):
     """Create only if missing (or overwrite=True for config identity)."""
     status, cur = api("GET", f"/repos/{OWNER}/{repo}/contents/{path}")
@@ -153,6 +249,7 @@ def put_file(repo, path, content, overwrite=False):
     return "gravado"
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P08-plan-files
 def plan_files(name, repo, volumes):
     """Pure plan of minimum files for a prepared volume (unit-tested)."""
     num = vol_num(repo)
@@ -197,6 +294,7 @@ def plan_files(name, repo, volumes):
     }
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P09-ensure-repo
 def ensure_repo(name, repo, volumes, create=True):
     """Create (if allowed) and prepare one volume. Idempotent."""
     if not token():
@@ -245,6 +343,7 @@ def ensure_repo(name, repo, volumes, create=True):
     return True
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P10-update-projects
 def update_projects(vol):
     """projects.json + central config.json projects include every volume."""
     projects_path = ROOT / "projects.json"
@@ -279,6 +378,7 @@ def update_projects(vol):
     return added
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P11-real-sizes
 def real_sizes(vol):
     sizes = {}
     for name, e in entries(vol):
@@ -290,6 +390,7 @@ def real_sizes(vol):
     return sizes
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P12-test
 def test():
     vol = json.loads((ROOT / "volumes.json").read_text())
     names = [n for n, _ in entries(vol)]
@@ -318,6 +419,7 @@ def test():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P13-main
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "--check"
     if mode == "--test":
@@ -348,5 +450,6 @@ def main():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/volume_flip.py#P14-main
 if __name__ == "__main__":
     raise SystemExit(main())

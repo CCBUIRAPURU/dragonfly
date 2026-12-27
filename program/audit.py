@@ -19,6 +19,47 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 44 | dragonfly/program/audit.py | TOP 31 velho | estado: velho, conferir uso antes de mexer
+# Resumo: auditoria antiga
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/audit.py#P01-check | parte check | linha 0075
+#   entrada: paginas e JSON | saida: relatorio | quem chama: check-central e tmp-audit
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/audit.py#P02-skip | parte skip | linha 0079
+#   entrada: paginas e JSON | saida: relatorio | quem chama: check-central e tmp-audit
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/audit.py#P03-h | parte h | linha 0082
+#   entrada: paginas e JSON | saida: relatorio | quem chama: check-central e tmp-audit
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/audit.py#P04-pcheck | parte pcheck | linha 0100
+#   entrada: paginas e JSON | saida: relatorio | quem chama: check-central e tmp-audit
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/audit.py#P05-listing-ok | parte _listing_ok | linha 0177
+#   entrada: paginas e JSON | saida: relatorio | quem chama: check-central e tmp-audit
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/audit.py#P06-seo-ok | parte _seo_ok | linha 0252
+#   entrada: paginas e JSON | saida: relatorio | quem chama: check-central e tmp-audit
+#   erro que pega: divergencia desta parte contra o esperado do TOP 31 velho, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly complete audit (read-only): central folder, 14 thin discipline
 projects on the single central pattern, standard page pattern, automatic publishing wiring,
 identifier registry integrity, archived articles, statistics wiring and
@@ -30,11 +71,14 @@ LaTeX -> PDF -> publishing test, minting nothing real) is program/tests.py.
 import json, pathlib, hashlib, sys, re
 R = pathlib.Path(__file__).resolve().parent.parent
 ok = tot = skipped = 0
+# INDICE-MARCA dragonfly/program/audit.py#P01-check
 def check(name, cond, detail=""):
     global ok, tot; tot += 1; ok += bool(cond)
     print(("OK   " if cond else "FAIL ") + name + (f" — {detail}" if detail and not cond else ""))
+# INDICE-MARCA dragonfly/program/audit.py#P02-skip
 def skip(name, why):
     global skipped; skipped += 1; print(f"SKIP {name} — {why}")
+# INDICE-MARCA dragonfly/program/audit.py#P03-h
 def h(p): return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else ""
 cfg = json.loads((R/"config.json").read_text(encoding="utf-8"))
 projects = json.loads((R/"projects.json").read_text(encoding="utf-8"))
@@ -52,6 +96,7 @@ caller=(R/"pattern/discipline-caller.yml").read_text(encoding="utf-8")
 # repos are separate) — not an error. Discipline-project checks SKIP with
 # a clear note; full local tree runs everything at full rigor.
 HAS_PROJECTS=bool(projects) and all((R/"projects"/x["repository"]/"index.html").exists() for x in projects)
+# INDICE-MARCA dragonfly/program/audit.py#P04-pcheck
 def pcheck(name, cond, detail=""):
     if HAS_PROJECTS: check(name, cond(), detail)
     else: skip(name, "projects/ absent in central clone (14 discipline repos are separate); run in the full local tree for this check")
@@ -128,6 +173,7 @@ check("central home: original, sources/statistics/organograma as subpage links o
       'href="organograma.html">Organization chart' in idx and
       'id="theoretical-base-sources"' not in idx and "Nature Portfolio" not in idx)
 src = json.loads((R/"theoretical-base-sources.json").read_text(encoding="utf-8"))
+# INDICE-MARCA dragonfly/program/audit.py#P05-listing-ok
 def _listing_ok(root,total,page_size=100):
     if not (root/"articles-index.json").exists() or not (root/"articles/index.html").exists(): return False
     m=json.loads((root/"articles-index.json").read_text(encoding="utf-8"))
@@ -202,6 +248,7 @@ check("theoretical base: 85 sources, 14 discipline bases",
 _seo_files=[R/f for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
 if HAS_PROJECTS: _seo_files+=[R/"projects"/x["repository"]/f for x in projects for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
 # paper SEO injected server-side by Worker from JSON (checked below)
+# INDICE-MARCA dragonfly/program/audit.py#P06-seo-ok
 def _seo_ok(t):
     return all(x in t for x in ["<title>",'name="description"','rel="canonical"',
       'name="robots" content="index,follow,max-image-preview:large',

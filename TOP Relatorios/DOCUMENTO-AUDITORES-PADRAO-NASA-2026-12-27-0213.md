@@ -1392,3 +1392,61 @@ categoria com numero novo, nunca troca numero, secao detalhada no fim do
 README com dia, hora e quem fez, organograma mostra e busca o indice.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 31. Indice com marca unica em cada programa, 2026-12-27 09:53 America/Sao_Paulo
+
+Ordem de Paulo: no topo de cada programa um indice, e na parte do
+codigo uma identificacao que leva do indice direto para aquela parte.
+Padrao para todo o projeto, TOP, AUX e Auditor. Melhorar a ideia:
+marca unica buscavel, linha, entrada, saida, quem chama, erro, teste,
+dependencia, proibicao e volta atras, com conferencia automatica do
+indice contra o codigo. Planejamento escrito primeiro neste documento
+existente, melhoria recursiva, depois codigo um por vez, teste nos
+dois sentidos, subir e provar. Sem chamar Cloudflare, cota de 100 mil
+intacta. Producao sem parar. PORTO SEGURO intocavel, excecao declarada.
+
+Desenho da marca: cada parte do codigo ganha marca unica no formato
+INDICE-MARCA repo/caminho#Pnn-nome-da-parte, por exemplo
+INDICE-MARCA dragonfly/program/common.py#P01-norm. A mesma marca
+aparece duas vezes e so duas: uma na entrada do indice no topo do
+arquivo, com linha exata da parte, entrada, saida, quem chama, erro
+que pega, teste, dependencia, proibicao Cloudflare e volta atras; e
+outra em comentario colado imediatamente acima da parte no codigo.
+Buscar a marca no arquivo leva do indice direto a parte e da parte de
+volta ao indice. Parte e funcao, classe, guarda main, funcao JS ou
+job de workflow. Arquivo sem parte nomeada ganha parte unica P01 com
+marca no comeco do corpo. Numero Pnn nunca troca; parte nova entra
+no fim com numero novo, parte apagada deixa buraco declarado.
+
+Conferencia automatica indice contra codigo, programa novo
+program/conferir_indice_marcas.py no repo central, AUX novo no fim da
+tabela da fonte unica, chamado pelo Auditor 35: marca do indice sem
+par no codigo reprova, marca no codigo sem entrada no indice reprova,
+marca duplicada reprova, linha do indice diferente da linha real da
+parte reprova, parte sem marca reprova, arquivo de programa sem
+indice reprova, excecao so PORTO SEGURO e vendor declarados. Bom
+passa e ruim barra no teste nos dois sentidos, com marca removida,
+linha trocada e marca duplicada injetadas em copia de teste.
+
+Melhoria recursiva do planejamento, rodada 1: risco de marca virar
+texto solto que apodrece, corrigido com conferencia automatica toda
+rodada do Auditor 35; risco de linha mudar e indice mentir, corrigido
+conferindo linha real e regenerando indice a partir das partes reais;
+risco de comentario quebrar YAML, JS ou Python, corrigido usando
+comentario da linguagem de cada arquivo e compilando tudo depois;
+risco de mexer em programa que funciona, corrigido so comentario no
+topo e acima da parte, nenhuma linha de codigo alterada, prova por
+comparacao removendo comentarios; risco de gastar cota Cloudflare,
+corrigido nenhuma chamada, so arquivo no GitHub; risco de marca
+igual em repos diferentes, corrigido marca com repo e caminho.
+
+Rodada 2, verificacao do planejamento: marca unica buscavel com par
+indice e parte, linha exata conferida, entrada saida quem chama erro
+teste dependencia proibicao volta atras em cada entrada, conferencia
+automatica reprova divergencia, excecao PORTO SEGURO declarada,
+producao intacta, teste bom passa ruim barra, prova ao vivo depois
+de subir. Nenhum furo novo conhecido nesta rodada. Zero furo
+conhecido nao e risco zero: IA que apagar a conferencia automatica
+volta a deixar indice apodrecer, Auditor 35 pega conferencia sumida.
+
+Quem fez: andradepsageral2@gmail.com.

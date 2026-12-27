@@ -15,15 +15,40 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 66 | dragonfly/program/import_central.py | TOP 5 e 14 | estado: usado
+# Resumo: importa papers das disciplinas para central
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/import_central.py#P01-get | parte get | linha 0045
+#   entrada: papers disciplina | saida: central atualizada | quem chama: check-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/import_central.py#P02-main | parte main | linha 0052
+#   entrada: papers disciplina | saida: central atualizada | quem chama: check-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/import_central.py#P03-main | parte main | linha 0078
+#   entrada: papers disciplina | saida: central atualizada | quem chama: check-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 import json, urllib.request
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
+# INDICE-MARCA dragonfly/program/import_central.py#P01-get
 def get(u):
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent":"Mozilla"}), timeout=30) as r:
             return json.loads(r.read().decode("utf-8"))
     except Exception:
         return None
+# INDICE-MARCA dragonfly/program/import_central.py#P02-main
 def main():
     projects = get("https://andradepsa.github.io/fly/projects.json") or []
     data = R / "data"; data.mkdir(exist_ok=True)
@@ -49,4 +74,5 @@ def main():
             imported.append(slug)
     (R / "central-quarantine.json").write_text(json.dumps(quarantine, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"imported={len(imported)} quarantine={len(quarantine)}")
+# INDICE-MARCA dragonfly/program/import_central.py#P03-main
 if __name__ == "__main__": main()

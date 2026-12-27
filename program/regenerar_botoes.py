@@ -14,12 +14,24 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 77 | dragonfly/program/regenerar_botoes.py | TOP 18 apoio | estado: pontual, provavel velho apos TOP 18
+# Resumo: regenera botoes PDF e LaTeX diretos
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/regenerar_botoes.py#P01-fix-doi-links | parte fix_doi_links | linha 0035
+#   entrada: paginas velhas | saida: botoes corrigidos | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18 apoio, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Regenera botoes/codigo nas paginas antigas (Paulo 2026-12-25 01:27).
 Mesma saida do gerador corrigido: PDF/LaTeX direto article.pdf/article.tex
 com download, codigo identificador para a pagina do paper na disciplina.
 Corrige tambem link DOI cortado (2026-12-25 20:00). Nao recompila PDF/LaTeX, nao muda padrao nem codigo."""
 import pathlib, re, sys
 
+# INDICE-MARCA dragonfly/program/regenerar_botoes.py#P01-fix-doi-links
 def fix_doi_links(s):
     # DOI cortado pelo TOP2 antigo: resto fora do link. Link inteiro.
     def _m(m):

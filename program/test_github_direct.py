@@ -15,6 +15,29 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 82 | dragonfly/program/test_github_direct.py | teste PORTO SEGURO | estado: teste
+# Resumo: teste envio com login
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/test_github_direct.py#P01-resp | parte Resp | linha 0090
+#   entrada: caso falso | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste PORTO SEGURO, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/test_github_direct.py#P02-fake-open | parte fake_open | linha 0099
+#   entrada: caso falso | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste PORTO SEGURO, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/test_github_direct.py#P03-fake-open2 | parte fake_open2 | linha 0111
+#   entrada: caso falso | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste PORTO SEGURO, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 import io, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from github_direct import (resolve, register, submit, validate_article,
@@ -63,6 +86,7 @@ tok3, _ = get_token(env={}, runner=lambda: type("R", (), {
 assert tok3 is None
 
 # auth-check com API falsa: mostra login, nunca token
+# INDICE-MARCA dragonfly/program/test_github_direct.py#P01-resp
 class Resp:
     status = 200
     def __init__(self, data): self.data = data
@@ -71,6 +95,7 @@ class Resp:
     def __exit__(self, *a): return False
 
 seen = {}
+# INDICE-MARCA dragonfly/program/test_github_direct.py#P02-fake-open
 def fake_open(req, timeout=0):
     seen["auth"] = req.headers.get("Authorization", "")
     return Resp({"login": "andradepsa"})
@@ -82,6 +107,7 @@ assert fake not in json.dumps(out)
 # Envio com token: GET 404 depois PUT, sem gh, sem login
 import urllib.error
 calls = []
+# INDICE-MARCA dragonfly/program/test_github_direct.py#P03-fake-open2
 def fake_open2(req, timeout=0):
     calls.append(req.method)
     if req.method == "GET":

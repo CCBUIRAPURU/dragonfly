@@ -16,6 +16,35 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 78 | dragonfly/program/regenerar_top2.py | TOP 2 e 18 | estado: pontual
+# Resumo: regenera paginas padrao TOP 2 e DOI
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P01-fix-doi-links | parte fix_doi_links | linha 0065
+#   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P02-transform | parte transform | linha 0074
+#   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P03-check | parte check | linha 0156
+#   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P04-main | parte main | linha 0183
+#   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Regenera paginas antigas no padrao TOP 2 novo (Paulo, 2026-12-25 09:14).
 Preserva head/SEO, corpo do artigo, codigo, PDF e LaTeX.
 Troca so a casca: menu superior so Home centralizado, botoes diretos,
@@ -32,6 +61,7 @@ TOPMENU = ('<nav class="topmenu" aria-label="Menu superior Dragonfly">'
            '<a href="https://andradepsa.github.io/fly/">Home</a></div></nav>')
 
 
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P01-fix-doi-links
 def fix_doi_links(s):
     # DOI cortado pelo TOP2 antigo: resto do DOI ficou fora do link.
     # Regra TOP2 corrigida: link inteiro, para em espaco ou <.
@@ -40,6 +70,7 @@ def fix_doi_links(s):
         return f'<a href="{url}"{m.group(2)}>{url}</a>'
     return re.sub(r'<a href="(https://doi\.org/[^"]+)"([^>]*)>\1</a>([A-Za-z0-9][A-Za-z0-9._\-/()]*[A-Za-z0-9)])',_m,s)
 
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P02-transform
 def transform(s, repo, slug, style):
     if 'data-top2=' in s:
         fixed=fix_doi_links(s)
@@ -121,6 +152,7 @@ def transform(s, repo, slug, style):
     )
     return head + new_body
 
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P03-check
 def check(old, new, repo, slug):
     errs = []
     code = re.search(r'Dragonfly-[A-Za-z0-9]{12}', old).group(0)
@@ -147,6 +179,7 @@ def check(old, new, repo, slug):
         errs.append('travessao')
     return errs
 
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P04-main
 if __name__ == '__main__':
     repo, root, style_file = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3]
     style = pathlib.Path(style_file).read_text(encoding='utf-8')

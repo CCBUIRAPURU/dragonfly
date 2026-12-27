@@ -241,6 +241,521 @@
 #   teste: self_test corrigir_mapas bom, repetido e desconhecido | dependencia: mapas no checkout
 #   Cloudflare: proibido chamar | volta atras: mapas pelo Git, mesmo identificador sempre
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 45 | dragonfly/program/auditoria_top.py | Auditores 1 a 35 | estado: usado, sem chamar Cloudflare
+# Resumo: programa unico dos Auditores, 3 conferencias cada
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P01-http | parte http | linha 0787
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P02-api | parte api | linha 0808
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P03-raw | parte raw | linha 0815
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P04-page | parte page | linha 0822
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P05-raw-text | parte raw_text | linha 0827
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P06-cache-control | parte cache_control | linha 0832
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P07-parse-dt | parte parse_dt | linha 0843
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P08-age-min | parte age_min | linha 0848
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P09-workflow | parte workflow | linha 0853
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P10-wf-check | parte wf_check | linha 0863
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P11-arquivo | parte arquivo | linha 0874
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P12-pagina-check | parte pagina_check | linha 0884
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P13-indice | parte indice | linha 0893
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P14-amostra | parte amostra | linha 0902
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P15-slug-repo | parte slug_repo | linha 0907
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P16-paper-url | parte paper_url | linha 0913
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P17-mapa-codigos | parte mapa_codigos | linha 0918
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P18-publish-disciplinas | parte publish_disciplinas | linha 0933
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P19-falhas-publicacao | parte falhas_publicacao | linha 0941
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P20-inbox | parte inbox | linha 0949
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P21-relatorios-disciplina | parte relatorios_disciplina | linha 0964
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P22-doi-cortado | parte doi_cortado | linha 0972
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P23-sample-page | parte sample_page | linha 0976
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P24-aud1 | parte aud1 | linha 0985
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P25-aud2 | parte aud2 | linha 0997
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P26-aud3 | parte aud3 | linha 1017
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P27-aud4 | parte aud4 | linha 1035
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P28-aud5 | parte aud5 | linha 1051
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P29-aud6 | parte aud6 | linha 1071
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P30-aud7 | parte aud7 | linha 1082
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P31-aud8 | parte aud8 | linha 1104
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P32-aud9 | parte aud9 | linha 1120
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P33-aud10 | parte aud10 | linha 1146
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P34-aud11 | parte aud11 | linha 1156
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P35-aud12 | parte aud12 | linha 1165
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P36-aud13 | parte aud13 | linha 1186
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P37-aud14 | parte aud14 | linha 1199
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P38-aud15 | parte aud15 | linha 1209
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P39-aud16 | parte aud16 | linha 1227
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P40-aud17 | parte aud17 | linha 1239
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P41-aud18 | parte aud18 | linha 1256
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P42-veredito-pastas | parte veredito_pastas | linha 1268
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P43-norm | parte _norm | linha 1307
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P44-aud19 | parte aud19 | linha 1314
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P45-veredito-auditores | parte veredito_auditores | linha 1368
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P46-aud20 | parte aud20 | linha 1389
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P47-corrigir-mapas | parte corrigir_mapas | linha 1397
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P48-corretor-top20 | parte corretor_top20 | linha 1415
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P49-nucleos-pagina | parte nucleos_pagina | linha 1450
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P50-aud21 | parte aud21 | linha 1466
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P51-veredito-stats | parte veredito_stats | linha 1494
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P52-aud22 | parte aud22 | linha 1504
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P53-veredito-codigos | parte veredito_codigos | linha 1519
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P54-aud23 | parte aud23 | linha 1551
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P55-veredito-fila | parte veredito_fila | linha 1569
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P56-aud24 | parte aud24 | linha 1587
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P57-veredito-documentacao | parte veredito_documentacao | linha 1591
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P58-aud25 | parte aud25 | linha 1602
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P59-veredito-cache | parte veredito_cache | linha 1618
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P60-aud26 | parte aud26 | linha 1638
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P61-veredito-temas | parte veredito_temas | linha 1647
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P62-aud27 | parte aud27 | linha 1673
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P63-veredito-equilibrio | parte veredito_equilibrio | linha 1685
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P64-aud28 | parte aud28 | linha 1700
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P65-veredito-chave | parte veredito_chave | linha 1705
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P66-aud29 | parte aud29 | linha 1721
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P67-veredito-limite | parte veredito_limite | linha 1739
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P68-aud30 | parte aud30 | linha 1755
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P69-veredito-velho | parte veredito_velho | linha 1768
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P70-aud31 | parte aud31 | linha 1778
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P71-veredito-seo | parte veredito_seo | linha 1799
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P72-aud32 | parte aud32 | linha 1810
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P73-veredito-rodape | parte veredito_rodape | linha 1829
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P74-aud33 | parte aud33 | linha 1847
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P75-veredito-unico | parte veredito_unico | linha 1853
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P76-aud34 | parte aud34 | linha 1868
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P77-veredito-indices | parte veredito_indices | linha 1879
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P78-aud35 | parte aud35 | linha 1886
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P79-assinatura | parte assinatura | linha 1917
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P80-carregar-json | parte carregar_json | linha 1922
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P81-suprimido | parte suprimido | linha 1928
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P82-rodar | parte rodar | linha 1933
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P83-gravar | parte gravar | linha 1959
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P84-self-test | parte self_test | linha 2012
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P85-main | parte main | linha 2130
+#   entrada: TOP 1 em diante, arquivo pronto GitHub | saida: relatorio so erro real novo | quem chama: auditoria-top.yml
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 import hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
@@ -268,6 +783,7 @@ _cache = {}
 _resumo_atual = {}  # vereditos desta rodada, para o Auditor 20
 _erros_atual = []  # erros reais 1 a 19, para o Auditor 21 corretor
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P01-http
 def http(url, method="GET"):
     key = (method, url)
     if key in _cache: return _cache[key]
@@ -288,26 +804,31 @@ def http(url, method="GET"):
             last = e; time.sleep(3)
     out = (0, str(last).encode(), url); _cache[key] = out; return out
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P02-api
 def api(path):
     st, body, _ = http("https://api.github.com/repos/andradepsa/" + path)
     if st != 200: return None
     try: return json.loads(body)
     except Exception: return None
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P03-raw
 def raw(repo, path):
     st, body, _ = http(f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{path}")
     if st != 200: return None
     try: return json.loads(body)
     except Exception: return None
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P04-page
 def page(url):
     st, body, final = http(url)
     return st, body.decode("utf-8", "replace"), final
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P05-raw-text
 def raw_text(repo, path):
     st, body, _ = http(f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{path}")
     return body.decode("utf-8", "replace") if st == 200 else None
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P06-cache-control
 def cache_control(url):
     try:
         req = urllib.request.Request(url, method="HEAD", headers={"User-Agent":"auditoria-top-nasa"})
@@ -318,14 +839,17 @@ def cache_control(url):
     except Exception:
         return 0, ""
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P07-parse-dt
 def parse_dt(s):
     try: return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except Exception: return None
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P08-age-min
 def age_min(s):
     d = parse_dt(s)
     return None if d is None else (datetime.now(timezone.utc) - d).total_seconds() / 60
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P09-workflow
 def workflow(repo, arq):
     """Ultima rodada concluida nao cancelada: (conclusion, idade_min, url) ou None."""
     d = api(f"{repo}/actions/workflows/{arq}/runs?per_page=10&status=completed")
@@ -335,6 +859,7 @@ def workflow(repo, arq):
         return (run.get("conclusion"), age_min(run.get("created_at")), run.get("html_url",""))
     return None
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P10-wf-check
 def wf_check(repo, arq, max_age_h=48):
     w = workflow(repo, arq)
     if w is None: return (None, f"sem rodada concluida legivel {repo}/{arq}")
@@ -345,6 +870,7 @@ def wf_check(repo, arq, max_age_h=48):
     if concl == "success": return (True, f"rodada verde: {url}")
     return (None, f"conclusao {concl}: {url}")
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P11-arquivo
 def arquivo(path, needle=None):
     p = os.path.join(ROOT, path)
     if not os.path.isfile(p): return (False, f"programa sumiu do repo central: {path}")
@@ -354,6 +880,7 @@ def arquivo(path, needle=None):
         if needle.lower() not in txt.lower(): return (False, f"{path} sem marca esperada: {needle}")
     return (True, f"presente: {path}")
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P12-pagina-check
 def pagina_check(url, needle=None):
     st, txt, _ = page(url)
     if st == 0: return (None, f"sem rede para conferir {url}")
@@ -362,6 +889,7 @@ def pagina_check(url, needle=None):
     return (True, f"200 {url}")
 
 # ---------- coletores compartilhados (cacheados, so leitura) ----------
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P13-indice
 def indice():
     d = raw("dragonfly", "articles-index.json")
     if not d:  # leitura transitória nao vira Auditor mudo: limpa cache e tenta de novo
@@ -370,19 +898,23 @@ def indice():
         d = raw("dragonfly", "articles-index.json")
     return d or {}
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P14-amostra
 def amostra():
     lat = indice().get("latest") or []
     return lat[0] if lat and isinstance(lat[0], dict) else {}
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P15-slug-repo
 def slug_repo():
     a = amostra(); disc = a.get("discipline"); slug = a.get("slug")
     m = dict(DISC).get(disc)
     return (f"dragonfly-{m}", slug) if m and slug else (None, None)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P16-paper-url
 def paper_url():
     repo, slug = slug_repo()
     return f"https://andradepsa.github.io/{repo}/articles/{slug}/" if repo else None
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P17-mapa-codigos
 def mapa_codigos():
     st, body, _ = http("https://raw.githubusercontent.com/andradepsa/dragonfly/main/resolve-map.json")
     if st != 200: return {}
@@ -397,6 +929,7 @@ def mapa_codigos():
         return out
     return {}
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P18-publish-disciplinas
 def publish_disciplinas():
     """Por disciplina: ultima rodada publish nao cancelada."""
     out = {}
@@ -404,6 +937,7 @@ def publish_disciplinas():
         out[nome] = workflow(f"dragonfly-{slug}", "publish-articles.yml")
     return out
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P19-falhas-publicacao
 def falhas_publicacao():
     ruins, sem = [], []
     for nome, w in publish_disciplinas().items():
@@ -411,6 +945,7 @@ def falhas_publicacao():
         elif w[0] == "failure" and (w[1] is None or w[1] <= 48*60): ruins.append(f"{nome}: {w[2]}")
     return ruins, sem
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P20-inbox
 def inbox():
     out = {}
     for nome, slug in DISC:
@@ -425,6 +960,7 @@ def inbox():
             out[nome] = None
     return out
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P21-relatorios-disciplina
 def relatorios_disciplina():
     out = {}
     for nome, slug in DISC:
@@ -432,9 +968,11 @@ def relatorios_disciplina():
     return out
 
 DOI_CUT = re.compile(r'href="https://doi\.org/([^"]+)"[^>]*>[^<]*</a>([A-Za-z0-9][A-Za-z0-9.\-/]*)', re.I)
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P22-doi-cortado
 def doi_cortado(html):
     return [m.group(1) + "+" + m.group(2) for m in DOI_CUT.finditer(html or "")]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P23-sample-page
 def sample_page():
     u = paper_url()
     if not u: return (None, "", None)
@@ -443,6 +981,7 @@ def sample_page():
 
 # ---------- Auditores numerados na ordem 1 a 20: Auditor N confere TOP N; Auditor 20 vigia os Auditores ----------
 # Auditor 1 confere TOP 1
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P24-aud1
 def aud1(estado):
     ruins, sem = falhas_publicacao()
     c1 = (False, "publicacao vermelha recente: " + "; ".join(ruins)) if ruins else \
@@ -454,6 +993,7 @@ def aud1(estado):
     return [("publicacao-sem-falha-repetida",)+c1,("fila-14-contada",)+c2,("formato-paper-novo",)+c3]
 
 # Auditor 2 confere TOP 2
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P25-aud2
 def aud2(estado):
     u, html, st = sample_page(); a = amostra()
     if not u or st == 0: base = (None, "sem amostra ou sem rede")
@@ -473,6 +1013,7 @@ def aud2(estado):
     return [("pagina-gerada-inteira",)+base,("pdf-latex-diretos",)+c2,("doi-completo",)+c3]
 
 # Auditor 3 confere TOP 3
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P26-aud3
 def aud3(estado):
     c1 = wf_check("dragonfly", "check-central.yml")
     u, html, st = sample_page(); a = amostra()
@@ -490,6 +1031,7 @@ def aud3(estado):
     return [("verificador-rodada",)+c1,("origem-pagina-bate",)+c2,("doi-caminho-separado",)+c3]
 
 # Auditor 4 confere TOP 4
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P27-aud4
 def aud4(estado):
     mapa = mapa_codigos(); a = amostra(); code = str(a.get("code") or "")
     if mapa and code:
@@ -505,6 +1047,7 @@ def aud4(estado):
     return [("codigo-conhecido-resolve",)+c1,("resolvedor-abre",)+c2,("total-codigos-andando",)+c3]
 
 # Auditor 5 confere TOP 5
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P28-aud5
 def aud5(estado):
     idx = indice(); total = idx.get("total"); by = idx.get("by_discipline") or {}
     prev = (estado.get("contadores") or {}).get("papers")
@@ -524,6 +1067,7 @@ def aud5(estado):
     return [("total-andando",)+c1,("disciplina-soma-total",)+c2,("ultimo-lote-recente",)+c3]
 
 # Auditor 6 confere TOP 6
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P29-aud6
 def aud6(estado):
     c1 = arquivo("program/vigia_compilador.py")
     ruins, sem = falhas_publicacao()
@@ -534,6 +1078,7 @@ def aud6(estado):
     return [("vigia-presente",)+c1,("falha-relatada",)+c2,("cancelado-separado",)+c3]
 
 # Auditor 7 confere TOP 7
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P30-aud7
 def aud7(estado):
     ib = inbox(); rel = relatorios_disciplina()
     lidos = [v for v in ib.values() if v is not None]
@@ -555,6 +1100,7 @@ def aud7(estado):
     return [("fila-contada",)+c1,("reprovado-nao-acumula",)+c2,("aprovado-nunca-exclui",)+c3]
 
 # Auditor 8 confere TOP 8
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P31-aud8
 def aud8(estado):
     c1 = wf_check("dragonfly", "backup-codes.yml", max_age_h=72)
     reg = raw("dragonfly", "url-registry.json") or {}
@@ -570,6 +1116,7 @@ def aud8(estado):
     return [("backup-rodada",)+c1,("copia-mapa-bate",)+c2,("impressao-digital",)+c3]
 
 # Auditor 9 confere TOP 9
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P32-aud9
 def aud9(estado):
     vol = raw("dragonfly", "volumes.json") or {}
     entradas = []
@@ -595,6 +1142,7 @@ def aud9(estado):
     return [("ativa-abaixo-1gb",)+c1,("volumes-estrutura",)+c2,("vigia-volume-rodada",)+c3]
 
 # Auditor 10 confere TOP 10
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P33-aud10
 def aud10(estado):
     # Dependente declarado: fila da maquina nao tem prova independente nesta central.
     c1 = arquivo("program/fila_instalada.py")
@@ -604,6 +1152,7 @@ def aud10(estado):
     return [("fila-instalada-presente",)+c1,("postagem-chegando",)+c2,("sem-reserva-dependente",)+c3]
 
 # Auditor 11 confere TOP 11
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P34-aud11
 def aud11(estado):
     # Dependente declarado: nunca chamar Cloudflare vazio/teste.
     c1 = arquivo("program/worker-cloudflare-20261224-2334/worker.js", "submit-article")
@@ -612,6 +1161,7 @@ def aud11(estado):
     return [("worker-presente",)+c1,("barra-reprovado-422",)+c2,("cota-dependente",)+c3]
 
 # Auditor 12 confere TOP 12
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P35-aud12
 def aud12(estado):
     ruins, sem = falhas_publicacao()
     c1 = (False, "publicador vermelho: " + "; ".join(ruins)) if ruins else \
@@ -632,6 +1182,7 @@ def aud12(estado):
     return [("publica-14",)+c1,("pages-fecha",)+c2,("paper-completo",)+c3]
 
 # Auditor 13 confere TOP 13
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P36-aud13
 def aud13(estado):
     # TOP 13 compilador PDF e LaTeX: amostra compila e abre.
     u, html, st = sample_page()
@@ -644,6 +1195,7 @@ def aud13(estado):
     return [("pdf-abre",)+c1,("latex-completo",)+c2,("compilou-juntos",)+c3]
 
 # Auditor 14 confere TOP 14
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P37-aud14
 def aud14(estado):
     c1 = wf_check("dragonfly", "sync-central.yml")
     c2 = arquivo("program/dispatch_gate.py")
@@ -653,6 +1205,7 @@ def aud14(estado):
     return [("sync-verde",)+c1,("trava-anti-rajada-presente",)+c2,("central-bate",)+c3]
 
 # Auditor 15 confere TOP 15
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P38-aud15
 def aud15(estado):
     paginas = ["https://andradepsa.github.io/fly/","https://andradepsa.github.io/fly/stats.html",
                "https://andradepsa.github.io/fly/fila.html","https://andradepsa.github.io/fly/hd.html"]
@@ -670,6 +1223,7 @@ def aud15(estado):
     return [("paginas-abrem",)+c1,("stats-atraso-600s",)+c2,("rodape-presente",)+c3]
 
 # Auditor 16 confere TOP 16
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P39-aud16
 def aud16(estado):
     mapa = mapa_codigos(); a = amostra(); code = str(a.get("code") or "")
     c1 = (True, f"codigo inteiro acha {mapa.get(code)}") if mapa and code and a.get("slug","") in str(mapa.get(code)) else \
@@ -681,6 +1235,7 @@ def aud16(estado):
     return [("codigo-certo-acha",)+c1,("codigo-errado-nao-acha",)+c2,("busca-abre",)+c3]
 
 # Auditor 17 confere TOP 17
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P40-aud17
 def aud17(estado):
     c1 = arquivo("program/quality_check.py", "reference")
     rel = relatorios_disciplina(); generica = aprovados = 0
@@ -697,6 +1252,7 @@ def aud17(estado):
     return [("qualidade-presente",)+c1,("generica-barra",)+c2,("bom-passa",)+c3]
 
 # Auditor 18 confere TOP 18
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P41-aud18
 def aud18(estado):
     c1 = wf_check("dragonfly", "corretor-pagina-top18.yml", max_age_h=72)
     u, html, st = sample_page(); cuts = doi_cortado(html)
@@ -708,6 +1264,7 @@ def aud18(estado):
     else: c3 = (None, "workflow reenvio nao legivel")
     return [("corretor-rodada",)+c1,("amostra-sem-erro-velho",)+c2,("reenvio-desativado",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P42-veredito-pastas
 def veredito_pastas(pastas):
     """Pasta de cada paper auditado: article.json, article.pdf, article.tex e
     index.html juntos e com tamanho, e codigo resolvendo para a propria pagina
@@ -746,12 +1303,14 @@ def veredito_pastas(pastas):
                          f"codigo resolvendo para a propria pagina em {len(com_codigo)} papers auditados"))
     return out
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P43-norm
 def _norm(txt):
     import unicodedata
     t = unicodedata.normalize("NFKD", str(txt or ""))
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in t if not unicodedata.combining(c)).lower()).strip()
 
 # Auditor 19 confere TOP 19
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P44-aud19
 def aud19(estado):
     # TOP 19 arquivos do paper (Paulo, 2026-12-27 08:59): pasta completa e integra.
     lat = [x for x in (indice().get("latest") or []) if isinstance(x, dict)][:10]
@@ -805,6 +1364,7 @@ def aud19(estado):
 
 
 # Auditor 20 confere os Auditores 1 a 35
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P45-veredito-auditores
 def veredito_auditores(resumo):
     """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 35
     rodou, terminou, entregou 3 vereditos e nao ficou mudo."""
@@ -825,6 +1385,7 @@ def veredito_auditores(resumo):
          (True, "cada Auditor 1 a 35 entregou 3 vereditos")
     return [("auditores-rodaram",)+c1,("nenhum-mudo",)+c2,("veredito-entregue",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P46-aud20
 def aud20(estado):
     return veredito_auditores(_resumo_atual or estado.get("resumo"))
 
@@ -832,6 +1393,7 @@ def aud20(estado):
 # recebe erro real dos Auditores 1 a 19, corrige so a parte errada na origem,
 # prova ao vivo, sem trocar identificador e sem alarme falso. Erro sem
 # correcao segura conhecida nao e mexido: continua relatado.
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P47-corrigir-mapas
 def corrigir_mapas(rmap, amap):
     """fly/articles/<slug>/ (404) -> pagina da disciplina. Mesmo codigo."""
     disc = dict(DISC); mudados, desconhecidos = [], []
@@ -849,6 +1411,7 @@ def corrigir_mapas(rmap, amap):
         mudados.append((k, nova))
     return mudados, desconhecidos
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P48-corretor-top20
 def corretor_top20(estado):
     recebidos = list(_erros_atual)
     c1 = (True, f"recebeu {len(recebidos)} erro(s) real(is) dos Auditores 1 a 19: " +
@@ -883,6 +1446,7 @@ def corretor_top20(estado):
 
 
 # Auditor 21 confere TOP 21 paginas dos papers, 10 nucleos de fora da pagina
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P49-nucleos-pagina
 def nucleos_pagina(html, slug, codigo, repo):
     h = html or ""; hl = h.lower()
     return [
@@ -898,6 +1462,7 @@ def nucleos_pagina(html, slug, codigo, repo):
       ("canonical-disciplina", f"andradepsa.github.io/{repo}/articles/{slug}/" in h),
     ]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P50-aud21
 def aud21(estado):
     lat = [x for x in (indice().get("latest") or []) if isinstance(x, dict)][:5]
     falhas, lidas = [], 0
@@ -925,6 +1490,7 @@ def aud21(estado):
             ("nucleos-padrao", not padrao, "; ".join(padrao[:5]) or "PDF, LaTeX, DOI, menu, sem compartilhar, canonical certos")]
 
 # Auditor 22 confere TOP 22 estatisticas e HD
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P51-veredito-stats
 def veredito_stats(latest_idades, paginas_ok, hd_txt):
     c1 = (False, "Latest 10 com link antes de 10 minutos") if any(i is not None and i < 10 for i in latest_idades) else \
          (True, "Latest 10 respeita atraso de 10 minutos")
@@ -934,6 +1500,7 @@ def veredito_stats(latest_idades, paginas_ok, hd_txt):
          (False, "HD sem menu, rodape ou dado automatico")
     return [("latest-atraso-10min",)+c1,("stats-fila-diagnostico",)+c2,("hd-menu-rodape",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P52-aud22
 def aud22(estado):
     lat = (indice().get("latest") or [])[:10]
     idades = [age_min(a.get("published_at")) for a in lat if isinstance(a, dict)]
@@ -948,6 +1515,7 @@ def aud22(estado):
 
 
 # Auditor 23 confere TOP 23 pasta dos codigos identificador
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P53-veredito-codigos
 def veredito_codigos(rmap, amap, backup):
     if not isinstance(rmap, dict) or not isinstance(amap, dict) or not amap:
         return [("codigo-url-juntos",None,"mapas nao legiveis"),
@@ -979,6 +1547,7 @@ def veredito_codigos(rmap, amap, backup):
         c3 = (None, "backup nao legivel")
     return [("codigo-url-juntos",)+c1,("sem-duplicado-orfao",)+c2,("backup-bate",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P54-aud23
 def aud23(estado):
     rmap = carregar_json(os.path.join(ROOT, "resolver-map.json"), None)
     amap = carregar_json(os.path.join(ROOT, "resolve-map.json"), None)
@@ -996,6 +1565,7 @@ def aud23(estado):
 # ---------- Nivel administrador, TOP 24 a 34 (Paulo, 2026-12-27 09:22) ----------
 # Regra dura: nenhuma chamada a endereco Cloudflare. So arquivo pronto no
 # GitHub, pagina github.io e API do GitHub. Sem prova: quarentena.
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P55-veredito-fila
 def veredito_fila(ib):
     if not isinstance(ib, dict) or not ib:
         return [("fila-legivel-14",None,"fila nao legivel"),("nome-padrao-sem-duplicado",None,"fila nao legivel"),
@@ -1013,9 +1583,11 @@ def veredito_fila(ib):
          (True, f"fila sem rajada: {total} esperando, ritmo devagar")
     return [("fila-legivel-14",)+c1,("nome-padrao-sem-duplicado",)+c2,("sem-rajada",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P56-aud24
 def aud24(estado):
     return veredito_fila(inbox())
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P57-veredito-documentacao
 def veredito_documentacao(readme, organograma, pasta_readme, ultimo):
     def tem(txt, marca): return isinstance(txt, str) and marca in txt
     c1 = (True, f"README completo lista ate Auditor {ultimo}") if tem(readme, f"Auditor {ultimo}") else \
@@ -1026,6 +1598,7 @@ def veredito_documentacao(readme, organograma, pasta_readme, ultimo):
          ((False, f"README da pasta sem {ultimo}") if pasta_readme else (None, "README da pasta nao legivel"))
     return [("readme-completo-atual",)+c1,("organograma-atual",)+c2,("pasta-relatorios-readme",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P58-aud25
 def aud25(estado):
     ultimo = max(AUDITORES)
     pasta = ""
@@ -1041,6 +1614,7 @@ def aud25(estado):
     return veredito_documentacao(fresco("relatorios/README-COMPLETO.md"),
                                   fresco("relatorios/index.html"), pasta, ultimo)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P59-veredito-cache
 def veredito_cache(headers_lista, codigo_auditor, cache_pagina):
     lista = headers_lista if isinstance(headers_lista, list) else [headers_lista]
     lidos = [t for t in lista if t]
@@ -1060,6 +1634,7 @@ def veredito_cache(headers_lista, codigo_auditor, cache_pagina):
           (False, f"cache da pagina github.io fora do curto: {cache_pagina}"))
     return [("headers-cache-curto",)+c1,("sem-chamada-cloudflare",)+c2,("cache-pagina-github",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P60-aud26
 def aud26(estado):
     txt = [raw_text("dragonfly", "_headers"), raw_text("dragonfly", "dfly-site/_headers"),
            raw_text("dragonfly-resolver", "_headers")]
@@ -1068,6 +1643,7 @@ def aud26(estado):
     st, cc = cache_control("https://andradepsa.github.io/fly/stats.html")
     return veredito_cache(txt, codigo, cc if st == 200 else "")
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P61-veredito-temas
 def veredito_temas(slugs, titulos, total, shards):
     if not slugs:
         return [("slug-sem-duplicado",None,"mapa nao legivel"),("titulo-sem-repetido",None,"sem amostra"),
@@ -1093,6 +1669,7 @@ def veredito_temas(slugs, titulos, total, shards):
         c3 = (None, "total ou shards nao legivel")
     return [("slug-sem-duplicado",)+c1,("titulo-sem-repetido",)+c2,("shards-batem-total",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P62-aud27
 def aud27(estado):
     amap = carregar_json(os.path.join(ROOT, "resolve-map.json"), None)
     slugs = []
@@ -1104,6 +1681,7 @@ def aud27(estado):
     idx = indice(); lat = [x for x in (idx.get("latest") or []) if isinstance(x, dict)]
     return veredito_temas(slugs, [x.get("title") for x in lat], idx.get("total"), len(idx["shards"]) if isinstance(idx.get("shards"), list) else idx.get("shards"))
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P63-veredito-equilibrio
 def veredito_equilibrio(by, vermelhas):
     if not isinstance(by, dict) or len(by) != 14:
         return [("quatorze-com-paper",None,"totais nao legiveis"),("razao-menor-maior",None,"totais nao legiveis"),
@@ -1118,10 +1696,12 @@ def veredito_equilibrio(by, vermelhas):
          (True, "nenhuma disciplina com publicacao vermelha aberta")
     return [("quatorze-com-paper",)+c1,("razao-menor-maior",)+c2,("nenhuma-vermelha-escondida",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P64-aud28
 def aud28(estado):
     ruins, _ = falhas_publicacao()
     return veredito_equilibrio(indice().get("by_discipline") or {}, ruins)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P65-veredito-chave
 def veredito_chave(segredos, doc_token, valores_no_codigo):
     # segredos: lista de (nome, idade_dias) ou None sem permissao. Valor nunca entra.
     if segredos is None:
@@ -1137,6 +1717,7 @@ def veredito_chave(segredos, doc_token, valores_no_codigo):
          (True, "nenhum valor de chave escrito nos programas")
     return [("chave-nome-data",)+c1,("documento-token",)+c2,("sem-valor-no-codigo",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P66-aud29
 def aud29(estado):
     d = api("dragonfly/actions/secrets")
     segredos = None
@@ -1154,6 +1735,7 @@ def aud29(estado):
                 if padrao.search(txt): valores.append(nome)
     return veredito_chave(segredos, os.path.isfile(os.path.join(prog, "TOKEN-GITHUB.md")), valores)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P67-veredito-limite
 def veredito_limite(restante, tamanho_mb, builds):
     c1 = (None, "cota GitHub nao legivel") if restante is None else \
          ((False, f"cota GitHub baixa: {restante} restantes, risco de bloqueio") if restante < 100 else
@@ -1169,6 +1751,7 @@ def veredito_limite(restante, tamanho_mb, builds):
               (False, f"Pages sem build fechado recente: {builds}"))
     return [("cota-github",)+c1,("repo-abaixo-1gb",)+c2,("pages-fecha-build",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P68-aud30
 def aud30(estado):
     st, body, _ = http("https://api.github.com/rate_limit")
     restante = None
@@ -1181,6 +1764,7 @@ def aud30(estado):
     status = [b.get("status") for b in builds if isinstance(b, dict)] if isinstance(builds, list) else []
     return veredito_limite(restante, tamanho, status)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P69-veredito-velho
 def veredito_velho(agendados_parados, manuais_antigos, citados_sumidos):
     c1 = (False, "workflow agendado sem rodada no prazo: " + ",".join(agendados_parados)) if agendados_parados else \
          (True, "nenhum workflow agendado parado")
@@ -1190,6 +1774,7 @@ def veredito_velho(agendados_parados, manuais_antigos, citados_sumidos):
          (True, "todo programa citado por workflow existe")
     return [("agendado-rodando",)+c1,("velho-para-decisao",)+c2,("citado-existe",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P70-aud31
 def aud31(estado):
     wf_dir = os.path.join(ROOT, ".github", "workflows")
     agendados_parados, manuais, citados = [], [], []
@@ -1210,6 +1795,7 @@ def aud31(estado):
                 manuais.append(nome)
     return veredito_velho(agendados_parados, manuais, citados)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P71-veredito-seo
 def veredito_seo(arquivos, robots, links_quebrados):
     faltam = [n for n, ok in arquivos.items() if not ok]
     c1 = (False, "SEO arquivo nao abre: " + ",".join(faltam)) if faltam else \
@@ -1220,6 +1806,7 @@ def veredito_seo(arquivos, robots, links_quebrados):
          (True, "link de sitemap, feed e OAI nas paginas resolvendo")
     return [("seo-arquivos-abrem",)+c1,("robots-sitemap",)+c2,("link-seo-resolve",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P72-aud32
 def aud32(estado):
     base = "https://andradepsa.github.io/dragonfly/"
     arquivos = {}
@@ -1238,6 +1825,7 @@ def aud32(estado):
             if s2 == 404: quebrados.append(f"{pagina} -> {alvo} 404")
     return veredito_seo(arquivos, robots if st == 200 else "", quebrados)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P73-veredito-rodape
 def veredito_rodape(stats, hd):
     def confere(txt):
         t = (txt or "").lower()
@@ -1255,11 +1843,13 @@ def veredito_rodape(stats, hd):
          (True, "rodape sem rede social e sem endereco pago, so perene")
     return [("rodape-stats-perene",)+c1,("rodape-hd-perene",)+c2,("sem-social-pago",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P74-aud33
 def aud33(estado):
     _, stats, _ = page("https://andradepsa.github.io/fly/stats.html")
     _, hd, _ = page("https://andradepsa.github.io/fly/hd.html")
     return veredito_rodape(stats, hd)
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P75-veredito-unico
 def veredito_unico(home, gerador, amostra_html):
     h = (home or "").lower()
     c1 = (True, "home da fly unica, com aviso no codigo para nao criar outra") if \
@@ -1274,6 +1864,7 @@ def veredito_unico(home, gerador, amostra_html):
          ((False, "amostra fora do padrao unico") if amostra_html else (None, "amostra nao legivel"))
     return [("home-unica-aviso",)+c1,("gerador-unico-aviso",)+c2,("amostra-padrao-unico",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P76-aud34
 def aud34(estado):
     home = raw_text("fly", "index.html") or ""
     gerador = ""
@@ -1284,12 +1875,14 @@ def aud34(estado):
 
 
 # Auditor 35 confere TOP 35 programas identificados um por um
-def veredito_indices(com_indice, sem_indice, excecoes):
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P77-veredito-indices
+def veredito_indices(com_indice, sem_indice, excecoes, erros_marcas=None):
     c1 = (False, "programa sem indice no inicio: " + ",".join(sem_indice)) if sem_indice else          (True, f"todos os {com_indice} programas com indice no inicio, mesmo padrao")
     c2 = (True, "excecoes declaradas: " + ",".join(excecoes)) if excecoes else          (None, "sem excecao declarada para conferir")
-    c3 = (True, "cada indice com TOP, entrada, saida, quem chama, erro, teste, dependencia, Cloudflare e volta atras") if not sem_indice else          (False, "indice faltando quebra a identificacao um por um")
+    c3 = (False, "indice contra codigo divergiu: " + "; ".join((erros_marcas or [])[:5])) if erros_marcas else          (True, "marca unica de cada parte confere indice contra codigo, linha exata, sem par faltando")
     return [("programas-com-indice",)+c1,("excecoes-declaradas",)+c2,("indice-completo",)+c3]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P78-aud35
 def aud35(estado):
     prog = os.path.join(ROOT, "program")
     excecoes = ["github_direct.py PORTO SEGURO intocavel", "vendor terceiro"]
@@ -1299,33 +1892,44 @@ def aud35(estado):
             if not nome.endswith(".py") or nome == "github_direct.py": continue
             try: txt = open(os.path.join(prog, nome), encoding="utf-8", errors="replace").read(4000)
             except Exception: sem.append(nome); continue
-            if "INDICE DO PROGRAMA PARA IAS" in txt or "INDICE DO AUDITOR PARA IAS" in txt: com += 1
+            if "INDICE DO PROGRAMA PARA IAS" in txt or "INDICE DO AUDITOR PARA IAS" in txt or "INDICE-MARCAS-INICIO" in txt: com += 1
             else: sem.append(nome)
     worker = os.path.join(prog, "worker-cloudflare-20261224-2334", "worker.js")
     try:
-        if "INDICE DO PROGRAMA PARA IAS" in open(worker, encoding="utf-8", errors="replace").read(4000): com += 1
+        if "INDICE DO PROGRAMA PARA IAS" in open(worker, encoding="utf-8", errors="replace").read(9000): com += 1
         else: sem.append("worker.js")
     except Exception: sem.append("worker.js nao legivel")
-    return veredito_indices(com, sem, excecoes)
+    erros_marcas = []
+    try:
+        sys.path.insert(0, prog)
+        import conferir_indice_marcas as _marcas
+        _total, erros_marcas = _marcas.conferir_repo("dragonfly", ROOT)
+    except Exception as e:
+        erros_marcas = [f"conferencia de marcas nao rodou: {e}"]
+    return veredito_indices(com, sem, excecoes, erros_marcas)
 
 
 AUDITORES = {1:aud1,2:aud2,3:aud3,4:aud4,5:aud5,6:aud6,7:aud7,8:aud8,9:aud9,10:aud10,
  11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20,21:aud21,22:aud22,23:aud23,24:aud24,25:aud25,26:aud26,27:aud27,28:aud28,29:aud29,30:aud30,31:aud31,32:aud32,33:aud33,34:aud34,35:aud35}
 
 # ---------- motor: baseline, filtro, quarentena, relatorio ----------
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P79-assinatura
 def assinatura(top, regra, prova):
     base = "".join(c for c in prova if not c.isdigit())
     return hashlib.sha256(f"{top}:{regra}:{base}".encode()).hexdigest()[:16]
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P80-carregar-json
 def carregar_json(path, padrao):
     try:
         with open(path, encoding="utf-8") as f: return json.load(f)
     except Exception: return padrao
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P81-suprimido
 def suprimido(sup, sig):
     s = sup.get(sig) if isinstance(sup, dict) else None
     return bool(s and s.get("motivo") and s.get("quem") and s.get("quando"))
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P82-rodar
 def rodar(estado):
     """Retorna (erros, quarentenas, resumo). Erro = conferencia False com prova."""
     erros, quar, resumo = [], [], {}
@@ -1351,6 +1955,7 @@ def rodar(estado):
         _erros_atual.clear(); _erros_atual.extend(erros)
     return erros, quar, resumo
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P83-gravar
 def gravar(erros, quar, resumo, estado):
     os.makedirs(PASTA, exist_ok=True)
     sup = carregar_json(os.path.join(PASTA, "supressoes.json"), {})
@@ -1403,6 +2008,7 @@ def gravar(erros, quar, resumo, estado):
         json.dump(estado, f, indent=1, sort_keys=True)
     return novos
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P84-self-test
 def self_test():
     # bom passa, ruim barra, repetido nao duplica, calar sem motivo nao cala,
     # DOI cortado pega, DOI inteiro nao alarma, assinatura estavel sem numero.
@@ -1520,6 +2126,7 @@ def self_test():
     print("self-test OK: bom passa, ruim barra, repetido nao duplica, DOI cortado pega, calar so com motivo")
     return 0
 
+# INDICE-MARCA dragonfly/program/auditoria_top.py#P85-main
 if __name__ == "__main__":
     if "--self-test" in sys.argv: sys.exit(self_test())
     estado = carregar_json(os.path.join(PASTA, "estado.json"), {})

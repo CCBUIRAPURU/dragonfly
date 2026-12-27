@@ -27,6 +27,101 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 56 | dragonfly/program/fila_instalada.py | TOP 10 | estado: usado nas maquinas
+# Resumo: fila de um milhao na maquina, 40 a cada 5 min
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P01-norm-discipline | parte norm_discipline | linha 0158
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P02-normalize-article | parte normalize_article | linha 0182
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P03-validate-article | parte validate_article | linha 0196
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P04-connect | parte connect | linha 0257
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P05-enqueue | parte enqueue | linha 0267
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P06-mmc-schedule | parte mmc_schedule | linha 0291
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P07-choose | parte choose | linha 0300
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P08-status | parte status | linha 0309
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P09-submitter-id | parte submitter_id | linha 0320
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P10-to-relay-format | parte to_relay_format | linha 0344
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P11-relay-post | parte relay_post | linha 0364
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P12-send-window | parte send_window | linha 0402
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P13-daemon | parte daemon | linha 0472
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P14-load-items | parte load_items | linha 0496
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P15-main | parte main | linha 0506
+#   entrada: papers aprovados | saida: envio ao servidor dedicado | quem chama: instalar_fila e maquina da IA
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly fila instalada na maquina da IA (producao, 2026-12-24).
 
 Ordem de Paulo: no navegador a fila continua 50; instalado na maquina
@@ -59,6 +154,7 @@ MAX_WAITING_INSTALLED = 20000
 RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
     "https://d-fly-teste-envio.netlify.app/api/submit-article")
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P01-norm-discipline
 def norm_discipline(d):
     d = ALIASES.get(d, d)
     if d not in DISCIPLINES:
@@ -82,6 +178,7 @@ SECTION_EQUIVALENTS = {"Method": "Approach",
 ARTICLE_TYPES = {"research","review","theoretical","case-study","educational",
                  "science-communication","game-design"}
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P02-normalize-article
 def normalize_article(it):
     """Corrige forma, nunca conteudo: author {name} vira texto, campos
     fixos do padrao (author/orcid/language) entram se faltarem."""
@@ -95,6 +192,7 @@ def normalize_article(it):
     it.setdefault("language", "en")
     return it
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P03-validate-article
 def validate_article(it):
     """Validacao local ANTES de enfileirar/enviar (correcao 2026-12-24:
     paper invalido entrava na fila e so falhava no relay com 422).
@@ -155,6 +253,7 @@ def validate_article(it):
             errs.append(f"declarations.{k} faltando")
     return errs
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P04-connect
 def connect(home):
     p = Path(home); p.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(p / "fila.db")
@@ -164,6 +263,7 @@ def connect(home):
     con.execute("CREATE TABLE IF NOT EXISTS releases(id INTEGER PRIMARY KEY, at REAL, count INTEGER)")
     con.commit(); return con
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P05-enqueue
 def enqueue(home, items):
     con = connect(home); added = dup = over = 0; invalid = []
     waiting = con.execute("SELECT COUNT(*) FROM queue WHERE status='waiting'").fetchone()[0]
@@ -187,6 +287,7 @@ def enqueue(home, items):
     con.commit(); con.close()
     return {"added": added, "duplicates": dup, "over_capacity": over, "waiting": waiting, "invalid": invalid}
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P06-mmc-schedule
 def mmc_schedule(counts, limit=LIMIT_PER_WINDOW):
     remaining = dict(counts); released = {d: 0 for d in counts}; order = []
     while len(order) < limit and sum(remaining.values()) > 0:
@@ -195,6 +296,7 @@ def mmc_schedule(counts, limit=LIMIT_PER_WINDOW):
         remaining[d] -= 1; released[d] += 1; order.append(d)
     return order
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P07-choose
 def choose(con):
     rows = con.execute("SELECT id,slug,discipline,payload FROM queue WHERE status='waiting' ORDER BY id").fetchall()
     counts = {}
@@ -203,6 +305,7 @@ def choose(con):
     for r in rows: by.setdefault(r[2], []).append(r)
     return [by[d].pop(0) for d in mmc_schedule(counts)]
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P08-status
 def status(home):
     con = connect(home)
     out = {}
@@ -213,6 +316,7 @@ def status(home):
     out["limit_per_window"] = LIMIT_PER_WINDOW
     con.close(); return out
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P09-submitter-id
 def submitter_id(home):
     """Identidade da IA para o limite de 40/5min. Nao e segredo."""
     env = os.environ.get("DRAGONFLY_SUBMITTER", "").strip()
@@ -236,6 +340,7 @@ DISPLAY = {"mathematics":"Mathematics","portuguese":"Portuguese","english":"Engl
  "computer-science":"Computer Science","game":"Game"}
 RELAY_TYPES = {"research","review","theoretical","case-study","game-design"}
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P10-to-relay-format
 def to_relay_format(it):
     """Correcao 2026-12-24: relay ao vivo espera author {name,orcid},
     sections[].body e tipos antigos; schema/pagina usam author texto e
@@ -255,6 +360,7 @@ def to_relay_format(it):
     a.pop("bncc", None); a.pop("bncc_codes", None)
     return a
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P11-relay-post
 def relay_post(home, articles, relay_url=None, opener=None, sleep=time.sleep):
     """UMA chamada ao relay com o lote inteiro da janela (ate 40).
 
@@ -292,6 +398,7 @@ def relay_post(home, articles, relay_url=None, opener=None, sleep=time.sleep):
                 sleep(5)
     return 0, {"ok": False, "error": f"relay sem resposta completa: {last}"[:500]}
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P12-send-window
 def send_window(home, write=False, relay_url=None, opener=None, now=None, window_seconds=WINDOW_SECONDS):
     """Libera uma janela de 40 em 1 chamada ao relay (so com --write).
     Teste seco nao chama o relay e nao marca nada.
@@ -361,6 +468,7 @@ def send_window(home, write=False, relay_url=None, opener=None, now=None, window
             "github_calls": out.get("github_calls"),
             "relay_http": code, "status": status(home)}
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P13-daemon
 def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
            max_runs=None, opener=None, sleep=time.sleep, log=print):
     """Roda sozinho sem IA/creditos: a cada 5 min libera 40 em 1 chamada.
@@ -384,6 +492,7 @@ def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
     return {"daemon_runs": runs}
 
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P14-load-items
 def load_items(path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     if isinstance(data, list): return data
@@ -393,6 +502,7 @@ def load_items(path):
         return [data]
     raise ValueError("arquivo nao e paper nem pacote")
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P15-main
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 20000 no disco, libera 40 a cada 5 minutos")
     ap.add_argument("--home", default=str(Path.home() / ".dragonfly-fila"))

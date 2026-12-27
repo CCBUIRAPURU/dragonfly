@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 30 | dragonfly/.github/workflows/refunil-publicados.yml | reenvio desativado | estado: desativado, nao religar sem ordem
+# Resumo: reenvio de publicados lote 1000
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/refunil-publicados.yml#P01-job-refunil | parte job-refunil | linha 0034
+#   entrada: papers publicados | saida: aprovado fica, barrado sai | quem chama: manual, uma autorizacao por rodada
+#   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 # refunil TOP17 — workflow REUTILIZAVEL (central dragonfly). Preparado pela geral3, NAO ligado ainda.
 # Para ligar: copiar para .github/workflows/refunil-publicados.yml neste repo.
 # Uma rodada = UMA autorizacao (o commit deste workflow). Dentro da rodada ele refunila
@@ -19,6 +30,7 @@ permissions:
   contents: write
 
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/refunil-publicados.yml#P01-job-refunil
   refunil:
     runs-on: ubuntu-latest
     steps:

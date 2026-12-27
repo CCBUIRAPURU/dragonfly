@@ -15,6 +15,29 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 52 | dragonfly/program/esteno.py | fora da linha | estado: pausado e guardado
+# Resumo: estenotipia economia de token
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/esteno.py#P01-expandir | parte expandir | linha 0059
+#   entrada: acordes | saida: texto expandido | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do fora da linha, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/esteno.py#P02-medir | parte medir | linha 0077
+#   entrada: acordes | saida: texto expandido | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do fora da linha, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/esteno.py#P03-main | parte main | linha 0086
+#   entrada: acordes | saida: texto expandido | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do fora da linha, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Estenotipia Dragonfly: igual ao aparelho do tribunal.
 
 A IA escreve so o acorde curto (poucas letras juntas, como apertar
@@ -32,6 +55,7 @@ if not _dic_path.exists():
     _dic_path = BASE / "dicionario.json"
 DIC = json.loads(_dic_path.read_text(encoding="utf-8"))
 
+# INDICE-MARCA dragonfly/program/esteno.py#P01-expandir
 def expandir(texto: str) -> str:
     linhas = []
     for linha in texto.splitlines():
@@ -49,6 +73,7 @@ def expandir(texto: str) -> str:
         linhas.append(" ".join(partes))
     return "\n".join(linhas) + "\n"
 
+# INDICE-MARCA dragonfly/program/esteno.py#P02-medir
 def medir(nome: str, texto: str) -> dict:
     return {
         "nome": nome,
@@ -57,6 +82,7 @@ def medir(nome: str, texto: str) -> dict:
         "tokens_aprox": math.ceil(len(texto) / 4),
     }
 
+# INDICE-MARCA dragonfly/program/esteno.py#P03-main
 if __name__ == "__main__":
     entrada = Path(sys.argv[1]).read_text(encoding="utf-8")
     saida = expandir(entrada)

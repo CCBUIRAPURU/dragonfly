@@ -21,13 +21,68 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 84 | dragonfly/program/tests.py | teste geral | estado: teste
+# Resumo: testes do projeto Dragonfly
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/tests.py#P01-check | parte check | linha 0083
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P02-skip | parte skip | linha 0086
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P03-lcheck | parte lcheck | linha 0097
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P04-pcheck | parte pcheck | linha 0101
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P05-find-latex | parte _find_latex | linha 0105
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P06-mini-pdf | parte _mini_pdf | linha 0302
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P07-listing-formula | parte _listing_formula | linha 0454
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/tests.py#P08-seo-ok | parte _seo_ok | linha 0489
+#   entrada: casos falsos | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste geral, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 import subprocess,sys,pathlib,json,shutil,os
 PATTERN=pathlib.Path(__file__).resolve().parent.parent
 R=pathlib.Path(os.environ.get("DRAGONFLY_ROOT") or PATTERN).resolve()
 CFG_ORCID="0009-0007-6299-2008"
 ok=0; tot=0; skipped=0
+# INDICE-MARCA dragonfly/program/tests.py#P01-check
 def check(name,cond):
     global ok,tot; tot+=1; ok+=bool(cond); print(("OK " if cond else "FAILED ")+name)
+# INDICE-MARCA dragonfly/program/tests.py#P02-skip
 def skip(name,why):
     global skipped; skipped+=1; print(f"SKIP {name} — {why}")
 # v65 (Paulo 2026-12-21): a central clone has NO projects/ (the 14 discipline
@@ -38,12 +93,15 @@ _cfg=json.loads((R/"config.json").read_text()) if (R/"config.json").exists() els
 IS_CENTRAL=len(_cfg.get("disciplines") or [])>1
 _ps=json.loads((R/"projects.json").read_text()) if (R/"projects.json").exists() else []
 HAS_PROJECTS=bool(_ps) and all((R/"projects"/x["repository"]/"index.html").exists() for x in _ps)
+# INDICE-MARCA dragonfly/program/tests.py#P03-lcheck
 def lcheck(name,cond):
     if HAS_LATEX: check(name,cond())
     else: skip(name,"no LaTeX compiler on this machine")
+# INDICE-MARCA dragonfly/program/tests.py#P04-pcheck
 def pcheck(name,cond):
     if HAS_PROJECTS: check(name,cond())
     else: skip(name,"projects/ absent in central clone (14 discipline repos are separate); run in the full local tree for this check")
+# INDICE-MARCA dragonfly/program/tests.py#P05-find-latex
 def _find_latex():
     env=os.environ.get("DRAGONFLY_LATEX"); cands=[env] if env else []
     cands+=[shutil.which(x) for x in ("xelatex","lualatex","pdflatex","tectonic")]
@@ -240,6 +298,7 @@ lcheck("example PDF is 10-15 pages",(lambda: 10<=_pdf_text.count("\f")<=15))
 # A 5-page or 16-page PDF must be rejected even if words/quality pass.
 sys.path.insert(0,str(R/"program"))
 from verify_publication import pdf_page_count
+# INDICE-MARCA dragonfly/program/tests.py#P06-mini-pdf
 def _mini_pdf(npages):
     objs=[b"<< /Type /Catalog /Pages 2 0 R >>"]
     kids=b" ".join(b"%d 0 R"%(3+i) for i in range(npages))
@@ -391,6 +450,7 @@ check("publish --test anti-repetition scoped to test batch (example testable whe
       "_prepared([] if test else" in (R/"program/publish_batch.py").read_text())
 pcheck("single pattern: no program copies in any discipline (tests run from central)",
       (lambda: all(not (R/"projects"/x["repository"]/"program").exists() for x in ps)))
+# INDICE-MARCA dragonfly/program/tests.py#P07-listing-formula
 def _listing_formula(root,total,page_size=100):
     import re as _re2
     m=json.loads((root/"articles-index.json").read_text())
@@ -425,6 +485,7 @@ check("stats published count = catalogue total (not papers with events), table m
 # SEO max every page (Paulo 2026-12-20): no page born without full head
 _seo_pages=[R/f for f in ["index.html","articles/index.html","articles/page/2/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
 if HAS_PROJECTS: _seo_pages+=[R/"projects"/x["repository"]/f for x in ps for f in ["index.html","articles/index.html","stats.html","scoreboard.html","sources.html","policies.html","organograma.html","start-here.html"]]
+# INDICE-MARCA dragonfly/program/tests.py#P08-seo-ok
 def _seo_ok(t):
     return all(x in t for x in ['<title>','name="description"','rel="canonical"',
       'name="robots" content="index,follow,max-image-preview:large,max-snippet:-1',

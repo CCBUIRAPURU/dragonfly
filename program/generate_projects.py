@@ -14,6 +14,18 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 60 | dragonfly/program/generate_projects.py | TOP 15 | estado: usado
+# Resumo: gera lista de projetos e disciplinas
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/generate_projects.py#P01-arquivo | parte arquivo | linha 0029
+#   entrada: projects.json | saida: paginas de projeto | quem chama: manual e sync
+#   erro que pega: divergencia desta parte contra o esperado do TOP 15, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+# INDICE-MARCA dragonfly/program/generate_projects.py#P01-arquivo
 """Generate one THIN project/repository per discipline (13 + Game = 14) under
 projects/: own articles/inbox/registry only (about 1 GB), NO program copies.
 SINGLE PATTERN (Paulo 2026-12-20): all logic lives in the central pattern;

@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 25 | dragonfly/.github/workflows/backup-codes.yml | TOP 8 | estado: usado
+# Resumo: agenda backup dos codigos
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/backup-codes.yml#P01-job-backup | parte job-backup | linha 0024
+#   entrada: mapa de codigos | saida: copia de seguranca | quem chama: agendamento GitHub
+#   erro que pega: divergencia desta parte contra o esperado do TOP 8, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 name: Backup identifier registry
 on:
   schedule:
@@ -9,6 +20,7 @@ concurrency:
   group: backup-codes
   cancel-in-progress: false
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/backup-codes.yml#P01-job-backup
   backup:
     runs-on: ubuntu-latest
     timeout-minutes: 10

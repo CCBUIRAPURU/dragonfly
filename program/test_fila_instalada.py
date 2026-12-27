@@ -15,12 +15,30 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 81 | dragonfly/program/test_fila_instalada.py | teste TOP 10 | estado: teste
+# Resumo: teste da fila instalada
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P01-paper | parte paper | linha 0042
+#   entrada: caso falso | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P02-resp | parte Resp | linha 0058
+#   entrada: caso falso | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Teste/auditoria da fila instalada, fora de producao (2026-12-24)."""
 import gzip, http.client, io, json, sys, tempfile
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import fila_instalada as F
 
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P01-paper
 def paper(i, disc):
     txt = " ".join(["research evidence method result analysis"] * 220)
     return {"slug": f"teste-fila-valido-{i:05d}", "discipline": disc,
@@ -36,6 +54,7 @@ def paper(i, disc):
       "references": [{"authors":"A, B.","year":2024,"title":"Real Title",
         "source":"Journal","doi":"10.1000/test"}] * 5}
 
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P02-resp
 class Resp(io.BytesIO):
     status = 200
     def __enter__(self): return self

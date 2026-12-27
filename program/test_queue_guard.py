@@ -13,6 +13,18 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 83 | dragonfly/program/test_queue_guard.py | teste TOP 7 e 10 | estado: teste
+# Resumo: teste vigia de fila
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/test_queue_guard.py#P01-arquivo | parte arquivo | linha 0028
+#   entrada: caso falso | saida: passa ou falha | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do teste TOP 7 e 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+# INDICE-MARCA dragonfly/program/test_queue_guard.py#P01-arquivo
 import queue_guard as q
 assert q.check_similar("Heat Islands in Cities",[("Heat islands in cities","x"),("Ocean tides","y")])["blocked"]
 assert not q.check_similar("Quantum Gardens of Mars",[("Ocean tides","y")])["blocked"]

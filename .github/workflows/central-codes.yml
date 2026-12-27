@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 26 | dragonfly/.github/workflows/central-codes.yml | TOP 4 e 23 | estado: usado, agendamento ja falhou antes
+# Resumo: agenda registro de codigos
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/central-codes.yml#P01-job-register | parte job-register | linha 0024
+#   entrada: papers e atividades | saida: codigos registrados | quem chama: agendamento GitHub
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 name: Central activity codes (register all)
 on:
   schedule:
@@ -9,6 +20,7 @@ concurrency:
   group: central-codes
   cancel-in-progress: false
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/central-codes.yml#P01-job-register
   register:
     runs-on: ubuntu-latest
     timeout-minutes: 15

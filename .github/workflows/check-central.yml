@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 27 | dragonfly/.github/workflows/check-central.yml | TOP 3 | estado: pausado, conferir antes de religar
+# Resumo: agenda verificador da central
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/check-central.yml#P01-job-check | parte job-check | linha 0061
+#   entrada: paginas da central | saida: relatorio de erros | quem chama: agendamento, pausado na reversao 22/12
+#   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 # REVERSAO 2026-12-22 21:09 -03 (ordem Paulo): integracao verificador<->indexador
 # (commit 4a30233, workflow_run apos sync-central) DESFEITA. Originais de antes
 # das alteracoes baixados/guardados (check-central.yml e sync-central.yml em
@@ -46,6 +57,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/check-central.yml#P01-job-check
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 30

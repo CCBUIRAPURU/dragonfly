@@ -1,3 +1,20 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 28 | dragonfly/.github/workflows/corretor-pagina-top18.yml | TOP 18 | estado: usado
+# Resumo: agenda corretor de pagina
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/corretor-pagina-top18.yml#P01-job-lista | parte job-lista | linha 0047
+#   entrada: paginas velhas DOI cortado | saida: pagina corrigida | quem chama: agendamento GitHub
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/.github/workflows/corretor-pagina-top18.yml#P02-job-corrigir | parte job-corrigir | linha 0060
+#   entrada: paginas velhas DOI cortado | saida: pagina corrigida | quem chama: agendamento GitHub
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 # TOP 18 corretor automatico de pagina (Paulo, 2026-12-27).
 # Separado do reenvio/refunil, que segue desativado e nao e chamado aqui.
 # Corrige so DOI cortado em pagina publicada. Nao exclui paper, nao muda
@@ -26,6 +43,7 @@ concurrency:
   group: top18-corretor-pagina
   cancel-in-progress: false
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/corretor-pagina-top18.yml#P01-job-lista
   lista:
     runs-on: ubuntu-latest
     outputs:
@@ -38,6 +56,7 @@ jobs:
           ALL='["dragonfly-mathematics","dragonfly-portuguese","dragonfly-english","dragonfly-chemistry","dragonfly-physics","dragonfly-history","dragonfly-geography","dragonfly-biology","dragonfly-philosophy","dragonfly-sociology","dragonfly-literature","dragonfly-general-knowledge","dragonfly-computer-science","dragonfly-game"]'
           if [ -z "$REPO_IN" ] || [ "$REPO_IN" = "all" ]; then echo "repos=$ALL" >> "$GITHUB_OUTPUT";
           else echo "repos=[\"$REPO_IN\"]" >> "$GITHUB_OUTPUT"; fi
+# INDICE-MARCA dragonfly/.github/workflows/corretor-pagina-top18.yml#P02-job-corrigir
   corrigir:
     needs: lista
     runs-on: ubuntu-latest

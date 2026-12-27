@@ -21,6 +21,65 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 62 | dragonfly/program/github_api.py | base TOP 12 | estado: usado
+# Resumo: chamadas API GitHub com cuidado de limite
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/github_api.py#P01-repo-for | parte repo_for | linha 0122
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P02-token-from-env | parte token_from_env | linha 0134
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P03-api | parte api | linha 0138
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P04-no-token | parte no_token | linha 0153
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P05-submit | parte submit | linha 0163
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P06-dispatch | parte dispatch | linha 0196
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P07-status | parte status | linha 0210
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P08-main | parte main | linha 0222
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/github_api.py#P09-main | parte main | linha 0237
+#   entrada: repo e arquivo | saida: resposta API | quem chama: publish_batch, audit, tests
+#   erro que pega: divergencia desta parte contra o esperado do base TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly GitHub API integration — no key is ever stored or exposed.
 
 How the integrated system works (no personal token in the repo/page/chat):
@@ -59,6 +118,7 @@ API = "https://api.github.com"
 SECRET_PATTERNS = [r"gh[pousr]_[A-Za-z0-9]{20,}", r"github_pat_[A-Za-z0-9_]{20,}",
                    r"-----BEGIN [A-Z ]*PRIVATE KEY-----", r"sk-[A-Za-z0-9]{20,}"]
 
+# INDICE-MARCA dragonfly/program/github_api.py#P01-repo-for
 def repo_for(discipline):
     for p in CFG.get("projects", []):
         if p.get("discipline") == discipline:
@@ -70,9 +130,11 @@ def repo_for(discipline):
         return f"dragonfly-{slug}"
     raise SystemExit(f"unknown discipline: {discipline!r} (expected one of {CFG.get('disciplines')})")
 
+# INDICE-MARCA dragonfly/program/github_api.py#P02-token-from-env
 def token_from_env():
     return os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 
+# INDICE-MARCA dragonfly/program/github_api.py#P03-api
 def api(method, path, token, payload=None):
     req = urllib.request.Request(API + path, method=method,
         data=json.dumps(payload).encode() if payload is not None else None,
@@ -87,6 +149,7 @@ def api(method, path, token, payload=None):
         body = e.read().decode(errors="replace")[:500]
         return e.code, {"message": body}
 
+# INDICE-MARCA dragonfly/program/github_api.py#P04-no-token
 def no_token():
     print("No authorized GitHub token in this environment (GITHUB_TOKEN/GH_TOKEN unset).\n"
           "Nothing was sent and no key was requested. Use an already-authorized route:\n"
@@ -96,6 +159,7 @@ def no_token():
           "Actions no key is needed at all: secrets.GITHUB_TOKEN is automatic.")
     return 2
 
+# INDICE-MARCA dragonfly/program/github_api.py#P05-submit
 def submit(path, dry_run=False):
     raw = pathlib.Path(path).read_bytes()
     text = raw.decode("utf-8")
@@ -128,6 +192,7 @@ def submit(path, dry_run=False):
     print("Actions publish-articles.yml now runs by itself (automatic GITHUB_TOKEN).")
     return 0
 
+# INDICE-MARCA dragonfly/program/github_api.py#P06-dispatch
 def dispatch(discipline, dry_run=False):
     repo = repo_for(discipline)
     print(f"route: POST /repos/{OWNER}/{repo}/actions/workflows/publish-articles.yml/dispatches (ref=main)")
@@ -141,6 +206,7 @@ def dispatch(discipline, dry_run=False):
         print(f"GitHub API error {status}: {str(resp.get('message',''))[:300]}"); return 1
     print("workflow dispatched."); return 0
 
+# INDICE-MARCA dragonfly/program/github_api.py#P07-status
 def status(discipline):
     repo = repo_for(discipline)
     token = token_from_env()
@@ -152,6 +218,7 @@ def status(discipline):
         print(run.get("created_at"), run.get("status"), run.get("conclusion"), run.get("html_url"))
     return 0
 
+# INDICE-MARCA dragonfly/program/github_api.py#P08-main
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -166,5 +233,6 @@ def main():
     print(f"{OWNER}/{repo_for(args.discipline)}  inbox: article-inbox/  workflow: publish-articles.yml")
     return 0
 
+# INDICE-MARCA dragonfly/program/github_api.py#P09-main
 if __name__ == "__main__":
     sys.exit(main())

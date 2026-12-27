@@ -1,3 +1,20 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 29 | dragonfly/.github/workflows/publish-articles.yml | TOP 12 e 13 | estado: usado, producao
+# Resumo: publicador unico, disciplinas chamam fino
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/publish-articles.yml#P01-job-forward-volume | parte job-forward-volume | linha 0043
+#   entrada: article-inbox JSON | saida: paper publicado PDF LaTeX pagina codigo | quem chama: push na inbox e caller da disciplina
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/.github/workflows/publish-articles.yml#P02-job-publish | parte job-publish | linha 0080
+#   entrada: article-inbox JSON | saida: paper publicado PDF LaTeX pagina codigo | quem chama: push na inbox e caller da disciplina
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 name: Publish Dragonfly articles
 # Integrated GitHub API system, no key exposed: GitHub injects the automatic
 # short-lived secrets.GITHUB_TOKEN into this job. Nobody creates, copies or
@@ -22,6 +39,7 @@ permissions:
 # deadlocks the run. The job-level group below is a different name, so it
 # still serializes direct central runs without colliding with the caller.
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/publish-articles.yml#P01-job-forward-volume
   forward-volume:
     # Virada 1GB (Paulo 2026-12-26): Worker velho manda para volume 1;
     # se este repo nao e o ativo, encaminha inbox ao ativo e nao publica aqui.
@@ -58,6 +76,7 @@ jobs:
           git commit -m "virada 1GB: inbox encaminhada ao volume ativo [skip ci]"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 20; done
           exit 1
+# INDICE-MARCA dragonfly/.github/workflows/publish-articles.yml#P02-job-publish
   publish:
     needs: forward-volume
     if: needs.forward-volume.outputs.forwarded != 'true'

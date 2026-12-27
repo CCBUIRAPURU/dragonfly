@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 33 | dragonfly/.github/workflows/volume-check.yml | TOP 9 | estado: usado
+# Resumo: mede volume ativo e vira a 1 GB
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/volume-check.yml#P01-job-volume-check | parte job-volume-check | linha 0033
+#   entrada: tamanho das pastas | saida: virada e pasta seguinte preparada | quem chama: publicacao, sync e agendamento
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 name: Volume check 1GB
 # Paulo 2026-12-24/25: segundas e terceiras pastas criadas e ligadas. Este workflow
 # mede o volume ATIVO (central + 14 disciplinas, site fora) a cada
@@ -18,6 +29,7 @@ concurrency:
   group: volume-check
   cancel-in-progress: false
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/volume-check.yml#P01-job-volume-check
   volume-check:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest

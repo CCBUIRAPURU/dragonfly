@@ -19,6 +19,53 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 58 | dragonfly/program/garantir_nojekyll.py | TOP 12 | estado: usado pontual, falta agendamento e registro
+# Resumo: garante .nojekyll nas pastas
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P01-request | parte request | linha 0117
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P02-has-nojekyll | parte has_nojekyll | linha 0134
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P03-create-nojekyll | parte create_nojekyll | linha 0141
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P04-run | parte run | linha 0154
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P05-self-test | parte self_test | linha 0178
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P06-main | parte main | linha 0204
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P07-main | parte main | linha 0219
+#   entrada: lista de repos | saida: arquivo .nojekyll | quem chama: manual, sem workflow periodico provado
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Garante .nojekyll no central, no fly e nas 14 disciplinas Dragonfly.
 
 Sem .nojekyll o GitHub Pages roda Jekyll no repo gigante, atrasa ou
@@ -66,6 +113,7 @@ PATH = ".nojekyll"
 API = "https://api.github.com"
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P01-request
 def request(method, url, token, payload=None):
     data = json.dumps(payload).encode() if payload is not None else None
     req = urllib.request.Request(url, data=data, method=method)
@@ -82,12 +130,14 @@ def request(method, url, token, payload=None):
         return e.code, {}
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P02-has-nojekyll
 def has_nojekyll(repo, token, transport=request):
     status, _ = transport(
         "GET", f"{API}/repos/{OWNER}/{repo}/contents/{PATH}", token)
     return status == 200
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P03-create-nojekyll
 def create_nojekyll(repo, token, transport=request):
     payload = {
         "message": "fix: add .nojekyll so GitHub Pages serves files directly",
@@ -100,6 +150,7 @@ def create_nojekyll(repo, token, transport=request):
     return status in (200, 201), commit
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P04-run
 def run(token, check_only=False, transport=request):
     ok, fixed, missing, failed = [], [], [], []
     for repo in REPOS:
@@ -123,6 +174,7 @@ def run(token, check_only=False, transport=request):
     return 1 if (missing or failed) else 0
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P05-self-test
 def self_test():
     state = {r: True for r in REPOS}
     state["fly"] = False
@@ -148,6 +200,7 @@ def self_test():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P06-main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -162,5 +215,6 @@ def main():
     return run(token, check_only=args.check)
 
 
+# INDICE-MARCA dragonfly/program/garantir_nojekyll.py#P07-main
 if __name__ == "__main__":
     sys.exit(main())

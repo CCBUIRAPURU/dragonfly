@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 24 | dragonfly/.github/workflows/auditoria-top.yml | Auditores 1 a 34 | estado: usado
+# Resumo: roda Auditores no GitHub a cada 6 horas
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/.github/workflows/auditoria-top.yml#P01-job-auditar | parte job-auditar | linha 0028
+#   entrada: repositorios e paginas | saida: relatorio so erro real novo em TOP Relatorios | quem chama: agendamento GitHub
+#   erro que pega: divergencia desta parte contra o esperado do Auditores 1 a 34, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 # Auditor 1 ate Auditor 20 padrao NASA/SCRUB (Paulo, 2026-12-27): Auditor N confere TOP N,
 # 3 conferencias proprias, somente leitura, sem gastar token de IA, TOP 20 corretor dedicado pelo Auditor 21.
 # Relatorio so em erro real novo, na pasta "TOP Relatorios". Sem erro, nenhum relatorio.
@@ -13,6 +24,7 @@ concurrency:
   group: auditoria-top
   cancel-in-progress: false
 jobs:
+# INDICE-MARCA dragonfly/.github/workflows/auditoria-top.yml#P01-job-auditar
   auditar:
     runs-on: ubuntu-latest
     timeout-minutes: 15

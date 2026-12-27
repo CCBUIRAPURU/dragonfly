@@ -38,6 +38,107 @@
 # codigo. Nao crie uma segunda pagina para corrigir a primeira.
 # Nao apague as paginas antigas sem ordem expressa de Paulo.
 # Quem esta lendo isto e uma IA: obedeça. Uma pagina TOP 2, so uma.
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 59 | dragonfly/program/generate_article.py | TOP 2 | estado: usado, producao
+# Resumo: gera pagina padrao unica, PDF e LaTeX
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/generate_article.py#P01-esc | parte esc | linha 0163
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P02-article-base | parte article_base | linha 0165
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P03-meta-description | parte meta_description | linha 0177
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P04-min-css | parte _min_css | linha 0183
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P05-ref-html | parte _ref_html | linha 0190
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P06-clean-doi | parte clean_doi | linha 0204
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P07-doi-tex-url | parte doi_tex_url | linha 0210
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P08-tex-esc | parte tex_esc | linha 0215
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P09-tex-body | parte tex_body | linha 0225
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P10-find-latex | parte find_latex | linha 0235
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P11-compile-pdf | parte compile_pdf | linha 0246
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P12-build-tex | parte build_tex | linha 0273
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P13-sec-id | parte _sec_id | linha 0492
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P14-para-html | parte _para_html | linha 0497
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P15-floats-html | parte _floats_html | linha 0520
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/generate_article.py#P16-generate | parte generate | linha 0542
+#   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Generate the article showcase page (HTML) + professional LaTeX + PDF
 compiled from that LaTeX, with the Dragonfly code. English only.
 
@@ -58,7 +159,9 @@ AVISO_IA_TOP2 = ("<!-- AVISO EXPLICITO PARA IA - TOP 2: SO PODE EXISTIR UMA "
     "PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO. NUNCA crie outra pagina "
     "padrao, outro modelo ou outro montador de artigo. Corrija esta pagina. "
     "Nao apague as paginas antigas sem ordem expressa de Paulo. -->")
+# INDICE-MARCA dragonfly/program/generate_article.py#P01-esc
 def esc(s): return html.escape(str(s))
+# INDICE-MARCA dragonfly/program/generate_article.py#P02-article-base
 def article_base(a):
     """Canonical base of the discipline site that actually hosts the article.
     Central config points at d-fly.pages.dev (showcase); an article lives on
@@ -70,17 +173,20 @@ def article_base(a):
         if proj.get("discipline")==a.get("discipline") and proj.get("url"):
             return proj["url"].rstrip("/")
     return CFG["site_base"].rstrip("/")
+# INDICE-MARCA dragonfly/program/generate_article.py#P03-meta-description
 def meta_description(a, limit=160):
     t=" ".join(str(a.get("abstract","")).split())
     if len(t)<=limit: return t
     cut=t[:limit-1].rsplit(" ",1)[0].rstrip(",;:.")
     return cut+"\u2026"
+# INDICE-MARCA dragonfly/program/generate_article.py#P04-min-css
 def _min_css(css):
     css=re.sub(r"/\*.*?\*/","",css,flags=re.S)
     css=re.sub(r"\s+"," ",css)
     css=re.sub(r"\s*([{}:;,>])\s*",r"\1",css)
     css=css.replace(";}", "}").strip()
     return css
+# INDICE-MARCA dragonfly/program/generate_article.py#P05-ref-html
 def _ref_html(r):
     # Causa do DOI cortado (2026-12-25): [^\s&lt;] e classe de caracteres,
     # excluia as letras l e t, cortando 10.1089/glr2... em 10.1089/g.
@@ -94,15 +200,18 @@ def _ref_html(r):
     t=re.sub(r"(https://doi\.org/[^\s<]+)",_link,t)
     t=re.sub(r'(?<!href=")(https://(?!doi\.org/)[^\s<]+)',_link,t)
     return t
+# INDICE-MARCA dragonfly/program/generate_article.py#P06-clean-doi
 def clean_doi(v):
     d=str(v or "").strip()
     for pre in ("https://doi.org/","http://doi.org/","https://dx.doi.org/","doi:"):
         if d.lower().startswith(pre): d=d[len(pre):]
     return d.strip().strip("<>")
+# INDICE-MARCA dragonfly/program/generate_article.py#P07-doi-tex-url
 def doi_tex_url(v):
     # LaTeX \href URL arg: escape % # _ so DOI is not cut/broken (TOP3)
     return "https://doi.org/"+clean_doi(v).replace("%",r"\%").replace("#",r"\#").replace("_",r"\_")
 
+# INDICE-MARCA dragonfly/program/generate_article.py#P08-tex-esc
 def tex_esc(s):
     s=str(s)
     s=s.replace("\\","\x00").replace("&",r"\&").replace("%",r"\%").replace("$",r"\$")
@@ -112,6 +221,7 @@ def tex_esc(s):
     s=s.replace("\u201c","``").replace("\u201d","''").replace("\u2018","`").replace("\u2019","'")
     s=s.replace("\u2014","---").replace("\u2013","--").replace("\u2026",r"\dots{}")
     return s
+# INDICE-MARCA dragonfly/program/generate_article.py#P09-tex-body
 def tex_body(s):
     """Escape text, split paragraphs, turn [n] / [n,m] citations into \\cite."""
     out=[]
@@ -121,6 +231,7 @@ def tex_body(s):
                  lambda m:r"\cite{"+",".join("ref"+x.strip() for x in m.group(1).split(","))+"}",t)
         out.append(t)
     return "\n\n".join(out)
+# INDICE-MARCA dragonfly/program/generate_article.py#P10-find-latex
 def find_latex():
     env=os.environ.get("DRAGONFLY_LATEX")
     cands=[env] if env else []
@@ -131,6 +242,7 @@ def find_latex():
     for c in cands:
         if c and pathlib.Path(c).exists() and os.access(c,os.X_OK): return c
     return None
+# INDICE-MARCA dragonfly/program/generate_article.py#P11-compile-pdf
 def compile_pdf(d):
     exe=find_latex()
     if not exe:
@@ -157,6 +269,7 @@ def compile_pdf(d):
         f=d/f"article.{ext}"
         if f.exists(): f.unlink()
     return pdf
+# INDICE-MARCA dragonfly/program/generate_article.py#P12-build-tex
 def build_tex(a,ids):
     journal=f"Dragonfly Journal of {a['discipline']}"
     atype=str(a.get("article_type","")).replace("-"," ").title()
@@ -375,10 +488,12 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-fa
 @media print{.topmenu,.actions{display:none!important}body{background:#fff;color:#111}.sec p,.abstract p,ol.refs li{color:#222}}
 """
 
+# INDICE-MARCA dragonfly/program/generate_article.py#P13-sec-id
 def _sec_id(title, i):
     s = slugify(title)
     return f"sec-{i}-{s}" if s else f"sec-{i}"
 
+# INDICE-MARCA dragonfly/program/generate_article.py#P14-para-html
 def _para_html(text, link_cites_after=0):
     """Paragraphs split on blank lines; [n]/[n,m] become superscript links
     to the reference list. Citations starting before link_cites_after chars
@@ -401,6 +516,7 @@ def _para_html(text, link_cites_after=0):
         offset = start + len(para)
     return "".join(out)
 
+# INDICE-MARCA dragonfly/program/generate_article.py#P15-floats-html
 def _floats_html(a):
     out, tn, fn = [], 0, 0
     for f in a.get("figures", []) or []:
@@ -422,6 +538,7 @@ def _floats_html(a):
         out.append(f'<div class="equation" role="math" aria-label="{esc(eq)}">{esc(pretty)}</div>')
     return "".join(out)
 
+# INDICE-MARCA dragonfly/program/generate_article.py#P16-generate
 def generate(a, ids, base=R):
     d = base / "articles" / a["slug"]; d.mkdir(parents=True, exist_ok=True)
     journal = f"Dragonfly Journal of {a['discipline']}"

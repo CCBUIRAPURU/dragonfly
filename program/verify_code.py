@@ -28,6 +28,107 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 85 | dragonfly/program/verify_code.py | TOP 4, 16 e 23 | estado: usado
+# Resumo: verifica codigo resolvendo
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/verify_code.py#P01-bare | parte bare | linha 0165
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P02-load | parte _load | linha 0169
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P03-write | parte _write | linha 0173
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P04-entries-from-report | parte entries_from_report | linha 0177
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P05-rows | parte _rows | linha 0189
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P06-cross-entries | parte cross_entries | linha 0191
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P07-entries-all | parte entries_all | linha 0249
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P08-register | parte register | linha 0252
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P09-check-offline | parte check_offline | linha 0279
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P10-get | parte _get | linha 0300
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P11-same-paper | parte _same_paper | linha 0305
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P12-check-live-one | parte check_live_one | linha 0308
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P13-check-github-map | parte check_github_map | linha 0323
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P14-check-live | parte check_live | linha 0351
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P15-main | parte main | linha 0364
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_code.py#P16-main | parte main | linha 0447
+#   entrada: codigo Dragonfly | saida: URL certa ou erro | quem chama: publish-articles e publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 4, 16 e 23, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly code checker (Paulo 2026-12-21): the little program in the
 production line that registers and verifies every paper's Dragonfly code.
 
@@ -60,15 +161,19 @@ Root: $DRAGONFLY_ROOT or cwd (discipline repo or central)."""
 import argparse,concurrent.futures,json,os,pathlib,re,sys,time,urllib.request,urllib.error
 RESOLVER="https://andradepsa.github.io/fly"
 CODE_RE=re.compile(r"^[A-Za-z0-9]{12}$")
+# INDICE-MARCA dragonfly/program/verify_code.py#P01-bare
 def bare(v):
     v=str(v or "").strip()
     return v[len("Dragonfly-"):] if v.lower().startswith("dragonfly-") else v
+# INDICE-MARCA dragonfly/program/verify_code.py#P02-load
 def _load(path,default):
     try: return json.loads(path.read_text(encoding="utf-8"))
     except Exception: return default
+# INDICE-MARCA dragonfly/program/verify_code.py#P03-write
 def _write(path,obj):
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":")),encoding="utf-8"); tmp.replace(path)
+# INDICE-MARCA dragonfly/program/verify_code.py#P04-entries-from-report
 def entries_from_report(root,report_path):
     rep=_load(pathlib.Path(report_path),{})
     cfg=_load(root/"config.json",{})
@@ -80,7 +185,9 @@ def entries_from_report(root,report_path):
                     "discipline":a.get("discipline",""),
                     "url":f"{base}/articles/{a['slug']}/"})
     return out
+# INDICE-MARCA dragonfly/program/verify_code.py#P05-rows
 def _rows(v): return [x for x in v if isinstance(x,dict) and x.get("slug")] if isinstance(v,list) else []
+# INDICE-MARCA dragonfly/program/verify_code.py#P06-cross-entries
 def cross_entries(root,fetch=None):
     """--all source of truth: central listing CROSSED with discipline
     listings (never the resolver map alone: that was circular, a paper
@@ -138,8 +245,10 @@ def cross_entries(root,fetch=None):
     if not entries:
         errors.append("verify --all: checked 0 papers (central listing and discipline listings empty/unreadable); refusing to pass empty")
     return entries,errors
+# INDICE-MARCA dragonfly/program/verify_code.py#P07-entries-all
 def entries_all(root):
     return cross_entries(root)[0]
+# INDICE-MARCA dragonfly/program/verify_code.py#P08-register
 def register(root,entries):
     """Bind code -> URL in the maps. Idempotent; a code already bound to a
     DIFFERENT url/slug is an error and nothing is written (never steal or
@@ -166,6 +275,7 @@ def register(root,entries):
         tmp=creg_path.with_suffix(".json.tmp")
         tmp.write_text(json.dumps(creg,ensure_ascii=False,indent=1,sort_keys=True),encoding="utf-8"); tmp.replace(creg_path)
     return done,[]
+# INDICE-MARCA dragonfly/program/verify_code.py#P09-check-offline
 def check_offline(root,entries):
     """Registration + URL + printed code, no network. Exact errors."""
     rmap=_load(root/"resolver-map.json",{}); amap=_load(root/"resolve-map.json",{})
@@ -186,12 +296,15 @@ def check_offline(root,entries):
         if page.exists() and f"Dragonfly-{code}" not in page.read_text(encoding="utf-8",errors="ignore"):
             errors.append(f"{slug}: page articles/{slug}/index.html does not print Dragonfly-{code}")
     return errors
+# INDICE-MARCA dragonfly/program/verify_code.py#P10-get
 def _get(url,timeout=20):
     req=urllib.request.Request(url,headers={"User-Agent":"Dragonfly-code-check/1.0"})
     with urllib.request.urlopen(req,timeout=timeout) as r:
         return r.status,r.geturl(),r.read().decode("utf-8","ignore")
+# INDICE-MARCA dragonfly/program/verify_code.py#P11-same-paper
 def _same_paper(url,slug):
     return str(url or "").rstrip("/").endswith(f"/articles/{slug}")
+# INDICE-MARCA dragonfly/program/verify_code.py#P12-check-live-one
 def check_live_one(e,fetch=_get):
     """Live: code must resolve in the public central map (fly/resolve-map.json,
     read once) to exactly the canonical fly article URL. The old
@@ -206,6 +319,7 @@ def check_live_one(e,fetch=_get):
     except Exception as ex:
         errors.append(f"{slug}: resolve-map fetch failed ({type(ex).__name__}: {str(ex)[:200]}); code not resolving")
     return errors
+# INDICE-MARCA dragonfly/program/verify_code.py#P13-check-github-map
 def check_github_map(entries,repo,retries=1,delay=30,fetch=_get,sleep=time.sleep):
     """After-push gate (Paulo 2026-12-24): read resolver-map.json and
     resolve-map.json straight from GitHub, once each per attempt, and
@@ -233,6 +347,7 @@ def check_github_map(entries,repo,retries=1,delay=30,fetch=_get,sleep=time.sleep
         if not errors: return []
         if attempt+1<retries: sleep(delay)
     return errors
+# INDICE-MARCA dragonfly/program/verify_code.py#P14-check-live
 def check_live(entries,retries=1,delay=30,fetch=_get,sleep=time.sleep):
     pending=list(entries); errors=[]
     for attempt in range(max(1,retries)):
@@ -245,6 +360,7 @@ def check_live(entries,retries=1,delay=30,fetch=_get,sleep=time.sleep):
         pending=[e for e in pending if e["slug"] in bad]
         if attempt+1<retries: sleep(delay)
     return errors
+# INDICE-MARCA dragonfly/program/verify_code.py#P15-main
 def main(argv=None):
     p=argparse.ArgumentParser(description="Register and verify Dragonfly codes (offline + live).")
     p.add_argument("codes",nargs="*",help="Dragonfly-<code> to check")
@@ -327,4 +443,5 @@ def main(argv=None):
         print("CODE CHECK FAILED: do not announce these papers; fix registration/resolver first.",file=sys.stderr)
         return 1
     return 0
+# INDICE-MARCA dragonfly/program/verify_code.py#P16-main
 if __name__=="__main__": sys.exit(main())

@@ -1,16 +1,113 @@
+// INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+// AUX 95 | dragonfly/submit-server.js | TOP 11 antigo | estado: velho, substituido pelo Worker dedicado, nao apagar sem prova
+// Resumo: servidor envio sem login versao maquina
+// Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+// INDICE-MARCA dragonfly/submit-server.js#P01-jr | parte jr | linha 0097
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P02-words | parte words | linha 0099
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P03-wc | parte wc | linha 0101
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P04-norm | parte norm | linha 0103
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P05-sectiontext | parte sectionText | linha 0105
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P06-sha | parte sha | linha 0107
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P07-b64 | parte b64 | linha 0109
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P08-quality | parte quality | linha 0111
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P09-validate | parte validate | linha 0133
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P10-normalizeforinbox | parte normalizeForInbox | linha 0172
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P11-graphql | parte graphql | linha 0186
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P12-headsandinbox | parte headsAndInbox | linha 0194
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P13-deliverbatch | parte deliverBatch | linha 0205
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/submit-server.js#P14-servesubmitarticle | parte serveSubmitArticle | linha 0227
+//   entrada: lote ate 40 papers | saida: inbox disciplina | quem chama: maquina da IA
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 antigo, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCAS-FIM
 // Dragonfly relay sem aprovacao/login em cada maquina (2026-12-24 18:18 -03).
 // Chave so no servidor. 1 chamada em lote por janela de ate 40.
 // GitHub: 1 consulta em lote + 1 mutacao em lote. Formato real aceito.
 const DISC={Mathematics:'mathematics',Portuguese:'portuguese',English:'english',Chemistry:'chemistry',Physics:'physics',History:'history',Geography:'geography',Biology:'biology',Philosophy:'philosophy',Sociology:'sociology',Literature:'literature','General Knowledge':'general-knowledge','Computer Science':'computer-science',Game:'game'};
 const TYPES=['research','review','theoretical','empirical','case-study','opinion','tutorial','educational','science-communication','game-design'];
 const SECRET_RE=/(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}|BEGIN [A-Z ]*PRIVATE KEY)/;
+// INDICE-MARCA dragonfly/submit-server.js#P01-jr
 const jr=(o,s=200)=>new Response(JSON.stringify(o),{status:s,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'}});
+// INDICE-MARCA dragonfly/submit-server.js#P02-words
 const words=t=>String(t||'').trim().split(/\s+/).filter(Boolean);
+// INDICE-MARCA dragonfly/submit-server.js#P03-wc
 const wc=t=>words(t).length;
+// INDICE-MARCA dragonfly/submit-server.js#P04-norm
 const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+// INDICE-MARCA dragonfly/submit-server.js#P05-sectiontext
 const sectionText=s=>s&&(s.text||s.body)||'';
+// INDICE-MARCA dragonfly/submit-server.js#P06-sha
 async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
+// INDICE-MARCA dragonfly/submit-server.js#P07-b64
 function b64(s){const u=new TextEncoder().encode(s);let o='';for(let i=0;i<u.length;i+=8192)o+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(o);}
+// INDICE-MARCA dragonfly/submit-server.js#P08-quality
 function quality(a){
  const secs=Array.isArray(a.sections)?a.sections:[];const body=secs.map(sectionText).join(' ');
  const total=wc(body)+wc(a.abstract);let score=0;const notes=[];
@@ -32,6 +129,7 @@ function quality(a){
  score+=avg>=10&&avg<=30?10:avg>0?5:0;
  return {score:Math.round(score*10)/10,notes,words:total};
 }
+// INDICE-MARCA dragonfly/submit-server.js#P09-validate
 function validate(a){
  const e=[];const err=(field,message)=>e.push({field,message});
  if(!a||typeof a!=='object'||Array.isArray(a))return {errors:[{field:'article',message:'objeto JSON obrigatorio'}],quality:{score:0,notes:[]}};
@@ -70,6 +168,7 @@ function validate(a){
 // (Method/Results and Discussion: research, case-study; Method/Development
 // and Discussion: game-design; Approach/Development: demais). Entrada pode
 // vir author {name,orcid}, sections[].body, Discussion: forma, nao conteudo.
+// INDICE-MARCA dragonfly/submit-server.js#P10-normalizeforinbox
 function normalizeForInbox(a){
  const x=JSON.parse(JSON.stringify(a));
  const type=String(x.article_type||'').replace(/-article$/,'');
@@ -83,6 +182,7 @@ function normalizeForInbox(a){
  delete x.bncc_codes;
  return x;
 }
+// INDICE-MARCA dragonfly/submit-server.js#P11-graphql
 async function graphql(env,query,variables,fetchFn){
  const r=await fetchFn('https://api.github.com/graphql',{method:'POST',
   headers:{authorization:'Bearer '+env.GITHUB_TOKEN,accept:'application/vnd.github+json','content-type':'application/json','user-agent':'dragonfly-relay-sem-aprovacao'},
@@ -90,6 +190,7 @@ async function graphql(env,query,variables,fetchFn){
  const text=await r.text();let json=null;try{json=JSON.parse(text);}catch(_){}
  return {status:r.status,json};
 }
+// INDICE-MARCA dragonfly/submit-server.js#P12-headsandinbox
 async function headsAndInbox(env,repos,fetchFn){
  const parts=repos.map((repo,i)=>'r'+i+':repository(owner:"andradepsa",name:"'+repo+'"){defaultBranchRef{target{oid}} inbox:object(expression:"main:article-inbox"){... on Tree{entries{name}}}}');
  const r=await graphql(env,'query{'+parts.join(' ')+'}',{},fetchFn);
@@ -100,6 +201,7 @@ async function headsAndInbox(env,repos,fetchFn){
   out[repo]={oid:d.defaultBranchRef.target.oid,existing:new Set(((d.inbox&&d.inbox.entries)||[]).map(x=>x.name))};});
  return out;
 }
+// INDICE-MARCA dragonfly/submit-server.js#P13-deliverbatch
 async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
  const repos=Object.keys(byRepo);
  const decl=repos.map((_,i)=>'$i'+i+':CreateCommitOnBranchInput!').join(',');
@@ -121,6 +223,7 @@ async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
  });
  return {delivered,failed};
 }
+// INDICE-MARCA dragonfly/submit-server.js#P14-servesubmitarticle
 export async function serveSubmitArticle(request,env,fetchFn=fetch){
  const url=new URL(request.url);
  if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-24 21:00 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:40,window_seconds:300,disciplines:Object.keys(DISC)});

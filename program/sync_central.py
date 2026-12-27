@@ -20,6 +20,53 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 80 | dragonfly/program/sync_central.py | TOP 5 e 14 | estado: usado
+# Resumo: indexa papers novos e sincroniza codigos
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/sync_central.py#P01-load | parte load | linha 0087
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/sync_central.py#P02-write | parte write | linha 0091
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/sync_central.py#P03-fetch | parte fetch | linha 0095
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/sync_central.py#P04-listing | parte listing | linha 0100
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/sync_central.py#P05-light | parte light | linha 0109
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/sync_central.py#P06-article | parte article | linha 0142
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/sync_central.py#P07-fix-links | parte fix_links | linha 0248
+#   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Lean central sync (Paulo 2026-12-22): only what is NOT indexed yet.
 
 Old way: regenerate everything (all data files, hundreds of listing
@@ -36,16 +83,20 @@ from common import R, CFG, slugify, bare_code, display_code, mint_code, CODE_ALP
 BASE = "https://andradepsa.github.io/fly/"
 # Scoreboard day = indexing day (Paulo 2026-12-22), not the paper date.
 NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); START = time.monotonic(); CHANGED = []; log = lambda msg: print(f"[sync {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}] {msg}", flush=True); finish = lambda summary: (log(f"FIM UTC={datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')} duracao={time.monotonic() - START:.1f}s"), log(f"RESUMO: {summary}")); pname = lambda p: p.get("name") or p.get("discipline") or p.get("repository") or "?"; log(f"INICIO UTC={NOW} etapa=carregar-indice-central disciplinas_configuradas={len(CFG.get('projects', []))}")
+# INDICE-MARCA dragonfly/program/sync_central.py#P01-load
 def load(p, d):
     try: return json.loads(p.read_text(encoding="utf-8"))
     except Exception as e: log(f'ERRO etapa=ler-arquivo-local arquivo={p} erro={type(e).__name__}: {e}'); return d
+# INDICE-MARCA dragonfly/program/sync_central.py#P02-write
 def write(p, text):
     if p.exists() and p.read_text(encoding="utf-8") == text: log(f'arquivo-sem-mudanca {p}'); return False
     p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text, encoding="utf-8"); CHANGED.append(str(p)); log(f'arquivo-alterado {p} bytes={len(text.encode())}'); return True
+# INDICE-MARCA dragonfly/program/sync_central.py#P03-fetch
 def fetch(url):
     log(f'fetch INICIO url={url}'); req = urllib.request.Request(url, headers={"User-Agent": "Dragonfly-sync/2.0"})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = json.loads(r.read().decode("utf-8")); log(f'fetch OK url={url} tipo={type(data).__name__}'); return data
+# INDICE-MARCA dragonfly/program/sync_central.py#P04-listing
 def listing(p):
     raw = f"https://raw.githubusercontent.com/andradepsa/{p['repository']}/main/articles.json"
     for url in (raw, p["articles_json"]):
@@ -54,6 +105,7 @@ def listing(p):
             if isinstance(rows, list): log(f'disciplina={pname(p)} etapa=ler-listagem OK url={url} artigos={len(rows)}'); return p, rows
         except Exception as e: log(f'ERRO etapa=fetch url={url} erro={type(e).__name__}: {e}'); continue
     log(f'::error::ERRO etapa=ler-listagem disciplina={pname(p)} url={p["articles_json"]} central-nao-tocado'); finish(f'ERRO etapa=ler-listagem disciplina={pname(p)}'); raise SystemExit(1)
+# INDICE-MARCA dragonfly/program/sync_central.py#P05-light
 def light(a, code, legacy=""):
     return {"slug": a["slug"], "title": a.get("title", ""), "discipline": a.get("discipline", ""),
             "published_at": a.get("published_at", ""), "indexed_at": NOW, "published_long": a.get("published_long", ""),
@@ -86,6 +138,7 @@ if not new:
 
 # 3. Only the new papers: fetch article.json, write data/<slug>.json,
 #    register the code. A paper without article.json waits for next sync.
+# INDICE-MARCA dragonfly/program/sync_central.py#P06-article
 def article(pa):
     p, a = pa; slug = a["slug"]
     for url in (f"https://raw.githubusercontent.com/andradepsa/{p['repository']}/main/articles/{slug}/article.json",
@@ -191,6 +244,7 @@ if errors:
     print("SYNC FAILED:\n" + "\n".join(errors)); raise SystemExit(1)
 
 # 7. Programinha a parte (sem alterar o indexador): PDF, LaTeX e codigo.
+# INDICE-MARCA dragonfly/program/sync_central.py#P07-fix-links
 def fix_links():
     rules = [
         "/api/submit-article https://d-fly-teste-envio.netlify.app/api/submit-article 200",

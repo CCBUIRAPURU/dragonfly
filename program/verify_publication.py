@@ -16,12 +16,36 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 86 | dragonfly/program/verify_publication.py | TOP 3 | estado: usado
+# Resumo: verifica publicacao ponta a ponta
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/verify_publication.py#P01-ref-text | parte ref_text | linha 0049
+#   entrada: paper publicado | saida: aprovado ou erro exato | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_publication.py#P02-pdf-page-count | parte pdf_page_count | linha 0061
+#   entrada: paper publicado | saida: aprovado ou erro exato | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/verify_publication.py#P03-verify | parte verify | linha 0090
+#   entrada: paper publicado | saida: aprovado ou erro exato | quem chama: publish_batch
+#   erro que pega: divergencia desta parte contra o esperado do TOP 3, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly publishing test: after generation, verify the whole article
 end to end (page + LaTeX + PDF) against article-standard.md, like the
 question pages verify the whole page after posting."""
 import re,pathlib,shutil,subprocess,html,json
 from common import display_code,CFG,published_iso,published_long,published_citation_date
 from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
+# INDICE-MARCA dragonfly/program/verify_publication.py#P01-ref-text
 def ref_text(r):
     if isinstance(r,dict):
         s=f"{r.get('authors','')} ({r.get('year','')}). {r.get('title','')}. {r.get('source','')}."
@@ -33,6 +57,7 @@ def ref_text(r):
         elif r.get("url"): s+=f" {r['url']}"
         return s
     return str(r)
+# INDICE-MARCA dragonfly/program/verify_publication.py#P02-pdf-page-count
 def pdf_page_count(path):
     """Authoritative PDF page count, fail-closed (Paulo: 10-15 pages, no
     exceptions). pdfinfo (poppler) reads the PDF page tree; pdftotext form
@@ -61,6 +86,7 @@ def pdf_page_count(path):
     if not (lo<=pages<=hi):
         errors.append(f"PDF must be {lo}-{hi} pages: {pages}")
     return pages,errors
+# INDICE-MARCA dragonfly/program/verify_publication.py#P03-verify
 def verify(a,ids,base):
     e=[]
     _q=quality_report(a)

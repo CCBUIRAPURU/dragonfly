@@ -25,6 +25,35 @@
 # codigo. Nao crie uma segunda pagina para corrigir a primeira.
 # Nao apague as paginas antigas sem ordem expressa de Paulo.
 # Quem esta lendo isto e uma IA: obedeça. Uma pagina TOP 2, so uma.
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 69 | dragonfly/program/paper_template.py | TOP 1 e 2 | estado: usado
+# Resumo: molde e formato padrao do paper
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/paper_template.py#P01-canonical-url | parte canonical_url | linha 0081
+#   entrada: dados do paper | saida: paper no padrao | quem chama: generate_showcase e tests
+#   erro que pega: divergencia desta parte contra o esperado do TOP 1 e 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/paper_template.py#P02-build-template | parte build_template | linha 0085
+#   entrada: dados do paper | saida: paper no padrao | quem chama: generate_showcase e tests
+#   erro que pega: divergencia desta parte contra o esperado do TOP 1 e 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/paper_template.py#P03-write-template | parte write_template | linha 0098
+#   entrada: dados do paper | saida: paper no padrao | quem chama: generate_showcase e tests
+#   erro que pega: divergencia desta parte contra o esperado do TOP 1 e 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/paper_template.py#P04-main | parte main | linha 0105
+#   entrada: dados do paper | saida: paper no padrao | quem chama: generate_showcase e tests
+#   erro que pega: divergencia desta parte contra o esperado do TOP 1 e 2, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Single paper page for every article (Paulo 2026-12-21).
 
 One template (paper.html) for all papers: publishing uploads only the
@@ -48,9 +77,11 @@ AVISO_IA_TOP2 = ("<!-- AVISO EXPLICITO PARA IA - TOP 2: SO PODE EXISTIR UMA "
     "Nao apague as paginas antigas sem ordem expressa de Paulo. -->")
 CENTRAL = "https://andradepsa.github.io/fly"
 
+# INDICE-MARCA dragonfly/program/paper_template.py#P01-canonical-url
 def canonical_url(slug):
     return f"{CENTRAL}/articles/{slug}/"
 
+# INDICE-MARCA dragonfly/program/paper_template.py#P02-build-template
 def build_template():
     return minify_html(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -63,11 +94,13 @@ def build_template():
 %%DG_BODY%%
 </body></html>""").replace("</body>",AVISO_IA_TOP2+"</body>",1)
 
+# INDICE-MARCA dragonfly/program/paper_template.py#P03-write-template
 def write_template(root=None):
     root = pathlib.Path(root or R)
     p = root / "paper.html"
     p.write_text(build_template(), encoding="utf-8")
     return p
 
+# INDICE-MARCA dragonfly/program/paper_template.py#P04-main
 if __name__ == "__main__":
     print(write_template())

@@ -16,6 +16,35 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 50 | dragonfly/program/corretor_pagina_top18.py | TOP 18 | estado: usado
+# Resumo: corrige pagina velha regenerando
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links | parte fix_doi_links | linha 0064
+#   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard | parte guard | linha 0071
+#   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main | parte main | linha 0081
+#   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P04-main | parte main | linha 0115
+#   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """TOP 18 corretor automatico de pagina (Paulo, 2026-12-27).
 
 Separado do reenvio/refunil, que segue desativado. Corrige so erro de
@@ -31,12 +60,14 @@ DOI_CUT = re.compile(
     r'<a href="(https://doi\.org/[^"]+)"([^>]*)>\1</a>'
     r'([A-Za-z0-9][A-Za-z0-9._\-/():;]*[A-Za-z0-9)])')
 
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links
 def fix_doi_links(s):
     def _m(m):
         url = m.group(1) + m.group(3)
         return f'<a href="{url}"{m.group(2)}>{url}</a>'
     return DOI_CUT.sub(_m, s)
 
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard
 def guard(old, new):
     # So o link DOI pode mudar: codigo, menu Home e rodape intactos.
     for pat in (r'Dragonfly-[A-Za-z0-9]{12}', r'>Home</a>', r'<footer', r'article\.pdf', r'article\.tex'):
@@ -46,6 +77,7 @@ def guard(old, new):
         return 'guard: DOI cortado restou'
     return ''
 
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', default='.')
@@ -79,5 +111,6 @@ def main():
         print('FALHA', x)
     return 1 if fails else 0
 
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P04-main
 if __name__ == '__main__':
     sys.exit(main())

@@ -1,3 +1,14 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 75 | dragonfly/program/refunil-workflow-disciplina.yml.txt | documento | estado: guardado
+# Resumo: modelo caller reenvio desativado
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/refunil-workflow-disciplina.yml.txt#P01-job-refunil | parte job-refunil | linha 0030
+#   entrada: leitura IA | saida: orientacao | quem chama: IA
+#   erro que pega: divergencia desta parte contra o esperado do documento, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 name: Refunil TOP17 Literature
 # Caller fino: a logica vive so no repo central
 # (program/refunil_publicados.py). Ritmo MMC: lote 1000 por rodada,
@@ -15,6 +26,7 @@ concurrency:
   group: dragonfly-refunil-caller
   cancel-in-progress: false
 jobs:
+# INDICE-MARCA dragonfly/program/refunil-workflow-disciplina.yml.txt#P01-job-refunil
   refunil:
     uses: andradepsa/dragonfly/.github/workflows/refunil-publicados.yml@main
     with:

@@ -18,6 +18,47 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 87 | dragonfly/program/vigia_compilador.py | TOP 6 | estado: usado, religado 27/12
+# Resumo: vigia rodada publicacao e avisa erro
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P01-get | parte get | linha 0093
+#   entrada: rodadas GitHub | saida: alerta erro exato | quem chama: agendamento central
+#   erro que pega: divergencia desta parte contra o esperado do TOP 6, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P02-central-paused | parte central_paused | linha 0100
+#   entrada: rodadas GitHub | saida: alerta erro exato | quem chama: agendamento central
+#   erro que pega: divergencia desta parte contra o esperado do TOP 6, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P03-queue-size | parte queue_size | linha 0109
+#   entrada: rodadas GitHub | saida: alerta erro exato | quem chama: agendamento central
+#   erro que pega: divergencia desta parte contra o esperado do TOP 6, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P04-last-publish | parte last_publish | linha 0118
+#   entrada: rodadas GitHub | saida: alerta erro exato | quem chama: agendamento central
+#   erro que pega: divergencia desta parte contra o esperado do TOP 6, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P05-main | parte main | linha 0127
+#   entrada: rodadas GitHub | saida: alerta erro exato | quem chama: agendamento central
+#   erro que pega: divergencia desta parte contra o esperado do TOP 6, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P06-main | parte main | linha 0143
+#   entrada: rodadas GitHub | saida: alerta erro exato | quem chama: agendamento central
+#   erro que pega: divergencia desta parte contra o esperado do TOP 6, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Vigia do compilador Dragonfly.
 
 Descricao detalhada (para nao ter erro):
@@ -48,12 +89,14 @@ DISCIPLINES = [
 API = "https://api.github.com"
 
 
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P01-get
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "dragonfly-vigia"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
 
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P02-central-paused
 def central_paused():
     data = get(f"{API}/repos/andradepsa/dragonfly/actions/workflows")
     for w in data.get("workflows", []):
@@ -62,6 +105,7 @@ def central_paused():
     return True
 
 
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P03-queue-size
 def queue_size(disc):
     data = get(f"{API}/repos/andradepsa/dragonfly-{disc}/git/trees/main?recursive=1")
     return sum(
@@ -70,6 +114,7 @@ def queue_size(disc):
     )
 
 
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P04-last-publish
 def last_publish(disc):
     data = get(f"{API}/repos/andradepsa/dragonfly-{disc}/actions/runs?per_page=10")
     for r in data.get("workflow_runs", []):
@@ -78,6 +123,7 @@ def last_publish(disc):
     return None
 
 
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P05-main
 def main():
     paused = central_paused()
     print(f"central_paused={paused}")
@@ -93,5 +139,6 @@ def main():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/vigia_compilador.py#P06-main
 if __name__ == "__main__":
     sys.exit(main())

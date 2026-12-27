@@ -18,6 +18,47 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 70 | dragonfly/program/pre_test_article.py | TOP 17 | estado: usado
+# Resumo: pre-teste do paper antes de publicar
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P01-fp-hash | parte _fp_hash | linha 0075
+#   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P02-fingerprint | parte fingerprint | linha 0077
+#   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P03-normalize-fingerprint | parte normalize_fingerprint | linha 0084
+#   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P04-validate | parte validate | linha 0092
+#   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P05-correction-report | parte correction_report | linha 0240
+#   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P06-main | parte main | linha 0266
+#   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly pre-test: universal article standard (article-standard.md).
 Any article type, international paper format, English only, 10-15 pages.
 Many tests at once: structure, size, citations, declarations, references,
@@ -30,13 +71,16 @@ from common import (CFG,word_count,norm,parse_published_at,sentences,
 from quality_check import quality_report,MIN_SCORE as QUALITY_MIN
 PT_MARKERS={"artigo","cientifico","cientifica","resumo","introducao","conclusao","disciplina","palavras-chave","referencias","matematica","portugues","geografia","biologia","quimica","fisica","historia","filosofia","sociologia","literatura","informatica","ingles"}
 TYPES={"research","review","theoretical","case-study","educational","science-communication","game-design"}
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P01-fp-hash
 def _fp_hash(s): return hashlib.sha256(s.encode("utf-8")).hexdigest()[:8]
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P02-fingerprint
 def fingerprint(a):
     # Slim registry (Paulo: maximum slim): short hashes of the abstract
     # shingles, packed as ONE string of 8-char hashes (no JSON list
     # quotes/commas: ~2.5 KB -> ~1.2 KB per paper, same similarity maths:
     # hash equality == shingle equality).
     return "".join(sorted(_fp_hash(s) for s in shingles(norm(a.get("abstract","")))))
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P03-normalize-fingerprint
 def normalize_fingerprint(values):
     # Backward compatible: packed string (current), hashed list, and
     # pre-hash shingle text (contains spaces, hashed on load) all read the
@@ -44,6 +88,7 @@ def normalize_fingerprint(values):
     if isinstance(values,str):
         return {values[i:i+8] for i in range(0,len(values)-7,8)}
     return {_fp_hash(v) if " " in str(v) else str(v) for v in (values or [])}
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P04-validate
 def validate(a):
     e=[]
     if not isinstance(a,dict): return ["article must be a JSON object"]
@@ -191,6 +236,7 @@ def validate(a):
     for x in ["lorem","placeholder","todo","xxx","example text"]:
         if re.search(r"\b"+re.escape(x)+r"\b",txt): e.append(f"placeholder not allowed: {x}")
     return e
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P05-correction-report
 def correction_report(a,errors=None):
     """Self-sufficient block for the Muse that wrote the paper (Paulo 2026-12-21): every
     error already states where (field/section/reference number), current
@@ -216,6 +262,7 @@ def correction_report(a,errors=None):
         lines.append("No corrections: pre-test approved.")
     lines.append("=== END OF CORRECTION REPORT ===")
     return "\n".join(lines)
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P06-main
 if __name__=="__main__":
     a=json.load(open(sys.argv[1],encoding="utf-8")); e=validate(a)
     if e:

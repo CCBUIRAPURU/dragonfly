@@ -16,6 +16,35 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 72 | dragonfly/program/quality_check.py | TOP 17 | estado: usado
+# Resumo: qualidade, referencia, tema e molde
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/quality_check.py#P01-quality-report | parte quality_report | linha 0080
+#   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P02-correction-block | parte correction_block | linha 0473
+#   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P03-format-report | parte format_report | linha 0497
+#   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P04-main | parte main | linha 0515
+#   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
+#   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly content-quality checker (separate program).
 
 Objective score 0-100 with a per-criterion report. Fully local and
@@ -47,6 +76,7 @@ MIN_SCORE = CFG.get("quality_min_score", 85)
 CRITERION_MIN = CFG.get("quality_criterion_min_fraction", 0.8)
 STOP = set("the a an and or of to in for on with as by is are be this that from it its at".split())
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P01-quality-report
 def quality_report(a):
     """Return {score, min_score, approved, criteria:{name:{score,max,notes}}}."""
     crit = {}
@@ -439,6 +469,7 @@ def quality_report(a):
             "approved": score >= MIN_SCORE and not weak and not hard,
             "criteria": crit}
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P02-correction-block
 def correction_block(rep, slug=""):
     """Self-sufficient block for the Muse that wrote the paper: where, current value,
     required value and exact action for every barred item, no
@@ -462,6 +493,7 @@ def correction_block(rep, slug=""):
     lines.append("=== END OF CORRECTION REPORT ===")
     return "\n".join(lines)
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P03-format-report
 def format_report(rep, slug=""):
     lines = [f"Quality score: {rep['score']}/100 "
              f"({'APPROVED' if rep['approved'] else 'BARRED'}, minimum {rep['min_score']}, "
@@ -479,6 +511,7 @@ def format_report(rep, slug=""):
         lines.append(correction_block(rep, slug))
     return "\n".join(lines)
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P04-main
 if __name__ == "__main__":
     args = [x for x in sys.argv[1:] if x != "--json"]
     a = json.load(open(args[0], encoding="utf-8"))

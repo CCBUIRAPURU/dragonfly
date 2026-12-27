@@ -15,6 +15,29 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 67 | dragonfly/program/instalar_fila.py | TOP 10 | estado: usado na instalacao
+# Resumo: instala fila na maquina da IA
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/instalar_fila.py#P01-ligar-servico | parte ligar_servico | linha 0057
+#   entrada: maquina nova | saida: fila instalada e servico ligado | quem chama: IA na instalacao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/instalar_fila.py#P02-main | parte main | linha 0101
+#   entrada: maquina nova | saida: fila instalada e servico ligado | quem chama: IA na instalacao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/instalar_fila.py#P03-main | parte main | linha 0154
+#   entrada: maquina nova | saida: fila instalada e servico ligado | quem chama: IA na instalacao
+#   erro que pega: divergencia desta parte contra o esperado do TOP 10, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Instalador da fila Dragonfly sem aprovacao/login (2026-12-24, Paulo).
 
 Uso, de dentro do repo dragonfly:
@@ -30,6 +53,7 @@ Uso, de dentro do repo dragonfly:
 import argparse, os, platform, shutil, stat, subprocess, sys, urllib.request
 from pathlib import Path
 
+# INDICE-MARCA dragonfly/program/instalar_fila.py#P01-ligar-servico
 def ligar_servico(dest, cmd):
     """Fila roda sozinha sem IA/creditos, computador ligado.
     Linux: servico do usuario com reinicio automatico.
@@ -73,6 +97,7 @@ def ligar_servico(dest, cmd):
     return "segundo plano ligado, reinicia sozinho: SIM (pid %d)" % proc.pid
 
 
+# INDICE-MARCA dragonfly/program/instalar_fila.py#P02-main
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--destino", default=str(Path.home() / ".dragonfly-fila-app"))
@@ -125,5 +150,6 @@ def main():
               "sozinho a cada 5 minutos, computador ligado.")
     return 0 if r.returncode == 0 else 1
 
+# INDICE-MARCA dragonfly/program/instalar_fila.py#P03-main
 if __name__ == "__main__":
     sys.exit(main())

@@ -32,16 +32,155 @@
 // Dragonfly relay sem aprovacao/login em cada maquina (2026-12-24 18:18 -03).
 // Chave so no servidor. 1 chamada em lote por janela de ate 40.
 // GitHub: 1 consulta em lote + 1 mutacao em lote. Formato real aceito.
+// INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+// AUX 91 | dragonfly/program/worker-cloudflare-20261224-2334/worker.js | TOP 11 ou dgfly | estado: usado, Auditor nao chama
+// Resumo: servidor envio sem login ou resolvedor dgfly
+// Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P01-jr | parte jr | linha 0170
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P02-words | parte words | linha 0172
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P03-wc | parte wc | linha 0174
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P04-norm | parte norm | linha 0176
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P05-sectiontext | parte sectionText | linha 0178
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P06-sha | parte sha | linha 0180
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P07-b64 | parte b64 | linha 0182
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P08-quality | parte quality | linha 0184
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P09-validate | parte validate | linha 0215
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P10-normalizeforinbox | parte normalizeForInbox | linha 0254
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P11-sleep | parte sleep | linha 0272
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P12-d1retry | parte d1Retry | linha 0281
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P13-ensureschema | parte ensureSchema | linha 0291
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P14-d1fail | parte d1Fail | linha 0301
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P15-graphql | parte graphql | linha 0303
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P16-headsandinbox | parte headsAndInbox | linha 0319
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P17-deliverbatch | parte deliverBatch | linha 0330
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P18-activerepos | parte activeRepos | linha 0367
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P19-servesubmitarticle | parte serveSubmitArticle | linha 0378
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P20-json | parte json | linha 0471
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P21-export-default | parte export-default | linha 0479
+//   entrada: paper aprovado ou URL | saida: inbox GitHub ou codigo e URL | quem chama: Cloudflare, so envio real
+//   erro que pega: divergencia desta parte contra o esperado do TOP 11 ou dgfly, com prova, nunca silencio
+//   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+//   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+//   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+// INDICE-MARCAS-FIM
 const DISC={Mathematics:'mathematics',Portuguese:'portuguese',English:'english',Chemistry:'chemistry',Physics:'physics',History:'history',Geography:'geography',Biology:'biology',Philosophy:'philosophy',Sociology:'sociology',Literature:'literature','General Knowledge':'general-knowledge','Computer Science':'computer-science',Game:'game'};
 const TYPES=['research','review','theoretical','empirical','case-study','opinion','tutorial','educational','science-communication','game-design'];
 const SECRET_RE=/(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}|BEGIN [A-Z ]*PRIVATE KEY)/;
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P01-jr
 const jr=(o,s=200)=>new Response(JSON.stringify(o),{status:s,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'}});
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P02-words
 const words=t=>String(t||'').trim().split(/\s+/).filter(Boolean);
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P03-wc
 const wc=t=>words(t).length;
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P04-norm
 const norm=t=>{const x=String(t||'').toLowerCase();return /[^\x00-\x7f]/.test(x)?x.normalize('NFD').replace(/[\u0300-\u036f]/g,''):x;};
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P05-sectiontext
 const sectionText=s=>s&&(s.text||s.body)||'';
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P06-sha
 async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P07-b64
 function b64(s){const u=new TextEncoder().encode(s);let o='';for(let i=0;i<u.length;i+=8192)o+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(o);}
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P08-quality
 function quality(a,secWords,abstractWords){
  const secs=Array.isArray(a.sections)?a.sections:[];
  const body=secs.map(sectionText).join(' ');
@@ -72,6 +211,7 @@ function quality(a,secWords,abstractWords){
  score+=avg>=10&&avg<=30?10:avg>0?5:0;
  return {score:Math.round(score*10)/10,notes,words:total};
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P09-validate
 function validate(a){
  const e=[];const err=(field,message)=>e.push({field,message});
  if(!a||typeof a!=='object'||Array.isArray(a))return {errors:[{field:'article',message:'objeto JSON obrigatorio'}],quality:{score:0,notes:[]}};
@@ -110,6 +250,7 @@ function validate(a){
 // (Method/Results and Discussion: research, case-study; Method/Development
 // and Discussion: game-design; Approach/Development: demais). Entrada pode
 // vir author {name,orcid}, sections[].body, Discussion: forma, nao conteudo.
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P10-normalizeforinbox
 function normalizeForInbox(a){
  const x={...a};
  const type=String(x.article_type||'').replace(/-article$/,'');
@@ -127,6 +268,7 @@ function normalizeForInbox(a){
 // ou rede caindo na consulta tenta de novo 3 vezes. Na mutacao, se a
 // resposta falhar, confere a inbox antes de dizer que falhou: se o paper
 // ja entrou, conta entregue e nada duplica. Padrao e limite 40 intactos.
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P11-sleep
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 
 // Tratamento rigoroso do contador (Paulo 2026-12-25 10:08): nenhuma falha
@@ -135,6 +277,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 // o MESMO lote na proxima janela, sem duplicar (batchId + inbox conferida).
 // CREATE TABLE roda uma vez por isolate, nao a cada chamada.
 let schemaReady=null;
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P12-d1retry
 async function d1Retry(label,fn){
  let last=null;
  for(let i=0;i<3;i++){
@@ -144,6 +287,7 @@ async function d1Retry(label,fn){
  const e=new Error('banco do limite falhou em '+label+': '+String(last&&last.message||last).slice(0,200));
  e.code='D1_FAIL';throw e;
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P13-ensureschema
 function ensureSchema(env){
  if(!schemaReady){
   schemaReady=(async()=>{
@@ -153,7 +297,9 @@ function ensureSchema(env){
  }
  return schemaReady;
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P14-d1fail
 const d1Fail=(label,err)=>jr({ok:false,relay_calls:1,github_calls:1,error:'banco do limite indisponivel ('+label+'); repita o MESMO lote na proxima janela, nada duplicado',detail:String(err&&err.message||err).slice(0,300),retry_after_seconds:300-Math.floor(Date.now()/1000)%300},503);
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P15-graphql
 async function graphql(env,query,variables,fetchFn,retry=false){
  let last=null;
  for(let i=0;i<(retry?3:1);i++){
@@ -169,6 +315,7 @@ async function graphql(env,query,variables,fetchFn,retry=false){
  }
  return last;
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P16-headsandinbox
 async function headsAndInbox(env,repos,fetchFn){
  const parts=repos.map((repo,i)=>'r'+i+':repository(owner:"andradepsa",name:"'+repo+'"){defaultBranchRef{target{oid}} inbox:object(expression:"main:article-inbox"){... on Tree{entries{name}}}}');
  const r=await graphql(env,'query{'+parts.join(' ')+'}',{},fetchFn,true);
@@ -179,6 +326,7 @@ async function headsAndInbox(env,repos,fetchFn){
   out[repo]={oid:d.defaultBranchRef.target.oid,existing:new Set(((d.inbox&&d.inbox.entries)||[]).map(x=>x.name))};});
  return out;
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P17-deliverbatch
 async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
  const repos=Object.keys(byRepo);
  const decl=repos.map((_,i)=>'$i'+i+':CreateCommitOnBranchInput!').join(',');
@@ -215,6 +363,7 @@ async function deliverBatch(env,byRepo,heads,submitter,fetchFn){
 // volumes.json central, nunca nome fixo volume 1. Se a leitura falhar,
 // volta ao volume 1 e o encaminhamento no GitHub (forward_inbox.py)
 // desvia para o ativo; paper nunca publica na pasta cheia.
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P18-activerepos
 async function activeRepos(disciplines,fetchFn){
  const fallback={};for(const d of disciplines)fallback[d]='dragonfly-'+DISC[d];
  try{
@@ -225,6 +374,7 @@ async function activeRepos(disciplines,fetchFn){
   return out;
  }catch(_){return fallback;}
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P19-servesubmitarticle
 async function serveSubmitArticle(request,env,fetchFn=fetch){
  const url=new URL(request.url);
  if(request.method==='GET')return jr({ok:true,service:'dragonfly-relay-sem-aprovacao',version:'2026-12-25 10:08 America/Sao_Paulo',configured:!!env.GITHUB_TOKEN,login_approval_required:false,relay_calls_per_window:1,github_calls_per_batch_max:2,limit:40,window_seconds:300,disciplines:Object.keys(DISC)});
@@ -317,6 +467,7 @@ async function serveSubmitArticle(request,env,fetchFn=fetch){
 
 // Rotas do Worker (arquivo unico para colar no painel Cloudflare).
 const VERSION = '2026-12-25 10:08 America/Sao_Paulo';
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P20-json
 function json(o, s = 200) {
   return new Response(JSON.stringify(o), { status: s, headers: {
     'content-type': 'application/json; charset=utf-8',
@@ -324,6 +475,7 @@ function json(o, s = 200) {
     'access-control-allow-origin': '*',
   }});
 }
+// INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P21-export-default
 export default {
   async fetch(request, env) {
    try{

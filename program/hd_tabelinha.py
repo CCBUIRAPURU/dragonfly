@@ -20,6 +20,59 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 65 | dragonfly/program/hd_tabelinha.py | TOP 9 e 22 | estado: usado
+# Resumo: mede tamanho das pastas de 1 GB
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P01-status | parte status | linha 0121
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P02-row | parte row | linha 0132
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P03-fetch-size-kb | parte fetch_size_kb | linha 0148
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P04-collect | parte collect | linha 0159
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P05-table | parte table | linha 0170
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P06-self-test | parte self_test | linha 0187
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P07-main | parte main | linha 0200
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P08-main | parte main | linha 0225
+#   entrada: API GitHub tamanho repo | saida: tabelinha HD | quem chama: manual e pagina HD
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 22, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Tabelinha HD Dragonfly: central + 14 disciplinas, limite 1 GB por repo.
 
 Le o tamanho de cada repo publico pela API do GitHub (campo `size`, em KB)
@@ -64,6 +117,7 @@ REPOS = [
 API = "https://api.github.com"
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P01-status
 def status(pct):
     if pct >= 100:
         return "ESTOURADO - criar volume"
@@ -74,6 +128,7 @@ def status(pct):
     return "OK"
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P02-row
 def row(name, repo, size_kb):
     size_bytes = int(size_kb) * 1024
     pct = size_bytes / LIMIT_BYTES * 100
@@ -89,6 +144,7 @@ def row(name, repo, size_kb):
     }
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P03-fetch-size-kb
 def fetch_size_kb(repo, token):
     req = urllib.request.Request(f"{API}/repos/{OWNER}/{repo}")
     req.add_header("Accept", "application/vnd.github+json")
@@ -99,6 +155,7 @@ def fetch_size_kb(repo, token):
         return json.loads(resp.read())["size"]
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P04-collect
 def collect(token, fetch=fetch_size_kb):
     rows, errors = [], []
     for name, repo in REPOS:
@@ -109,6 +166,7 @@ def collect(token, fetch=fetch_size_kb):
     return rows, errors
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P05-table
 def table(rows):
     lines = [
         "| Repo | Tamanho | Limite | Usado | Livre | Estado |",
@@ -125,6 +183,7 @@ def table(rows):
     return "\n".join(lines)
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P06-self-test
 def self_test():
     fake = {repo: 500_000 for _, repo in REPOS}  # ~51,2% cada
     fake["dragonfly-game"] = 1_000_000          # 102,4% estourado
@@ -137,6 +196,7 @@ def self_test():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P07-main
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--json", action="store_true")
@@ -161,5 +221,6 @@ def main():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/hd_tabelinha.py#P08-main
 if __name__ == "__main__":
     sys.exit(main())

@@ -18,6 +18,47 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 71 | dragonfly/program/publish_batch.py | TOP 12 e 13 | estado: usado, producao
+# Resumo: publica lote da inbox, compila PDF e LaTeX
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/publish_batch.py#P01-prepared | parte _prepared | linha 0087
+#   entrada: inbox JSON | saida: paper publicado completo | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/publish_batch.py#P02-index | parte _index | linha 0095
+#   entrada: inbox JSON | saida: paper publicado completo | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/publish_batch.py#P03-similarity-errors | parte similarity_errors | linha 0102
+#   entrada: inbox JSON | saida: paper publicado completo | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/publish_batch.py#P04-write-json | parte _write_json | linha 0130
+#   entrada: inbox JSON | saida: paper publicado completo | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/publish_batch.py#P05-main | parte main | linha 0135
+#   entrada: inbox JSON | saida: paper publicado completo | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/publish_batch.py#P06-main | parte main | linha 0285
+#   entrada: inbox JSON | saida: paper publicado completo | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 12 e 13, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly automatic publishing (same inbox pattern as the question pages).
 Reads article-inbox/*.json -> pre-test -> anti-repetition (registry AND the
 same batch: duplicate slug, similar title, similar abstract - the same paper
@@ -42,6 +83,7 @@ from generate_article import generate
 _PUB=CFG.get('publishing',{})
 MAX_PER_BATCH=int(_PUB.get('max_per_batch',500))
 MAX_BATCH_BYTES=int(_PUB.get('max_batch_inbox_mb',100))*1024*1024
+# INDICE-MARCA dragonfly/program/publish_batch.py#P01-prepared
 def _prepared(known):
     """Index known papers ONCE (slug/title-token/fingerprint-hash): a
     500-batch against a full discipline must not re-normalize every
@@ -49,12 +91,14 @@ def _prepared(known):
     idx={"slug":{},"tok":{},"fp":{},"rows":[]}
     for info in known: _index(idx,info)
     return idx
+# INDICE-MARCA dragonfly/program/publish_batch.py#P02-index
 def _index(idx,info):
     i=len(idx["rows"]); toks=set(norm(info.get("title","")))
     fp=normalize_fingerprint(info.get("abstract_fingerprint",[]))
     idx["rows"].append((info,toks,fp)); idx["slug"].setdefault(info.get("slug"),[]).append(i)
     for t in toks: idx["tok"].setdefault(t,[]).append(i)
     for h in fp: idx["fp"].setdefault(h,[]).append(i)
+# INDICE-MARCA dragonfly/program/publish_batch.py#P03-similarity-errors
 def similarity_errors(a,known,exclude_slug=None):
     """known: _prepared() index (a plain list is prepared on the fly).
     exclude_slug: controlled republish of that same paper only."""
@@ -82,10 +126,12 @@ def similarity_errors(a,known,exclude_slug=None):
         if len(_series) >= 2:
             errors.append(f"repeated series theme: title starts with {' '.join(_prefix)!r} like {len(_series)} already published in this discipline {_series[:3]}; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series")
     return errors
+# INDICE-MARCA dragonfly/program/publish_batch.py#P04-write-json
 def _write_json(path,obj,**kw):
     """Atomic: a crash mid-write never corrupts registry/articles/report."""
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(obj,ensure_ascii=False,**kw),encoding="utf-8"); tmp.replace(path)
+# INDICE-MARCA dragonfly/program/publish_batch.py#P05-main
 def main():
     test="--test" in sys.argv
     base=R/"test" if test else R
@@ -235,4 +281,5 @@ def main():
                 _path=R/"article-inbox"/_name
                 if _path.exists(): _path.unlink(); _deleted_rejected+=1
         print(f"Rejected inbox JSON deleted automatically: {_deleted_rejected}")
+# INDICE-MARCA dragonfly/program/publish_batch.py#P06-main
 if __name__=="__main__": main()

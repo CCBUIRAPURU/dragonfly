@@ -19,6 +19,53 @@
 # Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
 # Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
 # =====================================================================
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 57 | dragonfly/program/forward_inbox.py | TOP 9 e 12 | estado: usado
+# Resumo: encaminha inbox para pasta ativa 1 GB
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P01-out | parte out | linha 0094
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P02-fetch-volumes | parte fetch_volumes | linha 0103
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P03-api | parte api | linha 0119
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P04-forward-file | parte forward_file | linha 0135
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P05-decide | parte decide | linha 0159
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P06-main | parte main | linha 0173
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P07-main | parte main | linha 0211
+#   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
+#   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 """Dragonfly volume forwarding (Paulo 2026-12-26 17:10 America/Sao_Paulo,
 andradepsageral2@gmail.com).
 
@@ -43,6 +90,7 @@ OWNER = "andradepsa"
 VOLUMES_URL = "https://raw.githubusercontent.com/andradepsa/dragonfly/main/volumes.json"
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P01-out
 def out(forwarded):
     p = os.environ.get("GITHUB_OUTPUT")
     if p:
@@ -51,6 +99,7 @@ def out(forwarded):
     print(f"forwarded={'true' if forwarded else 'false'}")
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P02-fetch-volumes
 def fetch_volumes():
     last = None
     for i in range(3):
@@ -66,6 +115,7 @@ def fetch_volumes():
     raise SystemExit(f"ERRO virada: nao consegui ler volumes.json central: {last}; inbox intacta, nada publicado na pasta cheia")
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P03-api
 def api(method, path, token, body=None):
     req = urllib.request.Request(
         "https://api.github.com" + path, method=method,
@@ -81,6 +131,7 @@ def api(method, path, token, body=None):
         return e.code, json.loads(e.read().decode() or "{}")
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P04-forward-file
 def forward_file(token, dest_repo, name, content_bytes):
     path = f"/repos/{OWNER}/{dest_repo}/contents/article-inbox/{name}"
     status, cur = api("GET", path, token)
@@ -104,6 +155,7 @@ def forward_file(token, dest_repo, name, content_bytes):
     print(f"encaminhado e confirmado: {name} -> {dest_repo}/article-inbox/{name}")
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P05-decide
 def decide(current_repo, discipline, volumes):
     """Pure decision, unit-tested: returns active repo or None (publish here)."""
     if not discipline:
@@ -117,6 +169,7 @@ def decide(current_repo, discipline, volumes):
     return None if active == current_repo else active
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P06-main
 def main():
     cfg = {}
     cfg_path = ROOT / "config.json"
@@ -154,5 +207,6 @@ def main():
     return 0
 
 
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P07-main
 if __name__ == "__main__":
     raise SystemExit(main())

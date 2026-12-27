@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24144,
+  "catalog_total": 24145,
   "checked_total": 23983,
-  "failed": 23234,
-  "passed": 749,
-  "remaining_never_checked": 161,
-  "updated_at": "2026-12-27T18:24:40Z"
+  "failed": 23209,
+  "passed": 774,
+  "remaining_never_checked": 162,
+  "updated_at": "2026-12-27T18:30:05Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -36402,15 +36402,12 @@
   },
   "bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction/"
-   ],
+   "errors": [],
    "fingerprint": "b6b3bb1b30fe504e",
    "published_at": "2026-12-26T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Nucleus Inside a Plastid: Nucleomorph Retention in Bigelowiella natans"
   },
   "bighorn-sheep-cliff-climbing-ram-contests-alpine-forage": {
@@ -68627,15 +68624,12 @@
   },
   "cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography/"
-   ],
+   "errors": [],
    "fingerprint": "f3b1e050a80064b3",
    "published_at": "2026-12-26T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thirty metres above the frost: cold-air drainage, thermal belts and orchard siting"
   },
   "cold-air-drainage-frost-pockets-and-orchard-siting-in-a-valley": {
@@ -71871,15 +71865,12 @@
   },
   "community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity/"
-   ],
+   "errors": [],
    "fingerprint": "1c6ebe0f7eae97be",
    "published_at": "2026-12-26T17:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A measured dose in the tap: community water fluoridation, concentration monitoring, caries and fluorosis"
   },
   "commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology": {
@@ -73464,15 +73455,12 @@
   },
   "conceptual-pacts-partner-specific-reference-english-dialogue-alignment": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/conceptual-pacts-partner-specific-reference-english-dialogue-alignment/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/conceptual-pacts-partner-specific-reference-english-dialogue-alignment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/conceptual-pacts-partner-specific-reference-english-dialogue-alignment/"
-   ],
+   "errors": [],
    "fingerprint": "c06013f101acc17d",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The bent thing again: conceptual pacts and partner-specific reference in English dialogue"
   },
   "conceptual-pacts-referential-communication-portuguese-dialogue": {
@@ -96422,15 +96410,12 @@
   },
   "ducci-binary-tuples-attractors-periods-basins-census-sixteen": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-binary-tuples-attractors-periods-basins-census-sixteen/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-binary-tuples-attractors-periods-basins-census-sixteen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-binary-tuples-attractors-periods-basins-census-sixteen/"
-   ],
+   "errors": [],
    "fingerprint": "be8f5833a1d83411",
    "published_at": "2026-12-26T17:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Collapse or cycle: an exact census of binary Ducci attractors, periods and basins"
   },
   "ducci-sequences-on-integer-quadruples-collapse-toward-zero": {
@@ -101899,15 +101884,12 @@
   },
   "embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne/"
-   ],
+   "errors": [],
    "fingerprint": "bbcb14eb8e2150a3",
    "published_at": "2026-12-26T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The letter she embroidered: how Hester Prynne rewrites a punishment into a sign in Hawthorne"
   },
   "embroiderers-bordadeiras-needlework-trousseaus-brazil-1850-1960": {
@@ -108135,15 +108117,12 @@
   },
   "este-esse-isso-demonstrative-reference-writing-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/este-esse-isso-demonstrative-reference-writing-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/este-esse-isso-demonstrative-reference-writing-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/este-esse-isso-demonstrative-reference-writing-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "3b71279813490040",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Este, esse, isso: demonstrative reference in Portuguese writing"
   },
   "estorvo-peephole-sister-farm": {
@@ -119609,15 +119588,12 @@
   },
   "food-date-labels-quality-safety-confusion-household-waste": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-date-labels-quality-safety-confusion-household-waste/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-date-labels-quality-safety-confusion-household-waste/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-date-labels-quality-safety-confusion-household-waste/"
-   ],
+   "errors": [],
    "fingerprint": "8bee3ed758246595",
    "published_at": "2026-12-26T17:39:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A date is not a verdict: food date labels, quality, safety and household waste"
   },
   "food-delivery-complaint-handlers-english-cold-meals-missing-items-refunds": {
@@ -129233,15 +129209,12 @@
   },
   "gilbreath-triangle-prime-differences-erosion-settling-rows-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gilbreath-triangle-prime-differences-erosion-settling-rows-census/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/gilbreath-triangle-prime-differences-erosion-settling-rows-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/gilbreath-triangle-prime-differences-erosion-settling-rows-census/"
-   ],
+   "errors": [],
    "fingerprint": "305fff0d59499206",
    "published_at": "2026-12-26T17:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Erosion in the Gilbreath triangle: settling rows and distributions for prime windows"
   },
   "gilgamesh-flood-enkidu-mortality-friendship-uruk": {
@@ -138958,15 +138931,12 @@
   },
   "harshad-numbers-census-ten-million-runs-gaps-density": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/harshad-numbers-census-ten-million-runs-gaps-density/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/harshad-numbers-census-ten-million-runs-gaps-density/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/harshad-numbers-census-ten-million-runs-gaps-density/"
-   ],
+   "errors": [],
    "fingerprint": "fd961a0a9e4c8dd3",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "806095 Harshad numbers to ten million: density, runs and the largest gap"
   },
   "hartman-grobman-theorem-and-linearization-near-hyperbolic-equilibria-in-dynamics": {
@@ -160874,15 +160844,12 @@
   },
   "krakatoa-eruption-telegraph-tsunami-global-observation-1883": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/krakatoa-eruption-telegraph-tsunami-global-observation-1883/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/krakatoa-eruption-telegraph-tsunami-global-observation-1883/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/krakatoa-eruption-telegraph-tsunami-global-observation-1883/"
-   ],
+   "errors": [],
    "fingerprint": "d58d7195fd05dae8",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Krakatoa in 1883: eruption, tsunami, telegraph news and the making of global observation"
   },
   "krauss-expanded-field-sculpture-medium-specificity": {
@@ -167477,15 +167444,12 @@
   },
   "life-jackets-fit-fastening-wearing-drowning-prevention-boats": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/life-jackets-fit-fastening-wearing-drowning-prevention-boats/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/life-jackets-fit-fastening-wearing-drowning-prevention-boats/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/life-jackets-fit-fastening-wearing-drowning-prevention-boats/"
-   ],
+   "errors": [],
    "fingerprint": "91171e522b2e18cd",
    "published_at": "2026-12-26T17:38:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buoyancy only counts when worn: life jackets, fit, fastening and drowning prevention on boats"
   },
   "life-vest-fisher-canoe-shipwreck": {
@@ -172318,15 +172282,12 @@
   },
   "lying-to-protect-victim-sincerity-duty-beneficence-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lying-to-protect-victim-sincerity-duty-beneficence-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/lying-to-protect-victim-sincerity-duty-beneficence-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/lying-to-protect-victim-sincerity-duty-beneficence-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "c40e6ecc1959a7fc",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The murderer at the door: lying, sincerity and forfeited entitlement"
   },
   "lymphatic-system-lymph-nodes-fluid-and-immunity": {
@@ -174965,15 +174926,12 @@
   },
   "manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability/"
-   ],
+   "errors": [],
    "fingerprint": "828e6986e97a5827",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manganese oxide formaldehyde mineralisation: humidity, formate and durability"
   },
   "mango-tree-fruit-bats-tropical-orchards": {
@@ -184804,15 +184762,12 @@
   },
   "mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium/"
-   ],
+   "errors": [],
    "fingerprint": "32c51f312e74109e",
    "published_at": "2026-12-26T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bacteria as Oars: Symbiotic Locomotion in Mixotricha paradoxa"
   },
   "mixture-of-experts-router-collapse-in-a-multilingual-tutor-model": {
@@ -208550,15 +208505,12 @@
   },
   "pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "31f1b208b0fa9ec3",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pegou e saiu: pseudo-coordination and sudden onset in Portuguese"
   },
   "peirce-and-abduction-beside-a-tracker-reading-footprints-after-rain": {
@@ -218405,15 +218357,12 @@
   },
   "pompeii-excavation-fiorelli-plaster-casts-urban-history-1863": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pompeii-excavation-fiorelli-plaster-casts-urban-history-1863/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pompeii-excavation-fiorelli-plaster-casts-urban-history-1863/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pompeii-excavation-fiorelli-plaster-casts-urban-history-1863/"
-   ],
+   "errors": [],
    "fingerprint": "a2c8c27f09837797",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pompeii after Fiorelli: excavation, plaster casts and the recovery of a Roman city"
   },
   "poncia-clay-figures-grandfather-inheritance-review": {
@@ -236325,15 +236274,12 @@
   },
   "reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography/"
-   ],
+   "errors": [],
    "fingerprint": "9c648ed1757fc81c",
    "published_at": "2026-12-26T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The delta is coming for the intake: reservoir sedimentation, trap efficiency and time to encroachment"
   },
   "reservoir-drawdown-lakebed-farming-shoreline-geography-review": {
@@ -245136,15 +245082,12 @@
   },
   "salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development/"
-   ],
+   "errors": [],
    "fingerprint": "673e73cbcec82207",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Colony Switched On by Bacteria: Rosette Development in the Choanoflagellate Salpingoeca rosetta"
   },
   "salt-brine-evaporation-and-muisca-market-tribute-near-zipaquira": {
@@ -264718,15 +264661,12 @@
   },
   "sound-symbolism-vowel-size-shape-english-nonce-word-matching": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sound-symbolism-vowel-size-shape-english-nonce-word-matching/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sound-symbolism-vowel-size-shape-english-nonce-word-matching/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sound-symbolism-vowel-size-shape-english-nonce-word-matching/"
-   ],
+   "errors": [],
    "fingerprint": "96e907b594523147",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bouba is round and kiki is spiky: sound symbolism in English nonce-word matching"
   },
   "sound-system-bailes-funk-dance-parties-rio-1970-2000": {
@@ -266187,15 +266127,12 @@
   },
   "speed-humps-residential-streets-child-pedestrian-injury-traffic-calming": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/speed-humps-residential-streets-child-pedestrian-injury-traffic-calming/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/speed-humps-residential-streets-child-pedestrian-injury-traffic-calming/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/speed-humps-residential-streets-child-pedestrian-injury-traffic-calming/"
-   ],
+   "errors": [],
    "fingerprint": "829b9fa69da15c9c",
    "published_at": "2026-12-26T17:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A bump that slows the street: speed humps, residential traffic calming and child pedestrian injury"
   },
   "speed-of-sound-claps-echo-distant-wall-review": {
@@ -268845,15 +268782,12 @@
   },
   "stanley-sequence-s01-greedy-ternary-gaps-counting-census": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stanley-sequence-s01-greedy-ternary-gaps-counting-census/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/stanley-sequence-s01-greedy-ternary-gaps-counting-census/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/stanley-sequence-s01-greedy-ternary-gaps-counting-census/"
-   ],
+   "errors": [],
    "fingerprint": "6271bb9b71053832",
    "published_at": "2026-12-26T17:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Greedy choice writes in base three: a census of the Stanley sequence S(0,1)"
   },
   "stapelia-gigantea-carrion-flowers-fly-pollination": {
@@ -289908,15 +289842,12 @@
   },
   "tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork/"
-   ],
+   "errors": [],
    "fingerprint": "cff59f820f47fe77",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Bacterium Inside a Bacterium Inside an Insect: The Nested Tremblaya-Moranella Symbiosis of Mealybugs"
   },
   "tremella-fuciformis-snow-fungus-yeast-parasitism-polysaccharides": {
@@ -293951,15 +293882,12 @@
   },
   "university-graduation-ceremony-name-reading-family-recognition-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/university-graduation-ceremony-name-reading-family-recognition-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/university-graduation-ceremony-name-reading-family-recognition-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/university-graduation-ceremony-name-reading-family-recognition-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "29f2594b9a9e59cd",
    "published_at": "2026-12-26T17:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Called by Name: Family Recognition and Institutional Farewell in the University Graduation Ceremony"
   },
   "university-lecture-benches-and-chained-book-desks-in-medieval-bologna": {
@@ -307371,15 +307299,12 @@
   },
   "wythoff-pairs-million-beatty-partition-gaps-mex": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/wythoff-pairs-million-beatty-partition-gaps-mex/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:30:05Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/wythoff-pairs-million-beatty-partition-gaps-mex/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/wythoff-pairs-million-beatty-partition-gaps-mex/"
-   ],
+   "errors": [],
    "fingerprint": "f98307fce45f76b5",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One million Wythoff pairs: Beatty partition, gap frequencies and mex agreement"
   },
   "x-ray-departments-hospital-medicine-roentgen-1896-1914": {

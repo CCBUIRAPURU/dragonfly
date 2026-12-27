@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 15:24:41 -03",
+  "gerado_em": "2026-12-27 15:30:05 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24144,
+    "catalogo_total": 24145,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23407
+    "restantes": 23383
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23407",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23383",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "scanning-tunneling-microscope-current-gap-distance-work-function-bias-voltage",
-      "title": "An exponential ruler at the surface: scanning tunneling microscope current, gap distance, work function and bias voltage",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/scanning-tunneling-microscope-current-gap-distance-work-function-bias-voltage/",
+      "slug": "cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography",
+      "title": "Thirty metres above the frost: cold-air drainage, thermal belts and orchard siting",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "white-dwarf-degeneracy-pressure-mass-radius-relation-chandrasekhar-limit-composition",
-      "title": "Heavier means smaller: white dwarf degeneracy pressure, mass-radius relation, Chandrasekhar limit and composition",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-dwarf-degeneracy-pressure-mass-radius-relation-chandrasekhar-limit-composition/",
+      "slug": "reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography",
+      "title": "The delta is coming for the intake: reservoir sedimentation, trap efficiency and time to encroachment",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,40 +53,10 @@
       "erros": []
     },
     {
-      "slug": "operation-mincemeat-corpse-deception-sicily-greece-1943",
-      "title": "The Corpse Who Carried a Lie: Operation Mincemeat, Deception and the Road to Sicily in 1943",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/operation-mincemeat-corpse-deception-sicily-greece-1943/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tulip-mania-contracts-honour-myth-netherlands-1636-1637",
-      "title": "Broken Promises, Not a Broken Economy: Tulip Contracts, Honour and Myth in the Netherlands, 1636-1637",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/tulip-mania-contracts-honour-myth-netherlands-1636-1637/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "halicephalobus-mephisto-deep-subsurface-nematode-heat-genome-aquifer",
-      "title": "Animal Life in Hot Darkness: Halicephalobus mephisto in the Deep Subsurface",
+      "slug": "bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction",
+      "title": "A Nucleus Inside a Plastid: Nucleomorph Retention in Bigelowiella natans",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/halicephalobus-mephisto-deep-subsurface-nematode-heat-genome-aquifer/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "captured-attention-consent-salience-autonomy-philosophy",
-      "title": "Captured Attention: Consent, Salience, and Autonomy in the Attention Economy",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/captured-attention-consent-salience-autonomy-philosophy/",
+      "slug": "mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium",
+      "title": "Bacteria as Oars: Symbiotic Locomotion in Mixotricha paradoxa",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +83,25 @@
       "erros": []
     },
     {
-      "slug": "overheard-white-hart-listening-constancy-second-chance-persuasion-austen",
-      "title": "Overheard at the White Hart: listening, constancy and the second chance in Persuasion",
+      "slug": "university-graduation-ceremony-name-reading-family-recognition-sociology",
+      "title": "Called by Name: Family Recognition and Institutional Farewell in the University Graduation Ceremony",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/university-graduation-ceremony-name-reading-family-recognition-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne",
+      "title": "The letter she embroidered: how Hester Prynne rewrites a punishment into a sign in Hawthorne",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/overheard-white-hart-listening-constancy-second-chance-persuasion-austen/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,85 +113,10 @@
       "erros": []
     },
     {
-      "slug": "sentence-before-verdict-rules-nonsense-logic-trial-alice-wonderland",
-      "title": "Sentence before verdict: rules, nonsense logic and the trial in Alice in Wonderland",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sentence-before-verdict-rules-nonsense-logic-trial-alice-wonderland/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dry-stone-terrace-riser-height-bench-width-moisture-stability-geography",
-      "title": "Higher wall, wider bench: dry-stone terrace riser height, soil moisture and stability",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dry-stone-terrace-riser-height-bench-width-moisture-stability-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tidal-creek-spacing-salt-marsh-drainage-waterlogging-zonation-geography",
-      "title": "Creeks close enough to drain: tidal creek spacing, waterlogging and marsh zonation",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tidal-creek-spacing-salt-marsh-drainage-waterlogging-zonation-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "allotment-garden-waiting-list-plot-succession-stewardship-sociology",
-      "title": "The Name Moves Up the List: Waiting, Plot Succession and Stewardship in the Allotment Garden",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/allotment-garden-waiting-list-plot-succession-stewardship-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "self-service-laundromat-territorial-claims-folding-tables-care-sociology",
-      "title": "Watching the Drum: Territorial Claims, Folding Tables and Care Work in the Self-Service Laundromat",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/self-service-laundromat-territorial-claims-folding-tables-care-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "community-gardens-allotments-food-soil-tenure-social-cohesion-neighbourhoods",
-      "title": "A plot, a tap and a promise: community gardens, allotments, food, soil, tenure and social cohesion",
+      "slug": "community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity",
+      "title": "A measured dose in the tap: community water fluoridation, concentration monitoring, caries and fluorosis",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-gardens-allotments-food-soil-tenure-social-cohesion-neighbourhoods/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "urban-tree-canopy-shade-heat-planting-maintenance-equity-neighbourhoods",
-      "title": "Shade where people walk: urban tree canopy, heat, planting, maintenance and neighbourhood equity",
+      "slug": "speed-humps-residential-streets-child-pedestrian-injury-traffic-calming",
+      "title": "A bump that slows the street: speed humps, residential traffic calming and child pedestrian injury",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/urban-tree-canopy-shade-heat-planting-maintenance-equity-neighbourhoods/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/speed-humps-residential-streets-child-pedestrian-injury-traffic-calming/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "street-party-road-closure-neighbour-recognition-temporary-commons-sociology",
-      "title": "Tables in the Road: Neighbour Recognition and the Temporary Commons of the Street Party",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-party-road-closure-neighbour-recognition-temporary-commons-sociology/",
+      "slug": "ducci-binary-tuples-attractors-periods-basins-census-sixteen",
+      "title": "Collapse or cycle: an exact census of binary Ducci attractors, periods and basins",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-binary-tuples-attractors-periods-basins-census-sixteen/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "busking-pitch-rotation-licence-audience-tipping-street-music-sociology",
-      "title": "The Pitch Is Borrowed: Rotation, Licensing and the Tipping Audience in Street Music Busking",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/busking-pitch-rotation-licence-audience-tipping-street-music-sociology/",
+      "slug": "gilbreath-triangle-prime-differences-erosion-settling-rows-census",
+      "title": "Erosion in the Gilbreath triangle: settling rows and distributions for prime windows",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/gilbreath-triangle-prime-differences-erosion-settling-rows-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +173,85 @@
       "erros": []
     },
     {
-      "slug": "coisa-alguma-postnominal-algum-emphatic-negation-portuguese",
-      "title": "Nothing at all: postnominal algum and emphatic negation in Portuguese",
+      "slug": "stanley-sequence-s01-greedy-ternary-gaps-counting-census",
+      "title": "Greedy choice writes in base three: a census of the Stanley sequence S(0,1)",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stanley-sequence-s01-greedy-ternary-gaps-counting-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "food-date-labels-quality-safety-confusion-household-waste",
+      "title": "A date is not a verdict: food date labels, quality, safety and household waste",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-date-labels-quality-safety-confusion-household-waste/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "life-jackets-fit-fastening-wearing-drowning-prevention-boats",
+      "title": "Buoyancy only counts when worn: life jackets, fit, fastening and drowning prevention on boats",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/life-jackets-fit-fastening-wearing-drowning-prevention-boats/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harshad-numbers-census-ten-million-runs-gaps-density",
+      "title": "806095 Harshad numbers to ten million: density, runs and the largest gap",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/harshad-numbers-census-ten-million-runs-gaps-density/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wythoff-pairs-million-beatty-partition-gaps-mex",
+      "title": "One million Wythoff pairs: Beatty partition, gap frequencies and mex agreement",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/wythoff-pairs-million-beatty-partition-gaps-mex/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "este-esse-isso-demonstrative-reference-writing-portuguese",
+      "title": "Este, esse, isso: demonstrative reference in Portuguese writing",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/coisa-alguma-postnominal-algum-emphatic-negation-portuguese/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/este-esse-isso-demonstrative-reference-writing-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +263,25 @@
       "erros": []
     },
     {
-      "slug": "centre-embedding-nested-relative-clause-memory-interference-english-comprehension",
-      "title": "The rat the cat the dog bit: centre-embedding, similarity and retrieval in English",
+      "slug": "pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese",
+      "title": "Pegou e saiu: pseudo-coordination and sudden onset in Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "conceptual-pacts-partner-specific-reference-english-dialogue-alignment",
+      "title": "The bent thing again: conceptual pacts and partner-specific reference in English dialogue",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/centre-embedding-nested-relative-clause-memory-interference-english-comprehension/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/conceptual-pacts-partner-specific-reference-english-dialogue-alignment/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "again-ambiguity-repetitive-restitutive-presupposition-english-interpretation",
-      "title": "Opened again, or open again: repetitive and restitutive readings of English again",
+      "slug": "sound-symbolism-vowel-size-shape-english-nonce-word-matching",
+      "title": "Bouba is round and kiki is spiky: sound symbolism in English nonce-word matching",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/again-ambiguity-repetitive-restitutive-presupposition-english-interpretation/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/sound-symbolism-vowel-size-shape-english-nonce-word-matching/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,25 +308,10 @@
       "erros": []
     },
     {
-      "slug": "comparative-illusion-more-than-deletion-plausibility-english-acceptability",
-      "title": "More people than I have: the comparative illusion, plausibility and speeded judgement in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/comparative-illusion-more-than-deletion-plausibility-english-acceptability/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sodium-borohydride-hydrolysis-borate-precipitation-catalyst-fouling-inventory",
-      "title": "Sodium borohydride hydrolysis: borate precipitation, catalyst fouling and inventory limits",
+      "slug": "manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability",
+      "title": "Manganese oxide formaldehyde mineralisation: humidity, formate and durability",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-borohydride-hydrolysis-borate-precipitation-catalyst-fouling-inventory/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,25 +323,10 @@
       "erros": []
     },
     {
-      "slug": "bipolar-membrane-electrodialysis-water-splitting-voltage-acid-base-recovery",
-      "title": "Bipolar membrane electrodialysis: water splitting voltage and acid base recovery limits",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/bipolar-membrane-electrodialysis-water-splitting-voltage-acid-base-recovery/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dead-sea-scrolls-qumran-caves-biblical-plurality-sectarian-library",
-      "title": "A Damaged Library: Qumran Caves, Biblical Plurality and the Dead Sea Scrolls",
+      "slug": "krakatoa-eruption-telegraph-tsunami-global-observation-1883",
+      "title": "Krakatoa in 1883: eruption, tsunami, telegraph news and the making of global observation",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dead-sea-scrolls-qumran-caves-biblical-plurality-sectarian-library/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/krakatoa-eruption-telegraph-tsunami-global-observation-1883/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "piltdown-man-forgery-dawson-woodward-fluorine-exposure-1912",
-      "title": "A Forged Ancestor: Dawson, Woodward and the Fluorine Exposure of Piltdown Man",
+      "slug": "pompeii-excavation-fiorelli-plaster-casts-urban-history-1863",
+      "title": "Pompeii after Fiorelli: excavation, plaster casts and the recovery of a Roman city",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/piltdown-man-forgery-dawson-woodward-fluorine-exposure-1912/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pompeii-excavation-fiorelli-plaster-casts-urban-history-1863/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +353,40 @@
       "erros": []
     },
     {
-      "slug": "voynich-manuscript-unread-codex-provenance-cipher-hoax-evidence",
-      "title": "The Unread Codex: Provenance, Cipher and Hoax Evidence in the Voynich Manuscript",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/voynich-manuscript-unread-codex-provenance-cipher-hoax-evidence/",
+      "slug": "salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development",
+      "title": "A Colony Switched On by Bacteria: Rosette Development in the Choanoflagellate Salpingoeca rosetta",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork",
+      "title": "A Bacterium Inside a Bacterium Inside an Insect: The Nested Tremblaya-Moranella Symbiosis of Mealybugs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lying-to-protect-victim-sincerity-duty-beneficence-philosophy",
+      "title": "The murderer at the door: lying, sincerity and forfeited entitlement",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lying-to-protect-victim-sincerity-duty-beneficence-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

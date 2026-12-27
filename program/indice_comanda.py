@@ -12,6 +12,7 @@
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P03-primeira-vez | parte primeira vez | entrada: termo com acento sinonimo ingles ou --ajuda-primeira-vez | saida: linhas ou roteiro | quem chama: IA primeira vez | erro que pega: chute sem exemplo, busca falhando acento | teste: bom relógio horario clock acha AUX 120, ruim orienta proximo passo | dependencia: fonte unica | proibicao: sem apagar segredo Cloudflare vazio | volta atras: versao anterior Git
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P04-recursivo-novamente | parte melhoria recursiva novamente | entrada: frase sinonimo, aplicar validado, --teste | saida: busca ordenada, previa dry-run, autoteste | quem chama: IA primeira vez | erro que pega: frase sinonimo, segredo, registro sem quem, estado parcial, conflito 409 | teste: --teste bom passa ruim barra sem escrita Cloudflare | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P05-soma-real | parte par exato completar registro segredo removendo busca inteira | entrada: repo arquivo juntos, parcial, de com segredo para limpo, top 1 | saida: barra par errado, registro uma vez, previa mascarada, busca exata | quem chama: IA primeira vez | erro que pega: arquivo repo errado, parcial sem saida, segredo ecoado, top 10 no top 1 | teste: --teste bom passa ruim barra sem escrita Cloudflare | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P06-soma-real-novamente | parte par fronteira commit conferido registro uma linha data leitura segura | entrada: par, completar, registro | saida: barra falso sem escrita | quem chama: IA primeira vez | erro que pega: pedaco caminho, commit inventado, injecao linha, arquivo grande | teste: --teste bom passa ruim barra | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
 # INDICE-MARCAS-FIM
 """Indice comanda (Paulo 2026-12-27): voce busca no indice e da commit pelo indice.
 Uso:
@@ -40,6 +41,8 @@ def gh(*a, inp=None):
     return r.stdout
 def get(repo,path):
     d=json.loads(gh(f"repos/andradepsa/{repo}/contents/{urllib.parse.quote(path)}"))
+    if not isinstance(d,dict) or not d.get("content"):
+        raise GhErro("BARRADO: nao e arquivo texto legivel pela API ou passou do limite dela | proximo passo: dono do arquivo corrige fora do indice comanda, nao concluir trecho ausente")
     try: return base64.b64decode(d["content"]).decode(), d["sha"]
     except UnicodeDecodeError: raise GhErro("BARRADO: arquivo nao e texto UTF-8, indice comanda e so texto | proximo passo: dono do arquivo binario corrige fora do indice comanda")
 def put(repo,path,text,sha,msg):
@@ -56,22 +59,24 @@ def buscar(termo, indice):
         n=_norm(l)
         return (0 if ("aux " in n or "top " in n or "auditor " in n) and "|" in l else 1 if l.startswith("-") or l.startswith("#") else 2)
     return sorted(linhas, key=ordem)
-SEGREDO=re.compile(r"(ghp_|gho_|github_pat_|AKIA|-----BEGIN|private[_ -]?key|api[_-]?key\s*[:=]|bearer\s+\S+|senha\s*[:=]|password\s*[:=]|token\s*[:=])",re.I)
+SEGREDO=re.compile(r"(ghp_|gho_|github_pat_|AKIA|sk-[A-Za-z0-9]{16,}|xoxb-|AIza[0-9A-Za-z_-]{20,}|-----BEGIN|private[_ -]?key|api[_-]?key\s*[:=]|bearer\s+\S+|senha\s*[:=]|password\s*[:=]|token\s*[:=])",re.I)
 def tem_segredo(*textos): return any(t and SEGREDO.search(t) for t in textos)
 def mascara(t): return "[trecho com segredo mascarado, valor nao mostrado]" if tem_segredo(t) else t[:200]
 def par_no_indice(repo,arquivo,indice):
-    return any(re.search(r"(?<![a-z0-9-])"+re.escape(repo)+r"(?![a-z0-9-])",l) and arquivo in l for l in indice.split("\n"))
+    return any(re.search(r"(?<![a-z0-9-])"+re.escape(repo)+r"(?![a-z0-9-])",l) and re.search(r"(?<![\w./-])"+re.escape(arquivo)+r"(?![\w./-])",l) for l in indice.split("\n"))
+def registro_ok(registro,quem):
+    return bool(registro and quem and "@" in quem and "\n" not in registro and "\n" not in quem and re.search(r"\b20\d\d-\d\d-\d\d\b",registro))
+def commit_registrado(indice,c1):
+    return sum(1 for l in indice.split("\n") if "Indice comanda" in l and re.search(r"(?<![0-9a-f])"+re.escape(c1)+r"(?![0-9a-f])",l))
 def linha_registro(registro,repo,arquivo,c1):
     return f"\n- Indice comanda {registro}: arquivo {repo}/{arquivo} commit {c1}, alteracao pelo indice unico, sem apagar, PORTO SEGURO fora.\n"
 def gravar_registro(indice,isha,reg,c1,msg):
-    if c1 in indice and "Indice comanda" in indice:
-        for l in indice.split("\n"):
-            if c1 in l and "Indice comanda" in l: return None
+    if commit_registrado(indice,c1): return None
     try: return put(INDICE_REPO,INDICE_PATH,indice.rstrip()+"\n"+reg,isha,msg)
     except GhErro as e:
         if "409" not in str(e): raise
         indice2,isha2=get(INDICE_REPO,INDICE_PATH)
-        if any(c1 in l and "Indice comanda" in l for l in indice2.split("\n")): return None
+        if commit_registrado(indice2,c1): return None
         return put(INDICE_REPO,INDICE_PATH,indice2.rstrip()+"\n"+reg,isha2,msg)
 def main():
     p=argparse.ArgumentParser(); p.add_argument("--buscar"); p.add_argument("--aplicar",action="store_true")
@@ -90,8 +95,9 @@ def main():
         top1=buscar("top 1",indice); top1_ok=bool(top1) and not any(re.search(r"top 1[0-9]",_norm(l)) and not re.search(r"top 1(?![0-9])",_norm(l)) for l in top1)
         par_ok=par_no_indice("dragonfly","program/relogio.py",indice) and not par_no_indice("fly","program/relogio.py",indice)
         masc_ok="abc" not in mascara("token: abc")
-        print(f"TESTE bom busca frase sinonimo {'passa' if bom else 'FALHA'} | top 1 exato {'passa' if top1_ok else 'FALHA'} | par repo arquivo {'passa' if par_ok else 'FALHA'} | segredo mascara {'passa' if seg and masc_ok else 'FALHA'} | ruim nao achou {'barra' if ruim else 'FALHA'} | PORTO SEGURO barra na validacao aplicar | sem escrita sem Cloudflare")
-        return 0 if bom and ruim and seg and top1_ok and par_ok and masc_ok else 4
+        extra_ok=(not par_no_indice("dragonfly","program/relogio.py","| dragonfly | program/relogio.py.bak |")) and registro_ok("2026-12-27 16:43 a@b.c","a@b.c") and not registro_ok("sem data a@b.c","a@b.c") and not registro_ok("2026-12-27 a@b.c\nlinha falsa","a@b.c") and tem_segredo("sk-"+"a"*20)
+        print(f"TESTE bom busca frase sinonimo {'passa' if bom else 'FALHA'} | top 1 exato {'passa' if top1_ok else 'FALHA'} | par repo arquivo {'passa' if par_ok else 'FALHA'} | segredo mascara {'passa' if seg and masc_ok else 'FALHA'} | fronteira registro data {'passa' if extra_ok else 'FALHA'} | ruim nao achou {'barra' if ruim else 'FALHA'} | PORTO SEGURO barra na validacao aplicar | sem escrita sem Cloudflare")
+        return 0 if bom and ruim and seg and top1_ok and par_ok and masc_ok and extra_ok else 4
     if a.buscar is not None:
         if not a.buscar.strip() or not 1<=a.limite<=200:
             print("BARRADO: buscar com termo e limite 1 a 200 | exemplo: --buscar relogio"); return 3
@@ -100,15 +106,18 @@ def main():
         return 0 if linhas else 2
     if a.completar_registro:
         quem=a.quem or (a.registro if "@" in a.registro else "")
-        if not all([a.repo,a.arquivo,a.commit_arquivo]) or "@" not in quem or tem_segredo(a.registro):
-            print("BARRADO: completar registro pede repo arquivo commit-arquivo registro com quem, sem segredo | nao reaplica arquivo"); return 3
+        if not all([a.repo,a.arquivo,a.commit_arquivo]) or not registro_ok(a.registro,quem) or tem_segredo(a.registro) or not re.fullmatch(r"[0-9a-f]{7,40}",a.commit_arquivo):
+            print("BARRADO: completar registro pede repo arquivo commit hexadecimal registro uma linha com data AAAA-MM-DD e quem, sem segredo | nao reaplica arquivo"); return 3
+        try: gh(f"repos/andradepsa/{a.repo}/commits/{a.commit_arquivo}")
+        except GhErro:
+            print("BARRADO: commit nao existe nesse repo, registro falso nao entra | proximo passo: conferir commit do arquivo"); return 3
         if "PORTO" in a.arquivo.upper() or "github_direct" in a.arquivo or "vendor" in a.arquivo or not par_no_indice(a.repo,a.arquivo,indice):
             print("BARRADO: par repo arquivo nao esta junto no indice ou e PORTO SEGURO vendor | proximo passo: registra par primeiro"); return 3
         reg=linha_registro(a.registro,a.repo,a.arquivo,a.commit_arquivo)
         try: c2=gravar_registro(indice,isha,reg,a.commit_arquivo,f"Indice comanda completar registro {a.arquivo} arquivo {a.commit_arquivo}")
         except GhErro as e: print(e); return 5
         conf_i,_=get(INDICE_REPO,INDICE_PATH)
-        vezes=sum(1 for l in conf_i.split("\n") if a.commit_arquivo in l and "Indice comanda" in l)
+        vezes=commit_registrado(conf_i,a.commit_arquivo)
         print(f"completar registro {'ja registrado, nao duplicou' if c2 is None else 'indice commit '+c2} prova registro {vezes} vez arquivo nao reaplicado")
         return 0 if vezes==1 else 4
     if not a.aplicar: p.print_help(); return 2
@@ -119,8 +128,8 @@ def main():
     if tem_segredo(a.para,a.registro):
         print("BARRADO: segredo no para ou registro, valor nao mostrado | proximo passo: tirar segredo, cofre ou tela do dono"); return 3
     quem=a.quem or (a.registro if "@" in a.registro else "")
-    if "@" not in quem:
-        print("BARRADO: registro sem quem | proximo passo: --quem seu-email ou registro com dia hora e seu e-mail, data pelo relogio unico AUX 120"); return 3
+    if not registro_ok(a.registro,quem):
+        print("BARRADO: registro uma linha com data AAAA-MM-DD hora e quem | proximo passo: --registro '2026-12-27 16:43 seu-email' data pelo relogio unico AUX 120"); return 3
     alvo=f"{a.repo}/{a.arquivo}"
     if "PORTO" in a.arquivo.upper() or "github_direct" in a.arquivo or "vendor" in a.arquivo:
         print("BARRADO: PORTO SEGURO ou vendor fora do indice comanda"); return 3
@@ -150,7 +159,7 @@ def main():
         print(f"ESTADO PARCIAL arquivo ja mudou commit {c1}, indice nao: nao reaplicar, rode --completar-registro --repo {a.repo} --arquivo {a.arquivo} --commit-arquivo {c1} --registro 'dia hora quem' | {e}"); return 6
     # prova: reler arquivo e indice
     conf,_=get(a.repo,a.arquivo); conf_i,_=get(INDICE_REPO,INDICE_PATH)
-    vezes=sum(1 for l in conf_i.split("\n") if c1 in l and "Indice comanda" in l)
+    vezes=commit_registrado(conf_i,c1)
     ok=conf.count(a.de)==antes_de-1 and conf.count(a.para)==antes_para+1 and vezes==1
     print(f"arquivo commit {c1} indice commit {c2} prova {'OK arquivo mudou e indice bate' if ok else 'FALHOU'}")
     return 0 if ok else 4

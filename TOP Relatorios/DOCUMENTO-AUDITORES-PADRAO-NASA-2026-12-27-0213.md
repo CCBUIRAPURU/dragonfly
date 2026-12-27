@@ -1382,3 +1382,13 @@ TOP Relatorios do dragonfly vigente para erro real novo, copias locais
 velhas do organograma. Aviso em cada uma, nada apagado.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 30. Indice impecavel de todo o projeto, 2026-12-27 09:50 America/Sao_Paulo
+
+Ordem de Paulo: criar indice impecavel de todo o projeto, tudo nele, facil
+de expandir, centralizando relatorios, onde encontrar a informacao.
+Indice no topo da fonte unica, categorias fixas, item novo entra no fim da
+categoria com numero novo, nunca troca numero, secao detalhada no fim do
+README com dia, hora e quem fez, organograma mostra e busca o indice.
+
+Quem fez: andradepsageral2@gmail.com.

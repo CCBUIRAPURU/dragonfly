@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 21:07:26 -03",
+  "gerado_em": "2026-12-26 21:11:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23443,
+    "catalogo_total": 23457,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19440
+    "restantes": 19449
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19440",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19449",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,70 +383,70 @@
       ]
     },
     {
-      "slug": "rosenthal-inner-awareness-the-transitivity-principle-and-states-one-is-aware-of-oneself-in",
-      "title": "Rosenthal Inner Awareness, the Transitivity Principle, and States One Is Aware of Oneself In",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rosenthal-inner-awareness-the-transitivity-principle-and-states-one-is-aware-of-oneself-in/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "simples-arranged-tablewise-paraphrase-strategies-and-denying-composite-material-things",
-      "title": "Simples Arranged Tablewise, Paraphrase Strategies, and Denying Composite Material Things",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/simples-arranged-tablewise-paraphrase-strategies-and-denying-composite-material-things/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sortals-counting-criteria-and-why-identity-needs-a-kind-to-count-under",
-      "title": "Sortals, Counting Criteria, and Why Identity Needs a Kind to Count Under",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sortals-counting-criteria-and-why-identity-needs-a-kind-to-count-under/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "split-brain-unity-interhemispheric-transfer-and-one-mind-or-two-streams",
-      "title": "Split Brain Unity, Interhemispheric Transfer, and One Mind or Two Streams",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/split-brain-unity-interhemispheric-transfer-and-one-mind-or-two-streams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "regal-horned-lizard-harvester-ants-blood-squirting-and-desert-camouflage",
-      "title": "Regal horned lizard harvester ants, blood squirting and desert camouflage",
+      "slug": "rhoa-rock-actomyosin-contractility-cytoskeleton",
+      "title": "RhoA and ROCK signalling in actomyosin contractility control",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/regal-horned-lizard-harvester-ants-blood-squirting-and-desert-camouflage/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhoa-rock-actomyosin-contractility-cytoskeleton/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rna-polymerase-ii-ctd-phosphorylation-code-transcription",
+      "title": "RNA polymerase II carboxy-terminal domain phosphorylation code in transcription",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rna-polymerase-ii-ctd-phosphorylation-code-transcription/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mamluk-iqta-assignments-and-nile-flood-tax-assessments",
+      "title": "Mamluk iqta assignments and Nile surge tax assessments",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/mamluk-iqta-assignments-and-nile-flood-tax-assessments/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rufus-ephesus-melancholy-medicine-philosophy",
+      "title": "Rufus of Ephesus on melancholy: medicine, mood and the examined life",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/rufus-ephesus-melancholy-medicine-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "somali-xeer-customary-law-elders-compensation",
+      "title": "Somali xeer: customary law, elders and negotiated compensation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/somali-xeer-customary-law-elders-compensation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

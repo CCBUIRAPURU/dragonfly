@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 05:11:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 05:30:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23954
+- catalogo_total: 23955
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 05:11:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19494
+- restantes: 19470
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19494
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19470
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS short-tailed-chinchilla-rock-hopping-and-dust-bathing-in-dry-volcanic-ash-rocky-puna-slopes-wit
-- titulo: Short-tailed chinchilla feeding on grasses, herbs, seeds and cactus fruits and facing historic fur trapping and mining disturbance
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/short-tailed-chinchilla-rock-hopping-and-dust-bathing-in-dry-volcanic-ash-rocky-puna-slopes-wit/
+### PASS tls-zero-round-trip-resumption-replay-risks-for-early-application-data
+- titulo: TLS zero round trip resumption replay risks for early application data
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tls-zero-round-trip-resumption-replay-risks-for-early-application-data/
 - erro: nenhum
 
-### PASS a-base-de-and-the-composition-phrase-on-menus-and-labels
-- titulo: A base de and the composition phrase on menus and labels
+### PASS rosen-modal-fictionalism-and-the-ersatzist-challenge
+- titulo: Rosen Modal Fictionalism and the Ersatzist Challenge
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rosen-modal-fictionalism-and-the-ersatzist-challenge/
+- erro: nenhum
+
+### PASS gracas-a-and-the-grateful-cause-that-credits-a-helper
+- titulo: Gracas a and the grateful cause that credits a helper
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/a-base-de-and-the-composition-phrase-on-menus-and-labels/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/gracas-a-and-the-grateful-cause-that-credits-a-helper/
 - erro: nenhum
 
-### PASS south-african-springhare-kangaroo-like-hopping-with-sudden-zigzag-escapes-sandy-plains-with-sho
-- titulo: The south african springhare in sandy plains with short grass and scattered shrubs: behaviour, reproduction and threats
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/south-african-springhare-kangaroo-like-hopping-with-sudden-zigzag-escapes-sandy-plains-with-sho/
-- erro: nenhum
-
-### PASS yeti-crabs-farming-chemosynthetic-bacteria-on-hairy-claws
-- titulo: Yeti crabs farming chemosynthetic bacteria on hairy claws
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/yeti-crabs-farming-chemosynthetic-bacteria-on-hairy-claws/
-- erro: nenhum
-
-### PASS sphincs-plus-hash-based-signatures-trading-size-for-conservative-assumptions
-- titulo: SPHINCS plus hash based signatures trading size for conservative assumptions
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sphincs-plus-hash-based-signatures-trading-size-for-conservative-assumptions/
-- erro: nenhum
-
-### PASS source-incompatibilism-leeway-incompatibilism-and-control
-- titulo: Source Incompatibilism Leeway Incompatibilism and Control
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/source-incompatibilism-leeway-incompatibilism-and-control/
-- erro: nenhum
-
-### PASS glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps
-- titulo: Glow-in-the-dark stars on a bedroom ceiling storing daylight and releasing it slowly at night
+### PASS honey-crystallising-in-the-jar-glucose-supersaturation-nucleation
+- titulo: Why Honey Crystallises in the Jar: Glucose Supersaturation, Nucleation, Sugar Ratios, Temperature and Controlled Setting
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glow-in-the-dark-stars-ceiling-phosphorescence-strontium-aluminate-traps/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/honey-crystallising-in-the-jar-glucose-supersaturation-nucleation/
 - erro: nenhum
 
-### PASS popcorn-kernels-popping-pericarp-steam-pressure-starch-foam
-- titulo: Why Popcorn Kernels Pop: Pericarp Strength, Superheated Water, Steam Flashing and the Setting of a Starch Foam
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/popcorn-kernels-popping-pericarp-steam-pressure-starch-foam/
+### PASS support-chat-macros-english-troubleshooting-empathy-closing-tickets
+- titulo: Support Chat Macros in English: Troubleshooting Steps, Empathy Lines and Closing Resolved Tickets
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/support-chat-macros-english-troubleshooting-empathy-closing-tickets/
 - erro: nenhum
 
-### PASS candle-flame-points-up-teardrop-buoyancy-convection-microgravity
-- titulo: Why a Candle Flame Points Up: Buoyancy, Convection, and the Teardrop Shape
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/candle-flame-points-up-teardrop-buoyancy-convection-microgravity/
-- erro: nenhum
-
-### PASS diving-bell-spiders-storing-air-in-underwater-silk-domes
-- titulo: Diving bell spiders storing air in underwater silk domes
+### PASS flea-resilin-springs-storing-elastic-energy-for-explosive-jumps
+- titulo: Jumping insect resilin springs storing elastic energy for explosive jumps
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/diving-bell-spiders-storing-air-in-underwater-silk-domes/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/flea-resilin-springs-storing-elastic-energy-for-explosive-jumps/
 - erro: nenhum
 
-### PASS ml-kem-module-lattice-encapsulation-resisting-quantum-search-attacks
-- titulo: ML KEM module lattice encapsulation resisting quantum search attacks
+### PASS thread-border-routers-bridging-mesh-devices-to-a-home-network
+- titulo: Thread border routers bridging mesh devices to a home network
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ml-kem-module-lattice-encapsulation-resisting-quantum-search-attacks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/thread-border-routers-bridging-mesh-devices-to-a-home-network/
 - erro: nenhum
 
-### PASS streptococcus-thermophilus-milk-fermentation-phage-defence
-- titulo: Streptococcus thermophilus milk fermentation, CRISPR phage defence and starter culture performance
+### PASS rhizanthella-gardneri-underground-orchid-fungi
+- titulo: Rhizanthella gardneri underground orchid, fungal feeding and shrubland flowering below soil
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-thermophilus-milk-fermentation-phage-defence/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/rhizanthella-gardneri-underground-orchid-fungi/
 - erro: nenhum
 
-### PASS planthopper-nymph-leg-gears-synchronizing-hind-leg-jumps
-- titulo: Planthopper nymph leg gears synchronizing hind leg jumps
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/planthopper-nymph-leg-gears-synchronizing-hind-leg-jumps/
+### PASS dado-que-and-the-formal-cause-clause-that-treats-facts-as-given
+- titulo: Dado que and the formal cause clause that treats facts as given
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dado-que-and-the-formal-cause-clause-that-treats-facts-as-given/
 - erro: nenhum
 
-### PASS treekem-group-key-agreement-updating-path-secrets-after-member-changes
-- titulo: TreeKEM group key agreement updating path secrets after member changes
+### PASS bluetooth-low-energy-coded-physical-layer-extending-range-at-lower-rates
+- titulo: Bluetooth low energy coded physical layer extending range at lower rates
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/treekem-group-key-agreement-updating-path-secrets-after-member-changes/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bluetooth-low-energy-coded-physical-layer-extending-range-at-lower-rates/
 - erro: nenhum
 
-### PASS spinozist-substance-monism-attributes-and-modes
-- titulo: Spinozist Substance Monism Attributes and Modes
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/spinozist-substance-monism-attributes-and-modes/
-- erro: nenhum
-
-### PASS gall-wasps-inducing-oak-marble-galls-that-shelter-larvae
-- titulo: Gall wasps inducing oak marble galls that shelter larvae
+### PASS spongilla-lacustris-freshwater-sponge-gemmules
+- titulo: Spongilla lacustris freshwater sponges and gemmule survival in ponds
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/gall-wasps-inducing-oak-marble-galls-that-shelter-larvae/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spongilla-lacustris-freshwater-sponge-gemmules/
 - erro: nenhum
 
-### PASS signal-double-ratchet-chains-refreshing-keys-after-every-message-exchange
-- titulo: Signal double ratchet chains refreshing keys after every message exchange
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/signal-double-ratchet-chains-refreshing-keys-after-every-message-exchange/
-- erro: nenhum
-
-### PASS scarlet-chested-sunbird-hovering-briefly-before-perching-to-probe-blossoms-acacia-savanna-garde
-- titulo: Scarlet-chested sunbird ecology, hovering briefly before perching to probe blossoms and conservation in savannas of sub-Saharan Africa
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/scarlet-chested-sunbird-hovering-briefly-before-perching-to-probe-blossoms-acacia-savanna-garde/
-- erro: nenhum
-
-### PASS rietdijk-putnam-argument-and-relativistic-becoming
-- titulo: Rietdijk Putnam Argument and Relativistic Becoming
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rietdijk-putnam-argument-and-relativistic-becoming/
-- erro: nenhum
-
-### PASS serpula-vermicularis-calcareous-tube-worm-reefs
-- titulo: Serpula vermicularis calcareous tube worms and small reef formation
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/serpula-vermicularis-calcareous-tube-worm-reefs/
-- erro: nenhum
-
-### PASS spider-ballooning-silk-threads-riding-atmospheric-electric-fields
-- titulo: Spider ballooning silk threads riding atmospheric electric gradients
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spider-ballooning-silk-threads-riding-atmospheric-electric-fields/
-- erro: nenhum
-
-### PASS ethiopian-highland-enset-groves-and-homestead-manure-rings
-- titulo: Ethiopian highland enset groves and homestead manure rings
+### PASS terrace-rice-bunds-and-contour-hedgerows-in-cordillera-highland-villages
+- titulo: Terrace rice bunds and contour hedgerows in Cordillera highland villages
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/ethiopian-highland-enset-groves-and-homestead-manure-rings/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/terrace-rice-bunds-and-contour-hedgerows-in-cordillera-highland-villages/
 - erro: nenhum
 
-### PASS spirodela-polyrhiza-greater-duckweed-frond-growth
-- titulo: Spirodela polyrhiza greater duckweed fronds, turion dormancy and rapid nutrient uptake on still waters
+### PASS buller-drop-catapult-launching-basidiospores-from-mushroom-gills
+- titulo: Buller drop catapult launching basidiospores from mushroom gills
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/spirodela-polyrhiza-greater-duckweed-frond-growth/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/buller-drop-catapult-launching-basidiospores-from-mushroom-gills/
 - erro: nenhum
 
-### PASS steinernema-carpocapsae-entomopathogenic-nematode-biocontrol
-- titulo: Steinernema carpocapsae nematodes and bacterial partnerships for biocontrol
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/steinernema-carpocapsae-entomopathogenic-nematode-biocontrol/
+### PASS mqtt-retained-messages-greeting-late-subscribers-with-the-last-known-state
+- titulo: MQTT retained messages greeting late subscribers with the last known state
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mqtt-retained-messages-greeting-late-subscribers-with-the-last-known-state/
 - erro: nenhum
 
-### PASS fire-ant-rafts-floating-whole-colonies-through-flood-waters
-- titulo: Red ant rafts carrying whole colonies through inundation waters
+### PASS double-acting-baking-powder-second-rise-heat-activated-acid
+- titulo: Double-Acting Baking Powder and the Second Rise in the Oven: Fast Acid, Heat-Activated Acid, Carbon Dioxide and pH Balance
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/double-acting-baking-powder-second-rise-heat-activated-acid/
+- erro: nenhum
+
+### PASS heating-pipes-ticking-thermal-expansion-stick-slip-supports
+- titulo: Why Heating Pipes Tick as They Warm and Cool: Thermal Expansion, Stick-Slip Supports, and Water Hammer
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/heating-pipes-ticking-thermal-expansion-stick-slip-supports/
+- erro: nenhum
+
+### PASS ectomycorrhizal-hartig-net-exchanging-nutrients-between-fungus-and-pine-roots
+- titulo: Ectomycorrhizal Hartig net exchanging nutrients between fungus and pine roots
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/fire-ant-rafts-floating-whole-colonies-through-flood-waters/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ectomycorrhizal-hartig-net-exchanging-nutrients-between-fungus-and-pine-roots/
+- erro: nenhum
+
+### PASS kafka-cooperative-sticky-assignors-reducing-partition-movement-during-rebalances
+- titulo: Kafka cooperative sticky assignors reducing partition movement during rebalances
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kafka-cooperative-sticky-assignors-reducing-partition-movement-during-rebalances/
+- erro: nenhum
+
+### PASS version-history-english-restoring-drafts-naming-shared-documents
+- titulo: Version History in English: Restoring Drafts, Naming Files and Comparing Changes in Shared Documents
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/version-history-english-restoring-drafts-naming-shared-documents/
+- erro: nenhum
+
+### PASS portanto-and-the-formal-connector-that-draws-a-consequence
+- titulo: Portanto and the formal connector that draws a consequence
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portanto-and-the-formal-connector-that-draws-a-consequence/
+- erro: nenhum
+
+### PASS redis-cluster-hash-slots-migrating-keys-between-nodes-during-resharding
+- titulo: Redis cluster hash slots migrating keys between nodes during resharding
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/redis-cluster-hash-slots-migrating-keys-between-nodes-during-resharding/
+- erro: nenhum
+
+### PASS slow-worm-sheltering-under-stones-and-basking-beneath-warm-cover-meadow-edges-compost-heaps-and
+- titulo: Slow worm: a legless bronze body with smooth glossy scales and life in meadow edges, compost heaps and open woodland
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/slow-worm-sheltering-under-stones-and-basking-beneath-warm-cover-meadow-edges-compost-heaps-and/
+- erro: nenhum
+
+### PASS sheltopusik-crushing-snail-shells-with-blunt-rear-teeth-steppe-scrub-rocky-slopes-and-field-mar
+- titulo: Sheltopusik ecology, crushing snail shells with blunt rear teeth and conservation in dry grasslands from the Balkans to Central Asia
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sheltopusik-crushing-snail-shells-with-blunt-rear-teeth-steppe-scrub-rocky-slopes-and-field-mar/
+- erro: nenhum
+
+### PASS bdellovibrio-predatory-bacteria-invading-gram-negative-prey-cells
+- titulo: Bdellovibrio predatory bacteria invading Gram negative prey cells
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-predatory-bacteria-invading-gram-negative-prey-cells/
+- erro: nenhum
+
+### PASS innodb-doublewrite-buffer-guarding-pages-against-torn-writes-at-crash
+- titulo: InnoDB doublewrite store guarding pages against torn writes at crash
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/innodb-doublewrite-buffer-guarding-pages-against-torn-writes-at-crash/
 - erro: nenhum

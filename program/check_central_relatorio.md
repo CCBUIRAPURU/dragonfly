@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 00:23:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:29:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23872
+- catalogo_total: 23875
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 00:23:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19750
+- restantes: 19749
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19750
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19749
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-27 00:23:40 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS saadi-shiraz-gulistan-ethics-story
-- titulo: Saadi of Shiraz: the Gulistan and ethics taught through story
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/saadi-shiraz-gulistan-ethics-story/
-- erro: nenhum
-
-### PASS nitrosamine-generation-in-cured-meat-under-high-temperature-grilling
-- titulo: Nitrosamine generation in cured meat under high temperature grilling
+### PASS tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures
+- titulo: Tyramine generation in aged cheese during prolonged ripening at warm temperatures
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nitrosamine-generation-in-cured-meat-under-high-temperature-grilling/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures/
 - erro: nenhum
 
-### PASS spinning-ball-curving-flight-magnus-effect-boundary-layer
-- titulo: Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spinning-ball-curving-flight-magnus-effect-boundary-layer/
+### PASS washington-luis-highway-building-roads-brazil-1926-1930
+- titulo: Governing Is Opening Roads: Highway Building under Washington Luis, 1926-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/washington-luis-highway-building-roads-brazil-1926-1930/
 - erro: nenhum
 
-### PASS falir-and-the-defective-verb-that-refuses-several-forms
-- titulo: Falir and the defective verb that refuses several forms
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/falir-and-the-defective-verb-that-refuses-several-forms/
+### PASS acrylamide-generation-in-roasted-potato-products-under-low-moisture-heating
+- titulo: Acrylamide generation in roasted potato products under low moisture heating
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-generation-in-roasted-potato-products-under-low-moisture-heating/
+- erro: nenhum
+
+### PASS oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930
+- titulo: The Oeste de Minas Railway and Narrow-Gauge Transport in the Interior, 1881-1930
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930/
 - erro: nenhum

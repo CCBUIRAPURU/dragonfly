@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 00:23:40 -03",
+  "gerado_em": "2026-12-27 00:29:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23872,
+    "catalogo_total": 23875,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19750
+    "restantes": 19749
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19750",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19749",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,25 +401,10 @@
       ]
     },
     {
-      "slug": "saadi-shiraz-gulistan-ethics-story",
-      "title": "Saadi of Shiraz: the Gulistan and ethics taught through story",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/saadi-shiraz-gulistan-ethics-story/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nitrosamine-generation-in-cured-meat-under-high-temperature-grilling",
-      "title": "Nitrosamine generation in cured meat under high temperature grilling",
+      "slug": "tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures",
+      "title": "Tyramine generation in aged cheese during prolonged ripening at warm temperatures",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nitrosamine-generation-in-cured-meat-under-high-temperature-grilling/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "spinning-ball-curving-flight-magnus-effect-boundary-layer",
-      "title": "Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spinning-ball-curving-flight-magnus-effect-boundary-layer/",
+      "slug": "washington-luis-highway-building-roads-brazil-1926-1930",
+      "title": "Governing Is Opening Roads: Highway Building under Washington Luis, 1926-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/washington-luis-highway-building-roads-brazil-1926-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +431,25 @@
       "erros": []
     },
     {
-      "slug": "falir-and-the-defective-verb-that-refuses-several-forms",
-      "title": "Falir and the defective verb that refuses several forms",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/falir-and-the-defective-verb-that-refuses-several-forms/",
+      "slug": "acrylamide-generation-in-roasted-potato-products-under-low-moisture-heating",
+      "title": "Acrylamide generation in roasted potato products under low moisture heating",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-generation-in-roasted-potato-products-under-low-moisture-heating/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930",
+      "title": "The Oeste de Minas Railway and Narrow-Gauge Transport in the Interior, 1881-1930",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

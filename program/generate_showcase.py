@@ -121,25 +121,25 @@ if _org.exists():
         _b = CFG["site_base"].rstrip("/") + "/"; _u = _b + "organograma.html"
         _d = "How Dragonfly works: single central pattern, 14 discipline projects, automatic publishing line and quality gates."
         _ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
-            "name": "Dragonfly — Organization Chart", "url": _u, "description": _d,
+            "name": "Dragonfly - Organization Chart", "url": _u, "description": _d,
             "inLanguage": "en", "isPartOf": {"@type": "Periodical", "name": "Dragonfly",
             "url": "https://andradepsa.github.io/fly/"}}, ensure_ascii=False,separators=(",",":"))
         _seo = (f'<meta name="description" content="{_d}">'
             f'<link rel="canonical" href="{_u}">'
             '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
             f'<link rel="alternate" hreflang="en" href="{_u}"><link rel="alternate" hreflang="x-default" href="{_u}">'
-            '<meta name="DC.title" content="Dragonfly — Organization Chart">'
+            '<meta name="DC.title" content="Dragonfly - Organization Chart">'
             f'<meta name="DC.description" content="{_d}"><meta name="DC.language" content="en">'
             f'<meta name="DC.identifier" content="{_u}">'
             '<meta property="og:type" content="website"><meta property="og:site_name" content="Dragonfly">'
-            '<meta property="og:title" content="Dragonfly — Organization Chart">'
+            '<meta property="og:title" content="Dragonfly - Organization Chart">'
             f'<meta property="og:description" content="{_d}"><meta property="og:url" content="{_u}">'
             '<meta property="og:locale" content="en_US">'
             '<meta property="og:image" content="https://andradepsa.github.io/fly/og-image.png">'
             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-            '<meta property="og:image:alt" content="Dragonfly — scientific articles">'
+            '<meta property="og:image:alt" content="Dragonfly - scientific articles">'
             '<meta name="twitter:card" content="summary_large_image">'
-            '<meta name="twitter:title" content="Dragonfly — Organization Chart">'
+            '<meta name="twitter:title" content="Dragonfly - Organization Chart">'
             f'<meta name="twitter:description" content="{_d}">'
             '<meta name="twitter:image" content="https://andradepsa.github.io/fly/og-image.png">'
             f'<script type="application/ld+json">{_ld}</script>')
@@ -307,7 +307,7 @@ def _light(a):
     return d
 cards = "".join(
     f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
-    f' — Dragonfly {html.escape(a.get("discipline",""))}'
+    f' - Dragonfly {html.escape(a.get("discipline",""))}'
     + (f' · Published <time datetime="{html.escape(str(a.get("published_at","")))}">{html.escape(_long_date(a))}</time>' if a.get("published_at") else "")
     + (f' · {html.escape(display_code(a["code"]))}' if a.get("code") else "")
     + '</li>' for a in _all_arts[:12]
@@ -362,14 +362,14 @@ def head_extra_for(url, title, page_desc):
 <meta property="og:image" content="{OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:alt" content="Dragonfly - scientific articles">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:secure_url" content="{OG_IMAGE}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{page_desc}">
 <meta name="twitter:image" content="{OG_IMAGE}">
-<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
+<meta name="twitter:image:alt" content="Dragonfly - scientific articles">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",",":"))}</script>"""
 
 CSS = (":root{--bg:#0b0e17;--card:#121827;--text:#eaeef5;--muted:#a8b6cc;--gold:#f5a623;"
@@ -403,7 +403,7 @@ if _src_file.exists():
         'article, beyond BNCC (BNCC is curricular alignment only and never counts '
         'as theoretical base). Every article needs at least 3 references from these '
         'sources, at least 2 distinct ones, with the Theoretical Background citing '
-        'at least 2 distinct ones — the pre-test enforces it. Full registry: '
+        'at least 2 distinct ones - the pre-test enforces it. Full registry: '
         f'<a href="{"theoretical-base-sources.json" if _is_central else "https://andradepsa.github.io/fly/theoretical-base-sources.json"}">theoretical-base-sources.json</a> '
         f'({len(_reg["sources"])} sources).</p>'
         f'<p><strong>General sources (all disciplines):</strong> '
@@ -419,31 +419,31 @@ footer = ('<footer style="text-align:center"><strong style="color:var(--gold)">�
 nav = site_nav()
 
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} — Science Communication and Scientific Articles</title>
+<title>{name} - Science Communication and Scientific Articles</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{base}">
 <meta name="theme-color" content="#0b0e17">
 <link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
-{head_extra_for(base, name + " — Science Communication and Scientific Articles", desc)}
+{head_extra_for(base, name + " - Science Communication and Scientific Articles", desc)}
 <style>{CSS}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}</h1><p><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="{orcid_url}">{orcid}</a>). Every article carries one persistent identifier — its <strong>Dragonfly code</strong> — with open PDF and LaTeX files. <span id="dg-total" style="opacity:.75"></span></p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name}</h1><p><strong>A science communication website</strong> with scientific articles of 10 to 15 pages, across 14 disciplines, in English (ORCID <a href="{orcid_url}">{orcid}</a>). Every article carries one persistent identifier - its <strong>Dragonfly code</strong> - with open PDF and LaTeX files. <span id="dg-total" style="opacity:.75"></span></p></header>
 {nav}<main id="main">
 <h2>Disciplines</h2><ul class="grid">{disc}</ul>
-<h2>Papers</h2><p><label>Search <input id="dg-q" type="search" placeholder="code, title or author"></label> <button id="dg-go" type="button">Search</button></p><ul id="dg-articles">{cards}</ul><p><button id="dg-prev" type="button">‹ Previous</button> <span id="dg-page" aria-live="polite"></span> <button id="dg-next" type="button">Next ›</button></p><p><a href="articles/" id="dg-all-articles">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}var DG_ALL=[],DG_VIEW=[],DG_PAGE=0;function dgRender(){{var chunk=DG_VIEW.slice(DG_PAGE*10,DG_PAGE*10+10);document.getElementById("dg-articles").innerHTML=chunk.map(function(a){{return '<li><a href="'+(a.base||"")+"articles/"+encodeURIComponent(a.slug)+'/">'+dgEsc(a.title)+"</a> — Dragonfly "+dgEsc(a.discipline)+(a.code?" · Dragonfly-"+dgEsc(a.code):"")+"</li>"}}).join("")||"<li>No papers found.</li>";document.getElementById("dg-page").textContent=DG_VIEW.length?("Page "+(DG_PAGE+1)+" of "+Math.max(1,Math.ceil(DG_VIEW.length/10))):"";document.getElementById("dg-prev").disabled=DG_PAGE<=0;document.getElementById("dg-next").disabled=(DG_PAGE+1)*10>=DG_VIEW.length}}function dgShuffle(x){{for(var i=x.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1));var t=x[i];x[i]=x[j];x[j]=t}}return x}}function dgSearch(){{var q=document.getElementById("dg-q").value.trim();var bare=q.replace(/^dragonfly-/i,"");var hit=DG_ALL.find(function(a){{return a.code===bare||a.legacy_code===bare}});if(hit&&hit.code)bare=hit.code;if(hit){{location.href="https://andradepsa.github.io/fly/resolver.html?code=Dragonfly-"+encodeURIComponent(bare);return}}var s=q.toLowerCase();DG_VIEW=s?DG_ALL.filter(function(a){{return (a.title+" "+a.discipline+" Dragonfly-"+(a.code||"")+" "+(a.code||"")+" "+(a.author||"")).toLowerCase().includes(s)}}):DG_ALL;DG_PAGE=0;dgRender()}}document.getElementById("dg-go").onclick=dgSearch;document.getElementById("dg-q").addEventListener("keydown",function(e){{if(e.key==="Enter")dgSearch()}});document.getElementById("dg-prev").onclick=function(){{if(DG_PAGE>0){{DG_PAGE--;dgRender()}}}};document.getElementById("dg-next").onclick=function(){{if((DG_PAGE+1)*10<DG_VIEW.length){{DG_PAGE++;dgRender()}}}};fetch("articles-index.json").then(function(r){{return r.json()}}).then(function(m){{return Promise.all((m.shards||[]).map(function(f){{return fetch(f).then(function(r){{return r.ok?r.json():[]}}).catch(function(){{return[]}})}}))}}).then(function(parts){{DG_ALL=dgShuffle(parts.flat());DG_VIEW=DG_ALL;var _aa=document.getElementById("dg-all-articles");if(_aa&&DG_ALL.length)_aa.textContent="All articles ("+DG_ALL.length+") \u2192";if(DG_ALL.length)dgRender()}}).catch(function(){{}})</script>
+<h2>Papers</h2><p><label>Search <input id="dg-q" type="search" placeholder="code, title or author"></label> <button id="dg-go" type="button">Search</button></p><ul id="dg-articles">{cards}</ul><p><button id="dg-prev" type="button">‹ Previous</button> <span id="dg-page" aria-live="polite"></span> <button id="dg-next" type="button">Next ›</button></p><p><a href="articles/" id="dg-all-articles">All articles ({_listing_total}) →</a></p><script>function dgEsc(s){{return String(s||"").replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}var DG_ALL=[],DG_VIEW=[],DG_PAGE=0;function dgRender(){{var chunk=DG_VIEW.slice(DG_PAGE*10,DG_PAGE*10+10);document.getElementById("dg-articles").innerHTML=chunk.map(function(a){{return '<li><a href="'+(a.base||"")+"articles/"+encodeURIComponent(a.slug)+'/">'+dgEsc(a.title)+"</a> - Dragonfly "+dgEsc(a.discipline)+(a.code?" · Dragonfly-"+dgEsc(a.code):"")+"</li>"}}).join("")||"<li>No papers found.</li>";document.getElementById("dg-page").textContent=DG_VIEW.length?("Page "+(DG_PAGE+1)+" of "+Math.max(1,Math.ceil(DG_VIEW.length/10))):"";document.getElementById("dg-prev").disabled=DG_PAGE<=0;document.getElementById("dg-next").disabled=(DG_PAGE+1)*10>=DG_VIEW.length}}function dgShuffle(x){{for(var i=x.length-1;i>0;i--){{var j=Math.floor(Math.random()*(i+1));var t=x[i];x[i]=x[j];x[j]=t}}return x}}function dgSearch(){{var q=document.getElementById("dg-q").value.trim();var bare=q.replace(/^dragonfly-/i,"");var hit=DG_ALL.find(function(a){{return a.code===bare||a.legacy_code===bare}});if(hit&&hit.code)bare=hit.code;if(hit){{location.href="https://andradepsa.github.io/fly/resolver.html?code=Dragonfly-"+encodeURIComponent(bare);return}}var s=q.toLowerCase();DG_VIEW=s?DG_ALL.filter(function(a){{return (a.title+" "+a.discipline+" Dragonfly-"+(a.code||"")+" "+(a.code||"")+" "+(a.author||"")).toLowerCase().includes(s)}}):DG_ALL;DG_PAGE=0;dgRender()}}document.getElementById("dg-go").onclick=dgSearch;document.getElementById("dg-q").addEventListener("keydown",function(e){{if(e.key==="Enter")dgSearch()}});document.getElementById("dg-prev").onclick=function(){{if(DG_PAGE>0){{DG_PAGE--;dgRender()}}}};document.getElementById("dg-next").onclick=function(){{if((DG_PAGE+1)*10<DG_VIEW.length){{DG_PAGE++;dgRender()}}}};fetch("articles-index.json").then(function(r){{return r.json()}}).then(function(m){{return Promise.all((m.shards||[]).map(function(f){{return fetch(f).then(function(r){{return r.ok?r.json():[]}}).catch(function(){{return[]}})}}))}}).then(function(parts){{DG_ALL=dgShuffle(parts.flat());DG_VIEW=DG_ALL;var _aa=document.getElementById("dg-all-articles");if(_aa&&DG_ALL.length)_aa.textContent="All articles ("+DG_ALL.length+") \u2192";if(DG_ALL.length)dgRender()}}).catch(function(){{}})</script>
 <h2>How to cite</h2><p>Cite the Dragonfly code printed on each article, in the form Dragonfly-&lt;12 characters&gt; (it resolves at andradepsa.github.io/fly/resolver.html?code=Dragonfly-&lt;code&gt;) The identifier always leads to the same article, even if the address changes.</p>
-<h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p><header style="margin-top:32px"><h2>🪰 Dragonfly — Identifier Resolver API</h2><p>Every article carries its own persistent identifier, <code>Dragonfly-&lt;12&gt;</code>. No login is needed:</p><ul><li><code>GET /api/resolve/Dragonfly-&lt;12&gt;</code> — returns the code, title, discipline and URL.</li><li><code>POST /api/register</code> with <code>{{"url":"https://..."}}</code> — registers that exact URL and returns its code; the same URL always returns the same code.</li><li><code>/r/Dragonfly-&lt;12&gt;</code> — redirects to the article.</li></ul><p>Real example: <a href="/api/resolve/Dragonfly-r58dOYbowBYY">GET /api/resolve/Dragonfly-r58dOYbowBYY</a> · <a href="/r/Dragonfly-r58dOYbowBYY">/r/Dragonfly-r58dOYbowBYY</a></p></header>
+<h2>Open access</h2><p>All articles are free to read, with open PDF and LaTeX, under <a href="{license_url}">{license_name}</a>. See <a href="policies.html">editorial policies, ethics and licensing</a>.</p><header style="margin-top:32px"><h2>🪰 Dragonfly - Identifier Resolver API</h2><p>Every article carries its own persistent identifier, <code>Dragonfly-&lt;12&gt;</code>. No login is needed:</p><ul><li><code>GET /api/resolve/Dragonfly-&lt;12&gt;</code> - returns the code, title, discipline and URL.</li><li><code>POST /api/register</code> with <code>{{"url":"https://..."}}</code> - registers that exact URL and returns its code; the same URL always returns the same code.</li><li><code>/r/Dragonfly-&lt;12&gt;</code> - redirects to the article.</li></ul><p>Real example: <a href="/api/resolve/Dragonfly-r58dOYbowBYY">GET /api/resolve/Dragonfly-r58dOYbowBYY</a> · <a href="/r/Dragonfly-r58dOYbowBYY">/r/Dragonfly-r58dOYbowBYY</a></p></header>
 </main>
 {footer}<script>fetch("articles-index.json?v="+Date.now(),{{cache:"no-store"}}).then(r=>r.json()).then(d=>{{document.getElementById("dg-total").textContent="· "+d.total.toLocaleString("en-US")+" papers";}}).catch(()=>{{}});</script></body></html>"""
 (R / "index.html").write_text(minify_html(page), encoding="utf-8")
 
 policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} — Editorial Policies, Ethics and Licensing</title>
+<title>{name} - Editorial Policies, Ethics and Licensing</title>
 <meta name="description" content="{name} editorial policy, peer review, publication ethics, licensing, archiving, corrections and accessibility.">
 <link rel="canonical" href="{base}policies.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra_for(base + "policies.html", name + " — Editorial Policies, Ethics and Licensing", name + " editorial policy, peer review, publication ethics, licensing, archiving, corrections and accessibility.")}
+{head_extra_for(base + "policies.html", name + " - Editorial Policies, Ethics and Licensing", name + " editorial policy, peer review, publication ethics, licensing, archiving, corrections and accessibility.")}
 <style>{CSS}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Policies</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} - Policies</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
 {nav}<main id="main">
 <h2>About and scope</h2><p>{name} publishes scientific articles of 10 to 15 pages, in English, across 14 disciplines, each with a Dragonfly code and open PDF and LaTeX files.</p>
 <h2>Editorial policy and peer review</h2><p>Every article passes an automated pre-test (format, length, language, references with a theoretical base from recognized scientific sources beyond BNCC, identifiers, anti-duplication) and editorial review before publication. Review is editorial; no double-blind external peer review is claimed. Articles that fail the pre-test are not published.</p>
@@ -462,13 +462,13 @@ policies = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 # Theoretical base lives on its OWN subpage (sources.html), linked from home;
 # the home page itself stays as originally approved, without this section.
 sources_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} — Theoretical Base Sources</title>
+<title>{name} - Theoretical Base Sources</title>
 <meta name="description" content="Recognized scientific sources available as the theoretical base of every {name} article, general and by discipline.">
 <link rel="canonical" href="{base}sources.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra_for(base + "sources.html", name + " — Theoretical Base Sources", "Recognized scientific sources available as the theoretical base of every " + name + " article, general and by discipline.")}
+{head_extra_for(base + "sources.html", name + " - Theoretical Base Sources", "Recognized scientific sources available as the theoretical base of every " + name + " article, general and by discipline.")}
 <style>{CSS}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Theoretical Base Sources</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} - Theoretical Base Sources</h1><p><strong>A science communication website</strong> (ORCID <a href="{orcid_url}">{orcid}</a>).</p></header>
 {nav}<main id="main">
 {sources_html}
 <h2>Total by discipline</h2><table><thead><tr><th>Discipline</th><th>Total papers</th></tr></thead><tbody id="disc"></tbody></table><p><a href="./">← Home</a></p>
@@ -482,13 +482,13 @@ sources_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><m
 # site pattern, lean. Dragonfly code resolves here; external identifiers go
 # through n2t.net by the prefix:code method (900+ types).
 resolver_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} — Identifier Resolver</title>
+<title>{name} - Identifier Resolver</title>
 <meta name="description" content="Paste a Dragonfly code, DOI, ARK, Handle, URN, ORCID or any identifier and open the article it points to.">
 <link rel="canonical" href="{base}resolver.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra_for(base + "resolver.html", name + " — Identifier Resolver", "Paste a Dragonfly code, DOI, ARK, Handle, URN, ORCID or any identifier and open the article it points to.")}
+{head_extra_for(base + "resolver.html", name + " - Identifier Resolver", "Paste a Dragonfly code, DOI, ARK, Handle, URN, ORCID or any identifier and open the article it points to.")}
 <style>{CSS}input,table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px}}#dg-id{{width:min(520px,100%);font-family:ui-monospace,monospace}}.ex button{{margin:4px 4px 0 0;padding:6px 10px;cursor:pointer}}#dg-out{{margin-top:14px;word-break:break-all}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Identifier Resolver</h1><p>Paste any identifier code and open the article it points to. Nothing to install.</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} - Identifier Resolver</h1><p>Paste any identifier code and open the article it points to. Nothing to install.</p></header>
 {nav}<main id="main">
 <p><label>Identifier <input id="dg-id" type="text" placeholder="Dragonfly-SzPM65PEGhQE, doi:10.15488/4316, ark:/13960/t21c9gb80" autocomplete="off"></label> <button id="dg-go" type="button">Resolve</button></p>
 <p class="ex">Try: <button type="button" data-ex="Dragonfly-SzPM65PEGhQE">Dragonfly-SzPM65PEGhQE</button><button type="button" data-ex="ark:/13960/t21c9gb80">ark:/13960/t21c9gb80</button><button type="button" data-ex="doi:10.15488/4316">doi:10.15488/4316</button></p>
@@ -628,31 +628,31 @@ def _sb_old_enough(a):
 if _is_central and _all_arts:
     def _sb_span(d):
         ts=sorted(str(a.get('published_at',''))[11:16] for a in _all_arts if a.get('discipline')==d and str(a.get('published_at',''))[:10]==_today_utc)
-        return f"{ts[0]}–{ts[-1]}" if ts else "—"
+        return f"{ts[0]}–{ts[-1]}" if ts else "-"
     _sb_rows = "".join(
         f"<tr><td>{d}</td><td>{sum(1 for a in _all_arts if a.get('discipline')==d and str(a.get('published_at',''))[:10]==_today_utc)}</td>"
         f"<td>{_sb_span(d)}</td></tr>" for d in _disc_all)
     _sb_today = str(sum(1 for a in _all_arts if str(a.get("published_at", ""))[:10] == _today_utc))
     _all_ts=sorted(str(a.get('published_at',''))[11:16] for a in _all_arts if str(a.get('published_at',''))[:10]==_today_utc)
-    _sb_span_all=f"{_all_ts[0]}–{_all_ts[-1]}" if _all_ts else "—"
+    _sb_span_all=f"{_all_ts[0]}–{_all_ts[-1]}" if _all_ts else "-"
     _sb_latest = "".join(
         f'<li><a href="{a.get("_base","")}articles/{a.get("slug","")}/">{html.escape(a.get("title",""))}</a>'
-        f' — {html.escape(a.get("discipline",""))}'
+        f' - {html.escape(a.get("discipline",""))}'
         + (f' · {html.escape(_long_date(a))}' if _long_date(a) else "") + "</li>"
         for a in [x for x in _all_arts if _sb_old_enough(x)][:10]) or "<li>Loading articles…</li>"
 else:
-    _sb_rows = "".join(f"<tr><td>{d}</td><td>—</td><td>—</td></tr>" for d in _disc_all)
-    _sb_today = "0"; _sb_span_all = "—"
+    _sb_rows = "".join(f"<tr><td>{d}</td><td>-</td><td>-</td></tr>" for d in _disc_all)
+    _sb_today = "0"; _sb_span_all = "-"
     _sb_latest = "<li>Loading articles…</li>"
 scoreboard_page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} — Scoreboard</title>
+<title>{name} - Scoreboard</title>
 <meta name="description" content="Articles published today, by discipline, with the 10 latest articles.">
 <link rel="canonical" href="{base}scoreboard.html">
 <meta name="theme-color" content="#0b0e17">
 <link rel="preconnect" href="https://andradepsa.github.io" crossorigin>
-{head_extra_for(base + "scoreboard.html", name + " — Scoreboard", "Articles published today, by discipline, with the 10 latest articles.")}
+{head_extra_for(base + "scoreboard.html", name + " - Scoreboard", "Articles published today, by discipline, with the 10 latest articles.")}
 <style>{CSS}table{{border-collapse:collapse;width:100%}}th,td{{border:1px solid var(--border);padding:8px 10px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{font-weight:700;color:var(--gold)}}button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 14px;cursor:pointer}}button:hover{{border-color:var(--gold)}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>{name} — Scoreboard</h1><p>Articles published today (UTC), by discipline. Updates automatically.</p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>{name} - Scoreboard</h1><p>Articles published today (UTC), by discipline. Updates automatically.</p></header>
 {nav}<main id="main">
 <p><button id="refresh" type="button">Refresh</button> <span id="updated" aria-live="polite"></span></p>
 <table><thead><tr><th>Discipline</th><th>Today (UTC)</th><th>Start–end (UTC)</th></tr></thead>
@@ -688,14 +688,14 @@ async function load(){{
       latestAll.push(Object.assign({{}},a,{{base:""}}));}});}}
   document.getElementById("rows").innerHTML=DISCIPLINES.map(function(d){{
     tt+=perDisc[d].today; var sp=(spans[d]||[]).sort();
-    return "<tr><td>"+esc(d)+"</td><td>"+perDisc[d].today+"</td><td>"+(sp.length?sp[0]+"–"+sp[sp.length-1]:"—")+"</td></tr>";
+    return "<tr><td>"+esc(d)+"</td><td>"+perDisc[d].today+"</td><td>"+(sp.length?sp[0]+"–"+sp[sp.length-1]:"-")+"</td></tr>";
   }}).join("");
   document.getElementById("today-total").textContent=tt;
-  var allSp=Object.values(spans).flat().sort();document.getElementById("span-total").textContent=allSp.length?allSp[0]+"–"+allSp[allSp.length-1]:"—";
+  var allSp=Object.values(spans).flat().sort();document.getElementById("span-total").textContent=allSp.length?allSp[0]+"–"+allSp[allSp.length-1]:"-";
   var latest=latestAll.filter(function(a){{var t=Date.parse(a.published_at||"");return isNaN(t)||t<=Date.now()-600000}}).sort(function(a,b){{return String(b.published_at||"").localeCompare(String(a.published_at||""))}}).slice(0,10);
   document.getElementById("latest").innerHTML=latest.length?latest.map(function(a){{
     var when=a.published_long||a.published_at||"";
-    return '<li><a href="'+esc(a.base||"")+'articles/'+encodeURIComponent(a.slug||"")+'/">'+esc(a.title)+'</a> — '+esc(a.discipline)+(when?' · '+esc(when):"")+'</li>';
+    return '<li><a href="'+esc(a.base||"")+'articles/'+encodeURIComponent(a.slug||"")+'/">'+esc(a.title)+'</a> - '+esc(a.discipline)+(when?' · '+esc(when):"")+'</li>';
   }}).join(""):"<li>No articles published yet.</li>";
   document.getElementById("updated").textContent="Updated "+new Date().toUTCString();
 }}
@@ -768,13 +768,13 @@ _sh = PATTERN / "START-HERE.md"
 if _sh.exists():
     _body = _md_to_html(_sh.read_text(encoding="utf-8"))
     (R / "start-here.html").write_text(minify_html(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Start Here — {name}: complete handover for any AI</title>
+<title>Start Here - {name}: complete handover for any AI</title>
 <meta name="description" content="Complete Dragonfly handover: any AI given only this URL can take over the whole project from zero.">
 <link rel="canonical" href="{base}start-here.html">
 <meta name="theme-color" content="#0b0e17">
-{head_extra_for(base + "start-here.html", "Start Here — " + name + ": complete handover for any AI", "Complete Dragonfly handover: any AI given only this URL can take over the whole project from zero.")}
+{head_extra_for(base + "start-here.html", "Start Here - " + name + ": complete handover for any AI", "Complete Dragonfly handover: any AI given only this URL can take over the whole project from zero.")}
 <style>{CSS}code{{background:var(--card);padding:1px 5px;border-radius:5px}}pre{{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;overflow-x:auto}}pre code{{background:none;padding:0}}hr{{border-color:var(--border)}}</style></head>
-<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} — Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="{"START-HERE.md" if _is_central else "https://andradepsa.github.io/fly/START-HERE.md"}">START-HERE.md</a></p></header>
+<body><a class="skip" href="#main">Skip to main content</a><header><h1>🪰 {name} - Start Here</h1><p>Complete handover for any AI taking over from zero. Source: <a href="{"START-HERE.md" if _is_central else "https://andradepsa.github.io/fly/START-HERE.md"}">START-HERE.md</a></p></header>
 {nav}<main id="main">
 {_body}
 </main>{footer}</body></html>"""), encoding="utf-8")
@@ -889,7 +889,7 @@ if _listing_total:
                'try{var r=await fetch(prefix+SHARDS[i]);var as=r.ok?await r.json():[];loaded++;'
                'as.forEach(function(a){if(found.length<100&&(a.title+" "+a.discipline+" dragonfly-"+(a.code||"")+" "+(a.code||"")+" "+(a.author||"")).toLowerCase().includes(q))found.push(a)});'
                'st.textContent="Searching… "+loaded+"/"+SHARDS.length+" index parts, "+found.length+" found";}catch(e){}}'
-               'ul.innerHTML=found.map(function(a){return "<li><a href=\\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\\">"+esc2(a.title)+"</a> — Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+(a.code?" · Dragonfly-"+esc2(a.code):"")+(a.urn?" · "+esc2(a.urn):"")+"</li>"}).join("");'
+               'ul.innerHTML=found.map(function(a){return "<li><a href=\\""+(a.base||prefix)+"articles/"+encodeURIComponent(a.slug)+"/\\">"+esc2(a.title)+"</a> - Dragonfly "+esc2(a.discipline)+(a.published_long?" · Published "+esc2(a.published_long):"")+(a.code?" · Dragonfly-"+esc2(a.code):"")+(a.urn?" · "+esc2(a.urn):"")+"</li>"}).join("");'
                'st.textContent=found.length+(found.length>=100?" (first 100)":"")+" result(s)";}'
                'document.getElementById("go").onclick=dgSearch;'
                'document.getElementById("q").addEventListener("keydown",function(e){if(e.key==="Enter")dgSearch()});</script>')
@@ -963,7 +963,7 @@ for _n in range(1, _listing_pages + 1):
     _prefix = "../" if _n == 1 else "../../../"
     _items = "".join(
         f'<li><a href="{a.get("_base","") + "articles/" + a.get("slug","") + "/" if a.get("_base") else _prefix + "articles/" + a.get("slug","") + "/"}">'
-        f'{html.escape(a.get("title",""))}</a> — Dragonfly {html.escape(a.get("discipline",""))}'
+        f'{html.escape(a.get("title",""))}</a> - Dragonfly {html.escape(a.get("discipline",""))}'
         + (f' · Published <time datetime="{html.escape(str(a.get("published_at","")))}">{html.escape(_long_date(a))}</time>' if a.get("published_at") else "")
         + (f' · {html.escape(display_code(a["code"]))}' if a.get("code") else "") + "</li>"
         for a in _chunk) or "<li>No articles published yet. First batch in preparation.</li>"
@@ -978,7 +978,7 @@ for _n in range(1, _listing_pages + 1):
     _nav = nav.replace('href="', f'href="{_prefix}').replace(f'href="{_prefix}./"', f'href="{_prefix}"')
     _foot = footer.replace('href="https://orcid.org', 'href="https://orcid.org')
     _pg = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{_listing_title} — {name} (page {_n} of {_listing_pages})</title>
+<title>{_listing_title} - {name} (page {_n} of {_listing_pages})</title>
 <meta name="description" content="Every published article in {name}: {_listing_total} article(s), newest first, page {_n} of {_listing_pages}.">
 <link rel="canonical" href="{_page_url(_n)}">
 <meta name="theme-color" content="#0b0e17">
@@ -986,20 +986,20 @@ for _n in range(1, _listing_pages + 1):
 <link rel="alternate" hreflang="en" href="{_page_url(_n)}">
 <link rel="alternate" hreflang="x-default" href="{_page_url(_n)}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{name}">
-<meta property="og:title" content="{_listing_title} — {name}">
+<meta property="og:title" content="{_listing_title} - {name}">
 <meta property="og:description" content="Every published article: {_listing_total} article(s), newest first.">
 <meta property="og:url" content="{_page_url(_n)}">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="{OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Dragonfly — scientific articles">
+<meta property="og:image:alt" content="Dragonfly - scientific articles">
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{_listing_title} — {name}">
+<meta name="twitter:title" content="{_listing_title} - {name}">
 <meta name="twitter:description" content="Every published article: {_listing_total} article(s), newest first.">
 <meta name="twitter:image" content="{OG_IMAGE}">
-<meta name="twitter:image:alt" content="Dragonfly — scientific articles">
+<meta name="twitter:image:alt" content="Dragonfly - scientific articles">
 {_rel}
 <script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False, separators=(",",":"))}</script>
 <style>{CSS}.pages a,.pages strong{{margin-right:10px}}input,select,button{{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px}}table{{border-collapse:collapse;width:100%;margin:8px 0 16px}}th,td{{border:1px solid var(--border);padding:6px 8px;text-align:right}}th:first-child,td:first-child{{text-align:left}}th{{color:var(--gold-hi)}}tfoot td{{color:var(--gold);font-weight:700}}</style></head>

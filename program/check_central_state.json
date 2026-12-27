@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24247,
+  "catalog_total": 24250,
   "checked_total": 23983,
-  "failed": 22767,
-  "passed": 1216,
-  "remaining_never_checked": 264,
-  "updated_at": "2026-12-27T22:11:26Z"
+  "failed": 22743,
+  "passed": 1240,
+  "remaining_never_checked": 267,
+  "updated_at": "2026-12-27T22:19:54Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T22:11:26Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -25040,15 +25040,12 @@
   },
   "attention-as-moral-perception-weil-murdoch-distraction-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/attention-as-moral-perception-weil-murdoch-distraction-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/attention-as-moral-perception-weil-murdoch-distraction-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/attention-as-moral-perception-weil-murdoch-distraction-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "2fe0d07a0d9b9037",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Attention as generosity and capture: Weil, Murdoch and the ethics of seeing"
   },
   "attention-blindness-inattentional-failures-driving": {
@@ -27639,15 +27636,12 @@
   },
   "b-tree-fanout-height-page-size-update-cost-scale": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-height-page-size-update-cost-scale/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-height-page-size-update-cost-scale/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-height-page-size-update-cost-scale/"
-   ],
+   "errors": [],
    "fingerprint": "bdaf678a54efa44a",
    "published_at": "2026-12-26T13:31:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fanout matched to the transfer unit: B-tree height, page size and update cost across scale"
   },
   "b-tree-fanout-tuning-for-herbarium-specimen-catalogue-indexes": {
@@ -34113,15 +34107,12 @@
   },
   "bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "51d7c03f86d76d5e",
    "published_at": "2026-12-26T13:28:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Casting the note: bell founding, mould drying, bronze tin ratio and partial tuning in a game"
   },
   "bell-hooks-education-love-race-and-feminism": {
@@ -56021,15 +56012,12 @@
   },
   "cell-broadcast-emergency-alerts-warning-message-comprehension-action": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cell-broadcast-emergency-alerts-warning-message-comprehension-action/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cell-broadcast-emergency-alerts-warning-message-comprehension-action/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cell-broadcast-emergency-alerts-warning-message-comprehension-action/"
-   ],
+   "errors": [],
    "fingerprint": "8e86c2dfa51a1d5d",
    "published_at": "2026-12-26T13:31:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The siren in the pocket: cell broadcast alerts, warning words and public action"
   },
   "cell-free-dna-prenatal-screening-fetal-fraction": {
@@ -71309,15 +71297,12 @@
   },
   "community-noticeboard-pinning-expiry-custodianship-trust-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/community-noticeboard-pinning-expiry-custodianship-trust-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/community-noticeboard-pinning-expiry-custodianship-trust-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/community-noticeboard-pinning-expiry-custodianship-trust-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "6ece100136f3d5be",
    "published_at": "2026-12-26T13:30:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pinning, expiry and custodianship: trust on the community noticeboard"
   },
   "community-noticeboard-posts-expiry-dates-moderation": {
@@ -106767,15 +106752,12 @@
   },
   "erasure-coding-stripe-shape-overhead-repair-loss-probability": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/erasure-coding-stripe-shape-overhead-repair-loss-probability/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/erasure-coding-stripe-shape-overhead-repair-loss-probability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/erasure-coding-stripe-shape-overhead-repair-loss-probability/"
-   ],
+   "errors": [],
    "fingerprint": "d1b261dee52bd8b5",
    "published_at": "2026-12-26T13:29:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stripe shape before overhead: erasure coding repair fan-in, tolerance and data-loss probability"
   },
   "erbium-doped-gain-saturation-and-pump-power-sharing-in-optical-boosters": {
@@ -152813,15 +152795,12 @@
   },
   "iodine-clock-production-scavenging-starch-reporting-kinetics": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/iodine-clock-production-scavenging-starch-reporting-kinetics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/iodine-clock-production-scavenging-starch-reporting-kinetics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/iodine-clock-production-scavenging-starch-reporting-kinetics/"
-   ],
+   "errors": [],
    "fingerprint": "7ebbabf1316da88c",
    "published_at": "2026-12-26T13:30:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The iodine clock as production, scavenging and starch reporting: kinetics of a delayed blue flash"
   },
   "iodine-drops-turning-starchy-foods-blue-black-amylose-complex": {
@@ -160610,15 +160589,12 @@
   },
   "kv-cache-block-size-internal-fragmentation-prefix-sharing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kv-cache-block-size-internal-fragmentation-prefix-sharing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/kv-cache-block-size-internal-fragmentation-prefix-sharing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/kv-cache-block-size-internal-fragmentation-prefix-sharing/"
-   ],
+   "errors": [],
    "fingerprint": "3e33b72c35a089ad",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Block size is a capacity decision: KV-cache internal fragmentation, prefix sharing and block-table cost in large language model serving"
   },
   "kwongan-sandplain-heath-fire-diversity": {
@@ -168966,15 +168942,12 @@
   },
   "loading-bay-number-occupancy-kerb-allocation-urban-freight-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/loading-bay-number-occupancy-kerb-allocation-urban-freight-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/loading-bay-number-occupancy-kerb-allocation-urban-freight-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/loading-bay-number-occupancy-kerb-allocation-urban-freight-geography/"
-   ],
+   "errors": [],
    "fingerprint": "b9635f5e4b1ea68e",
    "published_at": "2026-12-26T13:30:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How many bays are enough? Loading-bay occupancy, walking distance and kerb allocation"
   },
   "loading-dock-door-assignment-program-truck-arrival-windows": {
@@ -170681,15 +170654,12 @@
   },
   "lost-property-offices-transit-recovery-identification-retention": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lost-property-offices-transit-recovery-identification-retention/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/lost-property-offices-transit-recovery-identification-retention/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/lost-property-offices-transit-recovery-identification-retention/"
-   ],
+   "errors": [],
    "fingerprint": "ef807ae3aa755b6e",
    "published_at": "2026-12-26T13:31:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The umbrella in the depot: lost property, identification and reunion on public transport"
   },
   "lost-property-tag-tale-claim-shelf": {
@@ -178590,15 +178560,12 @@
   },
   "medicinal-leech-collectors-global-trade-wetlands-depletion": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/medicinal-leech-collectors-global-trade-wetlands-depletion/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/medicinal-leech-collectors-global-trade-wetlands-depletion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/medicinal-leech-collectors-global-trade-wetlands-depletion/"
-   ],
+   "errors": [],
    "fingerprint": "b5b10c06b22cffd5",
    "published_at": "2026-12-26T13:19:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pearls from the pond: medicinal leech collectors, global trade and wetland depletion"
   },
   "medicinal-leech-crop-storage-and-hirudin-anticoagulant-feeding-mechanics": {
@@ -195412,15 +195379,12 @@
   },
   "nostalgia-collective-memory-historical-truth-home-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-collective-memory-historical-truth-home-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-collective-memory-historical-truth-home-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-collective-memory-historical-truth-home-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "3f13bc592c27736a",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The grammar of home: nostalgia, collective memory and historical truth"
   },
   "nostalgia-restorative-reflective-memory-home-identity-philosophy": {
@@ -197543,15 +197507,12 @@
   },
   "offensive-humor-jokes-moral-responsibility-teller-listener-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/offensive-humor-jokes-moral-responsibility-teller-listener-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/offensive-humor-jokes-moral-responsibility-teller-listener-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/offensive-humor-jokes-moral-responsibility-teller-listener-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "030f09a9a9da55f5",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Just a joke? Offensive humor, moral responsibility and the ethics of laughing"
   },
   "offerings-iemanja-fishers-candomble-february-festival-salvador-1920-2000": {
@@ -220943,15 +220904,12 @@
   },
   "pressure-cooker-regulator-weight-vent-pressure-saturation-temperature": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/pressure-cooker-regulator-weight-vent-pressure-saturation-temperature/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/pressure-cooker-regulator-weight-vent-pressure-saturation-temperature/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/pressure-cooker-regulator-weight-vent-pressure-saturation-temperature/"
-   ],
+   "errors": [],
    "fingerprint": "c0f73c8fcb8210fa",
    "published_at": "2026-12-26T13:30:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The dancing weight: pressure cooker regulator mass, vent area and boiling temperature"
   },
   "pressure-cooker-repairer-market-chronicle-reading": {
@@ -231197,15 +231155,12 @@
   },
   "records-random-permutations-left-to-right-maxima-stirling-distribution": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/records-random-permutations-left-to-right-maxima-stirling-distribution/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/records-random-permutations-left-to-right-maxima-stirling-distribution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/records-random-permutations-left-to-right-maxima-stirling-distribution/"
-   ],
+   "errors": [],
    "fingerprint": "51d19c3bbfd78ed4",
    "published_at": "2026-12-26T13:30:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Records arrive logarithmically: exact distribution of left-to-right maxima in random permutations"
   },
   "recovery-sponsors-midnight-phone-calls-accountability-without-judgement": {
@@ -246492,15 +246447,12 @@
   },
   "schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration/"
-   ],
+   "errors": [],
    "fingerprint": "ecd666b9bdd7a1bb",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Material, address and timing: Schmidtea mediterranea neoblast pluripotency and muscle positional information in regeneration"
   },
   "scholarly-book-indexing-english-entries-cross-references-readers": {
@@ -253738,15 +253690,12 @@
   },
   "seven-riffle-shuffles-cutoff-total-variation-rising-sequences": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seven-riffle-shuffles-cutoff-total-variation-rising-sequences/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/seven-riffle-shuffles-cutoff-total-variation-rising-sequences/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/seven-riffle-shuffles-cutoff-total-variation-rising-sequences/"
-   ],
+   "errors": [],
    "fingerprint": "ca90bf8a67df5b56",
    "published_at": "2026-12-26T13:20:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What seven riffle shuffles really do: cutoff, rising sequences and total variation"
   },
   "seventh-cholera-pandemic-el-tor-spread-1961-1991": {
@@ -260432,15 +260381,12 @@
   },
   "snow-fence-height-porosity-setback-road-drift-control-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/snow-fence-height-porosity-setback-road-drift-control-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/snow-fence-height-porosity-setback-road-drift-control-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/snow-fence-height-porosity-setback-road-drift-control-geography/"
-   ],
+   "errors": [],
    "fingerprint": "d4d7b0f91eaf634f",
    "published_at": "2026-12-26T13:30:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Where the drift should stop: snow-fence height, porosity and setback for rural roads"
   },
   "snow-leopard-mountains-prey-and-pastoral-conflict": {
@@ -263549,15 +263495,12 @@
   },
   "sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard/"
-   ],
+   "errors": [],
    "fingerprint": "d601cbec4ff2dede",
    "published_at": "2026-12-26T13:30:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The sound of dispossession: broken string, axes and sale in The Cherry Orchard"
   },
   "sound-symbolism-vowel-size-shape-english-nonce-word-matching": {
@@ -280157,15 +280100,12 @@
   },
   "thames-mudlarks-foreshore-scrap-heritage-permits-london": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/thames-mudlarks-foreshore-scrap-heritage-permits-london/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/thames-mudlarks-foreshore-scrap-heritage-permits-london/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/thames-mudlarks-foreshore-scrap-heritage-permits-london/"
-   ],
+   "errors": [],
    "fingerprint": "2bd05ca21c167158",
    "published_at": "2026-12-26T13:19:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From coal to context: Thames mudlarks, foreshore scrap and licensed heritage in London"
   },
   "thames-tunnel-brunel-tunnelling-shield-rotherhithe-wapping-1825-1843": {
@@ -286419,15 +286359,12 @@
   },
   "town-criers-bellmen-oyez-public-information-england-1540-1914": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/town-criers-bellmen-oyez-public-information-england-1540-1914/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/town-criers-bellmen-oyez-public-information-england-1540-1914/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/town-criers-bellmen-oyez-public-information-england-1540-1914/"
-   ],
+   "errors": [],
    "fingerprint": "1e230e0109a04416",
    "published_at": "2026-12-26T13:30:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oyez in the market place: town criers, bellmen and public information in England, 1540-1914"
   },
   "town-hall-agendas-english-public-comment-speaking-rules": {
@@ -291763,15 +291700,12 @@
   },
   "ulysses-contracts-future-self-autonomy-binding-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ulysses-contracts-future-self-autonomy-binding-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ulysses-contracts-future-self-autonomy-binding-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ulysses-contracts-future-self-autonomy-binding-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "debc726eec586c70",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The rope that knows when to let go: Ulysses contracts, future selves and autonomy across time"
   },
   "ulysses-dublin-day-tram-rides-and-molly-closing-yes": {
@@ -304657,15 +304591,12 @@
   },
   "wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement/"
-   ],
+   "errors": [],
    "fingerprint": "1b4a3ce92e64a592",
    "published_at": "2026-12-26T13:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A selfish drive against dengue: Wolbachia cytoplasmic incompatibility, cifA cifB and Aedes aegypti replacement"
   },
   "wolbachia-cytoplasmic-incompatibility-insect-reproduction": {
@@ -306853,15 +306784,12 @@
   },
   "young-street-trees-watering-survival-inventory-stewardship": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/young-street-trees-watering-survival-inventory-stewardship/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:19:54Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/young-street-trees-watering-survival-inventory-stewardship/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/young-street-trees-watering-survival-inventory-stewardship/"
-   ],
+   "errors": [],
    "fingerprint": "1d72e35833f2fce0",
    "published_at": "2026-12-26T13:31:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A tree planted is not a tree grown: watering, inventory and survival of young street trees"
   },
   "young-structural-injustice-mapped-by-tenants-queueing-for-repairs": {

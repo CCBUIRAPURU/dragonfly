@@ -1,6 +1,7 @@
 ## Correcao central: so correcoes importantes 2026-12-27 America/Sao_Paulo, andradepsageral3@gmail.com
 
 Regra registrada: primeiro funcionar: so correcoes importantes de maquina e projeto ficam na fila ativa; arquivados esquecidos sem apagar, sem repetir e sem reabrir sem prova nova ou ordem nova. Nada apagado.
+Prova ao vivo 2026-12-27 15:18 America/Sao_Paulo, so importantes maquina/projeto: fila SIM sent 6.805 waiting 327.396 invalid 38 total 334.239 (subiu +40 desde 15:09); diagnostico SIM status=SQL divergencia 0 dup slug 0; postador SIM relay 200 configured/database true limit 40/300s ultima janela 40 enviados; vigia SIM hook unico dragonfly-parou-avisa enabled poll 60s daemon+repor vivos log silent; cache SIM https://andradepsa.github.io/dragonfly/sw.js 200 dragonfly-v2. Restante arquivado esquecido sem apagar. Producao parada, so postagem automatica.
 Levantamento aberto atualizado, so importantes:
 - schema_version: falta prova ao vivo no primeiro paper novo publicado com "schema_version": 1 no inicio do article.json. Dono: workflow publicador, conferir proximo publicado; nada fechado sem prova ao vivo.
 - Programinha links principal: pagina teste attunement provada 14/14; aguardando aprovacao de Paulo para espalhar nas 14 disciplinas. Nao espalhar sem aprovacao direta.

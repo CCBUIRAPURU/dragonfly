@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24091,
+  "catalog_total": 24094,
   "checked_total": 23983,
-  "failed": 23484,
-  "passed": 499,
-  "remaining_never_checked": 108,
-  "updated_at": "2026-12-27T16:54:58Z"
+  "failed": 23459,
+  "passed": 524,
+  "remaining_never_checked": 111,
+  "updated_at": "2026-12-27T17:04:07Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -4993,15 +4993,12 @@
   },
   "abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/abrikosov-vortex-lattice-triangular-spacing-flux-quantum-pinning-diagnostic/"
-   ],
+   "errors": [],
    "fingerprint": "5bfc0e33184c9602",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Abrikosov Vortex Lattice Spacing, Flux Quantisation, and the Limits of Geometric Diagnosis"
   },
   "abrir-mao-and-the-striker-passing-instead-of-shooting-from-close-range": {
@@ -29415,15 +29412,12 @@
   },
   "balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/balanced-vinyl-chloride-oxychlorination-dichloroethane-cracking-chlorine-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "a75522cc8787ad13",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Balanced Vinyl Chloride Production: Oxychlorination, Dichloroethane Cracking and the Chlorine Ledger"
   },
   "balancing-asymmetric-multiplayer-games-roles-win-rates-counterplay": {
@@ -30491,15 +30485,12 @@
   },
   "banknote-security-features-public-authentication-counterfeit-checks": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/banknote-security-features-public-authentication-counterfeit-checks/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/banknote-security-features-public-authentication-counterfeit-checks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/banknote-security-features-public-authentication-counterfeit-checks/"
-   ],
+   "errors": [],
    "fingerprint": "d041d4a7c24a00c1",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Feel, look, tilt: banknote security features and public authentication against counterfeits"
   },
   "bankruptcy-discharge-fresh-start-creditors": {
@@ -30855,15 +30846,12 @@
   },
   "barchan-dune-migration-height-sand-flux-saturation-collision-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/barchan-dune-migration-height-sand-flux-saturation-collision-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/barchan-dune-migration-height-sand-flux-saturation-collision-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/barchan-dune-migration-height-sand-flux-saturation-collision-geography/"
-   ],
+   "errors": [],
    "fingerprint": "86e726598b3177ab",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Barchan Dune Migration, Height Scaling, Sand Flux Saturation and Collision"
   },
   "barco-barca-boat-river-sea-portuguese": {
@@ -82180,15 +82168,12 @@
   },
   "cuckoo-filter-fingerprint-length-bucket-size-load-deletion-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-fingerprint-length-bucket-size-load-deletion-cost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-fingerprint-length-bucket-size-load-deletion-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/cuckoo-filter-fingerprint-length-bucket-size-load-deletion-cost/"
-   ],
+   "errors": [],
    "fingerprint": "509c88858bcacf55",
    "published_at": "2026-12-26T20:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fingerprint length is a bucket-size decision in cuckoo filters: load, false positives and deletion"
   },
   "cuckoo-filter-screening-for-duplicate-container-declarations-at-harbour-customs-gates": {
@@ -116420,15 +116405,12 @@
   },
   "film-background-extras-holding-area-costume-continuity-visibility-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/film-background-extras-holding-area-costume-continuity-visibility-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/film-background-extras-holding-area-costume-continuity-visibility-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/film-background-extras-holding-area-costume-continuity-visibility-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "979f73ee28cc5831",
    "published_at": "2026-12-26T20:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paid to wait, dressed to disappear: background extras, holding areas and continuity on the film set"
   },
   "film-colour-grading-notes-english-directors-cinematographers-dailies": {
@@ -119035,15 +119017,12 @@
   },
   "fluid-catalytic-cracking-coke-heat-balance-catalyst-circulation-air-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fluid-catalytic-cracking-coke-heat-balance-catalyst-circulation-air-ledger/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/fluid-catalytic-cracking-coke-heat-balance-catalyst-circulation-air-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/fluid-catalytic-cracking-coke-heat-balance-catalyst-circulation-air-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "c47ab479ecf85522",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fluid Catalytic Cracking: Coke Heat Balance, Catalyst Circulation and the Air Ledger"
   },
   "fluid-mosaic-membrane-lipid-rafts-signalling": {
@@ -137164,15 +137143,12 @@
   },
   "haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "9735fa9e2c235734",
    "published_at": "2026-12-26T20:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The chair three times a week: neighbours, alarms and waiting in the haemodialysis unit"
   },
   "haemoglobin-cooperative-binding-and-oxygen-unloading-in-working-muscle": {
@@ -137730,15 +137706,12 @@
   },
   "hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hall-heroult-aluminium-cryolite-voltage-carbon-anode-effect-ledger/"
-   ],
+   "errors": [],
    "fingerprint": "cdda079242d725e5",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hall-Heroult Aluminium Smelting: Cryolite Bath, Cell Voltage and the Carbon Ledger"
   },
   "hall-sensor-throttle-magnets-and-linear-voltage-response": {
@@ -142239,15 +142212,12 @@
   },
   "hidden-traitor-social-deduction-voting-false-accusation-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hidden-traitor-social-deduction-voting-false-accusation-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hidden-traitor-social-deduction-voting-false-accusation-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hidden-traitor-social-deduction-voting-false-accusation-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "605e27bcde21ce93",
    "published_at": "2026-12-26T20:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Friend Who Lies: Hidden Traitors, Voting, and False Accusation in Social Deduction Games"
   },
   "hierarchical-navigable-small-world-graphs-searching-document-embeddings-greedily": {
@@ -152852,15 +152822,12 @@
   },
   "international-maritime-signal-flags-single-letter-messages-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/international-maritime-signal-flags-single-letter-messages-safety/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/international-maritime-signal-flags-single-letter-messages-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/international-maritime-signal-flags-single-letter-messages-safety/"
-   ],
+   "errors": [],
    "fingerprint": "782e6f9c989b7642",
    "published_at": "2026-12-26T20:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One flag, one sentence: international maritime signal flags and safety at sea"
   },
   "international-meteorological-organization-weather-telegraph-codes-1873-1939": {
@@ -156469,15 +156436,12 @@
   },
   "join-order-dynamic-programming-subset-cost-selectivity-error": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/join-order-dynamic-programming-subset-cost-selectivity-error/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/join-order-dynamic-programming-subset-cost-selectivity-error/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/join-order-dynamic-programming-subset-cost-selectivity-error/"
-   ],
+   "errors": [],
    "fingerprint": "4fd3c27efd518c8e",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Join order is an exponential bargain: dynamic programming, subset cost and selectivity error"
   },
   "join-ordering-heuristics-for-genealogy-record-linkage-across-parish-registers": {
@@ -164106,15 +164070,12 @@
   },
   "laundry-care-symbols-iso-3758-garment-longevity-label-reading": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-care-symbols-iso-3758-garment-longevity-label-reading/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-care-symbols-iso-3758-garment-longevity-label-reading/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/laundry-care-symbols-iso-3758-garment-longevity-label-reading/"
-   ],
+   "errors": [],
    "fingerprint": "7ace13f22288408f",
    "published_at": "2026-12-26T20:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading the wash tub: laundry care symbols, ISO 3758 and garment longevity"
   },
   "laundry-detergent-dosing-load-weight-hardness": {
@@ -167914,15 +167875,12 @@
   },
   "lifeboat-volunteer-pager-family-interruption-coastal-belonging-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-volunteer-pager-family-interruption-coastal-belonging-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-volunteer-pager-family-interruption-coastal-belonging-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/lifeboat-volunteer-pager-family-interruption-coastal-belonging-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "1333ce2b5a35011d",
    "published_at": "2026-12-26T20:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The pager at the family table: lifeboat volunteering, interruption and coastal belonging"
   },
   "lifeguards-scanning-lanes-at-a-crowded-municipal-pool": {
@@ -169162,15 +169120,12 @@
   },
   "lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/lisbon-earthquake-1755-pombal-baixa-reconstruction-enlightenment/"
-   ],
+   "errors": [],
    "fingerprint": "013f4f1d471bedde",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lisbon earthquake 1755: Pombal, Baixa reconstruction and Enlightenment crisis"
   },
   "listening-comprehension-bottom-up-top-down-english": {
@@ -176984,15 +176939,12 @@
   },
   "marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/marine-terrace-shoreline-angle-uplift-rate-sea-level-highstand-geography/"
-   ],
+   "errors": [],
    "fingerprint": "3cd07341144c8c42",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marine Terrace Shoreline Angle, Uplift Rate and Sea-Level Highstand Correlation"
   },
   "mario-kart-8-deluxe-item-boxes-drifting-boosts-and-rubber-banded-comebacks": {
@@ -198988,15 +198940,12 @@
   },
   "offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "f8ed07079758e6bf",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two weeks at sea, two weeks ashore: rotation, mess rooms and family rhythm on the offshore platform"
   },
   "offshore-wind-cable-landing-fishing-grounds-geography-review": {
@@ -201001,15 +200950,12 @@
   },
   "ophiocordyceps-unilateralis-zombie-ant-death-grip-muscle-network-brain-manipulation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ophiocordyceps-unilateralis-zombie-ant-death-grip-muscle-network-brain-manipulation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ophiocordyceps-unilateralis-zombie-ant-death-grip-muscle-network-brain-manipulation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ophiocordyceps-unilateralis-zombie-ant-death-grip-muscle-network-brain-manipulation/"
-   ],
+   "errors": [],
    "fingerprint": "02b397030d51c3d8",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Puppeteer Outside the Brain: Muscle Networks, Clock Hijacking and the Death Grip of Ophiocordyceps-Infected Ants"
   },
   "opinion-evidence-experts-disagreement-and-judgment": {
@@ -222102,15 +222048,12 @@
   },
   "present-perfect-puzzle-yesterday-interval-current-relevance-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/present-perfect-puzzle-yesterday-interval-current-relevance-english/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/present-perfect-puzzle-yesterday-interval-current-relevance-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/present-perfect-puzzle-yesterday-interval-current-relevance-english/"
-   ],
+   "errors": [],
    "fingerprint": "6b5782a0eccf1cc0",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Present Perfect Puzzle in English: Yesterday, Intervals, and Current Relevance"
   },
   "present-subjunctive-seja-esteja-tenha-brazilian-portuguese": {
@@ -227847,15 +227790,12 @@
   },
   "quantum-mpemba-effect-slow-eigenmode-suppression-relaxation-crossing-diagnostic": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/quantum-mpemba-effect-slow-eigenmode-suppression-relaxation-crossing-diagnostic/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/quantum-mpemba-effect-slow-eigenmode-suppression-relaxation-crossing-diagnostic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/quantum-mpemba-effect-slow-eigenmode-suppression-relaxation-crossing-diagnostic/"
-   ],
+   "errors": [],
    "fingerprint": "59459237933c3391",
    "published_at": "2026-12-26T20:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Quantum Mpemba Effect, Slow Eigenmode Suppression, and Criteria for Genuine Accelerated Relaxation"
   },
   "quantum-noise-squeezing-spectrum-in-optomechanical-membrane-resonators": {
@@ -230640,15 +230580,12 @@
   },
   "raising-versus-control-seem-try-promise-english-infinitival-complements": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/raising-versus-control-seem-try-promise-english-infinitival-complements/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/raising-versus-control-seem-try-promise-english-infinitival-complements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/raising-versus-control-seem-try-promise-english-infinitival-complements/"
-   ],
+   "errors": [],
    "fingerprint": "3bc4327b46890241",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raising and Control in English: Seem, Try, Persuade, and Promise"
   },
   "raja-ampat-shark-sanctuary-reef-fisheries": {
@@ -237172,15 +237109,12 @@
   },
   "resin-identification-codes-plastic-recycling-confusion-sorting": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/resin-identification-codes-plastic-recycling-confusion-sorting/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/resin-identification-codes-plastic-recycling-confusion-sorting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/resin-identification-codes-plastic-recycling-confusion-sorting/"
-   ],
+   "errors": [],
    "fingerprint": "7a8b29f73815cadc",
    "published_at": "2026-12-26T20:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The number in the triangle: resin identification codes and plastic recycling confusion"
   },
   "resistance-heating-solar-panel-detection-limits": {
@@ -285088,15 +285022,12 @@
   },
   "three-point-seat-belt-geometry-load-paths-occupant-protection": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/three-point-seat-belt-geometry-load-paths-occupant-protection/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/three-point-seat-belt-geometry-load-paths-occupant-protection/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/three-point-seat-belt-geometry-load-paths-occupant-protection/"
-   ],
+   "errors": [],
    "fingerprint": "7c5fcb42be4ac401",
    "published_at": "2026-12-26T20:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The diagonal strap: three-point seat belt geometry, load paths and occupant protection"
   },
   "three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography": {
@@ -285491,15 +285422,12 @@
   },
   "tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tidal-bore-froude-number-funnel-estuary-propagation-sediment-geography/"
-   ],
+   "errors": [],
    "fingerprint": "8b12e02aaaaac057",
    "published_at": "2026-12-26T20:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tidal Bore Froude Number, Funnel Estuary Convergence and Sediment Resuspension"
   },
   "tidal-causeways-island-access-windows-and-the-rescue-callouts-at-high-water": {
@@ -286873,15 +286801,12 @@
   },
   "tlb-reach-page-size-superpage-promotion-page-walk-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tlb-reach-page-size-superpage-promotion-page-walk-cost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:04:07Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tlb-reach-page-size-superpage-promotion-page-walk-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tlb-reach-page-size-superpage-promotion-page-walk-cost/"
-   ],
+   "errors": [],
    "fingerprint": "e7fa41f9cbdf5676",
    "published_at": "2026-12-26T20:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "TLB reach is a page-size decision: superpage promotion, working sets and page-walk cost"
   },
   "tlr4-lipopolysaccharide-sensing-macrophage-activation": {

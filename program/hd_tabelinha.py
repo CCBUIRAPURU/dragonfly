@@ -1,4 +1,25 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/hd_tabelinha.py | TOP 22 estatisticas e HD | Auditor confere pelo TOP
+# Resumo: tabelinha HD central e 14 disciplinas, limite 1 GB.
+# Partes e funcoes, linha exata:
+#   status linha 0067
+#   row linha 0077
+#   fetch_size_kb linha 0092
+#   collect linha 0102
+#   table linha 0112
+#   self_test linha 0128
+#   main linha 0140
+# Entrada: tamanho dos repos pela API GitHub.
+# Saida: tabela HD e pagina hd.
+# Quem chama: manual ou pagina HD, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Tabelinha HD Dragonfly: central + 14 disciplinas, limite 1 GB por repo.
 
 Le o tamanho de cada repo publico pela API do GitHub (campo `size`, em KB)

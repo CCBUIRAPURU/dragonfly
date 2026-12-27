@@ -11,15 +11,15 @@
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
   },
-  "963a68a1a22a521b": {
+  "463ad71e047f61b6": {
    "primeiro": "2026-12-27",
-   "regra": "pages-fecha",
-   "top": 12,
+   "regra": "readme-completo-atual",
+   "top": 25,
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "00bf15eab91401953de06e791017c14fb822505a2a2fbf7315032854ae75bb55",
- "impressao_anterior": "2837fb51b50f76713e2a35c4a35d6c989af1208e2d8d11dc368fe7275d74513c",
+ "impressao": "3aadb32ea53a5c05df632b079f55d9b0a4712b91f9d52c94616f982e540e2a43",
+ "impressao_anterior": "00bf15eab91401953de06e791017c14fb822505a2a2fbf7315032854ae75bb55",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -32,6 +32,14 @@
   "9159e675429133b8": {
    "regra": "cota-dependente",
    "top": 11
+  },
+  "b5c96f8f5ea62648": {
+   "regra": "chave-nome-data",
+   "top": 29
+  },
+  "c475b4594335629d": {
+   "regra": "velho-para-decisao",
+   "top": 31
   },
   "cc3736706a7208ed": {
    "regra": "generica-barra",
@@ -56,7 +64,7 @@
   ],
   "12": [
    true,
-   false,
+   true,
    true
   ],
   "13": [
@@ -119,8 +127,63 @@
    true,
    true
   ],
+  "24": [
+   true,
+   true,
+   true
+  ],
+  "25": [
+   false,
+   true,
+   true
+  ],
+  "26": [
+   true,
+   true,
+   true
+  ],
+  "27": [
+   true,
+   true,
+   true
+  ],
+  "28": [
+   true,
+   true,
+   true
+  ],
+  "29": [
+   null,
+   true,
+   true
+  ],
   "3": [
    false,
+   true,
+   true
+  ],
+  "30": [
+   true,
+   true,
+   true
+  ],
+  "31": [
+   true,
+   null,
+   true
+  ],
+  "32": [
+   true,
+   true,
+   true
+  ],
+  "33": [
+   true,
+   true,
+   true
+  ],
+  "34": [
+   true,
    true,
    true
   ],
@@ -155,5 +218,5 @@
    true
   ]
  },
- "versao": "2026-12-27-0524-auditoria-nasa-1"
+ "versao": "2026-12-27-0922-auditoria-administrador-34"
 }

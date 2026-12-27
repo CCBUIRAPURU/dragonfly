@@ -5,21 +5,39 @@
   "papers": 23977
  },
  "erros": {
+  "2a02274b0944f5fc": {
+   "primeiro": "2026-12-27",
+   "regra": "programas-com-indice",
+   "top": 35,
+   "ultimo_relatorio": "2026-12-27"
+  },
   "3b4a2a4a2de4af2a": {
    "primeiro": "2026-12-27",
    "regra": "verificador-rodada",
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
   },
-  "463ad71e047f61b6": {
+  "4fcac761c1f68a14": {
    "primeiro": "2026-12-27",
-   "regra": "readme-completo-atual",
-   "top": 25,
+   "regra": "indice-completo",
+   "top": 35,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "963a68a1a22a521b": {
+   "primeiro": "2026-12-27",
+   "regra": "pages-fecha",
+   "top": 12,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "bb8be04954ce26ab": {
+   "primeiro": "2026-12-27",
+   "regra": "pages-fecha-build",
+   "top": 30,
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "3aadb32ea53a5c05df632b079f55d9b0a4712b91f9d52c94616f982e540e2a43",
- "impressao_anterior": "00bf15eab91401953de06e791017c14fb822505a2a2fbf7315032854ae75bb55",
+ "impressao": "832ff2042acc250aab9f5ddd4147ea033571232a44c642079850d27909d0de6b",
+ "impressao_anterior": "3aadb32ea53a5c05df632b079f55d9b0a4712b91f9d52c94616f982e540e2a43",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -64,7 +82,7 @@
   ],
   "12": [
    true,
-   true,
+   false,
    true
   ],
   "13": [
@@ -133,7 +151,7 @@
    true
   ],
   "25": [
-   false,
+   true,
    true,
    true
   ],
@@ -165,7 +183,7 @@
   "30": [
    true,
    true,
-   true
+   false
   ],
   "31": [
    true,
@@ -186,6 +204,11 @@
    true,
    true,
    true
+  ],
+  "35": [
+   false,
+   true,
+   false
   ],
   "4": [
    true,

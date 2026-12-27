@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 00:29:14 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:34:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23875
+- catalogo_total: 23880
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 00:29:14 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19749
+- restantes: 19750
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19749
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19750
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-27 00:29:14 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures
-- titulo: Tyramine generation in aged cheese during prolonged ripening at warm temperatures
+### PASS reinforcement-and-premating-isolation-in-sympatric-stickleback-species-pairs
+- titulo: Reinforcement and premating isolation in sympatric stickleback species pairs
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/reinforcement-and-premating-isolation-in-sympatric-stickleback-species-pairs/
+- erro: nenhum
+
+### PASS song-xing-desires-few-insult-not-shame
+- titulo: Song Xing: few desires, and insult is not disgrace
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/song-xing-desires-few-insult-not-shame/
+- erro: nenhum
+
+### PASS wood-preservative-copper-leaching-from-decking-boards-in-wet-weather
+- titulo: Wood preservative copper leaching from decking boards in wet weather
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tyramine-generation-in-aged-cheese-during-prolonged-ripening-at-warm-temperatures/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wood-preservative-copper-leaching-from-decking-boards-in-wet-weather/
 - erro: nenhum
 
-### PASS washington-luis-highway-building-roads-brazil-1926-1930
-- titulo: Governing Is Opening Roads: Highway Building under Washington Luis, 1926-1930
+### PASS paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940
+- titulo: The Paulista Railway, Eucalyptus Plantations and Sleeper Supply, 1904-1940
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/washington-luis-highway-building-roads-brazil-1926-1930/
-- erro: nenhum
-
-### PASS acrylamide-generation-in-roasted-potato-products-under-low-moisture-heating
-- titulo: Acrylamide generation in roasted potato products under low moisture heating
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/acrylamide-generation-in-roasted-potato-products-under-low-moisture-heating/
-- erro: nenhum
-
-### PASS oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930
-- titulo: The Oeste de Minas Railway and Narrow-Gauge Transport in the Interior, 1881-1930
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/oeste-de-minas-railway-narrow-gauge-interior-brazil-1881-1930/
+- url: https://andradepsa.github.io/dragonfly-history/articles/paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940/
 - erro: nenhum

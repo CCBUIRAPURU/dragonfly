@@ -1,4 +1,23 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/publish_batch.py | TOP 12 e 13 publicador e compilador | Auditor confere pelo TOP
+# Resumo: publica lote da inbox, compila PDF e LaTeX.
+# Partes e funcoes, linha exata:
+#   _prepared linha 0045
+#   _index linha 0052
+#   similarity_errors linha 0058
+#   _write_json linha 0085
+#   main linha 0089
+# Entrada: article-inbox.
+# Saida: paper publicado e relatorio.
+# Quem chama: publish-articles.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly automatic publishing (same inbox pattern as the question pages).
 Reads article-inbox/*.json -> pre-test -> anti-repetition (registry AND the
 same batch: duplicate slug, similar title, similar abstract - the same paper

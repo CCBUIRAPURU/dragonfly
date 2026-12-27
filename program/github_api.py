@@ -1,4 +1,26 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/github_api.py | base TOP 12 | Auditor confere pelo TOP
+# Resumo: chamadas a API do GitHub com cuidado de limite.
+# Partes e funcoes, linha exata:
+#   repo_for linha 0062
+#   token_from_env linha 0073
+#   api linha 0076
+#   no_token linha 0090
+#   submit linha 0099
+#   dispatch linha 0131
+#   status linha 0144
+#   main linha 0155
+# Entrada: pedidos dos programas.
+# Saida: resposta da API.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly GitHub API integration — no key is ever stored or exposed.
 
 How the integrated system works (no personal token in the repo/page/chat):

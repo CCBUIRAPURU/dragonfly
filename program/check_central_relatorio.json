@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 11:40:31 -03",
+  "gerado_em": "2026-12-27 11:46:03 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -12,12 +12,12 @@
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 7,
-    "falharam": 18,
-    "restantes": 23904
+    "passaram": 21,
+    "falharam": 4,
+    "restantes": 23897
   },
   "prova": {
-    "resultado": "RESULT: 7/25 passed, 18 failed, remaining needing check: 23904",
+    "resultado": "RESULT: 21/25 passed, 4 failed, remaining needing check: 23897",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -27,17 +27,15 @@
       "title": "Found Is Not First: Auditing Leftmost-Copy Binary Search Among Duplicate Copies on an Ordered Library Shelf",
       "discipline": "Dragonfly Computer Science",
       "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "stationery-notebook-stock-rival-shops-newsvendor-competition-game",
@@ -57,10 +55,10 @@
       ]
     },
     {
-      "slug": "satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography",
-      "title": "Satellite Revisit, Cloud Cover and Detection Lag in Fishbone Deforestation Alerts",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/",
+      "slug": "graduation-fund-assurance-contract-sponsor-match-threshold-game",
+      "title": "The Graduation Fund That Waits for Everyone: Assurance Contracts, Sponsor Matching and a Threshold Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -72,55 +70,34 @@
       "erros": []
     },
     {
-      "slug": "graduation-fund-assurance-contract-sponsor-match-threshold-game",
-      "title": "The Graduation Fund That Waits for Everyone: Assurance Contracts, Sponsor Matching and a Threshold Game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/"
-      ]
-    },
-    {
       "slug": "lesson-video-caption-reading-speed-resegmentation-dwell-audit",
       "title": "Too Fast to Read: Auditing Caption Reading Speed, Dwell and Resegmentation in a Lesson Video",
       "discipline": "Dragonfly Computer Science",
       "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature",
       "title": "A Name, a Street, a Nickname: Byline Attribution in a Neighbourhood Fanzine",
       "discipline": "Dragonfly Literature",
       "url": "https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/"
-      ]
+      "erros": []
     },
     {
       "slug": "student-council-poll-sample-turnout-bandwagon-audit-game",
@@ -144,23 +121,6 @@
       "title": "Ten Swings, One Miscount: Turning-Point Timing and Cycle-Count Slips in a Simple Pendulum",
       "discipline": "Dragonfly Physics",
       "url": "https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/"
-      ]
-    },
-    {
-      "slug": "seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography",
-      "title": "Present in February, Absent in August: Seasonal Occupancy, Housing and Clinic Load among European Retirees",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -176,17 +136,15 @@
       "title": "One Hundred Turtle Squares That Do Not Close: Heading Drift, Closure Gap and Floating-Point Arithmetic",
       "discipline": "Dragonfly Computer Science",
       "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/"
-      ]
+      "erros": []
     },
     {
       "slug": "shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit",
@@ -227,121 +185,66 @@
       "title": "The Sea Answers Backwards: Reversed Rhyme Words in a Reply Poem Audit",
       "discipline": "Dragonfly Literature",
       "url": "https://andradepsa.github.io/dragonfly-literature/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "tree-volatile-warning-neighbour-priming-distance-dilution-audit",
       "title": "A Warning That Fades in Metres: Auditing Volatile Priming Between Neighbouring Trees",
       "discipline": "Dragonfly Biology",
       "url": "https://andradepsa.github.io/dragonfly-biology/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "odd-even-transposition-parallel-card-pairs-round-audit-game",
       "title": "Everyone Swaps at Once: Odd-Even Card Pairs, Parallel Rounds and Idle Hands",
       "discipline": "Dragonfly Game",
       "url": "https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/"
-      ]
+      "erros": []
     },
     {
       "slug": "swan-neck-flask-particle-settling-diffusion-air-entry-audit",
       "title": "Air Enters, Dust Falls: Auditing Settling and Diffusion in the Swan-Neck Flask",
       "discipline": "Dragonfly Biology",
       "url": "https://andradepsa.github.io/dragonfly-biology/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "night-school-sarau-printed-programme-order-recall-discussion-audit",
       "title": "Listed First, Remembered Longer: How a Printed Programme Orders Attention at a Night-School Poetry Sarau",
       "discipline": "Dragonfly Literature",
       "url": "https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/"
-      ]
-    },
-    {
-      "slug": "redi-gauze-mesh-airflow-egg-deposition-control-audit",
-      "title": "Eggs on the Gauze: Auditing Barrier Logic in the Meat and Maggot Experiment",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/redi-gauze-mesh-airflow-egg-deposition-control-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "presidential-weekly-live-chat-question-selection-correction-latency-audit-history",
-      "title": "The Questions Not Read Aloud: Chat Selection, Enemy Mentions and Correction Latency in a Presidential Weekly Live",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/presidential-weekly-live-chat-question-selection-correction-latency-audit-history/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese",
-      "title": "Today, but Which Today? Auditing Deictic Expiry and Softened Imperatives in a Portuguese Fridge Note",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fridge-note-undated-today-deictic-expiry-softened-imperative-audit-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -357,57 +260,6 @@
       "title": "Closing in Time: Auditing the Xylem Safety Margin Between Stomata and Drought Death",
       "discipline": "Dragonfly Biology",
       "url": "https://andradepsa.github.io/dragonfly-biology/articles/xylem-p50-stomatal-safety-margin-drought-mortality-audit/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/xylem-p50-stomatal-safety-margin-drought-mortality-audit/"
-      ]
-    },
-    {
-      "slug": "vaccine-interview-credential-adjacency-relevance-disclosure-label-audit",
-      "title": "The Borrowed White Coat: Credential Adjacency, Disclosure Labels and Vaccine Interviews",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/"
-      ]
-    },
-    {
-      "slug": "guessing-game-even-interval-midpoint-tie-break-cost-audit",
-      "title": "Fifty or Fifty-One: The Free Tie-Break That Decides Which Secrets Are Lucky in the Higher-or-Lower Guessing Game",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/"
-      ]
-    },
-    {
-      "slug": "vacant-tower-occupation-collective-kitchen-water-load-egress-audit-geography",
-      "title": "The Kitchen on the Ground Floor: Water, Escape and Centrality in an Occupied Vacant Tower",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/vacant-tower-occupation-collective-kitchen-water-load-egress-audit-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -419,10 +271,130 @@
       "erros": []
     },
     {
-      "slug": "bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics",
-      "title": "One Bicycle, Two Defects: Primary Labels, Mention Prevalence and Coder Agreement in a Workshop Frequency Table",
+      "slug": "vaccine-interview-credential-adjacency-relevance-disclosure-label-audit",
+      "title": "The Borrowed White Coat: Credential Adjacency, Disclosure Labels and Vaccine Interviews",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vaccine-interview-credential-adjacency-relevance-disclosure-label-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "guessing-game-even-interval-midpoint-tie-break-cost-audit",
+      "title": "Fifty or Fifty-One: The Free Tie-Break That Decides Which Secrets Are Lucky in the Higher-or-Lower Guessing Game",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/guessing-game-even-interval-midpoint-tie-break-cost-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit",
+      "title": "Two Lines Rising Together: Ice-Cream Sales, Drowning Incidents, Heatwave Lag and Weekend Exposure",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/ice-cream-sales-drowning-correlation-heatwave-lag-weekend-exposure-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy",
+      "title": "The Threat That Edits the News: Militia Intimidation, Courage, and Source Protection",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/journalist-militia-death-threat-publication-courage-source-protection-audit-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hub-dynamo-low-speed-led-flicker-drag-power-audit",
+      "title": "Pulses at Walking Pace: Low-Speed Flicker, Smoothing and Drag in a Hub Dynamo LED Lamp Audit",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hub-dynamo-low-speed-led-flicker-drag-power-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "family-group-rumor-correction-race-branching-lag-audit-game",
+      "title": "The Correction Arrived After the Rumor Had Won: Branching, Lag and Seeding in the Family-Group Correction Race Audit",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/family-group-rumor-correction-race-branching-lag-audit-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics",
+      "title": "One Squad, Several Silhouettes: Bin Width, Bin Origin and Rounding in a Basketball Height Histogram",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bicycle-workshop-primary-secondary-defect-kappa-counting-unit-audit-mathematics/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/basketball-team-height-histogram-bin-width-rounding-position-audit-mathematics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "piano-tuner-front-room-visit-household-silence-musical-value-sociology",
+      "title": "The tuner in the front room: piano tuning visits, household silence and the maintenance of musical value",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/piano-tuner-front-room-visit-household-silence-musical-value-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese",
+      "title": "Then, So and Well Then: Então as Sequencing, Inference and Repair in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/entao-sequencing-conclusion-repair-discourse-marker-brazilian-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

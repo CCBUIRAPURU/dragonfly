@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24229,
+  "catalog_total": 24231,
   "checked_total": 23983,
-  "failed": 22911,
-  "passed": 1072,
-  "remaining_never_checked": 246,
-  "updated_at": "2026-12-27T21:11:18Z"
+  "failed": 22887,
+  "passed": 1096,
+  "remaining_never_checked": 248,
+  "updated_at": "2026-12-27T21:21:38Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T21:11:18Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -5991,15 +5991,12 @@
   },
   "accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit/"
-   ],
+   "errors": [],
    "fingerprint": "54e09f58d26c8d23",
    "published_at": "2026-12-26T15:40:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eddington Limit, Inner Edge, and Disk Colour: A Mass-Scaling Audit of a Luminous Accretion Disk"
   },
   "accuracy-weighted-combo-multiplier-rhythm-game-scoring-design": {
@@ -22019,15 +22016,12 @@
   },
   "armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia/"
-   ],
+   "errors": [],
    "fingerprint": "e5de454f4f9725e3",
    "published_at": "2026-12-26T15:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Armillaria fungal clone spreading through Oregon forest roots for millennia"
   },
   "armillaria-genets-rhizomorph-networks-genome-stability-millennial-forest-individuals": {
@@ -26589,15 +26583,12 @@
   },
   "autoplay-queues-keep-children-watching-after-homework-videos-end": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/autoplay-queues-keep-children-watching-after-homework-videos-end/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/autoplay-queues-keep-children-watching-after-homework-videos-end/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/autoplay-queues-keep-children-watching-after-homework-videos-end/"
-   ],
+   "errors": [],
    "fingerprint": "2c90bfdc262191ef",
    "published_at": "2026-12-26T15:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Autoplay queues keep children watching after homework videos end"
   },
   "autoscaling-for-election-results-night-public-dashboards": {
@@ -32184,15 +32175,12 @@
   },
   "battery-saver-modes-delay-family-messages-until-phones-wake": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/battery-saver-modes-delay-family-messages-until-phones-wake/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/battery-saver-modes-delay-family-messages-until-phones-wake/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/battery-saver-modes-delay-family-messages-until-phones-wake/"
-   ],
+   "errors": [],
    "fingerprint": "2060cb7e1396c493",
    "published_at": "2026-12-26T15:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Battery saver modes delay family messages until phones wake"
   },
   "battery-terminal-corrosion-crusts-and-the-cleaning-of-car-connections": {
@@ -35160,15 +35148,12 @@
   },
   "berlin-wall-fell-in-1989-after-crowds-crossed-bornholmer-strasse-checkpoint": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/berlin-wall-fell-in-1989-after-crowds-crossed-bornholmer-strasse-checkpoint/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/berlin-wall-fell-in-1989-after-crowds-crossed-bornholmer-strasse-checkpoint/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/berlin-wall-fell-in-1989-after-crowds-crossed-bornholmer-strasse-checkpoint/"
-   ],
+   "errors": [],
    "fingerprint": "ad4af7ff9f2b3c8a",
    "published_at": "2026-12-26T15:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Berlin Wall fell in 1989 after crowds crossed Bornholmer Strasse checkpoint"
   },
   "bermuda-limestone-roofs-and-household-rainwater-catchment-rules": {
@@ -111198,15 +111183,12 @@
   },
   "factory-dormitories-inside-an-export-processing-zone-housing-workers-between-night-shifts": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/factory-dormitories-inside-an-export-processing-zone-housing-workers-between-night-shifts/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/factory-dormitories-inside-an-export-processing-zone-housing-workers-between-night-shifts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/factory-dormitories-inside-an-export-processing-zone-housing-workers-between-night-shifts/"
-   ],
+   "errors": [],
    "fingerprint": "bf5bdbb664b82b35",
    "published_at": "2026-12-26T15:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Factory dormitories inside an export processing zone housing workers between night shifts"
   },
   "factory-inspectors-child-overlookers-and-textile-mill-discipline": {
@@ -111790,15 +111772,12 @@
   },
   "families-leave-capital-jobs-empty-classroom-seats-transfer-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/families-leave-capital-jobs-empty-classroom-seats-transfer-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/families-leave-capital-jobs-empty-classroom-seats-transfer-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/families-leave-capital-jobs-empty-classroom-seats-transfer-audit/"
-   ],
+   "errors": [],
    "fingerprint": "dec8b24d6a356082",
    "published_at": "2026-12-26T15:40:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Families Leave for Capital Jobs: Empty Classroom Seats, Waiting Days and the Transfer Audit"
   },
   "families-leaving-small-town-capital-jobs-review": {
@@ -117197,15 +117176,12 @@
   },
   "fitness-metaphor-semantic-slide-social-darwinism-post-abolition-brazil-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/fitness-metaphor-semantic-slide-social-darwinism-post-abolition-brazil-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/fitness-metaphor-semantic-slide-social-darwinism-post-abolition-brazil-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/fitness-metaphor-semantic-slide-social-darwinism-post-abolition-brazil-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "fb1d201711ed9d78",
    "published_at": "2026-12-26T15:47:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fitness Changes Its Passport: Auditing the Semantic Slide of Social Darwinism after Abolition"
   },
   "fitness-tracker-sleep-data-offered-to-an-employer-wellness-programme-and-the-consent-behind-it": {
@@ -158559,15 +158535,12 @@
   },
   "keys-handover-message-named-actor-receipt-signature-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/keys-handover-message-named-actor-receipt-signature-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/keys-handover-message-named-actor-receipt-signature-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/keys-handover-message-named-actor-receipt-signature-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "0b6e6d18ee571d01",
    "published_at": "2026-12-26T15:47:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keys Handover Message Audit: Named Actor, Receipt and Signature in Portuguese"
   },
   "keystone-species-ecosystems-predators-and-conservation": {
@@ -172484,15 +172457,12 @@
   },
   "magellan-expedition-circumnavigated-the-globe-and-returned-under-elcano-in-1522": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/magellan-expedition-circumnavigated-the-globe-and-returned-under-elcano-in-1522/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/magellan-expedition-circumnavigated-the-globe-and-returned-under-elcano-in-1522/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/magellan-expedition-circumnavigated-the-globe-and-returned-under-elcano-in-1522/"
-   ],
+   "errors": [],
    "fingerprint": "05e6a0a263cb8a12",
    "published_at": "2026-12-26T15:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magellan expedition circumnavigated the globe and returned under Elcano in 1522"
   },
   "maggie-tulliver-and-river-water-rising-over-st-ogg-town-in-eliot": {
@@ -174654,15 +174624,12 @@
   },
   "mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b63919d0f29bb9db",
    "published_at": "2026-12-26T15:40:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Crowded Mangrove Is Not Yet a Nursery: Auditing Juvenile Fish and Crab Survival and Connectivity"
   },
   "mangrove-nursery-tiles-shelter-young-crabs-from-predator-cards": {
@@ -189836,15 +189803,12 @@
   },
   "nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/nafion-membranes-conducting-protons-while-blocking-gases-in-hydrogen-fuel-cells/"
-   ],
+   "errors": [],
    "fingerprint": "62b78122894835bb",
    "published_at": "2026-12-26T15:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nafion membranes conducting protons while blocking gases in hydrogen fuel cells"
   },
   "nagano-cadastral-maps-and-land-deeds-after-the-meiji-survey": {
@@ -198120,15 +198084,12 @@
   },
   "oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia/"
-   ],
+   "errors": [],
    "fingerprint": "26084d827d53d2c0",
    "published_at": "2026-12-26T15:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oil palm weevils pollinating plantation palms after introduction to Malaysia"
   },
   "oil-refinery-control-rooms-english-alarm-floods-shift-logs": {
@@ -198504,15 +198465,12 @@
   },
   "older-adults-mobile-banking-dummy-account-scam-rehearsal-twelve-week-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/older-adults-mobile-banking-dummy-account-scam-rehearsal-twelve-week-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/older-adults-mobile-banking-dummy-account-scam-rehearsal-twelve-week-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/older-adults-mobile-banking-dummy-account-scam-rehearsal-twelve-week-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3c580f72f791e141",
    "published_at": "2026-12-26T15:40:43Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Practice Without the Password: A Twelve-Week Dummy-Account and Scam-Rehearsal Audit for Older Mobile Banking Learners"
   },
   "older-adults-mobile-banking-grandchildren-community-centre-sociology-review": {
@@ -213329,15 +213287,12 @@
   },
   "pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "e5f27df465c1e302",
    "published_at": "2026-12-26T15:40:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Water Every Ten Kilometres: Auditing Rest, Shade and Spacing on a Three-Hundred-Kilometre Pilgrim Route"
   },
   "pilgrimage-barefoot-shrine-embodied-devotion": {
@@ -251019,15 +250974,12 @@
   },
   "second-homes-standing-empty-in-a-fishing-village-while-young-families-rent-inland": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/second-homes-standing-empty-in-a-fishing-village-while-young-families-rent-inland/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/second-homes-standing-empty-in-a-fishing-village-while-young-families-rent-inland/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/second-homes-standing-empty-in-a-fishing-village-while-young-families-rent-inland/"
-   ],
+   "errors": [],
    "fingerprint": "418b900c7c9b4af4",
    "published_at": "2026-12-26T15:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Second homes standing empty in a fishing village while young families rent inland"
   },
   "second-opinions-medicine-diagnostic-error-reduction": {
@@ -251201,15 +251153,12 @@
   },
   "secondhand-clothing-bales-sorted-in-port-warehouses-before-resale-in-inland-markets": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/secondhand-clothing-bales-sorted-in-port-warehouses-before-resale-in-inland-markets/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/secondhand-clothing-bales-sorted-in-port-warehouses-before-resale-in-inland-markets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/secondhand-clothing-bales-sorted-in-port-warehouses-before-resale-in-inland-markets/"
-   ],
+   "errors": [],
    "fingerprint": "e8a8127871f0e3c1",
    "published_at": "2026-12-26T15:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Secondhand clothing bales sorted in port warehouses before resale in inland markets"
   },
   "secondhand-sellers-resale-apps-wardrobes-turned-income": {
@@ -255104,15 +255053,12 @@
   },
   "sharing-an-inheritance-equally-with-a-sibling-who-never-visited-the-parents": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sharing-an-inheritance-equally-with-a-sibling-who-never-visited-the-parents/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/sharing-an-inheritance-equally-with-a-sibling-who-never-visited-the-parents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/sharing-an-inheritance-equally-with-a-sibling-who-never-visited-the-parents/"
-   ],
+   "errors": [],
    "fingerprint": "ecdba62d916e3e0f",
    "published_at": "2026-12-26T15:41:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sharing an inheritance equally with a sibling who never visited the parents"
   },
   "sharing-an-umbrella-in-sudden-rain-and-the-choreography-of-strangers": {
@@ -263148,15 +263094,12 @@
   },
   "solvent-borne-floor-varnish-voc-reentry-bedroom-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-borne-floor-varnish-voc-reentry-bedroom-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-borne-floor-varnish-voc-reentry-bedroom-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/solvent-borne-floor-varnish-voc-reentry-bedroom-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "026295aea0e1b618",
    "published_at": "2026-12-26T15:47:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Floor That Keeps Breathing Out: Auditing Solvent-Borne Varnish VOC and Bedroom Re-Entry"
   },
   "solvent-extraction-fermentation-broth-energy-cost": {
@@ -280115,15 +280058,12 @@
   },
   "tetraethyllead-still-dosing-piston-aircraft-fuel-to-prevent-destructive-engine-knock": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tetraethyllead-still-dosing-piston-aircraft-fuel-to-prevent-destructive-engine-knock/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/tetraethyllead-still-dosing-piston-aircraft-fuel-to-prevent-destructive-engine-knock/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/tetraethyllead-still-dosing-piston-aircraft-fuel-to-prevent-destructive-engine-knock/"
-   ],
+   "errors": [],
    "fingerprint": "cc791bd0cf9dcc44",
    "published_at": "2026-12-26T15:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tetraethyllead still dosing piston aircraft fuel to prevent destructive engine knock"
   },
   "tetrahymena-thermophila-nuclear-dimorphism-scan-rna-dna-elimination-telomerase": {
@@ -291176,28 +291116,22 @@
   },
   "two-pavements-one-street-shade-hours-waiting-exposure-bench-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/two-pavements-one-street-shade-hours-waiting-exposure-bench-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/two-pavements-one-street-shade-hours-waiting-exposure-bench-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/two-pavements-one-street-shade-hours-waiting-exposure-bench-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "7283a477e54ad7ca",
    "published_at": "2026-12-26T15:47:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Pavements, One Street: Auditing Shade Hours, Waiting Exposure and Bench Use in a Tall-Building Canyon"
   },
   "two-pharmacies-same-corner-avenue-location-game-periphery-desert": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/two-pharmacies-same-corner-avenue-location-game-periphery-desert/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/two-pharmacies-same-corner-avenue-location-game-periphery-desert/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/two-pharmacies-same-corner-avenue-location-game-periphery-desert/"
-   ],
+   "errors": [],
    "fingerprint": "adb0f1f3bc371f06",
    "published_at": "2026-12-26T15:41:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Pharmacies on the Same Corner: An Avenue Location Game and the Periphery It Leaves Behind"
   },
   "two-phase-commit-blocking-checkout-when-a-payment-coordinator-crashes-mid-transaction": {
@@ -294320,15 +294254,12 @@
   },
   "uv-index-eleven-sunscreen-label-beach-sign-dose-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/uv-index-eleven-sunscreen-label-beach-sign-dose-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/uv-index-eleven-sunscreen-label-beach-sign-dose-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/uv-index-eleven-sunscreen-label-beach-sign-dose-audit/"
-   ],
+   "errors": [],
    "fingerprint": "7759dd5cfc53006d",
    "published_at": "2026-12-26T15:46:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "UV Index Eleven at the Beach: Sunscreen Labels, Shade Myths and the Dose Audit"
   },
   "ux-writing-designers-naming-interface-actions-english-verbs-labels-completion": {
@@ -299818,15 +299749,12 @@
   },
   "warfarin-blocking-vitamin-k-recycling-until-rodents-bleed-from-minor-injuries": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/warfarin-blocking-vitamin-k-recycling-until-rodents-bleed-from-minor-injuries/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:21:38Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/warfarin-blocking-vitamin-k-recycling-until-rodents-bleed-from-minor-injuries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/warfarin-blocking-vitamin-k-recycling-until-rodents-bleed-from-minor-injuries/"
-   ],
+   "errors": [],
    "fingerprint": "62457eac17a1f043",
    "published_at": "2026-12-26T15:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Warfarin blocking vitamin K recycling until rodents bleed from minor injuries"
   },
   "warhammer-army-list-construction-points-costs-detachments-and-objective-scoring": {

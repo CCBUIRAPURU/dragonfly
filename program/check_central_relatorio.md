@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 14:26:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 14:31:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24115
+- catalogo_total: 24119
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 14:26:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23553
+- restantes: 23532
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23553
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23532
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS blackmail-paradox-wrongful-leverage-threats-offers-philosophy
-- titulo: Blackmail and wrongful leverage: why lawful threats become coercive
+### PASS punishment-desert-deterrence-restoration-return-philosophy
+- titulo: Punishment without disposal: desert, deterrence, restoration, and the path back
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/punishment-desert-deterrence-restoration-return-philosophy/
 - erro: nenhum
 
-### PASS cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy
-- titulo: Cognitive enhancement, fairness, and authenticity under institutional pressure
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/
-- erro: nenhum
-
-### PASS terraforming-mars-planetary-protection-preservation-stewardship-philosophy
-- titulo: Terraforming Mars: planetary protection, preservation, and stewardship
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/
-- erro: nenhum
-
-### PASS public-piano-station-concourse-performance-permission-audience-sociology
-- titulo: Permission to play: the public piano, strangers and audience-making in the station concourse
+### PASS livestock-auction-ring-bidding-signals-reputation-price-sociology
+- titulo: A nod in the ring: bidding signals, reputation and price in the livestock auction
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/livestock-auction-ring-bidding-signals-reputation-price-sociology/
 - erro: nenhum
 
-### PASS seed-library-envelope-borrowing-return-germination-trust-sociology
-- titulo: The envelope that must come back: seed libraries, slow reciprocity and trust across seasons
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/
+### PASS crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares
+- titulo: A crowd in a trunk: heteronyms, discipleship and distributed authorship in Fernando Pessoa
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares/
 - erro: nenhum
 
-### PASS island-ferry-foot-passenger-queue-weather-lifeline-sociology
-- titulo: Waiting for the lifeline: foot passengers, weather and fairness on the island ferry
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/
+### PASS greener-than-grass-symptoms-desire-sappho-fragment-thirtyone
+- titulo: Greener than grass: the ordered symptoms of desire in Sappho fragment 31
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/greener-than-grass-symptoms-desire-sappho-fragment-thirtyone/
 - erro: nenhum
 
-### PASS pedestrian-countdown-signals-crossing-speed-older-pedestrians
-- titulo: Pedestrian countdown signals, crossing speed and older pedestrians at junctions
+### PASS refrigerator-door-gasket-seal-leakage-frost-energy-food-safety
+- titulo: The refrigerator door gasket: seal leakage, frost, energy use and food safety
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/refrigerator-door-gasket-seal-leakage-frost-energy-food-safety/
 - erro: nenhum
 
-### PASS stair-handrails-lighting-step-edges-falls-homes
-- titulo: Stair handrails, lighting and step edges: reducing falls in the home
+### PASS shoelace-knot-security-friction-loosening-walking-running-safety
+- titulo: Why shoelaces come undone: knot security, friction, loosening and safety
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/shoelace-knot-security-friction-loosening-walking-running-safety/
 - erro: nenhum
 
-### PASS bloom-filter-bits-per-key-probe-count-overload-false-positive-cost
-- titulo: Bloom filter sizing by bits per key, probe count and overload false positive cost
+### PASS earley-chart-parsing-predictor-scanner-completer-ambiguity-cost
+- titulo: Every prefix, every possibility: Earley chart parsing, ambiguity and item cost
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/earley-chart-parsing-predictor-scanner-completer-ambiguity-cost/
 - erro: nenhum
 
-### PASS multi-use-cards-opportunity-cost-hand-management-board-game-design
-- titulo: One Card, Several Lives: Multi-Use Cards, Opportunity Cost, and Hand Management in Board Games
+### PASS laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means
+- titulo: Noise scale is the budget: Laplace mechanism, sensitivity and epsilon for counts and means
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means/
+- erro: nenhum
+
+### PASS checkpoint-save-point-return-time-resource-reset-failure-cost-game-design
+- titulo: What Failure Is Allowed to Erase: Checkpoints, Save Points, Return Time, and Resource Reset in Games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/checkpoint-save-point-return-time-resource-reset-failure-cost-game-design/
 - erro: nenhum
 
-### PASS dice-mitigation-reroll-tokens-probability-control-board-game-design
-- titulo: Bending Chance Without Breaking It: Dice Mitigation, Reroll Tokens, and Probability Control in Board Games
+### PASS ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design
+- titulo: Chasing a Car That Cannot Touch You: Ghost Replays, Rival Distance, Delta Feedback, and Restart Economy in Racing Games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design/
 - erro: nenhum
 
-### PASS latin-squares-reduced-census-six-symmetry-intercalates-transversals
-- titulo: Latin squares to order six: exact census of symmetry, intercalates and transversals
+### PASS parry-deflect-startup-active-recovery-posture-telegraph-action-game-design
+- titulo: Meeting the Blow: Parry and Deflect Timing, Posture, Telegraphs, and Commitment in Action Games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/parry-deflect-startup-active-recovery-posture-telegraph-action-game-design/
+- erro: nenhum
+
+### PASS davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle
+- titulo: Davisson-Germer electron diffraction: voltage, wavelength and nickel peak angle
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle/
+- erro: nenhum
+
+### PASS standard-young-tableaux-hook-length-census-fifteen-cells
+- titulo: Standard Young tableaux and the hook-length formula: an exact census to fifteen cells
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/standard-young-tableaux-hook-length-census-fifteen-cells/
 - erro: nenhum
 
-### PASS automorphic-numbers-idempotents-census-fifteen-digits-bases
-- titulo: Automorphic numbers censused: idempotents to fifteen digits and across bases two to sixteen
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/
-- erro: nenhum
-
-### PASS schur-colourings-sum-free-census-two-three-colours-weak
-- titulo: Sum-free colourings censused: Schur profiles for two and three colours, classical and weak
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/
-- erro: nenhum
-
-### PASS enquanto-simultaneity-contrast-duration-window-brazilian-portuguese
-- titulo: Enquanto as a Duration Window: Simultaneity, Contrast and Pending Time in Brazilian Portuguese
+### PASS ainda-still-yet-even-boundary-expectation-brazilian-portuguese
+- titulo: Ainda as Still, Yet and Even: Boundary and Expectation in Brazilian Portuguese
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-still-yet-even-boundary-expectation-brazilian-portuguese/
 - erro: nenhum
 
-### PASS afinal-after-all-finally-justification-expectation-brazilian-portuguese
-- titulo: Afinal as After All and Finally: Justification, Expectation and the Last Word in Brazilian Portuguese
+### PASS pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese
+- titulo: Pois, Pois É and Pois Não: Cause, Conclusion and Assent in Brazilian Portuguese
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese/
 - erro: nenhum
 
-### PASS locative-inversion-presentational-verb-class-english-word-order
-- titulo: Locative inversion in English: presentational verbs, scene setting and subject placement
+### PASS extraposition-dummy-it-clausal-subject-weight-english
+- titulo: Extraposition and dummy it: clausal subjects, weight and evaluation in English
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/
+- url: https://andradepsa.github.io/dragonfly-english/articles/extraposition-dummy-it-clausal-subject-weight-english/
 - erro: nenhum
 
-### PASS great-zimbabwe-stone-walls-shona-authorship-colonial-denial
-- titulo: Houses of stone reclaimed: Great Zimbabwe, Shona authorship and colonial denial
+### PASS group-genitive-possessive-clitic-phrasal-scope-english
+- titulo: The group genitive: possessive clitic, phrasal scope and genitive choice in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/group-genitive-possessive-clitic-phrasal-scope-english/
+- erro: nenhum
+
+### PASS haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804
+- titulo: From Bois Caiman to Vertieres: enslaved insurgency and Haitian independence, 1791 to 1804
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/great-zimbabwe-stone-walls-shona-authorship-colonial-denial/
+- url: https://andradepsa.github.io/dragonfly-history/articles/haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804/
 - erro: nenhum
 
-### PASS rapa-nui-moai-transport-collapse-debate-deforestation
-- titulo: Walking statues, not a suicide note: Rapa Nui, moai transport and the collapse debate
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-transport-collapse-debate-deforestation/
-- erro: nenhum
-
-### PASS zong-massacre-insurance-gregson-gilbert-1781-1783
-- titulo: Cargo that was people: the Zong massacre, insurance and Gregson v Gilbert, 1781-1783
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/zong-massacre-insurance-gregson-gilbert-1781-1783/
-- erro: nenhum
-
-### PASS tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography
-- titulo: The hollow that makes its own weather: tafoni cavity depth, salt weathering and aspect in coastal sandstone
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography/
-- erro: nenhum
-
-### PASS deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly
-- titulo: Manganese antioxidant protection and double-strand break reassembly in Deinococcus radiodurans radiation resistance
+### PASS streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing
+- titulo: Programmable DNA cleavage and repair outcomes in Streptococcus pyogenes CRISPR-Cas9 genome editing
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing/
 - erro: nenhum
 
-### PASS bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome
-- titulo: Periplasmic predation and the attack-phase life cycle of Bdellovibrio bacteriovorus
+### PASS arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory
+- titulo: Cold memory at FLOWERING LOCUS C: vernalization and Polycomb silencing in Arabidopsis thaliana
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory/
 - erro: nenhum
 
-### PASS camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy
-- titulo: Imagining Sisyphus without consolation: Camus, revolt, and finite meaning
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy/
+### PASS drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons
+- titulo: Delayed feedback and coupled neurons in the Drosophila melanogaster circadian clock
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons/
 - erro: nenhum
 
-### PASS animal-sentience-precaution-uncertainty-suffering-duties-philosophy
-- titulo: Precaution at the edge of sentience: uncertainty, suffering, and duties to animals
+### PASS love-reasons-particularity-irreplaceability-duplicate-philosophy
+- titulo: Love, reasons, and particularity: why a duplicate cannot inherit irreplaceability
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/animal-sentience-precaution-uncertainty-suffering-duties-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/love-reasons-particularity-irreplaceability-duplicate-philosophy/
+- erro: nenhum
+
+### PASS electric-kettle-fill-volume-overfilling-reboiling-household-energy
+- titulo: Electric kettles, fill volume and reboiling: household energy in everyday use
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/electric-kettle-fill-volume-overfilling-reboiling-household-energy/
+- erro: nenhum
+
+### PASS escalator-capacity-step-occupancy-entry-headway-standing-safety
+- titulo: Escalators: step occupancy, entry headway, standing rules and passenger safety
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/escalator-capacity-step-occupancy-entry-headway-standing-safety/
+- erro: nenhum
+
+### PASS household-dishwasher-eco-programme-load-fullness-water-energy-hygiene
+- titulo: Household dishwashers: eco programmes, load fullness, water, energy and hygiene
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-dishwasher-eco-programme-load-fullness-water-energy-hygiene/
 - erro: nenhum

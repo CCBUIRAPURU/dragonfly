@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24115,
+  "catalog_total": 24119,
   "checked_total": 23983,
-  "failed": 23409,
-  "passed": 574,
-  "remaining_never_checked": 132,
-  "updated_at": "2026-12-27T17:25:59Z"
+  "failed": 23384,
+  "passed": 599,
+  "remaining_never_checked": 136,
+  "updated_at": "2026-12-27T17:31:35Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -10111,15 +10111,12 @@
   },
   "ainda-still-yet-even-boundary-expectation-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-still-yet-even-boundary-expectation-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-still-yet-even-boundary-expectation-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ainda-still-yet-even-boundary-expectation-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "c60a6cef99e8bb17",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ainda as Still, Yet and Even: Boundary and Expectation in Brazilian Portuguese"
   },
   "air-compressor-tank-pressure-switch-cycling-and-the-moisture-drained-each-week": {
@@ -20613,15 +20610,12 @@
   },
   "arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/arabidopsis-thaliana-flowering-locus-c-vernalization-polycomb-cold-memory/"
-   ],
+   "errors": [],
    "fingerprint": "2e03c1d104948e14",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cold memory at FLOWERING LOCUS C: vernalization and Polycomb silencing in Arabidopsis thaliana"
   },
   "aracaju-sergipano-final-vowel-raising-bus-announcements": {
@@ -59685,15 +59679,12 @@
   },
   "checkpoint-save-point-return-time-resource-reset-failure-cost-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/checkpoint-save-point-return-time-resource-reset-failure-cost-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/checkpoint-save-point-return-time-resource-reset-failure-cost-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/checkpoint-save-point-return-time-resource-reset-failure-cost-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "b1f2dff13d60c48a",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What Failure Is Allowed to Erase: Checkpoints, Save Points, Return Time, and Resource Reset in Games"
   },
   "checkpoint-spacing-retry-distance-frustration-platformer-design": {
@@ -81431,15 +81422,12 @@
   },
   "crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/crowd-in-trunk-heteronyms-pessoa-caeiro-reis-campos-soares/"
-   ],
+   "errors": [],
    "fingerprint": "6a90d65353cb695d",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A crowd in a trunk: heteronyms, discipleship and distributed authorship in Fernando Pessoa"
   },
   "crowd-recognises-borrowed-verse-three-bars-late": {
@@ -85501,15 +85489,12 @@
   },
   "davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/davisson-germer-electron-diffraction-voltage-wavelength-nickel-peak-angle/"
-   ],
+   "errors": [],
    "fingerprint": "d981a2570c27edfa",
    "published_at": "2026-12-26T19:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Davisson-Germer electron diffraction: voltage, wavelength and nickel peak angle"
   },
   "dawes-plan-1924-german-reparations-american-loans-ruhr": {
@@ -95842,15 +95827,12 @@
   },
   "drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/drosophila-melanogaster-circadian-clock-period-timeless-cryptochrome-coupled-neurons/"
-   ],
+   "errors": [],
    "fingerprint": "c720c8fa4c4a27bf",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delayed feedback and coupled neurons in the Drosophila melanogaster circadian clock"
   },
   "drought-deciduous-phenology-water-saving-strategy": {
@@ -97892,15 +97874,12 @@
   },
   "earley-chart-parsing-predictor-scanner-completer-ambiguity-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/earley-chart-parsing-predictor-scanner-completer-ambiguity-cost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/earley-chart-parsing-predictor-scanner-completer-ambiguity-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/earley-chart-parsing-predictor-scanner-completer-ambiguity-cost/"
-   ],
+   "errors": [],
    "fingerprint": "f6bd9b9c2eabcdbe",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Every prefix, every possibility: Earley chart parsing, ambiguity and item cost"
   },
   "earley-parsing-recognising-ambiguous-grammar-rules-in-a-music-notation-language": {
@@ -100402,15 +100381,12 @@
   },
   "electric-kettle-fill-volume-overfilling-reboiling-household-energy": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/electric-kettle-fill-volume-overfilling-reboiling-household-energy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/electric-kettle-fill-volume-overfilling-reboiling-household-energy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/electric-kettle-fill-volume-overfilling-reboiling-household-energy/"
-   ],
+   "errors": [],
    "fingerprint": "1ca36d117ff7fd4b",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electric kettles, fill volume and reboiling: household energy in everyday use"
   },
   "electric-kettle-steam-switch-shutoff-and-boil-dry-protection-at-the-kitchen-counter": {
@@ -107647,15 +107623,12 @@
   },
   "escalator-capacity-step-occupancy-entry-headway-standing-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/escalator-capacity-step-occupancy-entry-headway-standing-safety/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/escalator-capacity-step-occupancy-entry-headway-standing-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/escalator-capacity-step-occupancy-entry-headway-standing-safety/"
-   ],
+   "errors": [],
    "fingerprint": "431fde1ced5c6d92",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Escalators: step occupancy, entry headway, standing rules and passenger safety"
   },
   "escalator-step-speed-incline-power-and-passenger-flow-in-a-shopping-centre": {
@@ -111169,15 +111142,12 @@
   },
   "extraposition-dummy-it-clausal-subject-weight-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/extraposition-dummy-it-clausal-subject-weight-english/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/extraposition-dummy-it-clausal-subject-weight-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/extraposition-dummy-it-clausal-subject-weight-english/"
-   ],
+   "errors": [],
    "fingerprint": "6f53396a79111399",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Extraposition and dummy it: clausal subjects, weight and evaluation in English"
   },
   "extreme-athletes-sponsorship-videos-danger-converted-personal-brand": {
@@ -128850,15 +128820,12 @@
   },
   "ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ghost-replay-rival-distance-delta-feedback-restart-economy-racing-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "5189f5ad3e6c4de6",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chasing a Car That Cannot Touch You: Ghost Replays, Rival Distance, Delta Feedback, and Restart Economy in Racing Games"
   },
   "ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl": {
@@ -134573,15 +134540,12 @@
   },
   "greener-than-grass-symptoms-desire-sappho-fragment-thirtyone": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/greener-than-grass-symptoms-desire-sappho-fragment-thirtyone/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/greener-than-grass-symptoms-desire-sappho-fragment-thirtyone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/greener-than-grass-symptoms-desire-sappho-fragment-thirtyone/"
-   ],
+   "errors": [],
    "fingerprint": "ac4b0b6d58a23290",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Greener than grass: the ordered symptoms of desire in Sappho fragment 31"
   },
   "greengrocer-chalk-sign-bruised-peaches-ripe-jam": {
@@ -135500,15 +135464,12 @@
   },
   "group-genitive-possessive-clitic-phrasal-scope-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/group-genitive-possessive-clitic-phrasal-scope-english/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/group-genitive-possessive-clitic-phrasal-scope-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/group-genitive-possessive-clitic-phrasal-scope-english/"
-   ],
+   "errors": [],
    "fingerprint": "c79221892ecd0243",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The group genitive: possessive clitic, phrasal scope and genitive choice in English"
   },
   "group-knowledge-collective-belief": {
@@ -137494,15 +137455,12 @@
   },
   "haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/haitian-revolution-bois-caiman-toussaint-dessalines-vertieres-1791-1804/"
-   ],
+   "errors": [],
    "fingerprint": "330403e53c019341",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Bois Caiman to Vertieres: enslaved insurgency and Haitian independence, 1791 to 1804"
   },
   "haja-vista-formal-justification": {
@@ -145635,15 +145593,12 @@
   },
   "household-dishwasher-eco-programme-load-fullness-water-energy-hygiene": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-dishwasher-eco-programme-load-fullness-water-energy-hygiene/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-dishwasher-eco-programme-load-fullness-water-energy-hygiene/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-dishwasher-eco-programme-load-fullness-water-energy-hygiene/"
-   ],
+   "errors": [],
    "fingerprint": "a3f39f948742cadd",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Household dishwashers: eco programmes, load fullness, water, energy and hygiene"
   },
   "household-formation-population-growth-housing-density-city-builder-design": {
@@ -163231,15 +163186,12 @@
   },
   "laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/laplace-mechanism-epsilon-sensitivity-noise-scale-counting-means/"
-   ],
+   "errors": [],
    "fingerprint": "be0ee69f72be1c11",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Noise scale is the budget: Laplace mechanism, sensitivity and epsilon for counts and means"
   },
   "laplace-noise-calibration-and-privacy-loss-for-counting-queries": {
@@ -169745,15 +169697,12 @@
   },
   "livestock-auction-ring-bidding-signals-reputation-price-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/livestock-auction-ring-bidding-signals-reputation-price-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/livestock-auction-ring-bidding-signals-reputation-price-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/livestock-auction-ring-bidding-signals-reputation-price-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "fa78a4dfe4c725ac",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A nod in the ring: bidding signals, reputation and price in the livestock auction"
   },
   "livestock-production-cycles-feed-conversion-farming-simulation-design": {
@@ -171888,15 +171837,12 @@
   },
   "love-reasons-particularity-irreplaceability-duplicate-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/love-reasons-particularity-irreplaceability-duplicate-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/love-reasons-particularity-irreplaceability-duplicate-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/love-reasons-particularity-irreplaceability-duplicate-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "c17c474a650aea22",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Love, reasons, and particularity: why a duplicate cannot inherit irreplaceability"
   },
   "love-sonnet-cellphone-messages-classical-form-review": {
@@ -206789,15 +206735,12 @@
   },
   "parry-deflect-startup-active-recovery-posture-telegraph-action-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/parry-deflect-startup-active-recovery-posture-telegraph-action-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/parry-deflect-startup-active-recovery-posture-telegraph-action-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/parry-deflect-startup-active-recovery-posture-telegraph-action-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "e879e768232ea1c4",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Meeting the Blow: Parry and Deflect Timing, Posture, Telegraphs, and Commitment in Action Games"
   },
   "parry-riposte-timing-windows-action-combat-design": {
@@ -217476,15 +217419,12 @@
   },
   "pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/pois-pois-e-pois-nao-cause-conclusion-assent-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "da59e158f8100c8b",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pois, Pois É and Pois Não: Cause, Conclusion and Assent in Brazilian Portuguese"
   },
   "poison-dart-frog-alkaloid-sequestration-ant-diet": {
@@ -226340,15 +226280,12 @@
   },
   "punishment-desert-deterrence-restoration-return-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/punishment-desert-deterrence-restoration-return-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/punishment-desert-deterrence-restoration-return-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/punishment-desert-deterrence-restoration-return-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "7c22c82b6c009906",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Punishment without disposal: desert, deterrence, restoration, and the path back"
   },
   "punishment-prison-retribution-repair-deterrence-and-rights": {
@@ -233744,15 +233681,12 @@
   },
   "refrigerator-door-gasket-seal-leakage-frost-energy-food-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/refrigerator-door-gasket-seal-leakage-frost-energy-food-safety/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/refrigerator-door-gasket-seal-leakage-frost-energy-food-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/refrigerator-door-gasket-seal-leakage-frost-energy-food-safety/"
-   ],
+   "errors": [],
    "fingerprint": "a58947849f9e0744",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The refrigerator door gasket: seal leakage, frost, energy use and food safety"
   },
   "refrigerator-door-hard-to-reopen-after-closing-pressure-cooling-gasket": {
@@ -257379,15 +257313,12 @@
   },
   "shoelace-knot-security-friction-loosening-walking-running-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/shoelace-knot-security-friction-loosening-walking-running-safety/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/shoelace-knot-security-friction-loosening-walking-running-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/shoelace-knot-security-friction-loosening-walking-running-safety/"
-   ],
+   "errors": [],
    "fingerprint": "7cea75f51d19dc9a",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Why shoelaces come undone: knot security, friction, loosening and safety"
   },
   "shoelaces-hard-tips-aglets-quietly-prevent": {
@@ -269170,15 +269101,12 @@
   },
   "standard-young-tableaux-hook-length-census-fifteen-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/standard-young-tableaux-hook-length-census-fifteen-cells/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/standard-young-tableaux-hook-length-census-fifteen-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/standard-young-tableaux-hook-length-census-fifteen-cells/"
-   ],
+   "errors": [],
    "fingerprint": "78e44babc74883c0",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Standard Young tableaux and the hook-length formula: an exact census to fifteen cells"
   },
   "standardized-testing-accountability-teacher-work": {
@@ -272578,15 +272506,12 @@
   },
   "streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:31:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-pyogenes-crispr-cas9-programmable-cleavage-repair-base-prime-editing/"
-   ],
+   "errors": [],
    "fingerprint": "40dc0c3542050da3",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Programmable DNA cleavage and repair outcomes in Streptococcus pyogenes CRISPR-Cas9 genome editing"
   },
   "streptococcus-thermophilus-milk-fermentation-phage-defence": {

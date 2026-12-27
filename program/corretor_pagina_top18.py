@@ -12,7 +12,7 @@ import argparse, pathlib, re, sys
 
 DOI_CUT = re.compile(
     r'<a href="(https://doi\.org/[^"]+)"([^>]*)>\1</a>'
-    r'([A-Za-z0-9][A-Za-z0-9._\-/()]*[A-Za-z0-9)])')
+    r'([A-Za-z0-9][A-Za-z0-9._\-/():;]*[A-Za-z0-9)])')
 
 def fix_doi_links(s):
     def _m(m):

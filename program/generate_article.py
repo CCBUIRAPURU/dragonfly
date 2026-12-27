@@ -427,7 +427,7 @@ def generate(a, ids, base=R):
     # Single page for all papers (Paulo 2026-12-21): canonical is the
     # central Worker page /articles/<slug>/, mounted from the JSON on
     # display; PDF/LaTeX keep their discipline URLs (preserved).
-    canonical = f"https://andradepsa.github.io/fly/articles/{a['slug']}/"
+    canonical = paper_url
     paper_url = f"{abase}/articles/{a['slug']}/"
     pdf_url = f"{paper_url}article.pdf"; tex_url = f"{paper_url}article.tex"
     desc = meta_description(a)

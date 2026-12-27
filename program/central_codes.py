@@ -7,7 +7,7 @@ Um programa so, rodando a cada 5 minutos (Paulo 2026-12-21):
    que o resolvedor ja le (resolver-map.json + resolve-map.json).
 2) Papers: le o JSON de cada paper em data/<slug>.json (a pagina unica do
    Pages e montada desse JSON), confere o identificador que esta no JSON:
-   se falta cadastro, cadastra apontando para a pagina central do paper;
+   se falta cadastro, cadastra apontando para a pagina da disciplina;
    se o codigo estiver cadastrado para outro endereco, aponta o erro e
    NAO mexe no cadastro (registro e precioso, nunca apagar nem mover).
 Sem apagar nenhum registro existente. Idempotente: rodar de novo nao muda
@@ -20,7 +20,12 @@ from pathlib import Path
 A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
 BASE = "https://www.matematico10.com.br/projetos/B/"
 SITEMAP = "https://www.matematico10.com.br/sitemap.xml"
-CENTRAL = "https://andradepsa.github.io/fly/articles/"
+DISC = {"Mathematics":"mathematics","Portuguese":"portuguese","English":"english","Chemistry":"chemistry","Physics":"physics","History":"history","Geography":"geography","Biology":"biology","Philosophy":"philosophy","Sociology":"sociology","Literature":"literature","General Knowledge":"general-knowledge","Computer Science":"computer-science","Game":"game"}
+def url_paper(d, slug):
+    pdf = str(d.get("pdf_url") or "")
+    if "/articles/" in pdf: return pdf.split("/article.pdf")[0] + "/"
+    m = DISC.get(d.get("discipline"))
+    return f"https://andradepsa.github.io/dragonfly-{m}/articles/{slug}/" if m else ""
 ROOT = Path(__file__).resolve().parent.parent
 
 def codigo(url):
@@ -49,10 +54,10 @@ def papers():
         cod = str(d.get("code") or d.get("identifier") or "")
         slug = str(d.get("slug") or f.stem)
         if not re.fullmatch(r"Dragonfly-[A-Za-z0-9]{12}", cod):
-            out.append((cod, CENTRAL + slug + "/", d.get("title") or slug,
+            out.append((cod, url_paper(d, slug), d.get("title") or slug,
                         d.get("discipline") or ""))
             continue
-        out.append((cod, CENTRAL + slug + "/", d.get("title") or slug,
+        out.append((cod, url_paper(d, slug), d.get("title") or slug,
                     d.get("discipline") or ""))
     return out
 
@@ -63,6 +68,12 @@ def cadastrar(rmap, amap, cod, url, titulo, disciplina, erros):
         erros.append(f"identificador malformado no JSON: {cod!r} ({url})")
         return "erro"
     if k in rmap and rmap[k] != url:
+        # Correcao TOP 20/Auditor 21 (2026-12-27): destino fly/articles da
+        # 404; mesmo codigo, mesmo slug, so troca para a pagina da disciplina.
+        if url and rmap[k] == "https://andradepsa.github.io/fly/articles/" + url.rstrip("/").split("/")[-1] + "/":
+            rmap[k] = url
+            if k in amap and isinstance(amap[k], dict): amap[k]["url"] = url
+            return "novo"
         erros.append(f"{cod} cadastrado para {rmap[k]}, mas o certo e {url}")
         return "erro"
     if k in rmap and k in amap:

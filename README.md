@@ -720,3 +720,17 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo corrigir erro no regenerado
 Ordem de Paulo, feito por andradepsageral2@gmail.com. Provado sem uso: envio vigente e Worker dedicado de cada IA, nenhum programa le `program/servidor-endereco.json`, arquivo vivia ativo=false endereco vazio e loop de commit a cada ~15s cancelava build Cloudflare d-fly. Exclusao reversivel commit `3a3b32c`: arquivo virou pasta `program/servidor-endereco.json/EXCLUIDO.md`, supervisor velho nao grava mais, loop parou 00:25:41Z. Copia no notebook so Paulo apaga la. Aviso na orientacao fly commit `954c7c0`. d-fly ao vivo ainda velha 21:36: commits sync central a cada 2-5 min podem cancelar build do repo grande; falta janela sem commit ou redeploy manual Cloudflare andradepsa. Relatorio: workspace/dfly-excluir-velho-20261225-2122/README.md
 
 - 2026-12-25 21:40 d-fly feita (andradepsageral2@gmail.com, ordem Paulo): so endereco Cloudflare https://d-fly.pages.dev/ carrega fly GitHub, padrao intacto so trofeu fora. Causa build: repo 21.527 arquivos > limite Pages 20.000. Saida leve dfly-site + wrangler.toml 0e23740, commit automatico [CI Skip]. Prova ao vivo 21:44: 200, 966 bytes, carrega fly, sem scoreboard, /api/resolve ok. Pendente: ligacao D1 DB caiu, /api/stats 503, religar DB=dragonfly-stats no Cloudflare andradepsa e redeploy.
+
+## TOP 20 corretor dedicado e Auditor 21, 2026-12-27 09:04 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo. TOP 20 e o corretor
+dedicado: recebe erro real apontado pelos Auditores, corrige so a parte
+errada na origem e prova ao vivo. Auditor 21 executa o TOP 20 no programa
+unico program/auditoria_top.py, na ordem 1 a 21; Auditor 20 vigia os
+Auditores 1 a 21. Primeiro erro corrigido: Auditor 19 achou codigo
+resolvendo para andradepsa.github.io/fly/articles/<slug>/ com 404; causa era
+sync_central, central_codes e generate_showcase gravando pagina central que
+nao existe no fly. Correcao na origem: codigo, canonical, feed e sitemap
+apontam para a pagina da disciplina que abre, mesmo identificador, sem
+parar producao. Mapas existentes reparados pelo Auditor 21. Erro sem
+correcao segura conhecida nao e mexido e continua relatado.

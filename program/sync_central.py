@@ -37,7 +37,7 @@ def light(a, code, legacy=""):
     return {"slug": a["slug"], "title": a.get("title", ""), "discipline": a.get("discipline", ""),
             "published_at": a.get("published_at", ""), "indexed_at": NOW, "published_long": a.get("published_long", ""),
             "article_type": a.get("article_type", ""), "code": code, "legacy_code": legacy,
-            "author": a.get("author", ""), "base": BASE}
+            "author": a.get("author", ""), "base": a.get("_base", BASE)}
 
 # 1. What is already indexed (central index shards = the done list).
 manifest = load(R / "articles-index.json", {})
@@ -91,17 +91,17 @@ for (p, a), obj in fetched:
         code = mint_code(taken)
     taken.add(code); registry[slug] = code; log(f'slug={slug} codigo-registrado={code} legacy={leg or "-"}')
     obj["code"] = display_code(code)
-    obj["canonical"] = f"{BASE}articles/{slug}/"
+    obj["canonical"] = f"{p['url'].rstrip('/')}/articles/{slug}/"
     fb = p["url"].rstrip("/")
     obj["pdf_url"] = f"{fb}/articles/{slug}/article.pdf"
     obj["tex_url"] = f"{fb}/articles/{slug}/article.tex"
     gravou = write(R / "data" / f"{slug}.json", json.dumps(obj, ensure_ascii=False, separators=(",", ":"))); log(f'slug={slug} data-gravada={gravou} arquivo=data/{slug}.json')
-    url = f"{BASE}articles/{slug}/"
+    url = f"{fb}/articles/{slug}/"
     for k in (code, leg):
         if k:
             rmap[k] = url
             amap[k] = {"code": code, "title": a.get("title", ""), "discipline": a.get("discipline", ""), "url": url}
-    entries.append(light(a, code, leg)); done.append((p, a, code)); log(f'INDEXADO disciplina={pname(p)} slug={slug} codigo={code} indexados_ate_agora={len(done)} total_parcial={len(entries)}')
+    a["_base"]=fb+"/"; entries.append(light(a, code, leg)); done.append((p, a, code)); log(f'INDEXADO disciplina={pname(p)} slug={slug} codigo={code} indexados_ate_agora={len(done)} total_parcial={len(entries)}')
 if not done:
     log(f'::error::ERRO etapa=buscar-article.json novos={len(new)} indexados=0 aguardando={waiting} total_antes={TOTAL_ANTES} total_depois={TOTAL_ANTES} arquivos_alterados={CHANGED}'); finish(f'INDEXOU 0 / NOVOS {len(new)} / ERRO etapa=buscar-article.json aguardando={waiting} total {TOTAL_ANTES}->{TOTAL_ANTES}')
     raise SystemExit(1)
@@ -138,26 +138,26 @@ write(R / "resolve-map.json", json.dumps(amap, ensure_ascii=False, separators=("
 sm = sorted(R.glob("sitemap-articles-*.xml"))
 if sm:
     t = sm[-1].read_text(encoding="utf-8")
-    add = "".join(f"<url><loc>{BASE}articles/{a['slug']}/</loc>"
-                  f"<lastmod>{a.get('published_at','')}</lastmod></url>\n" for _, a, _ in done)
+    add = "".join(f"<url><loc>{p['url'].rstrip('/')}/articles/{a['slug']}/</loc>"
+                  f"<lastmod>{a.get('published_at','')}</lastmod></url>\n" for p, a, _ in done)
     write(sm[-1], t.replace("</urlset>", add + "</urlset>"))
 feed = R / "feed.xml"
 if feed.exists():
     t = feed.read_text(encoding="utf-8")
     add = "".join(
         f"<entry><title>{html.escape(a.get('title',''))}</title>"
-        f"<link href=\"{BASE}articles/{a['slug']}/\"/>"
-        f"<id>{BASE}articles/{a['slug']}/</id>"
+        f"<link href=\"{p['url'].rstrip('/')}/articles/{a['slug']}/\"/>"
+        f"<id>{p['url'].rstrip('/')}/articles/{a['slug']}/</id>"
         f"<updated>{a.get('published_at','')}</updated>"
         f"<summary>{html.escape(str(a.get('abstract',''))[:500])}</summary></entry>"
-        for _, a, _ in done)
+        for p, a, _ in done)
     t = re.sub(r"<updated>[^<]*</updated>", f"<updated>{done[0][1].get('published_at','')}</updated>", t, count=1)
     write(feed, t.replace("<rights>CC BY 4.0</rights>", "<rights>CC BY 4.0</rights>" + add, 1))
 
 # 6. Verify ONLY the new codes (registered, exact URL, data file present).
 errors = []
-for _, a, code in done:
-    slug = a["slug"]; url = f"{BASE}articles/{slug}/"
+for p, a, code in done:
+    slug = a["slug"]; url = f"{p['url'].rstrip('/')}/articles/{slug}/"
     if rmap.get(code) != url: errors.append(f"{slug}: code not registered to {url}")
     if (amap.get(code) or {}).get("url") != url: errors.append(f"{slug}: resolve-map entry wrong")
     if not (R / "data" / f"{slug}.json").exists(): errors.append(f"{slug}: data file missing")

@@ -33,3 +33,17 @@ andradepsa olha os relatorios dos Auditores, confronta relatorio com TOP e
 Auditor so em caso de erro, separa erro real de alarme falso e avisa a
 central com prova. Sem erro real, silencio.
 Central (andradepsageral2@gmail.com) faz a manutencao da maquina.
+
+## TOP 20 corretor dedicado e Auditor 21, 2026-12-27 09:04 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo. TOP 20 e o corretor
+dedicado: recebe erro real apontado pelos Auditores, corrige so a parte
+errada na origem e prova ao vivo. Auditor 21 executa o TOP 20 no programa
+unico program/auditoria_top.py, na ordem 1 a 21; Auditor 20 vigia os
+Auditores 1 a 21. Primeiro erro corrigido: Auditor 19 achou codigo
+resolvendo para andradepsa.github.io/fly/articles/<slug>/ com 404; causa era
+sync_central, central_codes e generate_showcase gravando pagina central que
+nao existe no fly. Correcao na origem: codigo, canonical, feed e sitemap
+apontam para a pagina da disciplina que abre, mesmo identificador, sem
+parar producao. Mapas existentes reparados pelo Auditor 21. Erro sem
+correcao segura conhecida nao e mexido e continua relatado.

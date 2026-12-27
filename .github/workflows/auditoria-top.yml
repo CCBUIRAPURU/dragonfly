@@ -1,7 +1,7 @@
 # Auditor 1 ate Auditor 20 padrao NASA/SCRUB (Paulo, 2026-12-27): Auditor N confere TOP N,
-# 3 conferencias proprias, somente leitura, sem gastar token de IA, TOP intacto.
+# 3 conferencias proprias, somente leitura, sem gastar token de IA, TOP 20 corretor dedicado pelo Auditor 21.
 # Relatorio so em erro real novo, na pasta "TOP Relatorios". Sem erro, nenhum relatorio.
-name: Auditor 1 a 20
+name: Auditor 1 a 21
 on:
   schedule:
     - cron: '37 */6 * * *'
@@ -22,6 +22,8 @@ jobs:
           sparse-checkout: |
             program
             TOP Relatorios
+            resolver-map.json
+            resolve-map.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,7 +35,7 @@ jobs:
           python3 program/auditoria_top.py
       - name: Commit so se houver relatorio ou estado novo
         run: |
-          git add "TOP Relatorios"
+          git add "TOP Relatorios" resolver-map.json resolve-map.json
           if git diff --cached --quiet; then echo 'sem erro novo, nenhum relatorio'; exit 0; fi
           git config user.name 'andradepsageral2@gmail.com'
           git config user.email 'andradepsageral2@gmail.com'

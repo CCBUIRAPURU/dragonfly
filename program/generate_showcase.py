@@ -86,7 +86,7 @@ def _long_date(a):
 # the script below still refreshes it live. A discipline showcase lists only
 # its own articles, where "none yet" can be the truth (Portuguese/English).
 _is_central = bool(CFG.get("projects"))
-_all_arts = [dict(a, _base="https://andradepsa.github.io/fly/", _file_base=base) for a in arts]
+_all_arts = [dict(a, _base=base, _file_base=base) for a in arts]
 if _is_central:
     for _p in CFG["projects"]:
         _f = R / "projects" / _p["repository"] / "articles.json"
@@ -108,7 +108,7 @@ if _is_central:
                 # regenerate the central listing without this discipline
                 # (proved: 12 -> 0, exit 0). Keep the published site as is.
                 raise SystemExit(f"central showcase aborted: cannot fetch {_p['articles_json']} ({_ex}); listing left untouched")
-        _all_arts += [dict(a, _base="https://andradepsa.github.io/fly/", _file_base=_p["url"], _repo=_p["repository"]) for a in _rows if isinstance(a, dict)]
+        _all_arts += [dict(a, _base=_p["url"], _file_base=_p["url"], _repo=_p["repository"]) for a in _rows if isinstance(a, dict)]
 _all_arts.sort(key=lambda a: str(a.get("published_at", "")), reverse=True)
 # Own resolver codes (Paulo 2026-12-21): Dragonfly- + 12 chars upper+lower+
 # digits, minted ONCE, kept in central code-registry.json (slug -> bare 12);
@@ -179,7 +179,7 @@ if _is_central:
                 print(f"warning: no article.json for {_slug}; code registered, linking to discipline page")
                 continue
         _obj["code"] = display_code(_a.get("code", ""))
-        _obj["canonical"] = f"https://andradepsa.github.io/fly/articles/{_slug}/"
+        _obj["canonical"] = f"{(_a.get('_file_base') or base).rstrip('/')}/articles/{_slug}/"
         _fb = (_a.get("_file_base") or base).rstrip("/")
         _obj["pdf_url"] = f"{_fb}/articles/{_slug}/article.pdf"
         _obj["tex_url"] = f"{_fb}/articles/{_slug}/article.tex"
@@ -727,7 +727,7 @@ for _f, _d in (("resolver-map.json", _rmap), ("resolve-map.json", _amap)):
         except (ValueError, OSError): pass
 for a in _listing:
     if not (a.get("code") and a.get("slug")): continue
-    _url = "https://andradepsa.github.io/fly/articles/" + str(a.get("slug","")) + "/"  # o codigo registra sempre a pagina central, nunca a da disciplina/GitHub
+    _url = (a.get("_file_base") or base).rstrip("/") + "/articles/" + str(a.get("slug","")) + "/"  # codigo resolve para a pagina da disciplina, que abre (TOP 20, 2026-12-27)
     for _k in (a["code"], a.get("legacy_code")):
         if _k:
             _rmap[_k] = _url

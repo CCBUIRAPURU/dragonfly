@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:26:39 -03",
+  "gerado_em": "2026-12-26 23:31:26 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23719,
+    "catalogo_total": 23720,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19637
+    "restantes": 19634
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19637",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19634",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,25 @@
       ]
     },
     {
-      "slug": "grignard-reagent-initiation-through-magnesium-surface-oxide-activation",
-      "title": "Grignard reagent initiation through magnesium surface oxide activation",
+      "slug": "heat-pump-thermostat-guidance-english-tenants-flow-temperature-setback",
+      "title": "Heat Pump Thermostat Guidance in English: Tenants, Flow Temperature and Night Setback",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/heat-pump-thermostat-guidance-english-tenants-flow-temperature-setback/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions",
+      "title": "Suzuki coupling protodeboronation in arylboronic acid aqueous base reactions",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/grignard-reagent-initiation-through-magnesium-surface-oxide-activation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "ciranda-itamaraca-pernambuco-circle-dance-lia-1900-2000",
-      "title": "Ciranda in Itamaracá: Fishing Communities, Song Leadership and Lia, 1900-2000",
+      "slug": "festa-da-uva-caxias-do-sul-italian-grape-festival-1931-2000",
+      "title": "Festa da Uva in Caxias do Sul: Italian Immigration, Wine and Civic Pride, 1931-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ciranda-itamaraca-pernambuco-circle-dance-lia-1900-2000/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/festa-da-uva-caxias-do-sul-italian-grape-festival-1931-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,25 +446,10 @@
       "erros": []
     },
     {
-      "slug": "richard-rolle-fire-love-song-solitude",
-      "title": "Richard Rolle: fire of love, song and the authority of solitude",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/richard-rolle-fire-love-song-solitude/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "resemblance-nominalism-universals-replaced-by-similarity-among-particulars",
-      "title": "Resemblance Nominalism: Universals Replaced by Similarity Among Particulars",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/resemblance-nominalism-universals-replaced-by-similarity-among-particulars/",
+      "slug": "adequar-and-the-verb-whose-stress-learners-must-place-with-care",
+      "title": "Adequar and the verb whose stress learners must place with care",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/adequar-and-the-verb-whose-stress-learners-must-place-with-care/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

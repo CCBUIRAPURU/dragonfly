@@ -1,4 +1,21 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/regenerar_top2.py | TOP 2 e 18 regenerador | Auditor confere pelo TOP
+# Resumo: regenera paginas no padrao TOP 2 e corrige DOI.
+# Partes e funcoes, linha exata:
+#   fix_doi_links linha 0035
+#   transform linha 0043
+#   check linha 0124
+# Entrada: paginas velhas.
+# Saida: pagina regenerada.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Regenera paginas antigas no padrao TOP 2 novo (Paulo, 2026-12-25 09:14).
 Preserva head/SEO, corpo do artigo, codigo, PDF e LaTeX.
 Troca so a casca: menu superior so Home centralizado, botoes diretos,

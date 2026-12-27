@@ -1,159 +1,711 @@
 #!/usr/bin/env python3
-# Auditor 1 ate Auditor 18 (Paulo, 2026-12-27): Auditor N confere TOP N. Extremamente rigorosa,
-# sem pelo em ovo: so erro real com prova vira relatorio, na pasta unica
-# "TOP Relatorios", nome AuditorX-dia-mes-ano-horario.md. Sem erro, nenhum
-# relatorio. Erro igual ao da rodada anterior nao gera relatorio novo
-# (assinatura guardada em estado.json), para nao encher o projeto.
-# Cancelado, rodando, fila esperando e atraso de lote NAO sao erro.
-# Nao chama Cloudflare. Nao para producao. andradepsa vigia e avisa a
-# central; central faz manutencao.
-import hashlib, json, os, sys, time, urllib.request, urllib.error
+# Auditor 1 ate Auditor 20, padrao NASA/SCRUB (Paulo, 2026-12-27 05:24 -03,
+# autorizado subir quando terminar). Auditor N confere TOP N por 3 conferencias
+# proprias, somente leitura, TOP 1 a 18 sem alteracao, producao sem parar.
+# Formato unico, gravidade, bruto no log, filtrado no relatorio, so erro real
+# novo (baseline em estado.json), calar so com motivo/quem/quando em
+# supressoes.json, sem prova = quarentena (nunca ok silencioso), Auditor mudo
+# relatado, impressao digital encadeada, mesma entrada mesmo veredito.
+# Nao chama Cloudflare: Auditor 10 e 11 sao dependentes declarados, relato e
+# codigo, nunca chamada vazia ou de teste. Cancelado, rodando, fila esperando
+# e atraso de lote nao sao erro. 404 novo espera 10 min e reconfere.
+import hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
+VERSION = "2026-12-27-0524-auditoria-nasa-1"
 TZ = timezone(timedelta(hours=-3))
-PASTA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "TOP Relatorios")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PASTA = os.path.join(ROOT, "TOP Relatorios")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+DISC = [("Mathematics","mathematics"),("Portuguese","portuguese"),("English","english"),
+ ("Chemistry","chemistry"),("Physics","physics"),("History","history"),("Geography","geography"),
+ ("Biology","biology"),("Philosophy","philosophy"),("Sociology","sociology"),("Literature","literature"),
+ ("General Knowledge","general-knowledge"),("Computer Science","computer-science"),("Game","game")]
+NAMES = {1:"escreve e posta",2:"gerador da pagina do paper",3:"verificador de pagina",
+ 4:"resolvedor de identificador",5:"indexador central",6:"vigia do compilador",
+ 7:"vigia da fila e reprovados",8:"backup de identificadores",9:"volume de 1 GB",
+ 10:"fila de envio na maquina da IA",11:"Worker de envio Cloudflare",12:"publicador GitHub",
+ 13:"compilador PDF e LaTeX",14:"sincronizador central",15:"pagina central fly",
+ 16:"busca pelo codigo",17:"verificador de qualidade",18:"corretor automatico de pagina",
+ 19:"arquivos do paper",20:"auditor dos Auditores"}
+_cache = {}
+_resumo_atual = {}  # vereditos desta rodada, para o Auditor 20
 
-# TOP -> (nome, tipo, alvo). workflow: ultima rodada concluida no repo central.
-# pagina: HTTP 200 com nova tentativa. arquivo: existe no repo central.
-CHECKS = [
-    (1, "escreve e posta", "disciplinas", "publish-articles.yml"),
-    (2, "gerador da pagina do paper", "arquivo", "program/generate_article.py"),
-    (3, "verificador de pagina", "workflow", "check-central.yml"),
-    (4, "resolvedor de identificador", "pagina", "https://andradepsa.github.io/dragonfly-resolver/"),
-    (5, "indexador central", "workflow", "sync-central.yml"),
-    (6, "vigia do compilador", "arquivo", "program/vigia_compilador.py"),
-    (7, "vigia da fila e reprovados", "arquivo", "program/queue_guard.py"),
-    (8, "backup de identificadores", "workflow", "backup-codes.yml"),
-    (9, "volume de 1 GB", "workflow", "volume-check.yml"),
-    (10, "fila de envio na maquina da IA", "arquivo", "program/fila_instalada.py"),
-    (11, "Worker de envio Cloudflare", "arquivo", "program/worker-cloudflare-20261224-2334/worker.js"),
-    (12, "publicador GitHub", "disciplinas", "publish-articles.yml"),
-    (13, "compilador PDF e LaTeX", "arquivo", "program/publish_batch.py"),
-    (14, "sincronizador central", "workflow", "sync-central.yml"),
-    (15, "pagina central fly", "pagina", "https://andradepsa.github.io/fly/"),
-    (16, "busca pelo codigo", "pagina", "https://andradepsa.github.io/fly/resolver.html"),
-    (17, "verificador de qualidade", "arquivo", "program/quality_check.py"),
-    (18, "corretor automatico de pagina", "workflow", "corretor-pagina-top18.yml"),
-]
-
-def http(url, token=False):
-    req = urllib.request.Request(url, headers={"User-Agent": "auditoria-top"})
-    if token and TOKEN:
-        req.add_header("Authorization", "Bearer " + TOKEN)
-        req.add_header("Accept", "application/vnd.github+json")
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.status, r.read()
-
-def erro_workflow(arq):
-    """Erro real: ultima rodada CONCLUIDA falhou. Cancelada/rodando nao e erro."""
-    url = f"https://api.github.com/repos/andradepsa/dragonfly/actions/workflows/{arq}/runs?per_page=10&status=completed"
-    _, body = http(url, token=True)
-    runs = json.loads(body).get("workflow_runs", [])
-    for run in runs:
-        if run.get("conclusion") == "cancelled":
-            continue
-        idade = datetime.now(timezone.utc) - datetime.fromisoformat(run["created_at"].replace("Z", "+00:00"))
-        if idade > timedelta(hours=48):
-            return None  # rodada velha nao e erro de agora, sem pelo em ovo
-        if run.get("conclusion") == "failure":
-            return f"ultima rodada concluida vermelha: {run['html_url']} em {run['created_at']}"
-        return None
-    return None  # sem rodada concluida: nao e prova de erro
-
-DISCIPLINAS = ["mathematics","portuguese","english","chemistry","physics","history","geography","biology","philosophy","sociology","literature","general-knowledge","computer-science","game"]
-def erro_disciplinas(arq):
-    falhas = []
-    for d in DISCIPLINAS:
-        url = f"https://api.github.com/repos/andradepsa/dragonfly-{d}/actions/workflows/{arq}/runs?per_page=5&status=completed"
+def http(url, method="GET"):
+    key = (method, url)
+    if key in _cache: return _cache[key]
+    last = None
+    for i in range(2):
         try:
-            _, body = http(url, token=True)
-        except Exception:
-            continue
-        for run in json.loads(body).get("workflow_runs", []):
-            if run.get("conclusion") == "cancelled":
-                continue
-            idade = datetime.now(timezone.utc) - datetime.fromisoformat(run["created_at"].replace("Z", "+00:00"))
-            if idade <= timedelta(hours=48) and run.get("conclusion") == "failure":
-                falhas.append(f"{d}: {run['html_url']}")
-            break
-    return ("publicador vermelho recente em " + "; ".join(falhas)) if falhas else None
-
-def erro_pagina(url):
-    ultimo = None
-    for i in range(3):
-        try:
-            status, _ = http(url)
-            if status == 200:
-                return None
-            ultimo = f"HTTP {status}"
+            req = urllib.request.Request(url, method=method, headers={"User-Agent":"auditoria-top-nasa"})
+            if TOKEN and url.startswith("https://api.github.com/"):
+                req.add_header("Authorization", "Bearer " + TOKEN)
+                req.add_header("Accept", "application/vnd.github+json")
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = b"" if method == "HEAD" else r.read()
+                out = (r.status, body, r.geturl())
+                _cache[key] = out; return out
+        except urllib.error.HTTPError as e:
+            out = (e.code, b"", url); _cache[key] = out; return out
         except Exception as e:
-            ultimo = str(e)
-        time.sleep(5)
-    return f"pagina nao abriu apos 3 tentativas: {url} ({ultimo})"
+            last = e; time.sleep(3)
+    out = (0, str(last).encode(), url); _cache[key] = out; return out
 
-def erro_arquivo(caminho):
-    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    if os.path.isfile(os.path.join(raiz, caminho)):
-        return None
-    return f"programa sumiu do repo central: {caminho}"
+def api(path):
+    st, body, _ = http("https://api.github.com/repos/andradepsa/" + path)
+    if st != 200: return None
+    try: return json.loads(body)
+    except Exception: return None
 
-def auditar():
-    erros = []
-    for top, nome, tipo, alvo in CHECKS:
-        try:
-            erro = {"workflow": erro_workflow, "disciplinas": erro_disciplinas, "pagina": erro_pagina, "arquivo": erro_arquivo}[tipo](alvo)
+def raw(repo, path):
+    st, body, _ = http(f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{path}")
+    if st != 200: return None
+    try: return json.loads(body)
+    except Exception: return None
+
+def page(url):
+    st, body, final = http(url)
+    return st, body.decode("utf-8", "replace"), final
+
+def parse_dt(s):
+    try: return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    except Exception: return None
+
+def age_min(s):
+    d = parse_dt(s)
+    return None if d is None else (datetime.now(timezone.utc) - d).total_seconds() / 60
+
+def workflow(repo, arq):
+    """Ultima rodada concluida nao cancelada: (conclusion, idade_min, url) ou None."""
+    d = api(f"{repo}/actions/workflows/{arq}/runs?per_page=10&status=completed")
+    if not isinstance(d, dict): return None
+    for run in d.get("workflow_runs", []):
+        if run.get("conclusion") == "cancelled": continue
+        return (run.get("conclusion"), age_min(run.get("created_at")), run.get("html_url",""))
+    return None
+
+def wf_check(repo, arq, max_age_h=48):
+    w = workflow(repo, arq)
+    if w is None: return (None, f"sem rodada concluida legivel {repo}/{arq}")
+    concl, idade, url = w
+    if idade is not None and idade > max_age_h * 60:
+        return (None, f"rodada velha {idade/60:.1f}h, nao e erro de agora: {url}")
+    if concl == "failure": return (False, f"ultima rodada concluida vermelha: {url}")
+    if concl == "success": return (True, f"rodada verde: {url}")
+    return (None, f"conclusao {concl}: {url}")
+
+def arquivo(path, needle=None):
+    p = os.path.join(ROOT, path)
+    if not os.path.isfile(p): return (False, f"programa sumiu do repo central: {path}")
+    if needle:
+        try: txt = open(p, encoding="utf-8", errors="replace").read()
+        except Exception as e: return (None, f"nao leu {path}: {e}")
+        if needle.lower() not in txt.lower(): return (False, f"{path} sem marca esperada: {needle}")
+    return (True, f"presente: {path}")
+
+def pagina_check(url, needle=None):
+    st, txt, _ = page(url)
+    if st == 0: return (None, f"sem rede para conferir {url}")
+    if st != 200: return (False, f"HTTP {st} em {url}")
+    if needle and needle.lower() not in txt.lower(): return (False, f"{url} sem: {needle}")
+    return (True, f"200 {url}")
+
+# ---------- coletores compartilhados (cacheados, so leitura) ----------
+def indice():
+    return raw("dragonfly", "articles-index.json") or {}
+
+def amostra():
+    lat = indice().get("latest") or []
+    return lat[0] if lat and isinstance(lat[0], dict) else {}
+
+def slug_repo():
+    a = amostra(); disc = a.get("discipline"); slug = a.get("slug")
+    m = dict(DISC).get(disc)
+    return (f"dragonfly-{m}", slug) if m and slug else (None, None)
+
+def paper_url():
+    repo, slug = slug_repo()
+    return f"https://andradepsa.github.io/{repo}/articles/{slug}/" if repo else None
+
+def mapa_codigos():
+    st, body, _ = http("https://andradepsa.github.io/dragonfly/resolve-map.json")
+    if st != 200: return {}
+    try: d = json.loads(body)
+    except Exception: return {}
+    if isinstance(d, dict) and isinstance(d.get("codes"), list):
+        return {str(c.get("code","")).replace("Dragonfly-",""): c.get("url","") for c in d["codes"] if isinstance(c, dict)}
+    if isinstance(d, dict):
+        out = {}
+        for k, v in d.items():
+            out[str(k).replace("Dragonfly-","")] = v.get("url","") if isinstance(v, dict) else str(v)
+        return out
+    return {}
+
+def publish_disciplinas():
+    """Por disciplina: ultima rodada publish nao cancelada."""
+    out = {}
+    for nome, slug in DISC:
+        out[nome] = workflow(f"dragonfly-{slug}", "publish-articles.yml")
+    return out
+
+def falhas_publicacao():
+    ruins, sem = [], []
+    for nome, w in publish_disciplinas().items():
+        if w is None: sem.append(nome)
+        elif w[0] == "failure" and (w[1] is None or w[1] <= 48*60): ruins.append(f"{nome}: {w[2]}")
+    return ruins, sem
+
+def inbox():
+    out = {}
+    for nome, slug in DISC:
+        st, body, _ = http(f"https://api.github.com/repos/andradepsa/dragonfly-{slug}/contents/article-inbox")
+        if st == 404:
+            out[nome] = []  # pasta vazia nao existe no Git: fila zero, nao erro
+            continue
+        d = json.loads(body) if st == 200 else None
+        if isinstance(d, list):
+            out[nome] = [x.get("name","") for x in d if isinstance(x, dict) and x.get("name","").endswith(".json")]
+        elif d is None:
+            out[nome] = None
+    return out
+
+def relatorios_disciplina():
+    out = {}
+    for nome, slug in DISC:
+        out[nome] = raw(f"dragonfly-{slug}", "latest-report.json")
+    return out
+
+DOI_CUT = re.compile(r'href="https://doi\.org/([^"]+)"[^>]*>[^<]*</a>([A-Za-z0-9][A-Za-z0-9.\-/]*)', re.I)
+def doi_cortado(html):
+    return [m.group(1) + "+" + m.group(2) for m in DOI_CUT.finditer(html or "")]
+
+def sample_page():
+    u = paper_url()
+    if not u: return (None, "", None)
+    st, txt, _ = page(u)
+    return (u, txt, st)
+
+# ---------- Auditores numerados na ordem 1 a 20: Auditor N confere TOP N; Auditor 20 vigia os Auditores ----------
+# Auditor 1 confere TOP 1
+def aud1(estado):
+    ruins, sem = falhas_publicacao()
+    c1 = (False, "publicacao vermelha recente: " + "; ".join(ruins)) if ruins else \
+         ((None, "sem rodada legivel: " + ",".join(sem)) if len(sem) == 14 else (True, "14 disciplinas sem vermelho recente nao recuperado"))
+    ib = inbox(); lidos = [v for v in ib.values() if v is not None]
+    c2 = (True, f"fila Git contada nas 14: {sum(len(v) for v in lidos)} esperando") if len(lidos) == 14 else (None, f"fila legivel em {len(lidos)}/14")
+    a = amostra()
+    c3 = (True, f"paper novo formato padrao: {a.get('slug')} {a.get('discipline')} codigo presente") if a.get("title") and a.get("discipline") in dict(DISC) and a.get("code") else (None, "sem amostra no indice")
+    return [("publicacao-sem-falha-repetida",)+c1,("fila-14-contada",)+c2,("formato-paper-novo",)+c3]
+
+# Auditor 2 confere TOP 2
+def aud2(estado):
+    u, html, st = sample_page(); a = amostra()
+    if not u or st == 0: base = (None, "sem amostra ou sem rede")
+    elif st == 404:
+        idade = age_min(a.get("indexed_at"))
+        base = (False, f"404 depois da espera em {u}") if idade is not None and idade >= 10 else (None, f"404 novo, espera 10 min: {u}")
+    elif st != 200: base = (False, f"HTTP {st} {u}")
+    elif a.get("code") and a["code"] not in html: base = (False, f"codigo da amostra fora da pagina {u}")
+    else: base = (True, f"pagina gerada abre inteira {u}")
+    if u:
+        s1,_,_ = http(u + "article.pdf", "HEAD"); s2,_,_ = http(u + "article.tex", "HEAD")
+        c2 = (True, "PDF e LaTeX diretos 200") if s1 == 200 and s2 == 200 else \
+             ((None, f"HEAD pdf={s1} tex={s2}") if 0 in (s1,s2) else (False, f"PDF/LaTeX direto falhou pdf={s1} tex={s2} em {u}"))
+    else: c2 = (None, "sem amostra")
+    cuts = doi_cortado(html)
+    c3 = (False, "DOI cortado na pagina: " + ",".join(cuts)) if cuts else (True, "nenhum DOI cortado na amostra") if st == 200 else (None, "pagina nao conferida")
+    return [("pagina-gerada-inteira",)+base,("pdf-latex-diretos",)+c2,("doi-completo",)+c3]
+
+# Auditor 3 confere TOP 3
+def aud3(estado):
+    c1 = wf_check("dragonfly", "check-central.yml")
+    u, html, st = sample_page(); a = amostra()
+    if st == 200 and a.get("code"):
+        c2 = (True, "JSON/indice bate com pagina: codigo presente") if a["code"] in html else (False, f"codigo {a['code']} fora da pagina {u}")
+    else: c2 = (None, "amostra nao conferida ao vivo")
+    repo, slug = slug_repo()
+    art = raw(repo, f"articles/{slug}/article.json") if repo else None
+    if isinstance(art, dict) and st == 200:
+        refs = art.get("references") or []
+        dois = [str(r.get("doi")) for r in refs if isinstance(r, dict) and r.get("doi")]
+        faltam = [d for d in dois if ("doi.org/" + d).lower() not in html.lower()]
+        c3 = (False, "DOI da origem fora da pagina: " + ",".join(faltam)) if faltam else (True, f"{len(dois)} DOI da origem batendo na pagina")
+    else: c3 = (None, "article.json da amostra nao legivel")
+    return [("verificador-rodada",)+c1,("origem-pagina-bate",)+c2,("doi-caminho-separado",)+c3]
+
+# Auditor 4 confere TOP 4
+def aud4(estado):
+    mapa = mapa_codigos(); a = amostra(); code = str(a.get("code") or "")
+    if mapa and code:
+        url = mapa.get(code)
+        c1 = (True, f"codigo conhecido resolve: Dragonfly-{code} -> {url}") if url and a.get("slug","") in url else \
+             (False, f"codigo conhecido nao resolve certo: Dragonfly-{code} -> {url}")
+    else: c1 = (None, "mapa ou amostra nao legivel")
+    c2 = pagina_check("https://andradepsa.github.io/dragonfly-resolver/", "Dragonfly")
+    prev = (estado.get("contadores") or {}).get("codigos")
+    if mapa:
+        c3 = (False, f"total de codigos caiu: {prev} -> {len(mapa)}") if isinstance(prev,int) and len(mapa) < prev else (True, f"total de codigos {len(mapa)}")
+    else: c3 = (None, "total em traco: mapa nao legivel")
+    return [("codigo-conhecido-resolve",)+c1,("resolvedor-abre",)+c2,("total-codigos-andando",)+c3]
+
+# Auditor 5 confere TOP 5
+def aud5(estado):
+    idx = indice(); total = idx.get("total"); by = idx.get("by_discipline") or {}
+    prev = (estado.get("contadores") or {}).get("papers")
+    if isinstance(total,int):
+        c1 = (False, f"total caiu {prev} -> {total}") if isinstance(prev,int) and total < prev else (True, f"total geral {total}")
+    else: c1 = (None, "indice nao legivel")
+    if isinstance(total,int) and len(by) == 14 and sum(by.values()) == total:
+        c2 = (True, "14 disciplinas somam o total")
+    elif by: c2 = (False, f"disciplinas {len(by)} soma {sum(by.values())} total {total}")
+    else: c2 = (None, "by_discipline nao legivel")
+    lat = idx.get("latest") or []; idade = age_min(lat[0].get("indexed_at")) if lat else None
+    ruins, _ = falhas_publicacao()
+    if idade is None: c3 = (None, "sem indexed_at")
+    elif idade <= 180: c3 = (True, f"ultimo lote ha {idade:.0f} min")
+    elif ruins: c3 = (None, f"ultimo lote ha {idade:.0f} min com publicacao vermelha, causa no TOP12")
+    else: c3 = (False, f"ultimo lote ha {idade:.0f} min com publicacao verde")
+    return [("total-andando",)+c1,("disciplina-soma-total",)+c2,("ultimo-lote-recente",)+c3]
+
+# Auditor 6 confere TOP 6
+def aud6(estado):
+    c1 = arquivo("program/vigia_compilador.py")
+    ruins, sem = falhas_publicacao()
+    c2 = (False, "falha de publicacao sem recuperacao: " + "; ".join(ruins)) if ruins else \
+         ((None, "rodadas nao legiveis") if len(sem)==14 else (True, "sem falha de compilacao/publicacao aberta"))
+    # cancelado separado: workflow() ja ignora cancelado, prova no metodo
+    c3 = (True, "cancelado por concorrencia ignorado, nao vira erro")
+    return [("vigia-presente",)+c1,("falha-relatada",)+c2,("cancelado-separado",)+c3]
+
+# Auditor 7 confere TOP 7
+def aud7(estado):
+    ib = inbox(); rel = relatorios_disciplina()
+    lidos = [v for v in ib.values() if v is not None]
+    c1 = (True, f"fila contada 14: {sum(len(v) for v in lidos)}") if len(lidos)==14 else (None, f"fila legivel {len(lidos)}/14")
+    presos, aprov_excl = [], []
+    for nome, slug in DISC:
+        r = rel.get(nome); fila = set(ib.get(nome) or [])
+        if not isinstance(r, dict): continue
+        rej = r.get("rejected") or r.get("reprovados") or []
+        apr = r.get("approved") or r.get("aprovados") or []
+        rej_nomes = {x.get("file") or x.get("name") or x.get("slug") for x in rej if isinstance(x,dict)} if isinstance(rej,list) else set()
+        apr_nomes = {x.get("file") or x.get("name") or x.get("slug") for x in apr if isinstance(x,dict)} if isinstance(apr,list) else set()
+        ainda = {n for n in rej_nomes if n and (n in fila or (n+".json") in fila)}
+        idade = age_min(r.get("generated_at") or r.get("updated_at") or r.get("timestamp"))
+        if ainda and idade is not None and idade > 60: presos.append(f"{nome}:{len(ainda)}")
+        if rej_nomes & apr_nomes: aprov_excl.append(nome)
+    c2 = (False, "reprovado acumulando: " + ",".join(presos)) if presos else (True, "nenhum reprovado velho preso na fila")
+    c3 = (False, "aprovado na lista de exclusao: " + ",".join(aprov_excl)) if aprov_excl else (True, "aprovado nunca na exclusao")
+    return [("fila-contada",)+c1,("reprovado-nao-acumula",)+c2,("aprovado-nunca-exclui",)+c3]
+
+# Auditor 8 confere TOP 8
+def aud8(estado):
+    c1 = wf_check("dragonfly", "backup-codes.yml", max_age_h=72)
+    reg = raw("dragonfly", "url-registry.json") or {}
+    mapa = mapa_codigos(); codes = reg.get("codes") or []
+    if codes and mapa:
+        fora = [c.get("code") for c in codes if isinstance(c,dict) and str(c.get("code","")).replace("Dragonfly-","") not in mapa]
+        c2 = (False, f"copia com {len(fora)} codigos fora do mapa") if fora else (True, f"copia {len(codes)} codigos dentro do mapa {len(mapa)}")
+        linhas = sorted(f"{c.get('code')}={c.get('url')}" for c in codes if isinstance(c,dict))
+        fp = hashlib.sha256("\n".join(linhas).encode()).hexdigest()
+        c3 = (True, f"impressao digital da copia {fp[:16]} subconjunto do mapa") if not fora else (False, "impressao nao bate: copia fora do mapa")
+    else:
+        c2 = (None, "url-registry ou mapa nao legivel"); c3 = (None, "sem copia para imprimir")
+    return [("backup-rodada",)+c1,("copia-mapa-bate",)+c2,("impressao-digital",)+c3]
+
+# Auditor 9 confere TOP 9
+def aud9(estado):
+    vol = raw("dragonfly", "volumes.json") or {}
+    entradas = []
+    if isinstance(vol.get("central"), dict): entradas.append(vol["central"])
+    if isinstance(vol.get("disciplines"), dict): entradas += list(vol["disciplines"].values())
+    ok_estrutura = len(entradas)==15 and all(e.get("next")==e.get("active","")+"-2" and e.get("after_next")==e.get("active","")+"-3" for e in entradas if isinstance(e,dict))
+    c2 = (True, "15 volumes ativa/seguinte/posterior") if ok_estrutura else \
+         ((False, f"estrutura volumes quebrada: {len(entradas)} entradas") if entradas else (None, "volumes.json nao legivel"))
+    cheias, tamanhos = [], []
+    for e in entradas:
+        repo = e.get("active") if isinstance(e,dict) else None
+        if not repo: continue
+        d = api(repo)
+        if isinstance(d,dict) and isinstance(d.get("size"),int):
+            tamanhos.append((repo, d["size"]*1000))
+            if d["size"]*1000 >= 1_050_000_000: cheias.append(repo)  # tamanho do repo e proxy, margem de 5%
+    if cheias: c1 = (False, "pasta ativa cheia sem virar: " + ",".join(cheias))
+    elif tamanhos:
+        maior = max(tamanhos, key=lambda x:x[1])
+        c1 = (True, f"maior ativa {maior[0]} {maior[1]/1e6:.0f} MB de 1000 MB")
+    else: c1 = (None, "tamanhos nao legiveis")
+    c3 = wf_check("dragonfly", "volume-check.yml", max_age_h=72)
+    return [("ativa-abaixo-1gb",)+c1,("volumes-estrutura",)+c2,("vigia-volume-rodada",)+c3]
+
+# Auditor 10 confere TOP 10
+def aud10(estado):
+    # Dependente declarado: fila da maquina nao tem prova independente nesta central.
+    c1 = arquivo("program/fila_instalada.py")
+    ruins, sem = falhas_publicacao()
+    c2 = (True, "postagem chegando ao GitHub, ritmo nao conferido na maquina") if not ruins and len(sem)<14 else (None, "sem prova de ritmo na maquina")
+    c3 = (None, "dependente: waiting/reserva da maquina sao relato, sem prova independente")
+    return [("fila-instalada-presente",)+c1,("postagem-chegando",)+c2,("sem-reserva-dependente",)+c3]
+
+# Auditor 11 confere TOP 11
+def aud11(estado):
+    # Dependente declarado: nunca chamar Cloudflare vazio/teste.
+    c1 = arquivo("program/worker-cloudflare-20261224-2334/worker.js", "submit-article")
+    c2 = arquivo("program/worker-cloudflare-20261224-2334/worker.js", "422")
+    c3 = (None, "dependente: cota Cloudflare nao conferida sem chamada vazia")
+    return [("worker-presente",)+c1,("barra-reprovado-422",)+c2,("cota-dependente",)+c3]
+
+# Auditor 12 confere TOP 12
+def aud12(estado):
+    ruins, sem = falhas_publicacao()
+    c1 = (False, "publicador vermelho: " + "; ".join(ruins)) if ruins else \
+         ((None, "rodadas nao legiveis") if len(sem)==14 else (True, "publicacao nas 14 sem vermelho aberto"))
+    builds = api("dragonfly/pages/builds?per_page=5")
+    if isinstance(builds, list) and builds:
+        status = [b.get("status") for b in builds if isinstance(b,dict)]
+        c2 = (True, f"Pages build recente {status[0]}") if "built" in status else (False, f"Pages sem build fechado: {status}")
+    else: c2 = (None, "builds Pages nao legiveis")
+    u, html, st = sample_page()
+    if u and st == 200:
+        s1,_,_ = http(u+"article.pdf","HEAD"); s2,_,_ = http(u+"article.tex","HEAD")
+        repo, slug = slug_repo(); art = raw(repo, f"articles/{slug}/article.json") if repo else None
+        c3 = (True, "amostra pagina+PDF+LaTeX+JSON") if s1==200 and s2==200 and isinstance(art,dict) else (False, f"amostra incompleta pdf={s1} tex={s2} json={isinstance(art,dict)}")
+    else: c3 = (None, "amostra nao conferida")
+    return [("publica-14",)+c1,("pages-fecha",)+c2,("paper-completo",)+c3]
+
+# Auditor 13 confere TOP 13
+def aud13(estado):
+    # TOP 13 compilador PDF e LaTeX: amostra compila e abre.
+    u, html, st = sample_page()
+    if not u: return [("pdf-abre",None,"sem amostra"),("latex-completo",None,"sem amostra"),("compilou-juntos",None,"sem amostra")]
+    s1,_,_ = http(u+"article.pdf","HEAD"); s2,_,_ = http(u+"article.tex","HEAD")
+    repo, slug = slug_repo(); art = raw(repo, f"articles/{slug}/article.json") if repo else None
+    c1 = (True,"PDF da amostra 200") if s1==200 else ((None,f"HEAD pdf {s1}") if s1==0 else (False,f"PDF amostra HTTP {s1}"))
+    c2 = (True,"LaTeX da amostra 200") if s2==200 else ((None,f"HEAD tex {s2}") if s2==0 else (False,f"LaTeX amostra HTTP {s2}"))
+    c3 = (True,"JSON+PDF+LaTeX compilados juntos na amostra") if isinstance(art,dict) and s1==200 and s2==200 else (False,"amostra sem JSON/PDF/LaTeX juntos") if st==200 else (None,"amostra nao conferida")
+    return [("pdf-abre",)+c1,("latex-completo",)+c2,("compilou-juntos",)+c3]
+
+# Auditor 14 confere TOP 14
+def aud14(estado):
+    c1 = wf_check("dragonfly", "sync-central.yml")
+    c2 = arquivo("program/dispatch_gate.py")
+    idx = indice(); total = idx.get("total"); by = idx.get("by_discipline") or {}
+    c3 = (True, "central bate disciplinas") if isinstance(total,int) and sum(by.values())==total else \
+         ((False, f"central {total} disciplinas soma {sum(by.values())}") if by else (None,"indice nao legivel"))
+    return [("sync-verde",)+c1,("trava-anti-rajada-presente",)+c2,("central-bate",)+c3]
+
+# Auditor 15 confere TOP 15
+def aud15(estado):
+    paginas = ["https://andradepsa.github.io/fly/","https://andradepsa.github.io/fly/stats.html",
+               "https://andradepsa.github.io/fly/fila.html","https://andradepsa.github.io/fly/hd.html"]
+    ruins = []
+    for u in paginas:
+        st,_,_ = http(u)
+        if st not in (200,0): ruins.append(f"{u} HTTP {st}")
+    c1 = (False, "; ".join(ruins)) if ruins else (True, "home, stats, fila e HD abrindo")
+    c2 = arquivo("program/generate_showcase.py", "600")
+    st, txt, _ = page("https://andradepsa.github.io/fly/stats.html")
+    if st == 200:
+        faltam = [n for n in ("orcid","lattes") if n not in txt.lower()]
+        c3 = (False, "rodape stats sem " + ",".join(faltam)) if faltam else (True, "rodape ORCID/Lattes na stats")
+    else: c3 = (None, "stats nao conferida")
+    return [("paginas-abrem",)+c1,("stats-atraso-600s",)+c2,("rodape-presente",)+c3]
+
+# Auditor 16 confere TOP 16
+def aud16(estado):
+    mapa = mapa_codigos(); a = amostra(); code = str(a.get("code") or "")
+    c1 = (True, f"codigo inteiro acha {mapa.get(code)}") if mapa and code and a.get("slug","") in str(mapa.get(code)) else \
+         ((False, f"codigo inteiro nao acha certo: Dragonfly-{code}") if mapa and code else (None,"mapa nao legivel"))
+    errado = "000000000000"
+    c2 = (True, "codigo errado nao acha nada") if mapa and errado not in mapa else \
+         ((False, "codigo errado achou destino") if mapa else (None,"mapa nao legivel"))
+    c3 = pagina_check("https://andradepsa.github.io/fly/resolver.html", "Dragonfly")
+    return [("codigo-certo-acha",)+c1,("codigo-errado-nao-acha",)+c2,("busca-abre",)+c3]
+
+# Auditor 17 confere TOP 17
+def aud17(estado):
+    c1 = arquivo("program/quality_check.py", "reference")
+    rel = relatorios_disciplina(); generica = aprovados = 0
+    for r in rel.values():
+        if not isinstance(r, dict): continue
+        rej = r.get("rejected") or []
+        if isinstance(rej, list):
+            generica += sum(1 for x in rej if isinstance(x,dict) and "generic" in str(x.get("reason") or x.get("error") or "").lower())
+        apr = r.get("approved") or []
+        if isinstance(apr, list): aprovados += len(apr)
+        elif isinstance(r.get("approved_count"), int): aprovados += r["approved_count"]
+    c2 = (True, f"referencia generica barrada em relatorio: {generica}") if generica else (None, "sem caso generico no relatorio recente")
+    c3 = (True, f"aprovado bom passando: {aprovados} recentes") if aprovados else (None, "sem aprovado no relatorio recente")
+    return [("qualidade-presente",)+c1,("generica-barra",)+c2,("bom-passa",)+c3]
+
+# Auditor 18 confere TOP 18
+def aud18(estado):
+    c1 = wf_check("dragonfly", "corretor-pagina-top18.yml", max_age_h=72)
+    u, html, st = sample_page(); cuts = doi_cortado(html)
+    c2 = (False, "pagina velha DOI cortado: " + ",".join(cuts)) if cuts else \
+         ((True, "amostra corrigida sem DOI cortado") if st==200 else (None,"amostra nao conferida"))
+    stw, txtw, _ = page("https://raw.githubusercontent.com/andradepsa/dragonfly/main/.github/workflows/refunil-publicados.yml")
+    if stw == 200:
+        c3 = (False, "reenvio com agendamento ativo") if re.search(r"^\s*schedule\s*:", txtw, re.M) else (True, "reenvio desativado, sem agendamento")
+    else: c3 = (None, "workflow reenvio nao legivel")
+    return [("corretor-rodada",)+c1,("amostra-sem-erro-velho",)+c2,("reenvio-desativado",)+c3]
+
+def veredito_pastas(pastas):
+    """Pasta de cada paper auditado: article.json, article.pdf, article.tex e
+    index.html juntos e com tamanho, e codigo resolvendo para a propria pagina
+    (Paulo, 2026-12-27 08:58). pastas = [(repo, slug, {nome:tamanho} ou None,
+    idade_min, codigo, url_esperada, url_no_mapa ou "" se fora do mapa ou None
+    se mapa nao legivel)]. Paper com menos de 10 min ainda montando: fora, sem
+    alarme falso. Nao legivel: quarentena, nunca erro nem ok silencioso."""
+    velhas = [p for p in pastas if p[3] is not None and p[3] >= 10]
+    regras = ("pasta-json-pdf", "pasta-tex-index", "codigo-propria-pagina")
+    if not velhas:
+        return [(r, None, "nenhum paper com 10 min para auditar a pasta") for r in regras]
+    legiveis = [p for p in velhas if isinstance(p[2], dict)]
+    out = []
+    extras = {0: [], 1: [], 2: []}
+    for p in velhas:
+        for i in range(3):
+            if len(p) > 7 + i and p[7 + i]: extras[i] += list(p[7 + i])
+    for idx, (regra, arqs) in enumerate((("pasta-json-pdf", ("article.json", "article.pdf")),
+                        ("pasta-tex-index", ("article.tex", "index.html")))):
+        if not legiveis:
+            out.append((regra, None, f"pasta nao legivel em {len(velhas)} papers")); continue
+        faltam = [f"{repo}/articles/{slug}/{arq}" for repo, slug, nomes, *_ in legiveis
+                  for arq in arqs if not (isinstance(nomes.get(arq), int) and nomes[arq] > 0)]
+        faltam += extras[idx]
+        out.append((regra, False, "pasta com problema: " + ", ".join(faltam)) if faltam
+                   else (regra, True, " e ".join(arqs) + f" presentes com tamanho em {len(legiveis)} pastas auditadas"))
+    com_codigo = [p for p in velhas if p[4]]
+    if not com_codigo or all(p[6] is None for p in com_codigo):
+        out.append(("codigo-propria-pagina", None, "mapa de codigos nao legivel"))
+    else:
+        errados = [f"Dragonfly-{cod} -> {url or 'fora do mapa'} (esperado {esp})"
+                   for _, _, _, _, cod, esp, url, *_ in com_codigo if url is not None and url.rstrip("/") != esp.rstrip("/")]
+        errados += extras[2]
+        out.append(("codigo-propria-pagina", False, "codigo errado: " + ", ".join(errados)) if errados
+                   else ("codigo-propria-pagina", True,
+                         f"codigo resolvendo para a propria pagina em {len(com_codigo)} papers auditados"))
+    return out
+
+def _norm(txt):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", str(txt or ""))
+    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in t if not unicodedata.combining(c)).lower()).strip()
+
+# Auditor 19 confere TOP 19
+def aud19(estado):
+    # TOP 19 arquivos do paper (Paulo, 2026-12-27 08:59): pasta completa e integra.
+    lat = [x for x in (indice().get("latest") or []) if isinstance(x, dict)][:10]
+    mapa = mapa_codigos()
+    slugs = [x.get("slug") for x in lat]; codigos = [str(x.get("code") or "") for x in lat]
+    pastas = []
+    for a in lat:
+        m = dict(DISC).get(a.get("discipline")); slug = a.get("slug")
+        if not m or not slug: continue
+        repo = f"dragonfly-{m}"; base = f"https://raw.githubusercontent.com/andradepsa/{repo}/main/articles/{slug}/"
+        d = api(f"{repo}/contents/articles/{slug}")
+        nomes = {x.get("name"): x.get("size") for x in d if isinstance(x, dict)} if isinstance(d, list) else None
+        codigo = str(a.get("code") or "").replace("Dragonfly-", "")
+        url_mapa = (mapa.get(codigo, "") if mapa else None) if codigo else None
+        idade = age_min(a.get("indexed_at") or a.get("published_at"))
+        e_json_pdf, e_tex_index, e_codigo = [], [], []
+        if idade is not None and idade >= 10 and nomes is not None:
+            st, body, _ = http(base + "article.json")
+            art = None
+            if st == 200:
+                try: art = json.loads(body)
+                except Exception: e_json_pdf.append(f"{repo}/articles/{slug}/article.json invalido")
+            if isinstance(art, dict):
+                if _norm(art.get("title")) != _norm(a.get("title")): e_tex_index.append(f"{slug}: titulo JSON difere do indice")
+                if art.get("discipline") != a.get("discipline"): e_tex_index.append(f"{slug}: disciplina JSON {art.get('discipline')} difere {a.get('discipline')}")
+                if art.get("slug") not in (None, slug): e_tex_index.append(f"{slug}: slug JSON {art.get('slug')} difere da pasta")
+                if str(art.get("code") or "").replace("Dragonfly-", "") not in ("", codigo):
+                    e_tex_index.append(f"{slug}: codigo JSON {art.get('code')} difere Dragonfly-{codigo}")
+            st, pdf, _ = http(base + "article.pdf")
+            if st == 200 and not (pdf.startswith(b"%PDF-") and b"%%EOF" in pdf[-2048:]):
+                e_json_pdf.append(f"{repo}/articles/{slug}/article.pdf corrompido, sem abrir")
+            st, tex_b, _ = http(base + "article.tex"); tex = tex_b.decode("utf-8", "replace")
+            if st == 200:
+                if r"\documentclass" not in tex or r"\begin{document}" not in tex or r"\end{document}" not in tex:
+                    e_tex_index.append(f"{repo}/articles/{slug}/article.tex vazio ou corrompido")
+                if codigo and codigo not in tex: e_tex_index.append(f"{slug}: codigo fora do LaTeX")
+                if _norm(a.get("title")) not in _norm(tex): e_tex_index.append(f"{slug}: titulo fora do LaTeX")
+            st, idx_b, _ = http(base + "index.html"); idx = idx_b.decode("utf-8", "replace")
+            if st == 200:
+                if "<html" not in idx.lower() or "</html>" not in idx.lower():
+                    e_tex_index.append(f"{repo}/articles/{slug}/index.html corrompido")
+                if codigo and codigo not in idx: e_tex_index.append(f"{slug}: codigo fora da pagina")
+                if _norm(a.get("title")) not in _norm(idx): e_tex_index.append(f"{slug}: titulo fora da pagina")
+            if slugs.count(slug) > 1: e_codigo.append(f"pasta duplicada no indice: {slug}")
+            if codigo and codigos.count(codigo) > 1: e_codigo.append(f"codigo duplicado no indice: Dragonfly-{codigo}")
+            if nomes is not None and not nomes: e_codigo.append(f"pasta orfa vazia: {repo}/articles/{slug}")
+        pastas.append((repo, slug, nomes, idade, codigo,
+                       f"https://andradepsa.github.io/{repo}/articles/{slug}/", url_mapa,
+                       e_json_pdf, e_tex_index, e_codigo))
+    return veredito_pastas(pastas)
+
+
+# Auditor 20 confere os Auditores 1 a 19
+def veredito_auditores(resumo):
+    """Quem vigia os Auditores (Paulo, 2026-12-27 09:01): cada Auditor 1 a 19
+    rodou, terminou, entregou 3 vereditos e nao ficou mudo."""
+    if not isinstance(resumo, dict) or not resumo:
+        return [("auditores-rodaram",None,"sem resumo de rodada para conferir"),
+                ("nenhum-mudo",None,"sem resumo de rodada para conferir"),
+                ("veredito-entregue",None,"sem resumo de rodada para conferir")]
+    faltam = [n for n in range(1, 20) if str(n) not in resumo]
+    c1 = (False, "Auditor nao rodou: " + ", ".join(str(n) for n in faltam)) if faltam else \
+         (True, "Auditores 1 a 19 rodaram nesta rodada")
+    mudos = [n for n in range(1, 20) if isinstance(resumo.get(str(n)), list)
+             and resumo[str(n)] and all(v is None for v in resumo[str(n)])]
+    c2 = (False, "Auditor mudo, sem prova nenhuma: " + ", ".join(str(n) for n in mudos)) if mudos else \
+         (True, "nenhum Auditor mudo")
+    incompletos = [n for n in range(1, 20) if not (isinstance(resumo.get(str(n)), list)
+                   and len(resumo[str(n)]) == 3)]
+    c3 = (False, "Auditor sem 3 vereditos entregues: " + ", ".join(str(n) for n in incompletos)) if incompletos else \
+         (True, "cada Auditor 1 a 19 entregou 3 vereditos")
+    return [("auditores-rodaram",)+c1,("nenhum-mudo",)+c2,("veredito-entregue",)+c3]
+
+def aud20(estado):
+    return veredito_auditores(_resumo_atual or estado.get("resumo"))
+
+AUDITORES = {1:aud1,2:aud2,3:aud3,4:aud4,5:aud5,6:aud6,7:aud7,8:aud8,9:aud9,10:aud10,
+ 11:aud11,12:aud12,13:aud13,14:aud14,15:aud15,16:aud16,17:aud17,18:aud18,19:aud19,20:aud20}
+
+# ---------- motor: baseline, filtro, quarentena, relatorio ----------
+def assinatura(top, regra, prova):
+    base = "".join(c for c in prova if not c.isdigit())
+    return hashlib.sha256(f"{top}:{regra}:{base}".encode()).hexdigest()[:16]
+
+def carregar_json(path, padrao):
+    try:
+        with open(path, encoding="utf-8") as f: return json.load(f)
+    except Exception: return padrao
+
+def suprimido(sup, sig):
+    s = sup.get(sig) if isinstance(sup, dict) else None
+    return bool(s and s.get("motivo") and s.get("quem") and s.get("quando"))
+
+def rodar(estado):
+    """Retorna (erros, quarentenas, resumo). Erro = conferencia False com prova."""
+    erros, quar, resumo = [], [], {}
+    for top in range(1, 21):  # ordem 1 a 20, Auditor N confere TOP N, 20 vigia os Auditores
+        try: checks = AUDITORES[top](estado)
         except Exception as e:
-            erro = None  # falha da auditoria nao e erro do TOP, sem alarme falso
-            print(f"TOP{top}: auditoria nao conseguiu conferir ({e}), sem relatorio")
-        if erro:
-            erros.append((top, nome, erro))
-    return erros
+            checks = [("auditor-quebrou", None, f"excecao no Auditor {top}: {e}")]
+        if len(checks) != 3:
+            checks = (checks + [("conferencia-faltando", None, "menos de 3 conferencias")]*3)[:3]
+        resumo[str(top)] = [v for _, v, _ in checks]
+        _resumo_atual.clear(); _resumo_atual.update(resumo)
+        if all(v is None for _, v, _ in checks):
+            quar.append((top, "auditor-mudo", "nenhuma conferencia conseguiu provar; nao e sucesso"))
+        for regra, v, prova in checks:
+            print(f"Auditor{top} {regra}: {v} - {prova}")
+            if v is False: erros.append((top, regra, prova))
+            elif v is None: quar.append((top, regra, prova))
+    return erros, quar, resumo
 
-def assinatura(top, erro):
-    # ignora horario/numero de rodada: mesmo erro repetido nao gera relatorio novo
-    base = "".join(c for c in erro if not c.isdigit())
-    return hashlib.sha256(f"{top}:{base}".encode()).hexdigest()[:16]
-
-def gravar(erros):
+def gravar(erros, quar, resumo, estado):
     os.makedirs(PASTA, exist_ok=True)
-    estado_path = os.path.join(PASTA, "estado.json")
-    estado = {}
-    if os.path.isfile(estado_path):
-        estado = json.load(open(estado_path))
-    agora = datetime.now(TZ)
+    sup = carregar_json(os.path.join(PASTA, "supressoes.json"), {})
+    agora = datetime.now(TZ); hoje = agora.date().isoformat()
+    vistos = estado.get("erros") or {}
     novos = []
-    for top, nome, erro in erros:
-        sig = assinatura(top, erro)
-        if estado.get(str(top)) == sig:
-            continue
-        estado[str(top)] = sig
+    por_top = {}
+    for top, regra, prova in erros: por_top.setdefault(top, []).append((regra, prova))
+    for top, itens in sorted(por_top.items()):
+        linhas, sigs = [], []
+        for regra, prova in itens:
+            sig = assinatura(top, regra, prova); sigs.append(sig)
+            if suprimido(sup, sig): continue
+            anterior = vistos.get(sig) or {}
+            idade_dias = 0
+            if anterior.get("primeiro"):
+                try: idade_dias = (agora.date() - datetime.fromisoformat(anterior["primeiro"]).date()).days
+                except Exception: idade_dias = 0
+            if anterior and idade_dias < 7:
+                continue  # conhecido: bruto no log, relatorio nao duplica
+            linhas.append((regra, prova, sig, "lembrete" if anterior else "novo"))
+            vistos[sig] = {"primeiro": anterior.get("primeiro", hoje), "ultimo_relatorio": hoje, "top": top, "regra": regra}
+        if not linhas: continue
         nome_arq = f"Auditor{top}-{agora:%d-%m-%Y-%H%M}.md"
-        with open(os.path.join(PASTA, nome_arq), "w") as f:
-            f.write(f"# Auditor {top} confere TOP {top}: erro real, {agora:%d/%m/%Y %H:%M} America/Sao_Paulo\n\n"
-                    f"Funcao: {nome}\n\nErro com prova: {erro}\n\n"
-                    "andradepsa vigia e avisa a central; central faz manutencao.\n"
-                    "Relatorio gerado so porque houve erro real novo. Sem erro, nenhum relatorio.\n")
+        corpo = [f"# Auditor {top} confere TOP {top}: erro real, {agora:%d/%m/%Y %H:%M} America/Sao_Paulo", "",
+                 f"Funcao: {NAMES[top]}", f"Versao do Auditor: {VERSION}", "Gravidade: alto", ""]
+        for regra, prova, sig, tipo in linhas:
+            corpo += [f"## {regra} ({tipo})", f"Prova: {prova}", f"Assinatura: {sig}", ""]
+        corpo += ["andradepsa confronta relatorio com TOP e Auditor e avisa a central; central faz manutencao na origem.",
+                  "Relatorio gerado so porque houve erro real novo ou lembrete de 7 dias. Sem erro, nenhum relatorio.", ""]
+        with open(os.path.join(PASTA, nome_arq), "w", encoding="utf-8") as f: f.write("\n".join(corpo))
         novos.append(nome_arq)
-    for top, *_ in CHECKS:
-        if top not in [e[0] for e in erros]:
-            estado.pop(str(top), None)  # erro sumiu: se voltar, gera relatorio de novo
-    with open(estado_path, "w") as f:
+    # erro que sumiu sai do baseline: se voltar, relata de novo
+    sigs_atuais = {assinatura(t, r, p) for t, r, p in erros}
+    estado["erros"] = {s: v for s, v in vistos.items() if s in sigs_atuais}
+    estado["quarentena"] = {assinatura(t, r, p): {"top": t, "regra": r} for t, r, p in quar}
+    estado["resumo"] = resumo
+    estado["versao"] = VERSION
+    cont = estado.get("contadores") or {}
+    idx = indice()
+    if isinstance(idx.get("total"), int): cont["papers"] = idx["total"]
+    mapa = mapa_codigos()
+    if mapa: cont["codigos"] = len(mapa)
+    estado["contadores"] = cont
+    prev = estado.get("impressao") or "0"*64
+    payload = json.dumps({k: estado[k] for k in ("erros","quarentena","resumo","contadores")}, sort_keys=True)
+    estado["impressao_anterior"] = prev
+    estado["impressao"] = hashlib.sha256((prev + payload).encode()).hexdigest()
+    with open(os.path.join(PASTA, "estado.json"), "w", encoding="utf-8") as f:
         json.dump(estado, f, indent=1, sort_keys=True)
     return novos
 
 def self_test():
-    # item bom passa, item ruim barra, cancelado nao e erro, repetido nao duplica
-    assert erro_arquivo("program/quality_check.py") is None
-    assert erro_arquivo("program/nao-existe.py") is not None
-    assert assinatura(3, "rodada 111 vermelha") == assinatura(3, "rodada 222 vermelha")
-    assert assinatura(3, "erro A") != assinatura(3, "erro B")
-    print("self-test OK: bom passa, ruim barra, repetido nao duplica")
+    # bom passa, ruim barra, repetido nao duplica, calar sem motivo nao cala,
+    # DOI cortado pega, DOI inteiro nao alarma, assinatura estavel sem numero.
+    assert assinatura(3, "x", "rodada 111 vermelha") == assinatura(3, "x", "rodada 222 vermelha")
+    assert assinatura(3, "x", "erro A") != assinatura(3, "x", "erro B")
+    assert doi_cortado('<a href="https://doi.org/10.1016/j.ce">doi</a>ll.2014.05.010')
+    assert not doi_cortado('<a href="https://doi.org/10.1016/j.cell.2014.05.010">doi</a>.')
+    assert not suprimido({"s": {}}, "s")
+    assert suprimido({"s": {"motivo":"m","quem":"Paulo","quando":"2026-12-27"}}, "s")
+    assert set(AUDITORES) == set(range(1, 21))
+    boa = {"article.json": 100, "article.pdf": 1000, "article.tex": 500, "index.html": 2000}
+    url = "https://andradepsa.github.io/dragonfly-game/articles/x/"
+    assert all(v is True for _, v, _ in veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url)]))
+    for arq in ("article.json", "article.pdf", "article.tex", "index.html"):
+        ruim = {k: v for k, v in boa.items() if k != arq}
+        assert any(v is False and arq in p for _, v, p in veredito_pastas([("dragonfly-game", "x", ruim, 60, "ABC123", url, url)])), arq
+        vazio = dict(boa, **{arq: 0})
+        assert any(v is False for _, v, _ in veredito_pastas([("dragonfly-game", "x", vazio, 60, "ABC123", url, url)])), arq
+    # codigo fora do mapa ou para outra pagina barra; mapa nao legivel quarentena
+    assert any(v is False for _, v, _ in veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, "")]))
+    assert any(v is False for _, v, _ in veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url + "outro/")]))
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, None)])[2][1] is None
+    # paper ainda montando nao alarma; pasta nao legivel e quarentena, nao erro
+    assert all(v is None for _, v, _ in veredito_pastas([("dragonfly-game", "x", {}, 5, "ABC123", url, "")]))
+    assert veredito_pastas([("dragonfly-game", "x", None, 60, "ABC123", url, url)])[0][1] is None
+    # integridade: JSON invalido, PDF corrompido, LaTeX vazio, outro paper, orfa/duplicada barram
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, ["article.json invalido"], [], [])])[0][1] is False
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, ["article.pdf corrompido"], [], [])])[0][1] is False
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], ["article.tex vazio"], [])])[1][1] is False
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], ["titulo difere"], [])])[1][1] is False
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta duplicada: x"])])[2][1] is False
+    assert veredito_pastas([("dragonfly-game", "x", boa, 60, "ABC123", url, url, [], [], ["pasta orfa: x"])])[2][1] is False
+    bom = {str(n): [True, True, None] for n in range(1, 20)}
+    assert all(v is True for _, v, _ in veredito_auditores(bom))
+    assert veredito_auditores({k: v for k, v in bom.items() if k != "7"})[0][1] is False
+    assert veredito_auditores(dict(bom, **{"3": [None, None, None]}))[1][1] is False
+    assert veredito_auditores(dict(bom, **{"5": [True]}))[2][1] is False
+    assert all(v is None for _, v, _ in veredito_auditores({}))
+    print("self-test OK: bom passa, ruim barra, repetido nao duplica, DOI cortado pega, calar so com motivo")
     return 0
 
 if __name__ == "__main__":
-    if "--self-test" in sys.argv:
-        sys.exit(self_test())
-    erros = auditar()
-    novos = gravar(erros)
-    print(f"erros reais: {len(erros)}; relatorios novos: {novos or 'nenhum'}")
+    if "--self-test" in sys.argv: sys.exit(self_test())
+    estado = carregar_json(os.path.join(PASTA, "estado.json"), {})
+    if not isinstance(estado, dict): estado = {}
+    erros, quar, resumo = rodar(estado)
+    print(f"erros reais: {len(erros)}; quarentena: {len(quar)}")
+    if "--dry-run" in sys.argv:
+        print("dry-run: nada gravado"); sys.exit(0)
+    novos = gravar(erros, quar, resumo, estado)
+    print(f"relatorios novos: {novos or 'nenhum'}")

@@ -1,3 +1,15 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 10:02 America/Sao_Paulo)
+# AUX 103 | dragonfly/netlify.toml | TOP 26 | estado: usado
+# Resumo: config Netlify antiga, build e redirects api
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/netlify.toml#P01-build | parte build | linha 0013
+#   entrada: configuracao do repo | saida: comportamento publicado | quem chama: plataforma e Auditor 35
+#   erro que pega: divergencia desta parte contra o esperado, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor 35
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+# INDICE-MARCA dragonfly/netlify.toml#P01-build
 [build]
   publish = "."
   functions = "netlify/functions"

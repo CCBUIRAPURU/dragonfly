@@ -83,6 +83,7 @@ When this repository IS the active volume, it changes nothing and the
 normal publishing proceeds. Central (no discipline in config.json) is
 never forwarded.
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import base64, json, os, pathlib, sys, time, urllib.request, urllib.error
 
 ROOT = pathlib.Path(os.environ.get("DRAGONFLY_ROOT", ".")).resolve()
@@ -105,7 +106,7 @@ def fetch_volumes():
     for i in range(3):
         try:
             req = urllib.request.Request(
-                VOLUMES_URL + f"?t={int(time.time())}",
+                VOLUMES_URL + f"?t={int(relogio.agora_ts())}",
                 headers={"user-agent": "dragonfly-volume-forwarding"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.loads(r.read().decode("utf-8"))

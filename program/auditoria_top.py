@@ -756,6 +756,7 @@
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 # INDICE-MARCAS-FIM
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
 
@@ -847,7 +848,7 @@ def parse_dt(s):
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P08-age-min
 def age_min(s):
     d = parse_dt(s)
-    return None if d is None else (datetime.now(timezone.utc) - d).total_seconds() / 60
+    return None if d is None else (relogio.agora_dt() - d).total_seconds() / 60
 
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P09-workflow
 def workflow(repo, arq):
@@ -1972,7 +1973,7 @@ def rodar(estado):
 def gravar(erros, quar, resumo, estado):
     os.makedirs(PASTA, exist_ok=True)
     sup = carregar_json(os.path.join(PASTA, "supressoes.json"), {})
-    agora = datetime.now(TZ); hoje = agora.date().isoformat()
+    agora = relogio.agora_dt(TZ); hoje = agora.date().isoformat()
     vistos = estado.get("erros") or {}
     novos = []
     por_top = {}

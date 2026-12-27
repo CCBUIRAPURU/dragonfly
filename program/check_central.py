@@ -1,3 +1,42 @@
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/check_central.py | TOP 3 verificador de pagina | Auditor confere pelo TOP
+# Resumo: verifica paginas da central inteiras e links.
+# Partes e funcoes, linha exata:
+#   fetch linha 0083
+#   text_of linha 0094
+#   norm linha 0098
+#   fingerprint linha 0101
+#   now_iso linha 0106
+#   validate_json linha 0110
+#   repair_json_text linha 0200
+#   check_json linha 0213
+#   validate_html linha 0243
+#   collect_urls linha 0321
+#   check_url linha 0330
+#   check_paper linha 0348
+#   load_catalog linha 0374
+#   load_state linha 0402
+#   save_state linha 0411
+#   needs_check linha 0426
+#   select_papers linha 0440
+#   self_test linha 0456
+#   main linha 0514
+#   _now_sp linha 0582
+#   build_report linha 0590
+#   render_report_md linha 0593
+#   write_report linha 0610
+#   _categorias linha 0616
+#   _write_report_from_main linha 0628
+# Entrada: paginas e indice central.
+# Saida: relatorio check_central.
+# Quem chama: check-central.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Separate central-site verifier for Dragonfly (standalone, v2).
 
 NOT part of production: nothing in production calls this file, and

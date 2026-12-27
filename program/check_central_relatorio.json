@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 07:03:59 -03",
+  "gerado_em": "2026-12-27 07:21:21 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23961,
+    "catalogo_total": 23962,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19376
+    "restantes": 19352
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19376",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19352",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "stony-coral-tissue-loss-disease-reef-outbreak-management",
-      "title": "Stony coral tissue loss disease outbreaks and reef management responses",
+      "slug": "rigi-mda5-viral-rna-mavs",
+      "title": "RIG I and MDA5 viral RNA sensing through MAVS",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stony-coral-tissue-loss-disease-reef-outbreak-management/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rigi-mda5-viral-rna-mavs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "zebrafish-heart-regeneration-after-ventricular-resection",
-      "title": "Zebrafish heart regeneration after ventricular resection",
+      "slug": "rorgt-th17-differentiation-il17",
+      "title": "ROR gamma t Th17 differentiation and interleukin 17 production",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/zebrafish-heart-regeneration-after-ventricular-resection/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rorgt-th17-differentiation-il17/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,25 +53,10 @@
       "erros": []
     },
     {
-      "slug": "replication-failure-as-evidence-about-auxiliary-assumptions",
-      "title": "Replication failure as evidence about auxiliary assumptions",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/replication-failure-as-evidence-about-auxiliary-assumptions/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "staghorn-coral-fast-growing-branching-thickets",
-      "title": "Staghorn coral (Acropora cervicornis): fast-growing branching thickets thatand persistence in shallow reef crests and fore-reef slopes in clear",
+      "slug": "sdh-succinate-paraganglioma-hif",
+      "title": "Succinate dehydrogenase loss, succinate accumulation and paraganglioma",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/staghorn-coral-fast-growing-branching-thickets/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sdh-succinate-paraganglioma-hif/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "shorebird-flyway-stopover-sites-refuelling-migration-networks",
-      "title": "Shorebird flyway stopover sites, refuelling rates and migration network vulnerability",
+      "slug": "serca2a-phospholamban-cardiac-relaxation",
+      "title": "SERCA2a and phospholamban control of cardiac muscle relaxation",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shorebird-flyway-stopover-sites-refuelling-migration-networks/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/serca2a-phospholamban-cardiac-relaxation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,40 +83,10 @@
       "erros": []
     },
     {
-      "slug": "planarian-neoblast-stem-cells-rebuilding-body-axes-after-injury",
-      "title": "Planarian neoblast stem cells rebuilding body axes after injury",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/planarian-neoblast-stem-cells-rebuilding-body-axes-after-injury/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "eggshell-pore-canals-balancing-gas-exchange-and-water-loss",
-      "title": "Eggshell pore canals balancing gas exchange and water loss",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/eggshell-pore-canals-balancing-gas-exchange-and-water-loss/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grouped-query-attention-sharing-key-value-heads-across-query-groups",
-      "title": "Grouped query attention sharing key value heads across query groups",
+      "slug": "variational-autoencoders-balancing-reconstruction-against-a-latent-prior",
+      "title": "Variational autoencoders balancing reconstruction against a latent prior",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/grouped-query-attention-sharing-key-value-heads-across-query-groups/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/variational-autoencoders-balancing-reconstruction-against-a-latent-prior/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "menthol-feels-cold-skin-trpm8-receptor-activation",
-      "title": "Why Menthol Feels Cold Without Cooling the Skin: TRPM8 Receptor Activation, Ion Flux, and Concentration",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/menthol-feels-cold-skin-trpm8-receptor-activation/",
+      "slug": "thermogenic-skunk-cabbage-flowers-melting-through-snow",
+      "title": "Thermogenic skunk cabbage flowers melting through snow",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/thermogenic-skunk-cabbage-flowers-melting-through-snow/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +113,175 @@
       "erros": []
     },
     {
-      "slug": "moon-looks-larger-near-horizon-angular-size-illusion",
-      "title": "Why the Moon Looks Larger Near the Horizon: Angular Size, Perceived Distance and Terrain Scaling",
+      "slug": "tussac-grass-peat-banks-and-sheep-grazing-on-falkland-camp-land",
+      "title": "Tussac grass peat banks and sheep grazing on Falkland camp land",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tussac-grass-peat-banks-and-sheep-grazing-on-falkland-camp-land/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "florigen-ft-protein-moving-from-leaf-to-shoot-apex",
+      "title": "Florigen FT protein moving from leaf to shoot apex",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/florigen-ft-protein-moving-from-leaf-to-shoot-apex/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pericyte-contraction-regulating-capillary-blood-flow-in-brain-tissue",
+      "title": "Pericyte contraction regulating capillary blood movement in brain tissue",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pericyte-contraction-regulating-capillary-blood-flow-in-brain-tissue/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "royalties-from-seabed-minerals-and-benefits-owed-to-all-peoples",
+      "title": "Royalties from seabed minerals and benefits owed to all peoples",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/royalties-from-seabed-minerals-and-benefits-owed-to-all-peoples/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "local-outlier-factor-comparing-neighbourhood-densities-in-sensor-readings",
+      "title": "Local outlier factor comparing neighbourhood densities in sensor readings",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/local-outlier-factor-comparing-neighbourhood-densities-in-sensor-readings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diz-que-ele-vem-and-the-hearsay-frame-that-withholds-endorsement",
+      "title": "Diz que ele vem and the hearsay frame that withholds endorsement",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/diz-que-ele-vem-and-the-hearsay-frame-that-withholds-endorsement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seed-dormancy-release-through-after-ripening-and-gibberellin-signalling",
+      "title": "Seed dormancy release through after ripening and gibberellin signalling",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dormancy-release-through-after-ripening-and-gibberellin-signalling/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "speech-act-silencing-and-uptake-failure-in-subordinating-speech",
+      "title": "Speech act silencing and uptake failure in subordinating speech",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/speech-act-silencing-and-uptake-failure-in-subordinating-speech/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "trabecular-meshwork-draining-aqueous-humour-to-set-eye-pressure",
+      "title": "Trabecular meshwork draining aqueous humour to set eye pressure",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/trabecular-meshwork-draining-aqueous-humour-to-set-eye-pressure/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "slurs-and-expressive-content-in-reclaimed-in-group-use",
+      "title": "Slurs and expressive content in reclaimed in group use",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/slurs-and-expressive-content-in-reclaimed-in-group-use/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "isolation-forests-splitting-anomalies-with-random-recursive-partitions",
+      "title": "Isolation forests splitting anomalies with random recursive partitions",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/isolation-forests-splitting-anomalies-with-random-recursive-partitions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wet-beach-sand-firmer-walking-capillary-bridges-grains",
+      "title": "Why Wet Beach Sand Is Firmer to Walk On: Capillary Bridges, Surface Tension and Partial Saturation Between Grains",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/moon-looks-larger-near-horizon-angular-size-illusion/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/wet-beach-sand-firmer-walking-capillary-bridges-grains/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "firefly-flash-synchrony-emerging-from-coupled-oscillators",
-      "title": "Firefly flash synchrony emerging from coupled oscillators",
+      "slug": "carnivorous-pitcher-plants-secreting-digestive-enzymes-into-traps",
+      "title": "Carnivorous pitcher plants secreting digestive enzymes into traps",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/firefly-flash-synchrony-emerging-from-coupled-oscillators/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/carnivorous-pitcher-plants-secreting-digestive-enzymes-into-traps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "termite-mound-ventilation-driven-by-daily-thermal-convection",
-      "title": "Termite mound ventilation driven by daily thermal convection",
+      "slug": "rewilding-with-large-herbivores-and-vegetation-mosaics-in-europe",
+      "title": "Rewilding with large herbivores and vegetation mosaics in Europe",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/termite-mound-ventilation-driven-by-daily-thermal-convection/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rewilding-with-large-herbivores-and-vegetation-mosaics-in-europe/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "calf-muscle-pump-and-venous-valves-returning-blood-against-gravity",
-      "title": "Calf muscle pump and venous valves returning blood against gravity",
+      "slug": "road-ecology-and-wildlife-crossing-structures-for-mammal-movement",
+      "title": "Road ecology and wildlife crossing structures for mammal movement",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/calf-muscle-pump-and-venous-valves-returning-blood-against-gravity/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/road-ecology-and-wildlife-crossing-structures-for-mammal-movement/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,40 +338,10 @@
       "erros": []
     },
     {
-      "slug": "graph-neural-network-oversmoothing-after-repeated-neighbourhood-aggregation",
-      "title": "Graph neural network oversmoothing after repeated neighbourhood aggregation",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/graph-neural-network-oversmoothing-after-repeated-neighbourhood-aggregation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pelo-visto-and-the-evidential-phrase-that-reads-visible-signs",
-      "title": "Pelo visto and the evidential phrase that reads visible signs",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pelo-visto-and-the-evidential-phrase-that-reads-visible-signs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salmon-olfactory-imprinting-guiding-homing-to-natal-streams",
-      "title": "Salmon olfactory imprinting guiding homing to natal streams",
+      "slug": "seed-dispersal-collapse-after-defaunation-of-large-frugivorous-birds",
+      "title": "Seed dispersal collapse after defaunation of large frugivorous birds",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/salmon-olfactory-imprinting-guiding-homing-to-natal-streams/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-collapse-after-defaunation-of-large-frugivorous-birds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "ground-squirrel-torpor-bouts-and-brown-adipose-rewarming",
-      "title": "Ground squirrel torpor bouts and brown adipose rewarming",
+      "slug": "sexual-selection-and-speciation-in-hawaiian-picture-winged-drosophila",
+      "title": "Sexual selection and speciation in Hawaiian picture winged Drosophila",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ground-squirrel-torpor-bouts-and-brown-adipose-rewarming/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sexual-selection-and-speciation-in-hawaiian-picture-winged-drosophila/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "sinoatrial-funny-current-setting-the-pace-of-the-heartbeat",
-      "title": "Sinoatrial funny current setting the pace of the heartbeat",
+      "slug": "shark-finning-and-apex-predator-loss-in-tropical-reef-ecosystems",
+      "title": "Shark finning and apex predator loss in tropical reef ecosystems",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sinoatrial-funny-current-setting-the-pace-of-the-heartbeat/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shark-finning-and-apex-predator-loss-in-tropical-reef-ecosystems/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,100 +383,10 @@
       "erros": []
     },
     {
-      "slug": "rhizobium-leguminosarum-pea-nodules-and-host-specific-nodulation-signals",
-      "title": "Rhizobium leguminosarum pea nodules and host specific nodulation signals",
+      "slug": "source-sink-dynamics-in-river-fish-populations-below-hydroelectric-dams",
+      "title": "Source sink dynamics in river fish populations below hydroelectric dams",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhizobium-leguminosarum-pea-nodules-and-host-specific-nodulation-signals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mantis-shrimp-polarised-vision-and-scanning-eye-movements",
-      "title": "Mantis shrimp polarised vision and scanning eye movements",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mantis-shrimp-polarised-vision-and-scanning-eye-movements/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rock-glacier-permafrost-hydrology-alpine-water",
-      "title": "Rock glaciers, permafrost hydrology and alpine water storage",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rock-glacier-permafrost-hydrology-alpine-water/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "scalar-implicature-and-exhaustivity-in-alternative-semantics",
-      "title": "Scalar implicature and exhaustivity in alternative semantics",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/scalar-implicature-and-exhaustivity-in-alternative-semantics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ouvi-dizer-que-and-the-report-that-names-the-ear-but-not-the-source",
-      "title": "Ouvi dizer que and the report that names the ear but not the source",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ouvi-dizer-que-and-the-report-that-names-the-ear-but-not-the-source/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "octopus-arm-proprioception-without-a-central-body-map",
-      "title": "Octopus arm proprioception without a central body map",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-arm-proprioception-without-a-central-body-map/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "meningeal-lymphatics-draining-brain-antigens-to-neck-lymph-nodes",
-      "title": "Meningeal lymphatics draining brain antigens to neck lymph nodes",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/meningeal-lymphatics-draining-brain-antigens-to-neck-lymph-nodes/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/source-sink-dynamics-in-river-fish-populations-below-hydroelectric-dams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 10:33:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 10:54:28 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -12,28 +12,16 @@ Data/hora: 2026-12-27 10:33:51 -03 (America/Sao_Paulo)
 
 ## Saida / resumo
 - conferidas: 25
-- passaram: 16
-- falharam: 9
-- restantes: 23942
+- passaram: 12
+- falharam: 13
+- restantes: 23926
 
 ## Prova
-- resultado: RESULT: 16/25 passed, 9 failed, remaining needing check: 23942
+- resultado: RESULT: 12/25 passed, 13 failed, remaining needing check: 23926
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature
-- titulo: Pass the Page: Page-Turn Pauses and Illustration Pointing in Grandparent-Grandchild Cordel Reading
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature/
-- erro: nenhum
-
-### PASS coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit
-- titulo: White but Not Empty: Lipid Reserves, Heterotrophic Feeding and the Bleached Coral Recovery Window
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit/
-- erro: nenhum
-
 ### FAIL ordered-shelf-duplicate-copies-leftmost-binary-search-audit
 - titulo: Found Is Not First: Auditing Leftmost-Copy Binary Search Among Duplicate Copies on an Ordered Library Shelf
 - disciplina: Dragonfly Computer Science
@@ -51,12 +39,6 @@ Data/hora: 2026-12-27 10:33:51 -03 (America/Sao_Paulo)
 - disciplina: Dragonfly Geography
 - url: https://andradepsa.github.io/dragonfly-geography/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/
-
-### PASS centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit
-- titulo: Saving Withdrawals, Losing the River: Centre-Pivot Efficiency, Consumptive Use and Return Flows in a Dry Season
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit/
-- erro: nenhum
 
 ### FAIL graduation-fund-assurance-contract-sponsor-match-threshold-game
 - titulo: The Graduation Fund That Waits for Everyone: Assurance Contracts, Sponsor Matching and a Threshold Game
@@ -76,59 +58,11 @@ Data/hora: 2026-12-27 10:33:51 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/
 
-### PASS shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics
-- titulo: The Tank That Held Twenty Sessions: A Shared Laundry Water Audit
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/
-- erro: nenhum
-
-### PASS calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry
-- titulo: The Missing Thirty-Eight Milligrams: Mass Balance and Recovery Loss in a White Precipitate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry/
-- erro: nenhum
-
 ### FAIL student-council-poll-sample-turnout-bandwagon-audit-game
 - titulo: The Poll That Elects Its Own Leader: Sampling, Turnout and Mobilization in a Student Council Election
 - disciplina: Dragonfly Game
 - url: https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/student-council-poll-sample-turnout-bandwagon-audit-game/
-
-### PASS aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit
-- titulo: Old Water, Young Springs: Auditing Aquifer Age, Capture and the Recovery Debt After Pumping Stops
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit/
-- erro: nenhum
-
-### PASS independent-journalist-silent-edit-correction-note-version-history-audit
-- titulo: Edited After Midnight, Corrected Nowhere: Silent Edits and Missing Correction Notes in Independent Online Journalism
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/independent-journalist-silent-edit-correction-note-version-history-audit/
-- erro: nenhum
-
-### PASS gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology
-- titulo: Falling Gini, Rising Fortunes: A Stock and Flow Audit of Income Compression and Top Wealth Concentration
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology/
-- erro: nenhum
-
-### PASS salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry
-- titulo: Bubbles at Both Electrodes: Charge, Gas Volume and Faraday Efficiency in Salt-Water Electrolysis
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry/
-- erro: nenhum
-
-### PASS ironic-headline-screenshot-share-context-strip-literal-reading-audit
-- titulo: Wonderful, Six Months Late: How a Screenshot Strips an Ironic Headline of Its Context
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/ironic-headline-screenshot-share-context-strip-literal-reading-audit/
-- erro: nenhum
-
-### PASS food-budget-share-income-quintile-own-production-meals-away-audit-sociology
-- titulo: More Money, Smaller Share: Food Budgets, Own Production and Residual Freedom across Income Quintiles
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/food-budget-share-income-quintile-own-production-meals-away-audit-sociology/
-- erro: nenhum
 
 ### FAIL ten-swing-pendulum-miscount-turning-point-timing-audit-physics
 - titulo: Ten Swings, One Miscount: Turning-Point Timing and Cycle-Count Slips in a Simple Pendulum
@@ -136,38 +70,104 @@ Data/hora: 2026-12-27 10:33:51 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/
 
-### PASS flashlight-first-light-permission-prompt-order-denial-recovery-audit
-- titulo: Light Before Location: Auditing Permission Prompt Order and Denial Recovery in a Flashlight Application
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-first-light-permission-prompt-order-denial-recovery-audit/
-- erro: nenhum
-
 ### FAIL seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography
 - titulo: Present in February, Absent in August: Seasonal Occupancy, Housing and Clinic Load among European Retirees
 - disciplina: Dragonfly Geography
 - url: https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/
 
-### PASS refused-bribe-lost-tender-silence-record-protection-audit-philosophy
-- titulo: The Refused Bribe: Losing a Tender Without Losing the Record
+### PASS abolition-cartoon-caption-crop-planter-date-indemnity-audit-history
+- titulo: The Caption Under the Cartoon: Auditing Crops That Remove the Planter Indemnity Demand
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/abolition-cartoon-caption-crop-planter-date-indemnity-audit-history/
+- erro: nenhum
+
+### PASS green-pin-expired-accessibility-map-update-duty-audit-philosophy
+- titulo: The Expired Green Pin: Accessibility Maps, Decay, and the Duty to Update
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/refused-bribe-lost-tender-silence-record-protection-audit-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/green-pin-expired-accessibility-map-update-duty-audit-philosophy/
 - erro: nenhum
 
-### PASS microscope-image-resize-scale-bar-crop-magnification-label-audit
-- titulo: False Colour, Missing Scale Bar: Auditing a Resized Microscope Image and Its Magnification Label
+### FAIL hundred-squares-loop-heading-drift-closure-gap-audit-computer-science
+- titulo: One Hundred Turtle Squares That Do Not Close: Heading Drift, Closure Gap and Floating-Point Arithmetic
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/
+
+### PASS balmer-line-strength-two-temperatures-stellar-spectrum-degeneracy-audit-physics
+- titulo: One Balmer Strength, Two Temperatures: Excitation-Ionization Degeneracy in a Distant Stellar Spectrum
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/balmer-line-strength-two-temperatures-stellar-spectrum-degeneracy-audit-physics/
+- erro: nenhum
+
+### PASS solar-traffic-light-dawn-amber-flash-hysteresis-cloudy-autonomy-audit
+- titulo: Flashing Amber at Dawn: Low-Battery Fallback, Hysteresis and Cloudy-Week Autonomy in a Solar Traffic Light
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-traffic-light-dawn-amber-flash-hysteresis-cloudy-autonomy-audit/
+- erro: nenhum
+
+### PASS tomato-harvest-glut-farmgate-collapse-retail-price-stickiness-audit
+- titulo: Cheap at the Farm, Dear at the Stall: Auditing Tomato Price Stickiness During a Harvest Glut
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-image-resize-scale-bar-crop-magnification-label-audit/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tomato-harvest-glut-farmgate-collapse-retail-price-stickiness-audit/
 - erro: nenhum
 
-### PASS june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics
-- titulo: The Discount That Invented Six Chairs: A Festival Rental Invoice Audit
+### FAIL shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit
+- titulo: Six Fresh Rows Are Enough: Threshold, Free Riding and Rotation in a Shared Market Price Spreadsheet Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/
+
+### PASS giraffe-neck-drought-leaf-height-intake-rate-confounding-audit
+- titulo: Reach Is Not Ration: Auditing Giraffe Neck Height, Leaf Layers and Intake Rate in Drought
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/giraffe-neck-drought-leaf-height-intake-rate-confounding-audit/
+- erro: nenhum
+
+### PASS pilgrim-inn-bed-occupancy-price-gradient-distance-sanctuary-audit-geography
+- titulo: Beds Near the Shrine: Pilgrim Inn Occupancy, Price Gradients and Distance to the Sanctuary
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-inn-bed-occupancy-price-gradient-distance-sanctuary-audit-geography/
+- erro: nenhum
+
+### PASS first-generation-student-office-hours-hidden-curriculum-question-audit-sociology
+- titulo: Admitted but Not Yet Welcomed: First-Generation Students, Office Hours and the Hidden Curriculum
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/first-generation-student-office-hours-hidden-curriculum-question-audit-sociology/
+- erro: nenhum
+
+### PASS market-fruit-choice-count-versus-weight-modal-reversal-audit-mathematics
+- titulo: Most Chosen by Pieces, Heaviest by Papaya: A Market Fruit Frequency Audit
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/market-fruit-choice-count-versus-weight-modal-reversal-audit-mathematics/
 - erro: nenhum
 
-### PASS lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry
-- titulo: Three Lemons and a Threshold: Series Stacks, Internal Resistance and the Red LED
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry/
+### FAIL streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit
+- titulo: Four Payers, Two Screens: Refusal, Rotation and Fair Access in a Shared Streaming Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/
+
+### FAIL sea-poem-reply-reversed-rhyme-words-answer-audit
+- titulo: The Sea Answers Backwards: Reversed Rhyme Words in a Reply Poem Audit
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/
+
+### PASS atm-note-denomination-exact-change-greedy-failure-audit-game
+- titulo: Rich but Refusing: Greedy Note Dispensing, Stranded Remainders and False Refusals
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/atm-note-denomination-exact-change-greedy-failure-audit-game/
+- erro: nenhum
+
+### PASS telemedicine-video-village-referral-completion-connection-drop-audit
+- titulo: The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/telemedicine-video-village-referral-completion-connection-drop-audit/
+- erro: nenhum
+
+### PASS conditional-return-key-hidden-partner-family-home-audit-philosophy
+- titulo: The Conditional Return Key: Hidden Partners, Family Home, and Recognition
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/conditional-return-key-hidden-partner-family-home-audit-philosophy/
 - erro: nenhum

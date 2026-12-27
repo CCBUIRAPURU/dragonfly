@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 00:07:23 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:12:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23815
+- catalogo_total: 23825
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 00:07:23 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19705
+- restantes: 19711
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19705
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19711
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-27 00:07:23 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS precaver-se-and-the-cautious-verb-with-missing-forms
-- titulo: Precaver-se and the cautious verb with missing forms
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/precaver-se-and-the-cautious-verb-with-missing-forms/
-- erro: nenhum
-
-### PASS cheese-calcium-lactate-crystal-growth-on-cheddar-surfaces-during-storage
-- titulo: Cheese calcium lactate crystal growth on cheddar surfaces during storage
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cheese-calcium-lactate-crystal-growth-on-cheddar-surfaces-during-storage/
-- erro: nenhum
-
-### PASS reggae-radiolas-sao-luis-maranhao-sound-systems-1970-2000
-- titulo: Reggae Radiolas in São Luís: Sound Systems, Dance Halls and Maranhão Identity, 1970-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/reggae-radiolas-sao-luis-maranhao-sound-systems-1970-2000/
-- erro: nenhum
-
-### PASS sand-goanna-desert-monitor-foraging-and-burrow-refuge-use
-- titulo: Sand goanna (Varanus gouldii): desert monitor foraging and burrow refuge use in northern and central Australia
+### PASS southern-stingray-sand-burying-camouflage-and-electroreceptive-prey-detection
+- titulo: Southern stingray (Hypanus americanus): sand burying camouflage and electroreceptive prey detection in the western Atlantic and Caribbean
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sand-goanna-desert-monitor-foraging-and-burrow-refuge-use/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/southern-stingray-sand-burying-camouflage-and-electroreceptive-prey-detection/
+- erro: nenhum
+
+### PASS spotted-gar-ganoid-armour-ambush-and-swim-bladder-breathing
+- titulo: Spotted gar (Lepisosteus oculatus): ganoid armour ambush and swim bladder breathing in the Mississippi Basin and Gulf Coast
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spotted-gar-ganoid-armour-ambush-and-swim-bladder-breathing/
+- erro: nenhum
+
+### PASS spotted-wobbegong-carpet-camouflage-ambush-and-reef-site-fidelity
+- titulo: Spotted wobbegong (Orectolobus maculatus): carpet camouflage ambush and reef site fidelity in eastern and southern Australia
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spotted-wobbegong-carpet-camouflage-ambush-and-reef-site-fidelity/
+- erro: nenhum
+
+### PASS stoat-seasonal-coat-change-and-delayed-implantation
+- titulo: Stoat (Mustela erminea): seasonal coat change and delayed implantation in northern Eurasia and North America
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stoat-seasonal-coat-change-and-delayed-implantation/
 - erro: nenhum

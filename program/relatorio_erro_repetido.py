@@ -35,5 +35,5 @@ if __name__=="__main__":
     t0=datetime(2026,12,27,tzinfo=timezone.utc); estado={}
     assert "ERRO NOVO" in anotar_repetidos([(3,"link","404 x")],estado,t0)[0]
     assert "idade 10h" in anotar_repetidos([(3,"link","404 x")],estado,t0+timedelta(hours=10))[0]
-    assert "ERRO-PLANTADO-LACUNA-43" in anotar_repetidos([(3,"link","404 x")],estado,t0+timedelta(hours=49))[0]
+    assert "ESCALADO" in anotar_repetidos([(3,"link","404 x")],estado,t0+timedelta(hours=49))[0]
     print("self-test ok: novo, repetido com idade, vencido escalado")

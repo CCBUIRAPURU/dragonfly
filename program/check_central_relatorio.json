@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:55:47 -03",
+  "gerado_em": "2026-12-27 00:03:08 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23808,
+    "catalogo_total": 23809,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19706
+    "restantes": 19703
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19706",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19703",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "swedish-east-india-company-gothenburg-canton-1731-1800",
-      "title": "The Swedish East India Company, Gothenburg and Canton Voyages, 1731-1800",
+      "slug": "lambada-belem-para-dance-music-global-hit-1980-1995",
+      "title": "Lambada from Belém: Amazonian Dance Music and a Global Hit, 1980-1995",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/swedish-east-india-company-gothenburg-canton-1731-1800/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lambada-belem-para-dance-music-global-hit-1980-1995/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "walnut-oil-hexanal-generation-during-cold-pressed-oil-storage-in-clear-bottles",
-      "title": "Walnut oil hexanal generation during cold pressed oil storage in clear bottles",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/walnut-oil-hexanal-generation-during-cold-pressed-oil-storage-in-clear-bottles/",
+      "slug": "rozella-allomycis-endoparasitism",
+      "title": "Rozella allomycis: A fungus that parasitises another fungus",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rozella-allomycis-endoparasitism/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "festa-peao-barretos-rodeo-cattle-festival-1955-2000",
-      "title": "Festa do Peão de Barretos: Rodeo, Cattle Culture and Festival Industry, 1955-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/festa-peao-barretos-rodeo-cattle-festival-1955-2000/",
+      "slug": "sphagnum-magellanicum-peat-carbon",
+      "title": "Sphagnum magellanicum: Hyaline cells that engineer acidic peatlands",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sphagnum-magellanicum-peat-carbon/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "maple-syrup-calcium-malate-sand-precipitation-during-evaporation-stages",
-      "title": "Maple syrup calcium malate sand precipitation during evaporation stages",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/maple-syrup-calcium-malate-sand-precipitation-during-evaporation-stages/",
+      "slug": "streptomyces-griseus-streptomycin",
+      "title": "Streptomyces griseus: Hyphal differentiation and streptomycin production",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-griseus-streptomycin/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

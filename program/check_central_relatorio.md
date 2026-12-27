@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:55:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:03:08 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23808
+- catalogo_total: 23809
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:55:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19706
+- restantes: 19703
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19706
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19703
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:55:47 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS swedish-east-india-company-gothenburg-canton-1731-1800
-- titulo: The Swedish East India Company, Gothenburg and Canton Voyages, 1731-1800
+### PASS lambada-belem-para-dance-music-global-hit-1980-1995
+- titulo: Lambada from Belém: Amazonian Dance Music and a Global Hit, 1980-1995
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/swedish-east-india-company-gothenburg-canton-1731-1800/
+- url: https://andradepsa.github.io/dragonfly-history/articles/lambada-belem-para-dance-music-global-hit-1980-1995/
 - erro: nenhum
 
-### PASS walnut-oil-hexanal-generation-during-cold-pressed-oil-storage-in-clear-bottles
-- titulo: Walnut oil hexanal generation during cold pressed oil storage in clear bottles
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/walnut-oil-hexanal-generation-during-cold-pressed-oil-storage-in-clear-bottles/
+### PASS rozella-allomycis-endoparasitism
+- titulo: Rozella allomycis: A fungus that parasitises another fungus
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/rozella-allomycis-endoparasitism/
 - erro: nenhum
 
-### PASS festa-peao-barretos-rodeo-cattle-festival-1955-2000
-- titulo: Festa do Peão de Barretos: Rodeo, Cattle Culture and Festival Industry, 1955-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/festa-peao-barretos-rodeo-cattle-festival-1955-2000/
+### PASS sphagnum-magellanicum-peat-carbon
+- titulo: Sphagnum magellanicum: Hyaline cells that engineer acidic peatlands
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sphagnum-magellanicum-peat-carbon/
 - erro: nenhum
 
-### PASS maple-syrup-calcium-malate-sand-precipitation-during-evaporation-stages
-- titulo: Maple syrup calcium malate sand precipitation during evaporation stages
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/maple-syrup-calcium-malate-sand-precipitation-during-evaporation-stages/
+### PASS streptomyces-griseus-streptomycin
+- titulo: Streptomyces griseus: Hyphal differentiation and streptomycin production
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-griseus-streptomycin/
 - erro: nenhum

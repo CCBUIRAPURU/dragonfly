@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24259,
+  "catalog_total": 24260,
   "checked_total": 23983,
-  "failed": 22624,
-  "passed": 1359,
-  "remaining_never_checked": 276,
-  "updated_at": "2026-12-27T23:05:27Z"
+  "failed": 22601,
+  "passed": 1382,
+  "remaining_never_checked": 277,
+  "updated_at": "2026-12-27T23:15:22Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T23:05:27Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -1859,15 +1859,12 @@
   },
   "a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout/"
-   ],
+   "errors": [],
    "fingerprint": "98352d27ea8c8ee9",
    "published_at": "2026-12-26T11:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A kettle lid rattling as steam escapes through a narrow spout"
   },
   "a-kiln-witness-cone-bends-to-show-when-the-firing-has-gone-far-enough": {
@@ -2093,15 +2090,12 @@
   },
   "a-magnet-dragging-iron-filings-into-arcs-beneath-a-glass-plate": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-magnet-dragging-iron-filings-into-arcs-beneath-a-glass-plate/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-magnet-dragging-iron-filings-into-arcs-beneath-a-glass-plate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-magnet-dragging-iron-filings-into-arcs-beneath-a-glass-plate/"
-   ],
+   "errors": [],
    "fingerprint": "586efe48e3830def",
    "published_at": "2026-12-26T11:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A magnet dragging iron filings into arcs beneath a glass plate"
   },
   "a-maioria-dos-alunos-chegou-and-agreement-after-collectives": {
@@ -41302,15 +41296,12 @@
   },
   "bookbindery-repair-game-matches-endpapers-to-damaged-spines": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bookbindery-repair-game-matches-endpapers-to-damaged-spines/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bookbindery-repair-game-matches-endpapers-to-damaged-spines/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bookbindery-repair-game-matches-endpapers-to-damaged-spines/"
-   ],
+   "errors": [],
    "fingerprint": "11ec3d9e92a29032",
    "published_at": "2026-12-26T11:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bookbindery repair game matches endpapers to damaged spines"
   },
   "bookbinding-stitched-signatures-and-the-spine-glue-that-must-flex": {
@@ -54732,15 +54723,12 @@
   },
   "catadoras-direct-contract-coleta-seletiva-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/catadoras-direct-contract-coleta-seletiva-badge-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/catadoras-direct-contract-coleta-seletiva-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/catadoras-direct-contract-coleta-seletiva-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "4dd648a5af719bf7",
    "published_at": "2026-12-26T11:05:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Signed Contract Is Not a Fair Contract: Auditing Catadoras, Coleta Seletiva and Direct Municipal Payment Before Software Calls Recycling Inclusive"
   },
   "cataglyphis-bombycina-races-across-midday-sahara-sand-before-overheating": {
@@ -95972,15 +95960,12 @@
   },
   "ducci-sequences-on-integer-quadruples-collapse-toward-zero": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-sequences-on-integer-quadruples-collapse-toward-zero/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-sequences-on-integer-quadruples-collapse-toward-zero/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-sequences-on-integer-quadruples-collapse-toward-zero/"
-   ],
+   "errors": [],
    "fingerprint": "a921cd933c0a40af",
    "published_at": "2026-12-26T11:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ducci sequences on integer quadruples collapse toward zero"
   },
   "duck-sheds-flight-feathers-hides-quills-regrow": {
@@ -98891,15 +98876,12 @@
   },
   "egg-white-turning-opaque-and-firm-in-graduated-hot-water-baths": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/egg-white-turning-opaque-and-firm-in-graduated-hot-water-baths/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/egg-white-turning-opaque-and-firm-in-graduated-hot-water-baths/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/egg-white-turning-opaque-and-firm-in-graduated-hot-water-baths/"
-   ],
+   "errors": [],
    "fingerprint": "b081f00f7433bb15",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Egg white turning opaque and firm in graduated hot water baths"
   },
   "egg-white-turning-opaque-heat-protein-denaturation": {
@@ -100543,15 +100525,12 @@
   },
   "elevator-collective-diary-landing-entry-margin-reply": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/elevator-collective-diary-landing-entry-margin-reply/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/elevator-collective-diary-landing-entry-margin-reply/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/elevator-collective-diary-landing-entry-margin-reply/"
-   ],
+   "errors": [],
    "fingerprint": "aad0042a4bae8edf",
    "published_at": "2026-12-26T11:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Elevator Collective Diary: Writing Together by Landing, Entry, Margin, and Reply"
   },
   "elevator-counterweight-cable-tension-acceleration-and-ride-comfort-in-tall-buildings": {
@@ -130730,15 +130709,12 @@
   },
   "good-appearance-job-advert-coded-exclusion-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/good-appearance-job-advert-coded-exclusion-badge-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/good-appearance-job-advert-coded-exclusion-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/good-appearance-job-advert-coded-exclusion-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "18aac671481dab36",
    "published_at": "2026-12-26T11:18:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Good Appearance Is Not Fair Hiring Proven: Auditing Coded Job Adverts Before Software Labels Hiring Fair"
   },
   "good-appearance-job-advertisement-racial-code-philosophy-review": {
@@ -133358,15 +133334,12 @@
   },
   "greedy-egyptian-fraction-expansions-make-denominators-explode": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/greedy-egyptian-fraction-expansions-make-denominators-explode/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/greedy-egyptian-fraction-expansions-make-denominators-explode/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/greedy-egyptian-fraction-expansions-make-denominators-explode/"
-   ],
+   "errors": [],
    "fingerprint": "a449a6836ea5c8e7",
    "published_at": "2026-12-26T11:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Greedy Egyptian fraction expansions make denominators explode"
   },
   "greedy-interval-scheduling-for-observatory-telescope-time-allocation-queues": {
@@ -137141,15 +137114,12 @@
   },
   "han-dynasty-clerks-writing-tax-registers-on-bamboo-slips-with-brushes": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/han-dynasty-clerks-writing-tax-registers-on-bamboo-slips-with-brushes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/han-dynasty-clerks-writing-tax-registers-on-bamboo-slips-with-brushes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/han-dynasty-clerks-writing-tax-registers-on-bamboo-slips-with-brushes/"
-   ],
+   "errors": [],
    "fingerprint": "8a0cd6818926e63b",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Han dynasty clerks writing tax registers on bamboo slips with brushes"
   },
   "han-dynasty-granary-officials-and-flood-relief-along-the-yellow-river": {
@@ -170469,15 +170439,12 @@
   },
   "lost-property-tag-tale-claim-shelf": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/lost-property-tag-tale-claim-shelf/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/lost-property-tag-tale-claim-shelf/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/lost-property-tag-tale-claim-shelf/"
-   ],
+   "errors": [],
    "fingerprint": "5a06a5fa0e55d032",
    "published_at": "2026-12-26T11:17:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Lost-Property Tag Tale: Writing Unclaimed Objects by Tag, Tale, Claim, and Shelf"
   },
   "lost-socks-return-as-letters-in-a-magical-realist-laundromat": {
@@ -176983,15 +176950,12 @@
   },
   "matches-flaring-as-red-phosphorus-strikes-the-rough-box-side": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/matches-flaring-as-red-phosphorus-strikes-the-rough-box-side/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/matches-flaring-as-red-phosphorus-strikes-the-rough-box-side/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/matches-flaring-as-red-phosphorus-strikes-the-rough-box-side/"
-   ],
+   "errors": [],
    "fingerprint": "0249152eed82197d",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Matches flaring as red phosphorus strikes the rough box side"
   },
   "matchgirls-strike-of-1888-and-phosphorus-poisoning-in-london-factories": {
@@ -178473,15 +178437,12 @@
   },
   "medieval-millers-taking-multure-grain-tolls-at-village-watermills": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/medieval-millers-taking-multure-grain-tolls-at-village-watermills/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/medieval-millers-taking-multure-grain-tolls-at-village-watermills/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/medieval-millers-taking-multure-grain-tolls-at-village-watermills/"
-   ],
+   "errors": [],
    "fingerprint": "eaa632c4bf9948a9",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Medieval millers taking multure grain tolls at village watermills"
   },
   "medieval-pilgrim-badges-ampullae-and-shrine-gifts-at-canterbury": {
@@ -179653,15 +179614,12 @@
   },
   "mending-circle-short-story-shirt-button-patch-reply": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/mending-circle-short-story-shirt-button-patch-reply/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/mending-circle-short-story-shirt-button-patch-reply/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/mending-circle-short-story-shirt-button-patch-reply/"
-   ],
+   "errors": [],
    "fingerprint": "6acfd089ac9e0e6e",
    "published_at": "2026-12-26T11:08:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Mending Circle: Reading a Short Story by Shirt, Button, Patch, and Reply"
   },
   "mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching": {
@@ -187711,7 +187669,7 @@
   },
   "multiplication-table-loop-printing-rows-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
-   "checked_at": "2026-12-27T23:05:27Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "leaked placeholder: >undefined<"
@@ -196519,15 +196477,12 @@
   },
   "obituary-notice-name-date-kin-silence": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/obituary-notice-name-date-kin-silence/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/obituary-notice-name-date-kin-silence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/obituary-notice-name-date-kin-silence/"
-   ],
+   "errors": [],
    "fingerprint": "a469da0e3ef664d7",
    "published_at": "2026-12-26T11:22:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Small-Town Obituary Notice: Reading Micro-Biographies by Name, Date, Kin, and Silence"
   },
   "obituary-notices-in-a-local-newspaper-and-the-wording-families-negotiate": {
@@ -202190,15 +202145,12 @@
   },
   "oxbow-lakes-trap-flood-sediment-beside-a-meandering-lowland-river": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lakes-trap-flood-sediment-beside-a-meandering-lowland-river/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lakes-trap-flood-sediment-beside-a-meandering-lowland-river/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lakes-trap-flood-sediment-beside-a-meandering-lowland-river/"
-   ],
+   "errors": [],
    "fingerprint": "ccb5911de9de4988",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oxbow lakes trap flood sediment beside a meandering lowland river"
   },
   "oxbow-wetlands-side-channels-and-flood-storage-on-lowland-rivers": {
@@ -219231,15 +219183,12 @@
   },
   "potato-slices-browning-in-air-but-staying-pale-under-lemon-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potato-slices-browning-in-air-but-staying-pale-under-lemon-water/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/potato-slices-browning-in-air-but-staying-pale-under-lemon-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/potato-slices-browning-in-air-but-staying-pale-under-lemon-water/"
-   ],
+   "errors": [],
    "fingerprint": "6c73a17d6aa9fa89",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Potato slices browning in air but staying pale under lemon water"
   },
   "potato-spindle-tuber-viroid-rna-only-pathogen-rolling-circle-replication-host-silencing": {
@@ -271988,15 +271937,12 @@
   },
   "subway-busker-permit-game-rotates-pitches-without-blocking-commuters": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/subway-busker-permit-game-rotates-pitches-without-blocking-commuters/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/subway-busker-permit-game-rotates-pitches-without-blocking-commuters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/subway-busker-permit-game-rotates-pitches-without-blocking-commuters/"
-   ],
+   "errors": [],
    "fingerprint": "5c0445592277b47e",
    "published_at": "2026-12-26T11:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Subway busker permit game rotates pitches without blocking commuters"
   },
   "succulent-karoo-quartz-patches-and-dwarf-shrub-grazing-near-springbok": {
@@ -285172,15 +285118,12 @@
   },
   "tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina/"
-   ],
+   "errors": [],
    "fingerprint": "23307697ce4a5d95",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tomb workers striking over delayed grain rations at Deir el Medina"
   },
   "tonic-pronouns-mim-ti-si-preposition-para-mim": {
@@ -295032,15 +294975,12 @@
   },
   "venetian-glassmakers-confined-to-murano-furnaces-guarding-secret-recipes": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-glassmakers-confined-to-murano-furnaces-guarding-secret-recipes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/venetian-glassmakers-confined-to-murano-furnaces-guarding-secret-recipes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/venetian-glassmakers-confined-to-murano-furnaces-guarding-secret-recipes/"
-   ],
+   "errors": [],
    "fingerprint": "62e8dcc99564fae4",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Venetian glassmakers confined to Murano furnaces guarding secret recipes"
   },
   "venetian-gondola-boatyards-and-oarlock-carvers-on-side-canals": {
@@ -299712,15 +299652,12 @@
   },
   "water-quality-report-community-poster-forty-nine-tokens-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/water-quality-report-community-poster-forty-nine-tokens-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/water-quality-report-community-poster-forty-nine-tokens-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/water-quality-report-community-poster-forty-nine-tokens-game/"
-   ],
+   "errors": [],
    "fingerprint": "f71d41ee0f8f4ccf",
    "published_at": "2026-12-26T11:23:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forty-Nine Tokens Hold: A Cooperative Game Auditing a Community Poster Summarising a Water Quality Report"
   },
   "water-reclaim-filtration-chemical-dosing-discharge-compliance-car-wash-management-game-design": {
@@ -304672,15 +304609,12 @@
   },
   "wood-frog-freezes-solid-then-thaws-with-a-beating-heart": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-freezes-solid-then-thaws-with-a-beating-heart/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-freezes-solid-then-thaws-with-a-beating-heart/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-freezes-solid-then-thaws-with-a-beating-heart/"
-   ],
+   "errors": [],
    "fingerprint": "8a79361d1307990f",
    "published_at": "2026-12-26T11:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wood frog freezes solid then thaws with a beating heart"
   },
   "wood-frog-glucose-loading-tissues-ahead-of-winter-ice": {
@@ -307399,15 +307333,12 @@
   },
   "zinc-strip-bubbling-in-dilute-acid-while-copper-stays-almost-silent": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-strip-bubbling-in-dilute-acid-while-copper-stays-almost-silent/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T23:15:22Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-strip-bubbling-in-dilute-acid-while-copper-stays-almost-silent/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-strip-bubbling-in-dilute-acid-while-copper-stays-almost-silent/"
-   ],
+   "errors": [],
    "fingerprint": "a8217ef9526f2a01",
    "published_at": "2026-12-26T11:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zinc strip bubbling in dilute acid while copper stays almost silent"
   },
   "zipline-traversal-speed-height-network-open-world-design": {

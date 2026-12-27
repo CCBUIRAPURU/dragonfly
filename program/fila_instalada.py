@@ -151,6 +151,7 @@ chave escondida so no servidor do relay, nunca neste aplicativo.
 Sem --write e teste seco local: nenhuma chamada ao relay.
 O publicador atual nao muda.
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import argparse, gzip, hashlib, http.client, json, os, re, sqlite3, sys, time, urllib.error, urllib.request, uuid
 from pathlib import Path
 
@@ -419,7 +420,7 @@ def send_window(home, write=False, relay_url=None, opener=None, now=None, window
     """Libera uma janela de 40 em 1 chamada ao relay (so com --write).
     Teste seco nao chama o relay e nao marca nada.
     Falha devolve o paper para waiting. Sem login, sem aprovacao."""
-    now = time.time() if now is None else now
+    now = relogio.agora_ts() if now is None else now
     con = connect(home)
     last = con.execute("SELECT MAX(at) FROM releases").fetchone()[0]
     if last is not None and now - last < window_seconds:

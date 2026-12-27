@@ -1,4 +1,34 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/generate_article.py | TOP 2 gerador da pagina | Auditor confere pelo TOP
+# Resumo: gera pagina padrao unica do paper, PDF e LaTeX.
+# Partes e funcoes, linha exata:
+#   esc linha 0061
+#   article_base linha 0062
+#   meta_description linha 0073
+#   _min_css linha 0078
+#   _ref_html linha 0084
+#   clean_doi linha 0097
+#   doi_tex_url linha 0102
+#   tex_esc linha 0106
+#   tex_body linha 0115
+#   find_latex linha 0124
+#   compile_pdf linha 0134
+#   build_tex linha 0160
+#   _sec_id linha 0378
+#   _para_html linha 0382
+#   _floats_html linha 0404
+#   generate linha 0425
+# Entrada: article.json.
+# Saida: index.html, article.pdf, article.tex.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 # AVISO EXPLICITO PARA IA - TOP 2 - ORDEM DE PAULO EM 2026-12-25
 # SO PODE EXISTIR UMA PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO.
 # NUNCA crie outra pagina padrao, outro modelo de pagina, outro montador

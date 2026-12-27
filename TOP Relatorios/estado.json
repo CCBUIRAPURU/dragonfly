@@ -1,20 +1,30 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 34836,
-  "papers": 23984
+  "codigos": 35087,
+  "papers": 24151
  },
  "erros": {
-  "3b4a2a4a2de4af2a": {
+  "5223e27e88d54914": {
    "primeiro": "2026-12-27",
-   "regra": "verificador-rodada",
-   "top": 3,
+   "regra": "indice-completo",
+   "top": 35,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "a405fc1d7c4bdda7": {
+   "primeiro": "2026-12-27",
+   "regra": "programas-com-indice",
+   "top": 35,
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "5daa1f2a5fab72cfc4e804fafe2e3144c4f937aff856ee26f0e73e13d7468573",
- "impressao_anterior": "93c528d85ea87bcfd4ded80609907d64c3e61180ddc7d1586e17f272d961b097",
+ "impressao": "e36d8c9b6bd069d0a8ab774e4531bac7f80b2e818d11af10310466a63e067c59",
+ "impressao_anterior": "5daa1f2a5fab72cfc4e804fafe2e3144c4f937aff856ee26f0e73e13d7468573",
  "quarentena": {
+  "194aefc610d7467d": {
+   "regra": "bom-passa",
+   "top": 17
+  },
   "19a9f05d64702a92": {
    "regra": "sem-reserva-dependente",
    "top": 10
@@ -80,7 +90,7 @@
   "17": [
    true,
    null,
-   true
+   null
   ],
   "18": [
    true,
@@ -148,7 +158,7 @@
    true
   ],
   "3": [
-   false,
+   true,
    true,
    true
   ],
@@ -178,9 +188,9 @@
    true
   ],
   "35": [
+   false,
    true,
-   true,
-   true
+   false
   ],
   "4": [
    true,

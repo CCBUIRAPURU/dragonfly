@@ -1101,3 +1101,184 @@ TOP 8, nunca na mao; copia publica atrasada e atraso declarado, nao erro
 do mapa central; registro de link fora de paper nao e orfao. Verificacao
 depois: bom passa, cada ruim barra, rodada verde. Erros conhecidos desta
 pasta: zero depois do backup regenerado.
+
+## 21. Nivel administrador, TOP 24 a 34 e Auditor 24 a 34, planejamento 2026-12-27 09:22 America/Sao_Paulo
+
+Ordem de Paulo: analise completa do Auditor nivel administrador deste
+projeto Dragonfly, tudo que falta, planejamento escrito primeiro neste
+documento, melhoria recursiva de logica, falhas, bugs e lacunas ate zerar
+erro conhecido, depois codigo um por vez, teste nos dois sentidos, subir,
+provar rodada verde, README e organograma. Sem parar producao, sem mexer
+padrao, home da fly nem PORTO SEGURO.
+
+Regra dura de Paulo: Auditor nao pode gastar a cota do Cloudflare, limite
+de 100 mil. Nenhuma chamada a endereco pages.dev ou workers.dev, nenhuma
+chamada vazia, de teste ou de consulta codigo por codigo. Auditor le
+arquivo pronto no GitHub, pagina github.io e API do GitHub com teto. A
+propria regra vira conferencia: o codigo do Auditor nao pode conter
+endereco Cloudflare chamavel. Endereco Cloudflare citado em texto de
+documentacao nao e chamada; o que se proibe e buscar esse endereco.
+
+Lista numerada na ordem, Auditor N confere TOP N, Auditor 20 vigia todos
+os outros e roda por ultimo:
+
+TOP 24 fila de entrada: caixa article-inbox das 14 disciplinas legivel,
+nome de arquivo no padrao slug.json, sem duplicado entre disciplinas,
+total sem rajada que arrisque bloqueio do GitHub. Fila esperando em ritmo
+devagar nao e erro; fila ilegivel, nome quebrado, duplicado e rajada sao.
+
+TOP 25 documentacao: README completo e organograma publicados contem a
+lista TOP e Auditor ate o ultimo numero, com data; README da pasta TOP
+Relatorios idem. Documento velho dizendo numero menor e erro real, porque
+a equipe le o documento para trabalhar.
+
+TOP 26 cache e endereco Cloudflare: configuracao de cache lida dos
+arquivos _headers no GitHub, pagina principal curta de 600 segundos, dado
+que muda curto de 300, estatico forte; pagina github.io com cache de 600;
+e a trava dura, nenhuma chamada Cloudflare no Auditor. Cache forte em dado
+novo e erro; cache curto em estatico e so desperdicio, nao erro.
+
+TOP 27 temas repetidos: slug duplicado no mapa inteiro de codigos, titulo
+duplicado ou quase igual entre os mais recentes, e contagem de shards
+batendo com o total do indice. Amostra declarada para titulo; slug e
+contagem sao do conjunto inteiro, sem baixar 11 MB de shards a cada rodada.
+
+TOP 28 equilibrio das disciplinas: as 14 com total maior que zero, menor
+e maior nomeadas, razao maior sobre menor com teto declarado, e nenhuma
+disciplina com publicacao vermelha aberta escondida atras do total.
+
+TOP 29 chave vencendo: segredo nunca lido, nunca mostrado, valor nenhum
+no relatorio. Confere nome e data de atualizacao dos segredos quando a API
+permite, documento de token presente, e nenhum valor de chave escrito nos
+programas. Sem permissao para listar nome e data: quarentena declarada,
+nunca ok silencioso. Chave com validade nao provada continua declarada.
+
+TOP 30 limite do GitHub: cota da API restante pelo endpoint que nao gasta
+cota, tamanho do repositorio central abaixo de 1 GB, e builds do Pages
+fechando. Cota baixa e erro antes de virar bloqueio; ritmo devagar de
+Paulo nao se acelera por causa deste Auditor.
+
+TOP 31 programa velho sem uso: workflow com agendamento e sem rodada no
+prazo e erro; workflow manual antigo e programa sem referencia sao
+quarentena nomeada para decisao, nunca apagados pelo Auditor, porque
+apagar o que pode afetar o que funciona e proibido. Programa citado por
+workflow e sumido do repo e erro real.
+
+TOP 32 SEO, sitemap, feed e OAI: sitemap, feed Atom, OAI e robots
+abrindo no endereco onde existem, robots apontando o sitemap certo, e
+link de sitemap, feed ou OAI dentro de pagina publicada resolvendo sem
+404. Achado da analise de 09:22: a stats da fly aponta feed.xml, oai.xml
+e sitemap.xml relativos a fly, que dao 404; os arquivos existem na
+central dragonfly. Isso e erro real para relatar e corrigir na origem do
+link, nao no arquivo.
+
+TOP 33 rodape e perfis perenes: rodape da stats e da HD com ORCID, Lattes
+e Matematico 10 no GitHub Pages, sem rede social e sem endereco pago no
+rodape. Link de rodape quebrado e erro real.
+
+TOP 34 home unica e pagina padrao unica: home da fly e uma so, com aviso
+no codigo para IA nao criar outra; gerador da pagina do paper e um so,
+com aviso de pagina padrao unica; modelo antigo arquivado nao volta a
+gerar pagina. Duas homes ou dois geradores ativos e erro real.
+
+## 22. Melhoria recursiva do planejamento nivel administrador
+
+Rodada 1, furos achados e corrigidos no planejamento: conferir cache
+buscando o endereco Cloudflare gastaria a cota que Paulo mandou proteger,
+corrigido para ler _headers no GitHub e so pagina github.io; listar
+segredo em rodada do GitHub pode nao ter permissao, corrigido para
+quarentena declarada em vez de erro ou ok falso; titulo repetido no
+conjunto inteiro exigiria baixar todos os shards a cada rodada, corrigido
+para slug no mapa inteiro mais titulo na amostra declarada; programa sem
+referencia pode ser ferramenta manual legitima, corrigido para quarentena
+nomeada e nunca apagar; equilibrio sem teto viraria opiniao, corrigido
+com razao maior sobre menor e teto declarado; documentacao conferindo a
+si mesma pode passar velha se o numero esperado nao subir junto, corrigido
+amarrando o numero esperado a lista do proprio programa.
+
+Rodada 2, verificacao: cada TOP novo tem 3 conferencias, bom passa e ruim
+barra em teste, sem prova vira quarentena, Auditor 20 vigia ate 34 e roda
+por ultimo, TOP 20 corretor continua antes do vigia, nenhum endereco
+Cloudflare chamavel no codigo, producao sem parar, padrao, home e PORTO
+SEGURO intactos. Nenhum furo novo encontrado nesta rodada.
+
+Resultado: erros conhecidos do planejamento: zero. Significado exato:
+zero furo conhecido depois das rodadas acima, nao risco zero. Erro real
+achado na analise e relatado sem esconder: link feed, OAI e sitemap da
+stats da fly dando 404, e rodada vermelha antiga do verificador TOP 3.
+
+Quem fez: andradepsageral2@gmail.com.
+
+## 23. Todos os Auditores no documento e indice do codigo, 2026-12-27 09:28 America/Sao_Paulo
+
+Ordem de Paulo: todos os Auditores neste documento, melhoria recursiva de
+estrutura e logica, e no inicio do codigo um indice do Auditor para as IAs
+saberem o que cada parte faz, com resumo e detalhamento de cada parte.
+
+Indice no inicio de program/auditoria_top.py, em 10 partes: 1 cabecalho e
+constantes, 2 leitura somente, 3 coletores compartilhados, 4 Auditor 1 a
+18, 5 Auditor 19 e TOP 20 corretor, 6 Auditor 20 vigia, 7 Auditor 21 a
+23, 8 Auditor 24 a 34 nivel administrador, 9 motor com baseline e
+relatorio, 10 prova com self-test e main. Quem mexer mantem indice,
+documento, README e organograma juntos. Numero novo entra no fim da
+lista, nunca trocar numero existente.
+
+Lista completa, Auditor N confere TOP N com 3 conferencias proprias,
+Auditor 20 vigia todos e roda por ultimo, TOP 20 e corretor dedicado:
+
+1 escreve e posta. 2 gerador da pagina do paper. 3 verificador de pagina.
+4 resolvedor de identificador. 5 indexador central. 6 vigia do
+compilador. 7 vigia da fila e reprovados. 8 backup de identificadores.
+9 volume de 1 GB. 10 fila de envio na maquina da IA, dependente declarado.
+11 Worker de envio, dependente declarado, sem chamada Cloudflare.
+12 publicador GitHub. 13 compilador PDF e LaTeX. 14 sincronizador
+central. 15 pagina central fly. 16 busca pelo codigo. 17 verificador de
+qualidade. 18 corretor automatico de pagina, reenvio desativado.
+19 arquivos do paper. 20 auditor dos Auditores. 21 paginas dos papers,
+10 nucleos de fora. 22 estatisticas e HD. 23 pasta dos codigos
+identificador. 24 fila de entrada. 25 documentacao README e organograma.
+26 cache e endereco Cloudflare, sem gastar cota de 100 mil. 27 temas
+repetidos. 28 equilibrio das disciplinas. 29 chave vencendo, sem valor.
+30 limite do GitHub. 31 programa velho sem uso, sem apagar sozinho.
+32 SEO, sitemap, feed e OAI. 33 rodape ORCID e Lattes perene. 34 home
+unica e pagina padrao unica.
+
+Melhoria recursiva de estrutura e logica, rodada 1: coletor compartilhado
+nao decide, veredito puro decide, para teste nos dois sentidos sem rede;
+leitura com cache para a mesma entrada dar o mesmo veredito; corretor
+antes do vigia para o vigia conferir o resultado final; numero esperado
+da documentacao amarrado a lista do programa, documento velho nao passa;
+falta de leitura vira quarentena, nunca erro nem ok silencioso, corrigido
+no cache onde leitura transitória virava erro; shards do indice sao lista,
+nao numero, corrigido na contagem de temas; rodape conferido so no rodape,
+dominio pago no JSON-LD da stats fica achado separado relatado, sem
+alarme falso no rodape.
+
+Rodada 2, verificacao: indice bate com as funcoes do codigo parte por
+parte, lista 1 a 34 sem buraco e sem repeticao, cada Auditor entrega 3
+vereditos, Auditor 20 vigia 1 a 34 menos ele mesmo, self-test bom passa e
+ruim barra em cada veredito novo, nenhuma chamada Cloudflare no codigo.
+Nenhum furo novo encontrado nesta rodada. Erros conhecidos de estrutura e
+logica: zero, no significado exato de zero furo conhecido depois das
+rodadas, nao risco zero.
+
+Quem fez: andradepsageral2@gmail.com.
+
+## 24. Indice profundo no inicio do codigo, 2026-12-27 09:30 America/Sao_Paulo
+
+Ordem de Paulo: analise profunda de tudo que precisa no indice no inicio
+do codigo do Auditor, e depois TOP a TOP com linha, entrada, saida, quem
+chama, erro que pega, teste, dependencia, proibicao Cloudflare e cota, e
+volta atras.
+
+Feito no inicio de program/auditoria_top.py: proibicao geral e volta
+atras geral, partes 1 a 10, quem chama geral pelo workflow a cada 6 horas,
+e cada TOP 1 a 34 mais o corretor TOP 20 com linha exata da funcao,
+entrada, saida com os nomes das 3 conferencias, quem chama, erro que
+pega, teste, dependencia, proibicao de chamar Cloudflare com cota de 100
+mil e volta atras sem apagar relatorio. Linha do indice conferida contra
+a linha real da funcao, sem diferenca. Melhoria recursiva: indice gerado
+a partir das funcoes reais do codigo, nao de memoria, para nao apodrecer;
+se funcao mudar de linha, indice se regenera e confere de novo.
+
+Quem fez: andradepsageral2@gmail.com.

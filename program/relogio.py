@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 15:52 America/Sao_Paulo)
+# AUX 120 | dragonfly/program/relogio.py | relogio unico todo projeto | estado: usado
+# Resumo: unico relogio do projeto, Cloudflare principal timeapi.io reserva, divergencia alerta
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/relogio.py#P01-agora | parte agora | entrada: fonte internet | saida: timestamp fonte divergencia | quem chama: todo programa pagina workflow que precisa data hora
+#   erro que pega: cron GitHub nao disparar, relogio maquina ou navegador errado, divergencia de fonte
+#   teste: bom fontes batem passa, ruim divergencia grande alerta, principal caindo usa reserva
+#   dependencia: Cloudflare trace e timeapi.io | proibicao: nao chamar Cloudflare Worker vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, cron GitHub continua reserva, producao sem parar
+# INDICE-MARCA dragonfly/program/relogio.py#P02-vigia | parte vigia | entrada: generated_at fila diagnostico | saida: disparar sim nao | quem chama: vigia central 1 minuto
+# INDICE-MARCA dragonfly/program/relogio.py#P03-formatar-vencendo | parte formatar vencendo | entrada: timestamp prazo | saida: PT EN bissexto vencendo | quem chama: agenda lixeira reset retry quarentena expiracao certificado
+# INDICE-MARCAS-FIM
 """Relogio unico Dragonfly (Paulo/central 2026-12-27). Todo projeto chama este,
 nenhum relogio proprio. Fonte principal renomada: Cloudflare (ts do trace).
 Reserva renomada: timeapi.io. Compara as duas; divergencia >120s = alerta,

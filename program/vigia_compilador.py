@@ -1,4 +1,23 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/vigia_compilador.py | TOP 6 vigia do compilador | Auditor confere pelo TOP
+# Resumo: vigia rodada de publicacao e avisa erro exato.
+# Partes e funcoes, linha exata:
+#   get linha 0051
+#   central_paused linha 0057
+#   queue_size linha 0065
+#   last_publish linha 0073
+#   main linha 0081
+# Entrada: rodadas GitHub.
+# Saida: aviso de erro ou silencio.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Vigia do compilador Dragonfly.
 
 Descricao detalhada (para nao ter erro):

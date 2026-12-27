@@ -1,4 +1,22 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/dispatch_gate.py | TOP 14 trava anti-rajada | Auditor confere pelo TOP
+# Resumo: trava sincronizacao para nao disparar em rajada.
+# Partes e funcoes, linha exata:
+#   parse_time linha 0046
+#   decide linha 0050
+#   api linha 0062
+#   main linha 0081
+# Entrada: pedido de sincronizacao.
+# Saida: libera ou segura disparo.
+# Quem chama: publish-articles.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Trava anti-rajada de dispatch (Paulo, 2026-12-25).
 
 Antes de chamar sync-central/sync-data, olha as rodadas recentes do

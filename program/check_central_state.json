@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24119,
+  "catalog_total": 24122,
   "checked_total": 23983,
-  "failed": 23384,
-  "passed": 599,
-  "remaining_never_checked": 136,
-  "updated_at": "2026-12-27T17:31:35Z"
+  "failed": 23359,
+  "passed": 624,
+  "remaining_never_checked": 139,
+  "updated_at": "2026-12-27T17:37:49Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -10537,15 +10537,12 @@
   },
   "airport-multi-faith-prayer-room-threshold-neutrality-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "6f0df44e8b189016",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Behind the plain door: threshold neutrality in the airport multi-faith prayer room"
   },
   "airport-restroom-english-word-under-pictogram-sign-audit": {
@@ -12645,15 +12642,12 @@
   },
   "alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography/"
-   ],
+   "errors": [],
    "fingerprint": "bfff71a54fca43f2",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the channel leaves: alluvial fan avulsion, nodal points and slope advantage hazard"
   },
   "alluvial-fans-debris-cones-and-road-culverts-at-a-desert-range-front": {
@@ -34341,15 +34335,12 @@
   },
   "bell-numbers-set-partitions-census-hundred-ratios-congruences": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bell-numbers-set-partitions-census-hundred-ratios-congruences/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bell-numbers-set-partitions-census-hundred-ratios-congruences/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bell-numbers-set-partitions-census-hundred-ratios-congruences/"
-   ],
+   "errors": [],
    "fingerprint": "9861842e3a33ac61",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bell numbers to one hundred: growth, ratios, block concentration and congruences"
   },
   "bell-ringers-teach-teenagers-rope-patterns-for-feast-days-from-handwritten-notebooks": {
@@ -43350,15 +43341,12 @@
   },
   "bpe-merge-count-vocabulary-size-sequence-length-embedding-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bpe-merge-count-vocabulary-size-sequence-length-embedding-cost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bpe-merge-count-vocabulary-size-sequence-length-embedding-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bpe-merge-count-vocabulary-size-sequence-length-embedding-cost/"
-   ],
+   "errors": [],
    "fingerprint": "2525e4264d2d1e83",
    "published_at": "2026-12-26T19:35:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Merges buy shorter sequences: byte-pair encoding vocabulary size and embedding cost"
   },
   "br-364-from-cuiaba-to-porto-velho-paving-migration-and-rondonia-frontiers": {
@@ -43675,15 +43663,12 @@
   },
   "braille-six-dot-cell-tactile-reading-literacy-displays": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/braille-six-dot-cell-tactile-reading-literacy-displays/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/braille-six-dot-cell-tactile-reading-literacy-displays/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/braille-six-dot-cell-tactile-reading-literacy-displays/"
-   ],
+   "errors": [],
    "fingerprint": "95f0584670e1262c",
    "published_at": "2026-12-26T19:37:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Six dots for literacy: the Braille cell, tactile reading, hand movement and refreshable displays"
   },
   "brain-computer-interface-consent-thought-privacy": {
@@ -68268,15 +68253,12 @@
   },
   "coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm/"
-   ],
+   "errors": [],
    "fingerprint": "1b8cc5f594f047d5",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spent coffee grounds activated carbon for methylene blue adsorption from water: isotherms, pores and regeneration"
   },
   "coffee-harvest-unregistered-workers-specialty-europe-geography-review": {
@@ -95183,15 +95165,12 @@
   },
   "drainage-divide-migration-chi-contrast-river-capture-timescale-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/"
-   ],
+   "errors": [],
    "fingerprint": "02f4ad1733bb9603",
    "published_at": "2026-12-26T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Divides that walk: chi contrast, drainage divide migration and river capture timescale"
   },
   "drainage-pipe-fall-gradient-bathroom-waste": {
@@ -122094,15 +122073,12 @@
   },
   "fragments-shored-against-ruin-eliot-waste-land-recurrence": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/fragments-shored-against-ruin-eliot-waste-land-recurrence/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/fragments-shored-against-ruin-eliot-waste-land-recurrence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/fragments-shored-against-ruin-eliot-waste-land-recurrence/"
-   ],
+   "errors": [],
    "fingerprint": "654b34ca9269460a",
    "published_at": "2026-12-26T19:37:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fragments shored against ruin: recurrence and adjacency in The Waste Land"
   },
   "fragrance-aldehydes-oxidising-on-skin-into-sensitising-haptens": {
@@ -127546,15 +127522,12 @@
   },
   "generic-you-versus-one-english-norms-resonance-distance-pronoun-choice": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/"
-   ],
+   "errors": [],
    "fingerprint": "2655f04a00fad529",
    "published_at": "2026-12-26T19:25:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Generic you versus one in English: norms, resonance and distance"
   },
   "generosity-giving-wealth-need-and-community": {
@@ -135939,15 +135912,12 @@
   },
   "guernica-bombing-condor-legion-picasso-memory-1937": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/guernica-bombing-condor-legion-picasso-memory-1937/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/guernica-bombing-condor-legion-picasso-memory-1937/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/guernica-bombing-condor-legion-picasso-memory-1937/"
-   ],
+   "errors": [],
    "fingerprint": "c30f439776ee07b1",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ruins, denial and an icon: the bombing of Guernica, Picasso and memory, 1937 to the present"
   },
   "guerra-queijo-and-cinquenta-in-a-dictation-and-the-two-jobs-of-letter-u": {
@@ -149717,15 +149687,12 @@
   },
   "in-case-versus-if-precaution-conditional-english-grammar": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/in-case-versus-if-precaution-conditional-english-grammar/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/in-case-versus-if-precaution-conditional-english-grammar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/in-case-versus-if-precaution-conditional-english-grammar/"
-   ],
+   "errors": [],
    "fingerprint": "d71f051312ca2c9d",
    "published_at": "2026-12-26T19:35:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "In case and if: precaution, contingency and the timing of action in English"
   },
   "in-game-codex-lore-archives-discovery-reading-design": {
@@ -151450,15 +151417,12 @@
   },
   "inka-khipu-accounting-census-tribute-storehouse-taxation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/"
-   ],
+   "errors": [],
    "fingerprint": "d1c5a46dd313e630",
    "published_at": "2026-12-26T19:25:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting without letters: Inka khipu accounting, census, storehouses and taxation"
   },
   "inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging": {
@@ -183113,15 +183077,12 @@
   },
   "microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/"
-   ],
+   "errors": [],
    "fingerprint": "ea2da7fd1a14c354",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A harpoon fired from a spore: microsporidian polar tube ejection, host cell invasion and reductive evolution"
   },
   "microtubule-dynamic-instability-catastrophe-rescue": {
@@ -187190,15 +187151,12 @@
   },
   "morse-code-timing-rhythm-assistive-communication-emergency-signalling": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/morse-code-timing-rhythm-assistive-communication-emergency-signalling/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/morse-code-timing-rhythm-assistive-communication-emergency-signalling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/morse-code-timing-rhythm-assistive-communication-emergency-signalling/"
-   ],
+   "errors": [],
    "fingerprint": "77a3dd4d52465353",
    "published_at": "2026-12-26T19:37:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dots, dashes and disciplined silence: Morse code timing, rhythm, assistive communication and emergency signalling"
   },
   "morse-lemma-and-critical-points-on-smooth-manifolds": {
@@ -191205,15 +191163,12 @@
   },
   "narcissistic-numbers-digit-multiset-census-ten-digits": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/narcissistic-numbers-digit-multiset-census-ten-digits/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/narcissistic-numbers-digit-multiset-census-ten-digits/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/narcissistic-numbers-digit-multiset-census-ten-digits/"
-   ],
+   "errors": [],
    "fingerprint": "7e69d4ce74295799",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Narcissistic numbers by digit multisets: an exact census to ten digits"
   },
   "narration-and-narrative-voice-in-literature": {
@@ -192991,15 +192946,12 @@
   },
   "nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation/"
-   ],
+   "errors": [],
    "fingerprint": "41d7f9a459f65188",
    "published_at": "2026-12-26T19:35:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One string, exponentially many parses: nested quantifiers and catastrophic backtracking"
   },
   "nesterov-acceleration-and-momentum-schedules-under-smooth-convex-objectives": {
@@ -199721,15 +199673,12 @@
   },
   "one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/"
-   ],
+   "errors": [],
    "fingerprint": "27bc9665f61ee0b0",
    "published_at": "2026-12-26T19:26:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One-dimensional Wasserstein distance: empirical convergence constants and exact quantile benchmarks"
   },
   "one-handed-phone-use-on-a-crowded-bus-and-the-thumb-that-cannot-reach-the-top-corner": {
@@ -238955,15 +238904,12 @@
   },
   "ricart-agrawala-mutual-exclusion-message-cost-failure-regimes": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ricart-agrawala-mutual-exclusion-message-cost-failure-regimes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/ricart-agrawala-mutual-exclusion-message-cost-failure-regimes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/ricart-agrawala-mutual-exclusion-message-cost-failure-regimes/"
-   ],
+   "errors": [],
    "fingerprint": "4536210d6c049f0b",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ricart-Agrawala mutual exclusion: message cost, fairness, and failure regimes"
   },
   "ricci-evolution-and-neck-pinching-on-curved-surfaces": {
@@ -257040,15 +256986,12 @@
   },
   "ship-of-theseus-gradual-replacement-material-constitution-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "53db3d479625db9b",
    "published_at": "2026-12-26T19:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Ship of Theseus: gradual replacement, material constitution, and persistence"
   },
   "ship-sonar-ocean-floor-pulses": {
@@ -262155,15 +262098,12 @@
   },
   "so-que-expectation-denial-adversative-brazilian-portuguese-conversation": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/so-que-expectation-denial-adversative-brazilian-portuguese-conversation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/so-que-expectation-denial-adversative-brazilian-portuguese-conversation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/so-que-expectation-denial-adversative-brazilian-portuguese-conversation/"
-   ],
+   "errors": [],
    "fingerprint": "980b7d44126afc90",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Só que in Brazilian Portuguese conversation: expectation denial beyond simple contrast"
   },
   "soaking-dried-chickpeas-overnight-before-simmering-a-curry": {
@@ -267500,15 +267440,12 @@
   },
   "split-radix-fft-operation-count-cache-vectorisation-regimes": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/split-radix-fft-operation-count-cache-vectorisation-regimes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/split-radix-fft-operation-count-cache-vectorisation-regimes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/split-radix-fft-operation-count-cache-vectorisation-regimes/"
-   ],
+   "errors": [],
    "fingerprint": "197922a73745aeca",
    "published_at": "2026-12-26T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Split-radix FFT savings: when fewer operations become faster transforms"
   },
   "splitter-balancer-even-distribution-factory-automation-game-design": {
@@ -284946,15 +284883,12 @@
   },
   "thue-morse-prefix-census-balance-runs-blocks-shifts": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/thue-morse-prefix-census-balance-runs-blocks-shifts/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/thue-morse-prefix-census-balance-runs-blocks-shifts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/thue-morse-prefix-census-balance-runs-blocks-shifts/"
-   ],
+   "errors": [],
    "fingerprint": "065ceb2fbc53857b",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thue-Morse prefix census: balance, runs, blocks and shift agreement to 2^20 terms"
   },
   "thunder-rumble-duration-and-sound-refraction-in-storm-air": {
@@ -286777,15 +286711,12 @@
   },
   "todes-elu-neutral-e-agreement-cascade-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/todes-elu-neutral-e-agreement-cascade-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/todes-elu-neutral-e-agreement-cascade-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/todes-elu-neutral-e-agreement-cascade-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "e8c415501c4d9f2d",
    "published_at": "2026-12-26T19:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Todes and elu in Brazilian Portuguese: the neutral -e and its agreement cascade"
   },
   "tokamak-disruption-shattered-pellet-assimilation-and-runaway-seed-suppression": {
@@ -289821,15 +289752,12 @@
   },
   "travertine-barrage-growth-pool-step-morphology-karst-river-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/"
-   ],
+   "errors": [],
    "fingerprint": "eb19720760dc3573",
    "published_at": "2026-12-26T19:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dams built by water itself: travertine barrage growth and pool-step morphology in karst rivers"
   },
   "travertine-tufa-springs-landscape-building": {
@@ -295500,15 +295428,12 @@
   },
   "used-to-versus-would-discontinued-habit-past-state-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/used-to-versus-would-discontinued-habit-past-state-english/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:37:49Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/used-to-versus-would-discontinued-habit-past-state-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/used-to-versus-would-discontinued-habit-past-state-english/"
-   ],
+   "errors": [],
    "fingerprint": "12053e62477e62f0",
    "published_at": "2026-12-26T19:35:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Used to and would: discontinued habits, past states and narrative routine in English"
   },
   "user-generated-content-platforms-and-moderation-level-sharing-reporting-and-creator-payouts": {

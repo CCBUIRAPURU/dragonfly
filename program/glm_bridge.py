@@ -1,4 +1,33 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/glm_bridge.py | TOP 31 programa velho | Auditor confere pelo TOP
+# Resumo: ponte GLM antiga, pausada, nao usar nos papers.
+# Partes e funcoes, linha exata:
+#   ensure_dirs linha 0073
+#   extract_json linha 0077
+#   normalize linha 0096
+#   target_root linha 0107
+#   ledger_load linha 0116
+#   ledger_save linha 0120
+#   fix_prompt linha 0123
+#   process_article linha 0129
+#   _push_allowed linha 0167
+#   publish_roots linha 0175
+#   process_inbox linha 0225
+#   build_prompt linha 0258
+#   glm_api linha 0301
+#   produce linha 0320
+#   main linha 0348
+# Entrada: mensagens GLM.
+# Saida: resposta GLM.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly GLM bridge: GLM produces, the line does everything else.
 
 No Muse in the loop, no rework, no paid API. Two ways in, same gates:

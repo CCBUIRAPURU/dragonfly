@@ -11,13 +11,14 @@
 # INDICE-MARCAS-FIM
 # Patch para auditoria_top.py: erro real repetido ganha idade, prazo e escalacao
 # Inserir a funcao e chamar no gravar() com o estado anterior de erros.
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 from datetime import datetime, timezone
 PRAZO_HORAS=48
 # INDICE-MARCA dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos
 def anotar_repetidos(erros, estado, agora=None):
     """erros: lista (top, regra, prova). estado: dict chave -> primeira vez ISO.
     Devolve linhas de relatorio; erro repetido nao some, volta com idade."""
-    agora=agora or datetime.now(timezone.utc)
+    agora=agora or relogio.agora_dt()
     linhas=[]
     for top, regra, prova in erros:
         chave=f"{top}/{regra}"

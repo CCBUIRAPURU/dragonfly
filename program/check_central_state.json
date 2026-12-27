@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24231,
+  "catalog_total": 24234,
   "checked_total": 23983,
-  "failed": 22839,
-  "passed": 1144,
-  "remaining_never_checked": 248,
-  "updated_at": "2026-12-27T21:42:03Z"
+  "failed": 22815,
+  "passed": 1168,
+  "remaining_never_checked": 251,
+  "updated_at": "2026-12-27T21:50:39Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T21:42:03Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -19207,15 +19207,12 @@
   },
   "apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores/"
-   ],
+   "errors": [],
    "fingerprint": "e8bbeb34998e4eda",
    "published_at": "2026-12-26T14:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Apollo guidance computer memory was woven by hand into rope cores"
   },
   "apollonian-circle-packing-curvature-residues-ten-generations-census": {
@@ -20963,15 +20960,12 @@
   },
   "archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field/"
-   ],
+   "errors": [],
    "fingerprint": "da48b3296692b25f",
    "published_at": "2026-12-26T15:03:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Archery coach calls English scoring terms across a windy tournament field"
   },
   "archery-range-scorecards-and-the-end-by-end-language-of-arrows-and-golds": {
@@ -49582,15 +49576,12 @@
   },
   "calendar-reminder-snoozing-postpones-meetings-until-people-forget-them": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/calendar-reminder-snoozing-postpones-meetings-until-people-forget-them/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/calendar-reminder-snoozing-postpones-meetings-until-people-forget-them/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/calendar-reminder-snoozing-postpones-meetings-until-people-forget-them/"
-   ],
+   "errors": [],
    "fingerprint": "037c886d38e80bb2",
    "published_at": "2026-12-26T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calendar reminder snoozing postpones meetings until people forget them"
   },
   "calf-muscle-pump-and-venous-valves-returning-blood-against-gravity": {
@@ -50758,15 +50749,12 @@
   },
   "canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages/"
-   ],
+   "errors": [],
    "fingerprint": "fbe03d7b194a562b",
    "published_at": "2026-12-26T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Canal lock game saving reservoir water with side ponds between narrowboat passages"
   },
   "canal-lock-gates-and-the-english-exchanged-with-a-lock-keeper-in-summer": {
@@ -61819,15 +61807,12 @@
   },
   "chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica/"
-   ],
+   "errors": [],
    "fingerprint": "6e54dd1f4699c2e5",
    "published_at": "2026-12-26T14:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chlorine radicals from CFC gases destroy ozone molecules above Antarctica"
   },
   "chlorine-smell-fading-from-a-swimming-pool-after-a-sunny-afternoon": {
@@ -77425,15 +77410,12 @@
   },
   "coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events/"
-   ],
+   "errors": [],
    "fingerprint": "e167a54f99e1b96e",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coral polyps expelling algae during marine heatwave bleaching events"
   },
   "coral-reef-bleaching-coastal-livelihoods": {
@@ -79152,15 +79134,12 @@
   },
   "counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/"
-   ],
+   "errors": [],
    "fingerprint": "e9380cf20fa58706",
    "published_at": "2026-12-26T14:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting handshakes and diagonals through combinations in a classroom circle"
   },
   "counting-mango-crates-rows-bruised-fruit-hidden-underneath": {
@@ -88159,15 +88138,12 @@
   },
   "dental-receptionist-explains-english-appointment-reminders-to-nervous-patients": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/dental-receptionist-explains-english-appointment-reminders-to-nervous-patients/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/dental-receptionist-explains-english-appointment-reminders-to-nervous-patients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/dental-receptionist-explains-english-appointment-reminders-to-nervous-patients/"
-   ],
+   "errors": [],
    "fingerprint": "d7f2541e9c3bee3f",
    "published_at": "2026-12-26T14:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dental receptionist explains English appointment reminders to nervous patients"
   },
   "dental-treatment-plan-orcamento-portuguese": {
@@ -96526,15 +96502,12 @@
   },
   "duplicate-photograph-detectors-free-storage-without-deleting-family-memories": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-photograph-detectors-free-storage-without-deleting-family-memories/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-photograph-detectors-free-storage-without-deleting-family-memories/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-photograph-detectors-free-storage-without-deleting-family-memories/"
-   ],
+   "errors": [],
    "fingerprint": "86d05ef2e3fe3ee1",
    "published_at": "2026-12-26T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Duplicate photograph detectors free storage without deleting family memories"
   },
   "durand-line-1893-afghanistan-british-india-tribal-frontier": {
@@ -116453,15 +116426,12 @@
   },
   "firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators/"
-   ],
+   "errors": [],
    "fingerprint": "f639589d90917806",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Firefly larvae glowing in leaf litter to warn hungry predators"
   },
   "firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral": {
@@ -129258,15 +129228,12 @@
   },
   "glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat/"
-   ],
+   "errors": [],
    "fingerprint": "5ff9c9679b82adac",
    "published_at": "2026-12-26T14:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glacier forefield plants colonising bare moraine after ice retreat"
   },
   "glacier-guides-rope-tourists-across-crevasses-before-meltwater-bridges-collapse-game": {
@@ -130139,15 +130106,12 @@
   },
   "glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids/"
-   ],
+   "errors": [],
    "fingerprint": "8d064fff21ce3267",
    "published_at": "2026-12-26T14:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glyphosate blocks the shikimate pathway that plants need for amino acids"
   },
   "gmres-residual-minimization-over-restarted-krylov-subspaces": {
@@ -132610,15 +132574,12 @@
   },
   "graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity/"
-   ],
+   "errors": [],
    "fingerprint": "561f79d389543edd",
    "published_at": "2026-12-26T14:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Graphene flakes peeled from graphite with sticky tape conduct electricity"
   },
   "graphene-oxide-membrane-swelling-in-humid-gas-separation": {
@@ -141356,15 +141317,12 @@
   },
   "hibernating-marmots-dropping-body-temperature-near-freezing-point": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hibernating-marmots-dropping-body-temperature-near-freezing-point/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hibernating-marmots-dropping-body-temperature-near-freezing-point/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hibernating-marmots-dropping-body-temperature-near-freezing-point/"
-   ],
+   "errors": [],
    "fingerprint": "bfc842bd580fdc4b",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hibernating marmots dropping body temperature near freezing point"
   },
   "hibernation-arousal-energetics-ground-squirrels": {
@@ -167133,15 +167091,12 @@
   },
   "lighthouse-keeper-game-sweeping-rotating-beams-through-fog-banks-for-fishing-boats": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/lighthouse-keeper-game-sweeping-rotating-beams-through-fog-banks-for-fishing-boats/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/lighthouse-keeper-game-sweeping-rotating-beams-through-fog-banks-for-fishing-boats/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/lighthouse-keeper-game-sweeping-rotating-beams-through-fog-banks-for-fishing-boats/"
-   ],
+   "errors": [],
    "fingerprint": "a390bb8e4eefcea6",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lighthouse keeper game sweeping rotating beams through fog banks for fishing boats"
   },
   "lighthouse-keeper-logbooks-and-lamp-oil-stores-on-the-cape-coast": {
@@ -194068,15 +194023,12 @@
   },
   "night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland/"
-   ],
+   "errors": [],
    "fingerprint": "2331dd5f2e65759f",
    "published_at": "2026-12-26T14:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night train corridors linking shrinking industrial towns across a borderland"
   },
   "night-watchman-seed-bank-reads-drought-diaries-farmers-before-planting": {
@@ -201176,15 +201128,12 @@
   },
   "organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides/"
-   ],
+   "errors": [],
    "fingerprint": "55bcdda635d850c8",
    "published_at": "2026-12-26T14:58:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Organ tuner names English pipe ranks while apprentices hold tuning slides"
   },
   "organic-photovoltaic-charge-extraction-delay-under-pulsed-illumination": {
@@ -202875,15 +202824,12 @@
   },
   "oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/"
-   ],
+   "errors": [],
    "fingerprint": "afa5ef52d2752c26",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oyster reef restoration rebuilding shorelines in a subsiding delta bay"
   },
   "oyster-shell-calcium-bay-carbonate-budget-review": {
@@ -250374,15 +250320,12 @@
   },
   "search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers/"
-   ],
+   "errors": [],
    "fingerprint": "ef5ec41eff898541",
    "published_at": "2026-12-26T15:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Search autocomplete suggestions steer unfinished questions toward popular answers"
   },
   "search-engine-ranking-links-pagerank-review": {
@@ -255439,15 +255382,12 @@
   },
   "sheepdog-trial-game-whistling-collies-around-gates-and-pens": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sheepdog-trial-game-whistling-collies-around-gates-and-pens/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sheepdog-trial-game-whistling-collies-around-gates-and-pens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sheepdog-trial-game-whistling-collies-around-gates-and-pens/"
-   ],
+   "errors": [],
    "fingerprint": "7a8159d184413c5b",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sheepdog trial game whistling collies around gates and pens"
   },
   "shelf-edge-price-disputes-english-till-overrides-date-checks-queue-care": {
@@ -276188,15 +276128,12 @@
   },
   "tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud/"
-   ],
+   "errors": [],
    "fingerprint": "9e99b998e2b9ba63",
    "published_at": "2026-12-26T14:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tailor measures wedding suits while explaining English fabric terms aloud"
   },
   "tailor-sews-quotations-inside-school-uniforms-students-choose-lines": {
@@ -280316,15 +280253,12 @@
   },
   "thalidomide-mirror-image-molecules-interconvert-inside-the-human-body": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thalidomide-mirror-image-molecules-interconvert-inside-the-human-body/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/thalidomide-mirror-image-molecules-interconvert-inside-the-human-body/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/thalidomide-mirror-image-molecules-interconvert-inside-the-human-body/"
-   ],
+   "errors": [],
    "fingerprint": "d7f98544d8d61117",
    "published_at": "2026-12-26T14:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thalidomide mirror image molecules interconvert inside the human body"
   },
   "thallium-adsorption-on-manganese-oxide-coated-media-in-drinking-water-treatment": {
@@ -301143,15 +301077,12 @@
   },
   "weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin/"
-   ],
+   "errors": [],
    "fingerprint": "030fb02fef9e5e62",
    "published_at": "2026-12-26T14:53:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weather observer dictates English cloud descriptions for a school radio bulletin"
   },
   "weather-observers-english-synoptic-logs-cloud-codes-instrument-faults": {
@@ -306718,15 +306649,12 @@
   },
   "yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:50:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas/"
-   ],
+   "errors": [],
    "fingerprint": "f8e98d94aabc1791",
    "published_at": "2026-12-26T14:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Yeast cells fermenting dough and inflating gluten bubbles with gas"
   },
   "yeast-flocculation-sedimentation-brewing-selection": {

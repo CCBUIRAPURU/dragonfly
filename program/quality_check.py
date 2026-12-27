@@ -50,6 +50,12 @@
 #   teste: bom passa ruim barra e amostra real recontada, nada excluir em massa
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P06-writing-score | parte writing_score | linha 0242
+#   entrada: paper JSON | saida: nota escrita 0-100 faixa penalidades contagens, separada das referencias | quem chama: quality_report TOP 17
+#   erro que pega: frase sem sentido, gramatica quebrada, repeticao molde, deriva, vagueza, estrutura
+#   teste: --teste-escrita bom passa ruim barra; todos 24142 pontuados 2026-12-27
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 # INDICE-MARCAS-FIM
 """Dragonfly content-quality checker (separate program).
 
@@ -72,7 +78,7 @@ scientific correctness like a human reviewer.
 Usage: python3 program/quality_check.py article.json [--json]
 Exit 0 = approved (>= MIN_SCORE), 1 = barred.
 """
-import json, sys, re
+import json, sys, re, collections
 from common import (CFG, word_count, norm, sentences as _sentences,
                     shingles as _shingles, sim as _sim,
                     cited_numbers as _cited, expected_sections as _expected,
@@ -238,6 +244,93 @@ def reference_topic_counts(a):
             "generic_repeated": generic,
             "offtopic": [i for i in range(1, len(refs) + 1) if i not in counted],
             "topic_words": topic}
+
+
+# INDICE-MARCA dragonfly/program/quality_check.py#P06-writing-score
+# Nota de escrita separada das referencias (Paulo 2026-12-27 17:15).
+# Documento recursivo primeiro, codigo depois, amostra 70, todos
+# 24.142 pontuados: boa 16.249, mista 7.819, ruim 74. Faixas boa
+# 75-100, mista 55-74, ruim 0-54. Nota separada: nao mistura com
+# referencia, nao exclui publicado sozinha; no portao de paper novo
+# faixa ruim volta para correcao com motivo. Deterministico, sem rede.
+_W_STOP=set("the a an and or of to in for on with as by is are be been being this that these those it its from at into over under between within without about after before during each other more most such than then when where which who whom what how why can could should would may might must not no yes also however therefore thus hence one two first second".split())
+_W_LEGIT={"had","that","is","was","very","long","ha","no","so"}
+_W_NONSENSE=re.compile(r"\((?:while|where|alongside|see also|with)\b[^)]{0,140}?\b(?:logged|recorded|monitored|checks?|alongside)\b[^)]*\)|\([^)]{0,140}?\b(?:were|was) (?:logged|recorded|monitored)\b[^)]*\)",re.I)
+_W_BROKEN=[re.compile(x,re.I) for x in [r"\bthe the\b",r"\bis a during\b",r"\b(?:is|are|was|were) a (?:during|between|within|without|under|over)\b",r"\(\s*\)",r"\s[,.;:!?]{2,}"]]
+_W_MOLD=["the objective is to explain","this article asks what","rather than inferred from a proxy","subject to the stated boundary conditions","numbers alone cannot settle it","in conclusion, this article has shown","further research is needed","plays a crucial role","in today's world","it is important to note","separates explanation from mere description","hiding in plain sight","evidence can settle","rather than an excuse for vague","where rival accounts begin to strain","the shift itself becomes data","a pattern hiding","for the careful reader","stage by stage","in the laboratory notebook"]
+_W_WORD=re.compile(r"[a-z][a-z'-]{1,}")
+def _w_words(t): return _W_WORD.findall(str(t).lower())
+def _w_content(t): return {w for w in _w_words(t) if len(w)>3 and w not in _W_STOP}
+def _w_sentences(t): return [x.strip() for x in re.split(r"(?<=[.!?])\s+",str(t)) if len(x.strip())>20]
+def writing_score(a):
+    """Nota de escrita 0-100 separada das referencias."""
+    if not isinstance(a,dict): a={}
+    title=str(a.get("title","") or ""); abstract=str(a.get("abstract","") or "")
+    secs=[s for s in a.get("sections",[]) if isinstance(s,dict)] if isinstance(a.get("sections"),list) else []
+    body="\n".join(str(s.get("text","") or "") for s in secs)
+    text=abstract+"\n"+body; ws=_w_words(text); n=max(len(ws),1); per1000=1000.0/n
+    pen={}; counts={}
+    c=len(_W_NONSENSE.findall(text)); counts["frase_sem_sentido"]=c; dens=c*per1000
+    pen["frase_sem_sentido"]=min(45.0,dens*18.0) if c>=3 else min(6.0,dens*6.0)
+    broken=sum(len(x.findall(text)) for x in _W_BROKEN)
+    rep=sum(1 for x,y in zip(ws,ws[1:]) if x==y and x not in _W_LEGIT)
+    holes=len(re.findall(r"[a-z]  +[a-z]",text.lower()))
+    counts.update(gramatica_quebrada=broken,palavra_repetida=rep,buraco_espaco_duplo=holes)
+    pen["gramatica"]=min(20.0,(broken*2.0+max(0,rep-2)*0.7+holes*1.5)*max(per1000,0.15))
+    sh=[tuple(ws[i:i+8]) for i in range(max(0,len(ws)-7))]
+    dup_sh=sum(v-1 for v in collections.Counter(sh).values() if v>1)
+    sents=_w_sentences(body)
+    dup_sent=sum(v-1 for v in collections.Counter(x.lower() for x in sents).values() if v>1)
+    mold=sum(text.lower().count(m) for m in _W_MOLD)
+    counts.update(shingle_repetido=dup_sh,frase_duplicada=dup_sent,molde=mold)
+    pen["repeticao_molde"]=min(35.0,dup_sh*per1000*0.45+dup_sent*2.0+mold*1.2)
+    avg_len=n/max(1,len(_w_sentences(text))); counts["palavras_por_frase"]=round(avg_len,1)
+    pen["frase_longa"]=min(10.0,max(0.0,avg_len-28.0)*0.8)
+    kw=a.get("keywords") if isinstance(a.get("keywords"),list) else []
+    core=_w_content(title+" "+" ".join(k for k in kw if isinstance(k,str))+" "+abstract)
+    def drift(ss):
+        if not ss or not core: return 0.0
+        return sum(1 for sent in ss if not ({t.strip(".,;:!?()[]\"") for t in sent.lower().split()} & core))/len(ss)
+    sec_sents=[_w_sentences(s.get("text","") or "") for s in secs]
+    all_sents=[x for ss in sec_sents for x in ss]
+    d_all=drift(all_sents); d_worst=max([drift(ss) for ss in sec_sents] or [0.0])
+    counts.update(deriva_corpo=round(d_all,3),deriva_pior_secao=round(d_worst,3))
+    pen["deriva"]=min(20.0,max(0.0,d_all-0.35)*28.0+max(0.0,d_worst-0.65)*12.0)
+    nums=len(re.findall(r"\d+(?:[.,]\d+)?",body)); cites=len(re.findall(r"\[\d+\]",body))
+    spec=(nums+cites*2)*per1000
+    counts.update(numeros=nums,citacoes=cites,especificidade_por_mil=round(spec,2))
+    pen["vagueza"]=min(10.0,max(0.0,4.0-spec)*1.6)
+    struct=0.0
+    if len(secs)<4: struct+=4.0
+    aw=len(_w_words(abstract))
+    if aw<80 or aw>350: struct+=2.0
+    concl=str(secs[-1].get("text","") or "") if secs else ""
+    if concl and abstract:
+        ov=len(_w_content(concl)&_w_content(abstract))/max(1,len(_w_content(abstract)))
+        counts["conclusao_sobreposicao_resumo"]=round(ov,3)
+        if ov<0.08: struct+=4.0
+    counts.update(secoes=len(secs),palavras_resumo=aw,palavras_total=n)
+    pen["estrutura"]=min(10.0,struct)
+    total=max(0.0,100.0-sum(pen.values()))
+    return {"nota":round(total,1),"faixa":"boa" if total>=75 else "mista" if total>=55 else "ruim",
+            "penalidades":{k:round(v,1) for k,v in pen.items() if v>0.05},"contagens":counts}
+def _writing_teste():
+    import random, copy
+    rng=random.Random(42); vocab=["w"+chr(97+i//26)+chr(97+i%26)+"x" for i in range(400)]; secs=[]
+    for t in ["Introduction","Method","Results","Discussion","Conclusion"]:
+        sents=[]
+        for j in range(40):
+            sents.append(f"Platform announcement coach passengers {' '.join(rng.sample(vocab,10))} recorded {j+3} observations [1].")
+        secs.append({"title":t,"text":" ".join(sents)})
+    good={"title":"Bus station announcements and delayed coaches","keywords":["announcements","coach","platform"],
+      "abstract":"Passengers miss coaches when announcements hide platform changes inside polite sentences. This study compares wording, repetition and timing across twelve stations with observer counts and recall tests. Results show short announcements with the platform number first reduce missed departures and confusion. The conclusion recommends two repetitions, a written board update and consistent coach naming for passengers at every platform.",
+      "sections":secs}
+    bad=copy.deepcopy(good)
+    bad["sections"][1]["text"]+=" ".join(["The the coach is a during (while kidneys, fumaric and transonic were logged) and classroom classroom repeats."]*30)
+    g,b=writing_score(good),writing_score(bad)
+    print("bom",g); print("ruim",b)
+    assert g["faixa"]=="boa" and b["faixa"]=="ruim" and g["nota"]>b["nota"]+25
+    print("TESTE ESCRITA OK bom passa ruim barra"); return 0
 
 # INDICE-MARCA dragonfly/program/quality_check.py#P01-quality-report
 def quality_report(a):
@@ -631,7 +724,10 @@ def quality_report(a):
             hard.append(f"barreiras lote B: item invalido {_item!r}")
             continue
         hard.extend(_barreira_loteB(_n, _reg))
-    return {"score": score, "min_score": MIN_SCORE,
+    _writing = writing_score(a)
+    if _writing["faixa"] == "ruim":
+        hard.append(f"writing quality { _writing['nota']}/100 (ruim, minimum 55, separate from references); penalties {_writing['penalidades']}; rewrite nonsense/broken/repeated mould sentences about this exact theme")
+    return {"score": score, "min_score": MIN_SCORE, "writing": _writing,
             "criterion_min_fraction": CRITERION_MIN,
             "weak_criteria": weak, "hard_failures": hard,
             "approved": score >= MIN_SCORE and not weak and not hard,
@@ -653,6 +749,9 @@ def correction_block(rep, slug=""):
     n = 0
     for h in rep.get("hard_failures", []):
         n += 1; lines.append(f"{n}. [HARD FAILURE - must fix] {h}")
+    if rep.get("writing"):
+        _w = rep["writing"]
+        lines.append(f"  writing (separate): {_w['nota']}/100 {_w['faixa']} penalties {_w['penalidades']}")
     for name, c in rep["criteria"].items():
         for note in c["notes"]:
             n += 1; lines.append(f"{n}. [criterion {name} {c['score']}/{c['max']}] {note}")
@@ -681,6 +780,8 @@ def format_report(rep, slug=""):
 
 # INDICE-MARCA dragonfly/program/quality_check.py#P04-main
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--teste-escrita"]:
+        raise SystemExit(_writing_teste())
     args = [x for x in sys.argv[1:] if x != "--json"]
     a = json.load(open(args[0], encoding="utf-8"))
     rep = quality_report(a)

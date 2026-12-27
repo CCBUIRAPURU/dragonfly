@@ -1,4 +1,21 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/verify_publication.py | TOP 3 verificador | Auditor confere pelo TOP
+# Resumo: verifica publicacao ponta a ponta.
+# Partes e funcoes, linha exata:
+#   ref_text linha 0025
+#   pdf_page_count linha 0036
+#   verify linha 0064
+# Entrada: paper publicado.
+# Saida: pagina, PDF, LaTeX e codigo conferidos.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly publishing test: after generation, verify the whole article
 end to end (page + LaTeX + PDF) against article-standard.md, like the
 question pages verify the whole page after posting."""

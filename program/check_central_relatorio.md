@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 03:39:39 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 04:39:39 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23948
+- catalogo_total: 23951
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 03:39:39 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19538
+- restantes: 19516
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19538
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19516
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS sry-sox9-cascade-testis-determination-sex-development
-- titulo: SRY and SOX9 cascade in testis determination and sex development
+### PASS lithium-brine-evaporation-magnesium-removal-by-lime-precipitation
+- titulo: Lithium brine evaporation magnesium removal by lime precipitation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-brine-evaporation-magnesium-removal-by-lime-precipitation/
+- erro: nenhum
+
+### PASS meat-curing-nitrite-depletion-and-cured-colour-formation
+- titulo: Meat curing nitrite depletion and cured colour formation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/meat-curing-nitrite-depletion-and-cured-colour-formation/
+- erro: nenhum
+
+### PASS milk-powder-caking-from-lactose-crystallisation-in-humid-storage
+- titulo: Milk powder caking from lactose crystallisation in humid storage
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/milk-powder-caking-from-lactose-crystallisation-in-humid-storage/
+- erro: nenhum
+
+### PASS nickel-laterite-leaching-silica-gel-formation-in-pressure-autoclaves
+- titulo: Nickel laterite leaching silica gel formation in pressure autoclaves
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-laterite-leaching-silica-gel-formation-in-pressure-autoclaves/
+- erro: nenhum
+
+### PASS paint-film-blistering-by-osmotic-salts-under-marine-coatings
+- titulo: Paint film blistering by osmotic salts under marine coatings
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/paint-film-blistering-by-osmotic-salts-under-marine-coatings/
+- erro: nenhum
+
+### PASS paper-sizing-rosin-emulsion-retention-on-cellulose-fibres
+- titulo: Paper sizing rosin emulsion retention on cellulose fibres
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/paper-sizing-rosin-emulsion-retention-on-cellulose-fibres/
+- erro: nenhum
+
+### PASS platinum-group-metal-recovery-from-spent-autocatalysts-by-chloride-leaching
+- titulo: Platinum group metal recovery from spent autocatalysts by chloride leaching
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/platinum-group-metal-recovery-from-spent-autocatalysts-by-chloride-leaching/
+- erro: nenhum
+
+### PASS polylactic-acid-hydrolysis-during-composting-and-soil-burial
+- titulo: Polylactic acid hydrolysis during composting and soil burial
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polylactic-acid-hydrolysis-during-composting-and-soil-burial/
+- erro: nenhum
+
+### PASS polyvinyl-chloride-dehydrochlorination-during-thermal-recycling
+- titulo: Polyvinyl chloride dehydrochlorination during thermal recycling
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polyvinyl-chloride-dehydrochlorination-during-thermal-recycling/
+- erro: nenhum
+
+### PASS reverse-osmosis-membrane-biofouling-by-extracellular-polymeric-substances
+- titulo: Reverse osmosis membrane biofouling by extracellular polymeric substances
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/reverse-osmosis-membrane-biofouling-by-extracellular-polymeric-substances/
+- erro: nenhum
+
+### PASS single-atom-catalyst-agglomeration-during-oxidative-regeneration
+- titulo: Single atom catalyst agglomeration during oxidative regeneration
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/single-atom-catalyst-agglomeration-during-oxidative-regeneration/
+- erro: nenhum
+
+### PASS solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes
+- titulo: Solid state lithium battery interface resistance at garnet electrolytes
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/solid-state-lithium-battery-interface-resistance-at-garnet-electrolytes/
+- erro: nenhum
+
+### PASS sugar-crystallisation-mother-liquor-viscosity-and-massecuite-circulation
+- titulo: Sugar crystallisation mother liquor viscosity and massecuite circulation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sugar-crystallisation-mother-liquor-viscosity-and-massecuite-circulation/
+- erro: nenhum
+
+### PASS supercapacitor-self-discharge-through-redox-impurities-in-carbon-pores
+- titulo: Supercapacitor self discharge through redox impurities in carbon pores
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/supercapacitor-self-discharge-through-redox-impurities-in-carbon-pores/
+- erro: nenhum
+
+### PASS textile-reactive-dye-hydrolysis-and-effluent-colour-removal
+- titulo: Textile reactive dye hydrolysis and effluent colour removal
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/textile-reactive-dye-hydrolysis-and-effluent-colour-removal/
+- erro: nenhum
+
+### PASS ultrafiltration-membrane-pore-blocking-during-whey-protein-concentration
+- titulo: Ultrafiltration membrane pore blocking during whey protein concentration
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ultrafiltration-membrane-pore-blocking-during-whey-protein-concentration/
+- erro: nenhum
+
+### PASS vitamin-c-degradation-in-fortified-juices-under-light-exposure
+- titulo: Vitamin C degradation in fortified juices under light exposure
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/vitamin-c-degradation-in-fortified-juices-under-light-exposure/
+- erro: nenhum
+
+### PASS wastewater-nitrification-inhibition-by-free-ammonia-in-cold-climates
+- titulo: Wastewater nitrification inhibition by free ammonia in cold climates
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wastewater-nitrification-inhibition-by-free-ammonia-in-cold-climates/
+- erro: nenhum
+
+### PASS wine-tartrate-stabilisation-by-electrodialysis-and-cold-treatment
+- titulo: Wine tartrate stabilisation by electrodialysis and cold treatment
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wine-tartrate-stabilisation-by-electrodialysis-and-cold-treatment/
+- erro: nenhum
+
+### PASS zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures
+- titulo: Zeolite membrane pervaporation dehydration of isopropanol mixtures
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-membrane-pervaporation-dehydration-of-isopropanol-mixtures/
+- erro: nenhum
+
+### PASS zinc-bromide-flow-battery-bromine-crossover-through-microporous-separators
+- titulo: Zinc bromide flow battery bromine crossover through microporous separators
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-bromide-flow-battery-bromine-crossover-through-microporous-separators/
+- erro: nenhum
+
+### PASS agadir-crisis-1911-panther-gunboat-morocco-compensation-congo
+- titulo: The Agadir Crisis of 1911: Gunboat Diplomacy, Morocco and Congo Compensation
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/agadir-crisis-1911-panther-gunboat-morocco-compensation-congo/
+- erro: nenhum
+
+### PASS solemya-velum-awning-clam-chemosymbiosis
+- titulo: Solemya velum awning clams and sulphur-oxidising symbionts in mud
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sry-sox9-cascade-testis-determination-sex-development/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/solemya-velum-awning-clam-chemosymbiosis/
 - erro: nenhum
 
-### PASS alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates
-- titulo: Alkali silica reaction gel expansion in dam concrete aggregates
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates/
+### PASS bulletproofs-inner-product-arguments-compressing-range-proof-transcripts
+- titulo: Bulletproofs inner product arguments compressing range proof transcripts
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bulletproofs-inner-product-arguments-compressing-range-proof-transcripts/
 - erro: nenhum
 
-### PASS aluminium-smelting-anode-effect-emissions-and-alumina-feeding-control
-- titulo: Aluminium smelting anode effect emissions and alumina feeding control
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-smelting-anode-effect-emissions-and-alumina-feeding-control/
-- erro: nenhum
-
-### PASS ammonia-synthesis-catalyst-poisoning-by-oxygenates-in-green-hydrogen-feeds
-- titulo: Ammonia synthesis catalyst poisoning by oxygenates in green hydrogen feeds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-catalyst-poisoning-by-oxygenates-in-green-hydrogen-feeds/
-- erro: nenhum
-
-### PASS anaerobic-digestion-ammonia-inhibition-in-poultry-manure-reactors
-- titulo: Anaerobic digestion ammonia inhibition in poultry manure reactors
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-ammonia-inhibition-in-poultry-manure-reactors/
-- erro: nenhum
-
-### PASS aqueous-zinc-ion-battery-dendrite-growth-on-zinc-anodes
-- titulo: Aqueous zinc ion battery dendrite growth on zinc anodes
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aqueous-zinc-ion-battery-dendrite-growth-on-zinc-anodes/
-- erro: nenhum
-
-### PASS arsenic-removal-by-ferric-coagulation-in-reducing-groundwaters
-- titulo: Arsenic removal by ferric coagulation in reducing groundwaters
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/arsenic-removal-by-ferric-coagulation-in-reducing-groundwaters/
-- erro: nenhum
-
-### PASS asphalt-binder-oxidative-ageing-and-rejuvenator-diffusion
-- titulo: Asphalt binder oxidative ageing and rejuvenator diffusion
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/asphalt-binder-oxidative-ageing-and-rejuvenator-diffusion/
-- erro: nenhum
-
-### PASS battery-recycling-black-mass-leaching-selectivity-for-lithium-over-nickel
-- titulo: Battery recycling black mass leaching selectivity for lithium over nickel
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/battery-recycling-black-mass-leaching-selectivity-for-lithium-over-nickel/
-- erro: nenhum
-
-### PASS beer-haze-formation-from-polyphenol-protein-complexes-during-storage
-- titulo: Beer haze formation from polyphenol protein complexes during storage
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/beer-haze-formation-from-polyphenol-protein-complexes-during-storage/
-- erro: nenhum
-
-### PASS biochar-adsorption-of-lead-and-cadmium-from-stormwater-runoff
-- titulo: Biochar adsorption of lead and cadmium from stormwater runoff
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/biochar-adsorption-of-lead-and-cadmium-from-stormwater-runoff/
-- erro: nenhum
-
-### PASS biogas-upgrading-amine-scrubbing-solvent-degradation-by-oxygen-ingress
-- titulo: Biogas upgrading amine scrubbing solvent degradation by oxygen ingress
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-upgrading-amine-scrubbing-solvent-degradation-by-oxygen-ingress/
-- erro: nenhum
-
-### PASS copper-electrorefining-anode-slime-passivation-by-lead-sulphate
-- titulo: Copper electrorefining anode slime passivation by lead sulphate
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-electrorefining-anode-slime-passivation-by-lead-sulphate/
-- erro: nenhum
-
-### PASS detergent-enzyme-stain-removal-and-bleach-activator-perhydrolysis
-- titulo: Detergent enzyme stain removal and bleach activator perhydrolysis
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/detergent-enzyme-stain-removal-and-bleach-activator-perhydrolysis/
-- erro: nenhum
-
-### PASS enamel-coating-fish-scale-defects-from-hydrogen-in-steel-substrates
-- titulo: Enamel coating fish scale defects from hydrogen in steel substrates
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/enamel-coating-fish-scale-defects-from-hydrogen-in-steel-substrates/
-- erro: nenhum
-
-### PASS ethanol-distillation-fusel-oil-separation-in-rectifying-columns
-- titulo: Ethanol distillation fusel oil separation in rectifying columns
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ethanol-distillation-fusel-oil-separation-in-rectifying-columns/
-- erro: nenhum
-
-### PASS fischer-tropsch-wax-plugging-in-slurry-bubble-column-reactors
-- titulo: Fischer Tropsch wax plugging in slurry bubble column reactors
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/fischer-tropsch-wax-plugging-in-slurry-bubble-column-reactors/
-- erro: nenhum
-
-### PASS fluoride-removal-by-activated-alumina-regeneration-with-caustic-soda
-- titulo: Fluoride removal by activated alumina regeneration with caustic soda
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-removal-by-activated-alumina-regeneration-with-caustic-soda/
-- erro: nenhum
-
-### PASS glass-furnace-refractory-corrosion-by-molten-soda-lime-glass
-- titulo: Glass furnace refractory corrosion by molten soda lime glass
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glass-furnace-refractory-corrosion-by-molten-soda-lime-glass/
-- erro: nenhum
-
-### PASS gypsum-plaster-setting-retardation-by-citric-acid-additions
-- titulo: Gypsum plaster setting retardation by citric acid additions
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gypsum-plaster-setting-retardation-by-citric-acid-additions/
-- erro: nenhum
-
-### PASS hydrodesulphurisation-catalyst-deactivation-by-nitrogen-compounds-in-diesel-feeds
-- titulo: Hydrodesulphurisation catalyst deactivation by nitrogen compounds in diesel feeds
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hydrodesulphurisation-catalyst-deactivation-by-nitrogen-compounds-in-diesel-feeds/
-- erro: nenhum
-
-### PASS inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging
-- titulo: Inkjet ink pigment dispersion stability and nozzle clogging
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging/
-- erro: nenhum
-
-### PASS landfill-leachate-ammonia-stripping-and-scaling-in-packed-towers
-- titulo: Landfill leachate ammonia stripping and scaling in packed towers
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/landfill-leachate-ammonia-stripping-and-scaling-in-packed-towers/
-- erro: nenhum
-
-### PASS leather-chrome-tanning-exhaustion-and-wet-blue-quality
-- titulo: Leather chrome tanning exhaustion and wet blue quality
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/leather-chrome-tanning-exhaustion-and-wet-blue-quality/
-- erro: nenhum
-
-### PASS lipase-catalysed-biodiesel-transesterification-with-methanol-inhibition
-- titulo: Lipase catalysed biodiesel transesterification with methanol inhibition
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lipase-catalysed-biodiesel-transesterification-with-methanol-inhibition/
+### PASS groth16-trusted-setup-ceremonies-generating-structured-reference-strings
+- titulo: Groth16 trusted setup ceremonies generating structured reference strings
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/groth16-trusted-setup-ceremonies-generating-structured-reference-strings/
 - erro: nenhum

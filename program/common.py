@@ -1,3 +1,40 @@
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/common.py | TOP 2 base comum | Auditor confere pelo TOP
+# Resumo: constantes, padrao, menu, codigo e funcoes comuns de todos.
+# Partes e funcoes, linha exata:
+#   norm linha 0052
+#   word_count linha 0055
+#   parse_published_at linha 0060
+#   published_iso linha 0072
+#   published_long linha 0075
+#   published_citation_date linha 0080
+#   minify_html linha 0085
+#   minify_js linha 0099
+#   slugify linha 0105
+#   sentences linha 0107
+#   shingles linha 0109
+#   sim linha 0111
+#   cited_numbers linha 0113
+#   expected_sections linha 0121
+#   recognized_source linha 0128
+#   bare_code linha 0142
+#   display_code linha 0147
+#   validate_code linha 0161
+#   mint_code linha 0164
+#   mint_codes linha 0170
+#   bind_code linha 0176
+#   resolve_code linha 0184
+#   site_nav linha 0194
+# Entrada: configuracao do repo.
+# Saida: funcoes importadas pelos outros programas.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 import json,pathlib,re,unicodedata,datetime,os,secrets,string
 # SINGLE PATTERN (Paulo 2026-12-20): the pattern (program, standard, sources)
 # lives ONLY in the central repository. PATTERN = where this program lives.

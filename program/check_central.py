@@ -474,8 +474,12 @@ def validate_html(page, slug, title="", central=CENTRAL):
     for pat, label in patterns:
         if re.search(pat, visible):
             errors.append(f"raw/unrendered formula marker: {label}")
+    # "undefined" numa celula de tabela pode ser conteudo certo (soma nao
+    # definida, ex. variante sem produto impresso); vazamento de JS fora
+    # de celula continua barrado. Erro real x alarme falso (2026-12-27).
+    page_ph = re.sub(r"<td[^>]*>\s*undefined\s*</td>", "<td></td>", page, flags=re.I)
     for ph in PLACEHOLDERS:
-        if ph in page:
+        if ph in page_ph:
             errors.append(f"leaked placeholder: {ph}")
     if "Dragonfly code" in page and not re.search(r"Dragonfly-[A-Za-z0-9]{6,}", page):
         errors.append("Dragonfly code label present but identifier malformed/missing")
@@ -649,11 +653,12 @@ def self_test():
             '<meta name="description" content="x"></head><body><h1>Good Paper</h1>'
             "<h2>Abstract</h2><p>" + "word " * 800 + " $$x^2$$</p><h2>Method</h2><p>m</p>"
             "<h2>Results</h2><p>r</p><h2>References</h2><p>ref</p>"
+            "<table><tr><td>undefined</td></tr></table>"
             "<figure><figcaption>Figure 1. A</figcaption></figure>"
             "Dragonfly code: Dragonfly-AbCd1234</body></html>")
     bad = ("<html><head><title>Error 1101</title></head><body><h1></h1>"
            "<p>Worker threw exception \\frac{1}{2} undefined</p>"
-           '<span class="katex-error">ParseError</span>'
+           '<span class="katex-error">ParseError</span><span>undefined</span>'
            "<figure><figcaption>Figure 1. Same</figcaption></figure>"
            "<figure><figcaption>Figure 1. Same</figcaption></figure>"
            '<div id="a"></div><div id="a"></div><img src="x.png">'

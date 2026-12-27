@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:08:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:15:14 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23663
+- catalogo_total: 23673
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:08:51 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19593
+- restantes: 19599
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19593
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19599
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:08:51 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure
-- titulo: Alkene metathesis ruthenium catalyst decomposition under ethylene exposure
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure/
+### PASS ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient
+- titulo: Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient/
 - erro: nenhum
 
-### PASS salerno-medical-school-trotula-texts-practice-1000-1300
-- titulo: The Salerno Medical School, the Trotula Texts and Bedside Practice, 1000-1300
+### PASS brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500
+- titulo: Brass Astrolabes and Astronomical Tables in Islamic and Latin Europe, 1000-1500
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/salerno-medical-school-trotula-texts-practice-1000-1300/
+- url: https://andradepsa.github.io/dragonfly-history/articles/brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500/
 - erro: nenhum
 
-### PASS antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour
-- titulo: How antiperspirant aluminium salts form a gel plug in the sweat duct
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour/
+### PASS kanban-card-descriptions-english-acceptance-criteria-attachments-blockers
+- titulo: Kanban Card Descriptions in English: Acceptance Criteria, Attachments and Blockers for Remote Boards
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/kanban-card-descriptions-english-acceptance-criteria-attachments-blockers/
 - erro: nenhum
 
-### PASS swimming-pool-green-hair-copper-keratin-complex-not-chlorine
-- titulo: Why swimming pool hair turns green: copper-keratin complexes, not chlorine
+### PASS amide-coupling-racemisation-during-peptide-synthesis-with-base-additives
+- titulo: Amide coupling racemisation during peptide synthesis with base additives
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/swimming-pool-green-hair-copper-keratin-complex-not-chlorine/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/amide-coupling-racemisation-during-peptide-synthesis-with-base-additives/
 - erro: nenhum

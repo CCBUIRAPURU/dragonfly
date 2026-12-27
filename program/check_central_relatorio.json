@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:08:51 -03",
+  "gerado_em": "2026-12-26 23:15:14 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23663,
+    "catalogo_total": 23673,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19593
+    "restantes": 19599
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19593",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19599",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure",
-      "title": "Alkene metathesis ruthenium catalyst decomposition under ethylene exposure",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkene-metathesis-ruthenium-catalyst-decomposition-under-ethylene-exposure/",
+      "slug": "ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient",
+      "title": "Why ice cubes crack in a warm drink: thermal shock, expansion gradients and brittle fracture",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "salerno-medical-school-trotula-texts-practice-1000-1300",
-      "title": "The Salerno Medical School, the Trotula Texts and Bedside Practice, 1000-1300",
+      "slug": "brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500",
+      "title": "Brass Astrolabes and Astronomical Tables in Islamic and Latin Europe, 1000-1500",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/salerno-medical-school-trotula-texts-practice-1000-1300/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/brass-astrolabes-astronomical-tables-islamic-latin-europe-1000-1500/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour",
-      "title": "How antiperspirant aluminium salts form a gel plug in the sweat duct",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/antiperspirant-aluminium-salts-sweat-duct-gel-plug-deodorant-odour/",
+      "slug": "kanban-card-descriptions-english-acceptance-criteria-attachments-blockers",
+      "title": "Kanban Card Descriptions in English: Acceptance Criteria, Attachments and Blockers for Remote Boards",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/kanban-card-descriptions-english-acceptance-criteria-attachments-blockers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "swimming-pool-green-hair-copper-keratin-complex-not-chlorine",
-      "title": "Why swimming pool hair turns green: copper-keratin complexes, not chlorine",
+      "slug": "amide-coupling-racemisation-during-peptide-synthesis-with-base-additives",
+      "title": "Amide coupling racemisation during peptide synthesis with base additives",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/swimming-pool-green-hair-copper-keratin-complex-not-chlorine/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/amide-coupling-racemisation-during-peptide-synthesis-with-base-additives/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

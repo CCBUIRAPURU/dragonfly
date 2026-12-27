@@ -574,8 +574,8 @@ def generate(a, ids, base=R):
     # Single page for all papers (Paulo 2026-12-21): canonical is the
     # central Worker page /articles/<slug>/, mounted from the JSON on
     # display; PDF/LaTeX keep their discipline URLs (preserved).
-    canonical = paper_url
     paper_url = f"{abase}/articles/{a['slug']}/"
+    canonical = paper_url
     pdf_url = f"{paper_url}article.pdf"; tex_url = f"{paper_url}article.tex"
     desc = meta_description(a)
     license_url = CFG.get("license_url", "https://creativecommons.org/licenses/by/4.0/")

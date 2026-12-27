@@ -1,4 +1,24 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/refunil_publicados.py | TOP 18 reenvio desativado | Auditor confere pelo TOP
+# Resumo: reenvio de publicados, desativado, nao religar sem ordem.
+# Partes e funcoes, linha exata:
+#   similarity_errors linha 0053
+#   fetch linha 0078
+#   aviso_html linha 0082
+#   artefatos_erros linha 0095
+#   aplicar_local linha 0116
+#   main linha 0195
+# Entrada: papers publicados.
+# Saida: historico H1 H2 H3.
+# Quem chama: refunil-publicados.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Refunil de papers ja publicados (Paulo, 2026-12-26 10:33).
 
 Programa unico das tres contas: nao para producao, nao mexe home fly,

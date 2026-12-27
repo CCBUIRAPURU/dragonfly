@@ -5,7 +5,7 @@
 <body>
 <p style="font-family:system-ui,sans-serif;padding:2rem">Loading Dragonfly…</p>
 <script>
-fetch('https://andradepsa.github.io/fly/?v='+Date.now()).then(function(r){return r.text();}).then(function(h){
+fetch('https://andradepsa.github.io/fly/').then(function(r){return r.text();}).then(function(h){
 h=h.split("var BASE='/fly/';").join("var BASE='/';")
 .split('/^\\\\/fly(?=\\\\/|$)/').join('/^\\\\/d-fly(?=\\\\/|$)/')
 .split('andradepsa.github.io/fly').join('d-fly.pages.dev')

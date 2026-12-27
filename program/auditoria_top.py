@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-# Auditoria TOP 1 a TOP 18 (Paulo, 2026-12-27). Extremamente rigorosa,
+# Auditor 1 ate Auditor 18 (Paulo, 2026-12-27): Auditor N confere TOP N. Extremamente rigorosa,
 # sem pelo em ovo: so erro real com prova vira relatorio, na pasta unica
-# "TOP Relatorios", nome TOPX-dia-mes-ano-horario.md. Sem erro, nenhum
+# "TOP Relatorios", nome AuditorX-dia-mes-ano-horario.md. Sem erro, nenhum
 # relatorio. Erro igual ao da rodada anterior nao gera relatorio novo
 # (assinatura guardada em estado.json), para nao encher o projeto.
 # Cancelado, rodando, fila esperando e atraso de lote NAO sao erro.
@@ -128,9 +128,9 @@ def gravar(erros):
         if estado.get(str(top)) == sig:
             continue
         estado[str(top)] = sig
-        nome_arq = f"TOP{top}-{agora:%d-%m-%Y-%H%M}.md"
+        nome_arq = f"Auditor{top}-{agora:%d-%m-%Y-%H%M}.md"
         with open(os.path.join(PASTA, nome_arq), "w") as f:
-            f.write(f"# TOP{top} erro real, {agora:%d/%m/%Y %H:%M} America/Sao_Paulo\n\n"
+            f.write(f"# Auditor {top} confere TOP {top}: erro real, {agora:%d/%m/%Y %H:%M} America/Sao_Paulo\n\n"
                     f"Funcao: {nome}\n\nErro com prova: {erro}\n\n"
                     "andradepsa vigia e avisa a central; central faz manutencao.\n"
                     "Relatorio gerado so porque houve erro real novo. Sem erro, nenhum relatorio.\n")

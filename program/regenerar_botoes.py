@@ -1,4 +1,19 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/regenerar_botoes.py | TOP 18 corretor | Auditor confere pelo TOP
+# Resumo: regenera botoes PDF e LaTeX diretos.
+# Partes e funcoes, linha exata:
+#   fix_doi_links linha 0023
+# Entrada: paginas publicadas.
+# Saida: botao direto.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Regenera botoes/codigo nas paginas antigas (Paulo 2026-12-25 01:27).
 Mesma saida do gerador corrigido: PDF/LaTeX direto article.pdf/article.tex
 com download, codigo identificador para a pagina do paper na disciplina.

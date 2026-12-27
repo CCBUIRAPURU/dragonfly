@@ -433,6 +433,7 @@
 # Uso: importar a funcao do item; cada uma devolve lista de erros (vazia = aprovado).
 # Patch para o repo: copiar este arquivo para program/barreiras_lote3.py e chamar
 # a funcao do TOP dono antes de publicar. Nada aqui chama Cloudflare nem rede.
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import re, json, hashlib, time, unicodedata
 from collections import Counter
 
@@ -539,7 +540,7 @@ def disciplina_errada(declarada, texto):
 class Reserva:
     def __init__(self): self.mapa = {}
     def reservar(self, tema, quem, ttl=3600, agora=None):
-        agora = time.time() if agora is None else agora
+        agora = relogio.agora_ts() if agora is None else agora
         atual = self.mapa.get(norm(tema))
         if atual and atual[1] > agora and atual[0] != quem:
             return [f"tema reservado por {atual[0]}"]
@@ -894,7 +895,7 @@ class Trava:
     """409 claim com expiracao"""
     def __init__(self): self.dono = None; self.ate = 0
     def pegar(self, quem, ttl=60, agora=None):
-        agora = time.time() if agora is None else agora
+        agora = relogio.agora_ts() if agora is None else agora
         if self.dono and self.ate > agora and self.dono != quem:
             return [f"tarefa com {self.dono}"]
         self.dono, self.ate = quem, agora + ttl

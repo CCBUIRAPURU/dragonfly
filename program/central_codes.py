@@ -1,4 +1,25 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/central_codes.py | TOP 4 e 23 codigos | Auditor confere pelo TOP
+# Resumo: registra codigo identificador das atividades e papers na central.
+# Partes e funcoes, linha exata:
+#   url_paper linha 0045
+#   codigo linha 0052
+#   eh_atividade linha 0058
+#   atividades linha 0061
+#   papers linha 0067
+#   cadastrar linha 0085
+#   main linha 0107
+# Entrada: artigos e atividades.
+# Saida: mapa de codigos atualizado.
+# Quem chama: central-codes.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Sentinela dos codigos: Central de Estudos + papers Dragonfly.
 
 Um programa so, rodando a cada 5 minutos (Paulo 2026-12-21):

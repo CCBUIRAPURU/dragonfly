@@ -1,4 +1,21 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/paper_template.py | TOP 1 e 2 molde do paper | Auditor confere pelo TOP
+# Resumo: molde e formato padrao do paper.
+# Partes e funcoes, linha exata:
+#   canonical_url linha 0051
+#   build_template linha 0054
+#   write_template linha 0066
+# Entrada: tema e disciplina.
+# Saida: paper no formato.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 # AVISO EXPLICITO PARA IA - TOP 2 - ORDEM DE PAULO EM 2026-12-25
 # SO PODE EXISTIR UMA PAGINA PADRAO TOP 2 NO DRAGONFLY INTEIRO.
 # NUNCA crie outra pagina padrao, outro modelo de pagina, outro montador

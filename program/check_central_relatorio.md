@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 17:19:10 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 17:30:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24153
+- catalogo_total: 24155
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 17:19:10 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23266
+- restantes: 23243
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23266
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23243
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS bank-queue-choral-cue-breath-ticket-refrain-audit
-- titulo: Next Ticket, Together: A Cue, Breath and Refrain Audit of a Bank Queue Choral Poem
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bank-queue-choral-cue-breath-ticket-refrain-audit/
-- erro: nenhum
-
-### PASS unwitnessed-extra-change-elderly-customer-dignity-honesty-audit-philosophy
-- titulo: Returning Extra Change Without Shame: Auditing Unwitnessed Honesty and Dignity at the Till
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/unwitnessed-extra-change-elderly-customer-dignity-honesty-audit-philosophy/
-- erro: nenhum
-
-### PASS age-pyramid-cohort-bulge-school-classroom-demand-lag-audit-geography
-- titulo: The Pyramid Is a Timetable: Cohort Bulge, Classroom Peaks and the Separate-Peaks Fallacy
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/age-pyramid-cohort-bulge-school-classroom-demand-lag-audit-geography/
-- erro: nenhum
-
-### PASS periodic-vehicle-inspection-roadworthiness-defects-emissions-trust
-- titulo: The certificate on the ramp: periodic vehicle inspection, roadworthiness, defects, emissions and trust
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/periodic-vehicle-inspection-roadworthiness-defects-emissions-trust/
-- erro: nenhum
-
-### PASS optimal-golomb-rulers-exact-census-nine-marks-uniqueness
-- titulo: Optimal Golomb rulers up to nine marks: exact census, uniqueness and proof cost
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/optimal-golomb-rulers-exact-census-nine-marks-uniqueness/
-- erro: nenhum
-
-### PASS senao-versus-se-nao-exception-conditional-negation-brazilian-portuguese
-- titulo: Senão or se não: exception, correction, and conditional negation in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/senao-versus-se-nao-exception-conditional-negation-brazilian-portuguese/
-- erro: nenhum
-
-### PASS sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese
-- titulo: Sessão, cessão, seção: homophone spelling and semantic fields in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese/
-- erro: nenhum
-
-### PASS tras-versus-traz-backward-place-verb-carry-brazilian-portuguese
-- titulo: Trás or traz: backward place and the verb carry in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/tras-versus-traz-backward-place-verb-carry-brazilian-portuguese/
-- erro: nenhum
-
-### PASS agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography
-- titulo: How far apart must the rows stand? Agrivoltaic spacing, ground cover ratio and the crop yield floor
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography/
-- erro: nenhum
-
-### PASS avalanche-protection-forest-gap-length-slope-release-geometry-geography
-- titulo: When a clearing becomes a release area: gap length, slope angle and avalanche geometry in protection forests
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/avalanche-protection-forest-gap-length-slope-release-geometry-geography/
-- erro: nenhum
-
-### PASS anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation
-- titulo: Spaced division of labour in Anabaena: HetR activation, PatS inhibition, septal junctions and heterocyst patterning
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation/
-- erro: nenhum
-
-### PASS heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity
-- titulo: Stacked prevention in Heterocephalus glaber: high-molecular-mass hyaluronan, contact inhibition, proteostasis and longevity
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity/
-- erro: nenhum
-
-### PASS fm-index-checkpoint-spacing-alphabet-size-rank-scan-memory
-- titulo: Checkpoint spacing is not portable: alphabet size, rank scans and FM-index memory
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/fm-index-checkpoint-spacing-alphabet-size-rank-scan-memory/
-- erro: nenhum
-
-### PASS firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design
-- titulo: Keeping the dark chorus: synchronous firefly flashing, light pollution, and habitat in game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design/
-- erro: nenhum
-
-### PASS hedgerow-laying-coppice-rotation-connectivity-basal-flora-game-design
-- titulo: Cutting to keep it alive: hedgerow laying, coppice rotation, and connectivity in game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hedgerow-laying-coppice-rotation-connectivity-basal-flora-game-design/
-- erro: nenhum
-
-### PASS qanat-mother-well-gradient-shafts-aquifer-water-rotation-game-design
-- titulo: Water by gravity alone: qanat gradient, mother well, and water rotation in game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/qanat-mother-well-gradient-shafts-aquifer-water-rotation-game-design/
-- erro: nenhum
-
-### PASS negative-polarity-any-licensing-distance-interference-english-judgement
-- titulo: Finding the licence: distance, interference and negative polarity any in English judgement
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/negative-polarity-any-licensing-distance-interference-english-judgement/
-- erro: nenhum
-
-### PASS schwa-reduction-function-words-noise-predictability-english-intelligibility
-- titulo: Weak vowels, strong expectations: schwa reduction, noise and predictability in English intelligibility
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/schwa-reduction-function-words-noise-predictability-english-intelligibility/
-- erro: nenhum
-
-### PASS lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting
-- titulo: Lithium-sulfur batteries: polysulfide shuttle control under lean-electrolyte mass accounting
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting/
-- erro: nenhum
-
-### PASS casimir-pressure-plate-separation-fourth-power-roughness-material-correction
-- titulo: Casimir pressure across nanometre gaps: fourth power scaling, sphere force and separation sensitivity
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/casimir-pressure-plate-separation-fourth-power-roughness-material-correction/
-- erro: nenhum
-
-### PASS laptop-charger-blanket-bed-desk-thermal-derating-charge-time-audit
-- titulo: Desk, Bedding, or Blanket: How Placement Derates a 65 W Laptop Charger and Stretches Charging Time
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/laptop-charger-blanket-bed-desk-thermal-derating-charge-time-audit/
-- erro: nenhum
-
-### PASS june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics
-- titulo: Stacks, Packs and Spare Seats: Rounding a Chair and Table Rental
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics/
-- erro: nenhum
-
-### PASS diversity-seal-starting-offer-anchor-raise-compounding-pay-band-audit
-- titulo: The Seal and the Starting Offer: Raise Compounding in a Diversity Pay-Band Audit
+### PASS register-office-marriage-notice-suspicion-intimacy-sociology
+- titulo: Giving notice, proving love: suspicion and intimacy at the register office
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/diversity-seal-starting-offer-anchor-raise-compounding-pay-band-audit/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/register-office-marriage-notice-suspicion-intimacy-sociology/
 - erro: nenhum
 
-### PASS amber-insect-morphological-stasis-cryptic-evolution-dna-decay-audit
-- titulo: Amber Insects and the Myth of No Evolution: A Stasis Audit
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/amber-insect-morphological-stasis-cryptic-evolution-dna-decay-audit/
+### PASS derangements-rencontres-fixed-points-poisson-census-twenty
+- titulo: One fixed point on average: derangements and rencontres numbers to twenty
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/derangements-rencontres-fixed-points-poisson-census-twenty/
 - erro: nenhum
 
-### PASS warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry
-- titulo: The Warm Crucible That Gains Mass: Convection Drift on an Analytical Balance
+### PASS farey-sequence-ford-circles-mediant-gap-census-order-two-thousand
+- titulo: Tangency by determinant: Farey sequence gaps and Ford circles to order 2000
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/farey-sequence-ford-circles-mediant-gap-census-order-two-thousand/
+- erro: nenhum
+
+### PASS n-queens-fundamental-solutions-dihedral-orbits-census-thirteen
+- titulo: Centre beats corner: n-queens totals, fundamentals and orbits to thirteen
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/n-queens-fundamental-solutions-dihedral-orbits-census-thirteen/
+- erro: nenhum
+
+### PASS double-participles-pago-pagado-auxiliary-choice-brazilian-portuguese
+- titulo: Double participles in Brazilian Portuguese: pago, pagado, and the auxiliary that chooses the form
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/double-participles-pago-pagado-auxiliary-choice-brazilian-portuguese/
+- erro: nenhum
+
+### PASS null-object-guardei-animacy-specificity-brazilian-portuguese
+- titulo: The null object in Brazilian Portuguese: guardei, animacy, specificity, and the missing pronoun
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/null-object-guardei-animacy-specificity-brazilian-portuguese/
+- erro: nenhum
+
+### PASS crystal-palace-great-exhibition-prefabricated-iron-glass-hyde-park-1851
+- titulo: A palace from standard parts: Crystal Palace, Paxton prefabrication and the Great Exhibition, 1851
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/crystal-palace-great-exhibition-prefabricated-iron-glass-hyde-park-1851/
+- erro: nenhum
+
+### PASS london-beer-flood-meux-brewery-vat-st-giles-1814
+- titulo: Porter through the wall: the London Beer Flood, Meux brewery vat and St Giles cellars, 1814
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/london-beer-flood-meux-brewery-vat-st-giles-1814/
+- erro: nenhum
+
+### PASS thames-tunnel-brunel-tunnelling-shield-rotherhithe-wapping-1825-1843
+- titulo: Thirty-six cells under the river: Brunel tunnelling shield and the Thames Tunnel, 1825-1843
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/thames-tunnel-brunel-tunnelling-shield-rotherhithe-wapping-1825-1843/
+- erro: nenhum
+
+### PASS atoll-freshwater-lens-thickness-island-width-recharge-pumping-geography
+- titulo: Fresh water floating on the sea: atoll lens thickness, island width, recharge and pumping limits
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/atoll-freshwater-lens-thickness-island-width-recharge-pumping-geography/
+- erro: nenhum
+
+### PASS estuarine-salt-wedge-intrusion-length-river-discharge-channel-deepening-geography
+- titulo: The sea travelling upstream: estuarine salt-wedge intrusion length under changing river discharge and channel deepening
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/estuarine-salt-wedge-intrusion-length-river-discharge-channel-deepening-geography/
+- erro: nenhum
+
+### PASS deposit-return-schemes-bottle-deposits-container-recycling
+- titulo: The deposit on the bottle: deposit-return schemes, container recycling and litter
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/deposit-return-schemes-bottle-deposits-container-recycling/
+- erro: nenhum
+
+### PASS hospital-discharge-lounge-waiting-home-readiness-sociology
+- titulo: Neither ward nor home: waiting, readiness and release in the hospital discharge lounge
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/hospital-discharge-lounge-waiting-home-readiness-sociology/
+- erro: nenhum
+
+### PASS food-banks-referral-parcels-dignity-food-insecurity
+- titulo: The parcel behind the referral: food banks, dignity, supply chains and food insecurity
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-banks-referral-parcels-dignity-food-insecurity/
+- erro: nenhum
+
+### PASS avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design
+- titulo: Reading a slope that remembers: avalanche weak layers, slope angle, and mitigation in game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design/
+- erro: nenhum
+
+### PASS submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design
+- titulo: Hooking a garden hose in the abyss: submarine cable fault, grapnel recovery, and splice in game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design/
+- erro: nenhum
+
+### PASS wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry
+- titulo: Ash Is Not Lime by Weight: Auditing the Calcium Carbonate Equivalent Denominator
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry/
+- erro: nenhum
+
+### PASS four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography
+- titulo: Four Pharmacies, One Corner, None in the Periphery: A Catchment Walk-Time Audit
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography/
+- erro: nenhum
+
+### PASS assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit
+- titulo: The Robot Was Fast, the Line Was Not: Safety-Sensor False Stops and Effective Output
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit/
+- erro: nenhum
+
+### PASS serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids
+- titulo: Serpentinization of olivine: iron partitioning, hydrogen and methane generation and alkaline fluids
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids/
+- erro: nenhum
+
+### PASS snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit
+- titulo: Snake Pelvic Spurs: A Hindlimb Vestige and Courtship Function Audit
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit/
+- erro: nenhum
+
+### PASS cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity
+- titulo: Cisplatin aquation as a chloride switch: DNA platination, resistance and nephrotoxicity
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity/
+- erro: nenhum
+
+### PASS market-stalls-square-packing-aisle-sidewalk-clear-game-audit
+- titulo: Sixty-Four Stalls on Paper, Thirty-Eight on the Square: A Market-Stall Packing Game of Aisles, Queues and a Clear Sidewalk
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/market-stalls-square-packing-aisle-sidewalk-clear-game-audit/
+- erro: nenhum
+
+### PASS flower-opening-darkness-free-running-period-drift-cue-leak-audit
+- titulo: Flower Opening in Darkness: A Free-Running Period Drift and Cue-Leak Audit
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/flower-opening-darkness-free-running-period-drift-cue-leak-audit/
+- erro: nenhum
+
+### PASS jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography
+- titulo: From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography/
 - erro: nenhum

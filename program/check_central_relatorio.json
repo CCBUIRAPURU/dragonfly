@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 03:12:30 -03",
+  "gerado_em": "2026-12-27 03:22:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23940,
+    "catalogo_total": 23944,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19580
+    "restantes": 19559
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19580",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19559",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "caecilian-mothers-feeding-young-with-nutrient-rich-outer-skin",
-      "title": "Caecilian mothers feeding young with nutrient rich outer skin",
+      "slug": "secretin-ductal-bicarbonate-pancreatic-neutralisation",
+      "title": "Secretin signalling and ductal bicarbonate secretion neutralising duodenal acid",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/caecilian-mothers-feeding-young-with-nutrient-rich-outer-skin/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/secretin-ductal-bicarbonate-pancreatic-neutralisation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "power-of-two-choices-load-balancing-sampling-queues-before-assignment",
-      "title": "Power of two choices load balancing sampling queues before assignment",
+      "slug": "partial-evaluation-futamura-projections-deriving-compilers-from-interpreters",
+      "title": "Partial evaluation Futamura projections deriving compilers from interpreters",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/power-of-two-choices-load-balancing-sampling-queues-before-assignment/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/partial-evaluation-futamura-projections-deriving-compilers-from-interpreters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,40 +53,10 @@
       "erros": []
     },
     {
-      "slug": "streptomyces-avermitilis-avermectin-soil-actinobacteria",
-      "title": "Streptomyces avermitilis avermectin biosynthesis, filamentous growth and antiparasitic drug discovery",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streptomyces-avermitilis-avermectin-soil-actinobacteria/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sarcoscypha-coccinea-scarlet-elf-cup",
-      "title": "Sarcoscypha coccinea cups, spore discharge and woodland decay",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sarcoscypha-coccinea-scarlet-elf-cup/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vixe-and-the-northeastern-exclamation-of-alarm-and-wonder",
-      "title": "Vixe and the northeastern exclamation of alarm and wonder",
+      "slug": "jamais-and-the-emphatic-never-that-raises-the-stakes",
+      "title": "Jamais and the emphatic never that raises the stakes",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vixe-and-the-northeastern-exclamation-of-alarm-and-wonder/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/jamais-and-the-emphatic-never-that-raises-the-stakes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,175 +68,10 @@
       "erros": []
     },
     {
-      "slug": "cavefish-eye-degeneration-alongside-enhanced-taste-and-vibration-senses",
-      "title": "Cave species eye degeneration alongside enhanced taste and vibration senses",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/cavefish-eye-degeneration-alongside-enhanced-taste-and-vibration-senses/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "flp-impossibility-results-limiting-deterministic-consensus-under-one-crash",
-      "title": "Consensus impossibility results limiting deterministic consensus under one crash",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flp-impossibility-results-limiting-deterministic-consensus-under-one-crash/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sridhara-nyaya-vaisesika-categories-knowledge-india",
-      "title": "Sridhara and the Nyaya-Vaisesika synthesis: categories, atoms and knowledge",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sridhara-nyaya-vaisesika-categories-knowledge-india/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "salmonella-enterica-foodborne-typhoid-serovars",
-      "title": "Salmonella enterica serovars, food safety and typhoid",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/salmonella-enterica-foodborne-typhoid-serovars/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "percentages-agreement-moscow-1944-balkans-spheres-influence",
-      "title": "The Percentages Agreement in Moscow, 1944: Balkan Spheres and Wartime Bargaining",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/percentages-agreement-moscow-1944-balkans-spheres-influence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "anglerfish-males-fusing-permanently-to-much-larger-females",
-      "title": "Angler species males joining permanently to much larger females",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/anglerfish-males-fusing-permanently-to-much-larger-females/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "streblospio-benedicti-poecilogony-larval-development",
-      "title": "Streblospio benedicti spionid worms and poecilogony in estuaries",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/streblospio-benedicti-poecilogony-larval-development/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "linearizability-histories-admitting-a-sequential-order-respecting-real-time",
-      "title": "Linearizability histories admitting a sequential order respecting real time",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/linearizability-histories-admitting-a-sequential-order-respecting-real-time/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bah-and-the-gaucho-interjection-that-colours-a-whole-sentence",
-      "title": "Bah and the gaucho interjection that colours a whole sentence",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bah-and-the-gaucho-interjection-that-colours-a-whole-sentence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "makgadikgadi-salt-pan-crusts-and-zebra-migration-crossings",
-      "title": "Makgadikgadi salt pan crusts and zebra migration crossings",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/makgadikgadi-salt-pan-crusts-and-zebra-migration-crossings/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "staphylococcus-aureus-skin-mrsa-virulence",
-      "title": "Staphylococcus aureus colonisation, virulence and MRSA",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/staphylococcus-aureus-skin-mrsa-virulence/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat",
-      "title": "Why Milk Curdles in Hot Coffee or Lemon Tea: Casein Micelles, the Isoelectric Point, Acid and Heat",
+      "slug": "gelatin-dessert-setting-melting-collagen-triple-helix-gel",
+      "title": "Why a Gelatin Dessert Sets in the Fridge and Melts Again: Collagen Triple Helices in a Thermoreversible Gel",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/milk-curdling-hot-coffee-casein-micelles-isoelectric-point-acid-heat/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gelatin-dessert-setting-melting-collagen-triple-helix-gel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,85 +83,10 @@
       "erros": []
     },
     {
-      "slug": "sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind",
-      "title": "Why a Sailboat Can Sail Upwind by Tacking: Sail Lift, Keel Grip, Apparent Wind and VMG",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sailboat-sailing-upwind-tacking-sail-lift-keel-apparent-wind/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stigonema-ocellatum-lichen-cyanobiont-branching",
-      "title": "Stigonema ocellatum true branching, heterocysts and cyanobiont roles in foliose lichens",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stigonema-ocellatum-lichen-cyanobiont-branching/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ic3-property-directed-reachability-generalising-inductive-invariants-from-frames",
-      "title": "IC3 property directed reachability generalising inductive invariants from frames",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ic3-property-directed-reachability-generalising-inductive-invariants-from-frames/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "state-lotteries-regressive-revenue",
-      "title": "State Lotteries: Governments Selling Hope to the Poor",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/state-lotteries-regressive-revenue/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ropefish-air-breathing-finlets-and-swamp-walking-in-west-african-rivers",
-      "title": "Ropefish air breathing, finlets and swamp walking in West African rivers",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ropefish-air-breathing-finlets-and-swamp-walking-in-west-african-rivers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nyon-conference-1937-mediterranean-patrols-submarine-piracy",
-      "title": "The Nyon Conference of 1937: Mediterranean Patrols and the Diplomacy of Submarine Piracy",
+      "slug": "lytton-commission-manchurian-crisis-1931-1933-league-fact-finding",
+      "title": "The Lytton Commission and the Manchurian Crisis, 1931-1933: Fact-Finding Without Enforcement",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/nyon-conference-1937-mediterranean-patrols-submarine-piracy/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/lytton-commission-manchurian-crisis-1931-1933-league-fact-finding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "salp-chains-jet-propelling-through-plankton-rich-surface-waters",
-      "title": "Salp chains jet propelling through plankton rich surface waters",
+      "slug": "annual-killifish-eggs-surviving-dry-ponds-until-rains-return",
+      "title": "Annual pond minnow eggs surviving dry ponds until rains return",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/salp-chains-jet-propelling-through-plankton-rich-surface-waters/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/annual-killifish-eggs-surviving-dry-ponds-until-rains-return/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +113,280 @@
       "erros": []
     },
     {
-      "slug": "bounded-model-checking-unrolling-transition-relations-to-hunt-counterexamples",
-      "title": "Bounded model checking unrolling transition relations to hunt counterexamples",
+      "slug": "equality-saturation-e-graphs-rewriting-programs-without-committing-to-one-form",
+      "title": "Equality saturation e graphs rewriting programs without committing to one form",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bounded-model-checking-unrolling-transition-relations-to-hunt-counterexamples/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/equality-saturation-e-graphs-rewriting-programs-without-committing-to-one-form/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pendulum-clock-running-slow-hot-weather-thermal-expansion-rod",
+      "title": "Why a Pendulum Clock Runs Slow in Hot Weather: Thermal Expansion of the Rod and the Seconds-per-Day Error",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pendulum-clock-running-slow-hot-weather-thermal-expansion-rod/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "de-jeito-nenhum-and-the-refusal-built-on-manner-and-none",
+      "title": "De jeito nenhum and the refusal built on manner and none",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-jeito-nenhum-and-the-refusal-built-on-manner-and-none/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zgc-coloured-pointers-encoding-metadata-inside-heap-references-for-relocation",
+      "title": "ZGC coloured pointers encoding metadata inside heap references for relocation",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zgc-coloured-pointers-encoding-metadata-inside-heap-references-for-relocation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vpn-failure-reports-english-symptoms-diagnostics-escalation-support",
+      "title": "VPN Failure Reports in English: Connection Symptoms, Diagnostic Checks and Escalation to Network Support",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/vpn-failure-reports-english-symptoms-diagnostics-escalation-support/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation",
+      "title": "Why cooked shrimp turn pink: astaxanthin unmasked when carotenoproteins denature",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "responsibilist-virtue-epistemology-intellectual-character",
+      "title": "Responsibilist virtue epistemology, intellectual character and the ethics of belief formation",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/responsibilist-virtue-epistemology-intellectual-character/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paddlefish-rostrum-electroreceptors-detecting-plankton-swarms-in-rivers",
+      "title": "Paddle species rostrum electroreceptors detecting plankton swarms in rivers",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paddlefish-rostrum-electroreceptors-detecting-plankton-swarms-in-rivers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tri-colour-marking-invariants-guiding-incremental-garbage-collection-cycles",
+      "title": "Tri colour marking invariants guiding incremental garbage collection cycles",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tri-colour-marking-invariants-guiding-incremental-garbage-collection-cycles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nem-pensar-and-the-refusal-that-closes-the-door-early",
+      "title": "Nem pensar and the refusal that closes the door early",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-pensar-and-the-refusal-that-closes-the-door-early/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hindley-milner-algorithm-w-unifying-type-variables-during-inference",
+      "title": "Hindley Milner algorithm W unifying type variables during inference",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hindley-milner-algorithm-w-unifying-type-variables-during-inference/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "inselberg-granite-domes-and-seasonal-pans-in-the-matobo-hills",
+      "title": "Inselberg granite domes and seasonal pans in the Matobo hills",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/inselberg-granite-domes-and-seasonal-pans-in-the-matobo-hills/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shadow-libraries-access-piracy",
+      "title": "Shadow Libraries: Pirated Scholarship and the Price of Knowledge",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shadow-libraries-access-piracy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "senegal-galago-vertical-clinging-with-powerful-hind-limb-leaps-between-branches-acacia-woodland",
+      "title": "Senegal galago: large forward-facing eyes and folded ears and life in acacia woodland and riverine thickets",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/senegal-galago-vertical-clinging-with-powerful-hind-limb-leaps-between-branches-acacia-woodland/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "retrotrapezoid-nucleus-central-chemoreceptors-carbon-dioxide-ventilation",
+      "title": "Retrotrapezoid nucleus central chemoreceptors and carbon dioxide ventilatory drive",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/retrotrapezoid-nucleus-central-chemoreceptors-carbon-dioxide-ventilation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "robertsonian-translocation-segregation-down-syndrome-recurrence",
+      "title": "Robertsonian translocation segregation and recurrence risk for Down syndrome",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/robertsonian-translocation-segregation-down-syndrome-recurrence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "romk-bk-channel-potassium-secretion-collecting-duct",
+      "title": "ROMK and BK channel potassium secretion in the collecting duct",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/romk-bk-channel-potassium-secretion-collecting-duct/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "signal-peptidase-complex-cleavage-secretory-signal-peptides",
+      "title": "Signal peptidase complex cleavage of secretory protein signal peptides",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/signal-peptidase-complex-cleavage-secretory-signal-peptides/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "somatostatin-delta-cell-paracrine-pancreatic-hormone-secretion",
+      "title": "Somatostatin delta cell paracrine restraint of pancreatic hormone secretion",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/somatostatin-delta-cell-paracrine-pancreatic-hormone-secretion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1372,3 +1372,13 @@ com aviso nas pastas locais, nada apagado, regra vigente so no README
 completo. Conteudo velho nao vira ordem nova.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 29. Aviso em todas as pastas de relatorio, 2026-12-27 09:47 America/Sao_Paulo
+
+Ordem de Paulo: ver todas as pastas de relatorio e colocar aviso
+documentacao centralizada, central de relatorio e organograma, arquivar
+velha sem apagar. Pastas: relatorios do MATEMATICO10, historico dela,
+TOP Relatorios do dragonfly vigente para erro real novo, copias locais
+velhas do organograma. Aviso em cada uma, nada apagado.
+
+Quem fez: andradepsageral2@gmail.com.

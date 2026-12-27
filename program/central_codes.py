@@ -66,7 +66,7 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/central_codes.py#P08-main | parte main | linha 0199
+# INDICE-MARCA dragonfly/program/central_codes.py#P08-main | parte main | linha 0209
 #   entrada: URL exata | saida: codigo Dragonfly e mapa | quem chama: central-codes.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 4 e 23, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -182,6 +182,16 @@ def main():
     for cod, url, titulo, disciplina in lista:
         r = cadastrar(rmap, amap, cod, url, titulo, disciplina, erros)
         p_novos += r == "novo"; p_ja += r == "ja"
+    # Lacuna 1 (2026-12-27): codigo so no resolver-map nao resolve, pois o
+    # resolvedor le so resolve-map.json. Copia os faltantes, sem apagar nada.
+    sincronizados = 0
+    for k, url in rmap.items():
+        if k not in amap:
+            titulo = url.rstrip("/").split("/")[-1].replace("-", " ").replace(".html", "") or url
+            disciplina = "Central de Estudos" if "matematico10.com.br" in url else "Projeto"
+            amap[k] = {"code": k, "title": titulo, "discipline": disciplina, "url": url}
+            sincronizados += 1
+    print(f"sincronizados_resolver_para_resolve={sincronizados} mapas {len(rmap)}/{len(amap)}")
     print(f"atividades={len(urls)} novos={novos} ja_registrados={ja} "
           f"papers={len(lista)} papers_novos={p_novos} papers_ja={p_ja} "
           f"erros={len(erros)} mapas {antes[0]}/{antes[1]} -> {len(rmap)}/{len(amap)}")

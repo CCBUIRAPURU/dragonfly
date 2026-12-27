@@ -16,7 +16,7 @@ nenhum relogio proprio. Fonte principal renomada: Cloudflare (ts do trace).
 Reserva renomada: timeapi.io. Compara as duas; divergencia >120s = alerta,
 nao disparar geracao. Sem chave/token. Uso: relogio.py [--atraso-de ISO]
 [--vigia] devolve JSON: data, greenwich, brasil, dia_semana, fuso,
-timestamp, atraso_s, proxima_rodada, fonte, alerta_divergencia."""
+timestamp, atraso_s, proxima_rodada, fonte, alerta_divergencia. AUX 120, indice comanda AUX 121."""
 import json,sys,time,urllib.request
 from datetime import datetime,timezone,timedelta
 from zoneinfo import ZoneInfo

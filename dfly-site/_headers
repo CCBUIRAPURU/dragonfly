@@ -1,0 +1,7 @@
+# Cache navegador (Paulo 2026-12-26): principal curto, nao prende dado novo.
+/
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
+/index.html
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
+/404.html
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400

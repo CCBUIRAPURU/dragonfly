@@ -1299,3 +1299,47 @@ programas identificados um por um: todos com indice, excecoes declaradas
 e indice completo. Auditor 20 vigia 1 a 35.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 26. Centralizar documentacao em um local so, 2026-12-27 09:39 America/Sao_Paulo
+
+Ordem de Paulo: centralizar a documentacao para atualizar em apenas um
+local. Planejamento escrito primeiro, neste documento existente, melhoria
+recursiva, depois codigo, teste, subir e provar ao vivo.
+
+Desenho: README completo em relatorios/README-COMPLETO.md do repo
+andradepsa/MATEMATICO10 e a fonte unica. Toda IA atualiza so ele, com dia,
+hora e quem fez. Organograma em relatorios/index.html nao guarda texto
+duplicado: ele busca o README completo na mesma pasta, mostra, monta
+arvore de titulos e busca dentro dele, com sinonimos. Historico antigo do
+organograma nao se apaga: fica no historico do GitHub e nos arquivos
+historico da pasta relatorios. Sem chamar Cloudflare, cota de 100 mil
+intacta. Producao sem parar. Sem apagar historico.
+
+Entra no README completo, secao nova no fim, sem reescrever o resto:
+regra da fonte unica, levantamento de programas auxiliares 98 um por um
+com repo, arquivo, TOP dono, funcao, entrada, saida, quem chama e estado
+ativo, inativo, pausado, desativado, teste ou guardado, numeros da falta
+antes da centralizacao, organograma 39, README 25, nos dois 21, e o
+indice padrao de programas com linha, entrada, saida, quem chama, erro
+que pega, teste, dependencia, proibicao Cloudflare e volta atras, com
+excecoes PORTO SEGURO intocavel e vendor de terceiro.
+
+Melhoria recursiva do planejamento, rodada 1: risco de organograma vazio
+se busca falhar, corrigido com aviso e link direto para o README completo
+na propria pagina; risco de busca so no texto cru sem acento, corrigido
+normalizando acento e sinonimo; risco de HTML do README virar injecao,
+corrigido escapando texto antes de montar, link so http e https; risco
+de cache velho esconder atualizacao, corrigido buscando com versao de
+hora e mostrando data da fonte; risco de duplicar de novo, corrigido com
+aviso no topo do organograma e regra no README, atualizar so o README.
+
+Rodada 2, verificacao do planejamento: fonte unica nomeada com endereco
+exato, organograma sem texto duplicado de projeto, busca e arvore vindas
+da fonte, historico preservado, nenhum Cloudflare, producao intacta,
+teste bom passa e ruim barra, prova ao vivo depois de subir. Nenhum furo
+novo conhecido nesta rodada. Zero furo conhecido nao e risco zero:
+GitHub Pages fora do ar derruba fonte e organograma juntos, e IA que
+editar o organograma na mao volta a duplicar, Auditor 25 documentacao
+pega numero e nome faltando.
+
+Quem fez: andradepsageral2@gmail.com.

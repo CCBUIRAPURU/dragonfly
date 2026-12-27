@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 00:18:20 -03",
+  "gerado_em": "2026-12-27 00:23:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23864,
+    "catalogo_total": 23872,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19746
+    "restantes": 19750
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19746",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19750",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "rhinoceros-iguana-pseudo-horns-of-enlarged-scales-a-dewlap-and-a-crest",
-      "title": "Rhinoceros iguana (Cyclura cornuta): pseudo-horns of enlarged scales a dewlap and a crest and conservation in dry rocky scrub",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhinoceros-iguana-pseudo-horns-of-enlarged-scales-a-dewlap-and-a-crest/",
+      "slug": "saadi-shiraz-gulistan-ethics-story",
+      "title": "Saadi of Shiraz: the Gulistan and ethics taught through story",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/saadi-shiraz-gulistan-ethics-story/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "beer-diacetyl-reduction-during-yeast-maturation-in-cylindroconical-tanks",
-      "title": "Beer diacetyl reduction during yeast maturation in cylindroconical tanks",
+      "slug": "nitrosamine-generation-in-cured-meat-under-high-temperature-grilling",
+      "title": "Nitrosamine generation in cured meat under high temperature grilling",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/beer-diacetyl-reduction-during-yeast-maturation-in-cylindroconical-tanks/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nitrosamine-generation-in-cured-meat-under-high-temperature-grilling/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "ile-aiye-bloco-afro-salvador-black-carnival-1974-2000",
-      "title": "Ilê Aiyê and the Bloco Afro: Black Consciousness in Salvador Carnival, 1974-2000",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ile-aiye-bloco-afro-salvador-black-carnival-1974-2000/",
+      "slug": "spinning-ball-curving-flight-magnus-effect-boundary-layer",
+      "title": "Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spinning-ball-curving-flight-magnus-effect-boundary-layer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "irrawaddy-dry-zone-toddy-palm-groves-and-rainwater-ponds-near-bagan",
-      "title": "Irrawaddy dry zone toddy palm groves and rainwater ponds near Bagan",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/irrawaddy-dry-zone-toddy-palm-groves-and-rainwater-ponds-near-bagan/",
+      "slug": "falir-and-the-defective-verb-that-refuses-several-forms",
+      "title": "Falir and the defective verb that refuses several forms",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/falir-and-the-defective-verb-that-refuses-several-forms/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

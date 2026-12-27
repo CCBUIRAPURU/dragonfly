@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 00:18:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:23:40 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23864
+- catalogo_total: 23872
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 00:18:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19746
+- restantes: 19750
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19746
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19750
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-27 00:18:20 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS rhinoceros-iguana-pseudo-horns-of-enlarged-scales-a-dewlap-and-a-crest
-- titulo: Rhinoceros iguana (Cyclura cornuta): pseudo-horns of enlarged scales a dewlap and a crest and conservation in dry rocky scrub
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rhinoceros-iguana-pseudo-horns-of-enlarged-scales-a-dewlap-and-a-crest/
+### PASS saadi-shiraz-gulistan-ethics-story
+- titulo: Saadi of Shiraz: the Gulistan and ethics taught through story
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/saadi-shiraz-gulistan-ethics-story/
 - erro: nenhum
 
-### PASS beer-diacetyl-reduction-during-yeast-maturation-in-cylindroconical-tanks
-- titulo: Beer diacetyl reduction during yeast maturation in cylindroconical tanks
+### PASS nitrosamine-generation-in-cured-meat-under-high-temperature-grilling
+- titulo: Nitrosamine generation in cured meat under high temperature grilling
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/beer-diacetyl-reduction-during-yeast-maturation-in-cylindroconical-tanks/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nitrosamine-generation-in-cured-meat-under-high-temperature-grilling/
 - erro: nenhum
 
-### PASS ile-aiye-bloco-afro-salvador-black-carnival-1974-2000
-- titulo: Ilê Aiyê and the Bloco Afro: Black Consciousness in Salvador Carnival, 1974-2000
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ile-aiye-bloco-afro-salvador-black-carnival-1974-2000/
+### PASS spinning-ball-curving-flight-magnus-effect-boundary-layer
+- titulo: Why a spinning ball curves in flight: the Magnus effect, boundary layer separation, and the contrast between football and basketball
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/spinning-ball-curving-flight-magnus-effect-boundary-layer/
 - erro: nenhum
 
-### PASS irrawaddy-dry-zone-toddy-palm-groves-and-rainwater-ponds-near-bagan
-- titulo: Irrawaddy dry zone toddy palm groves and rainwater ponds near Bagan
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/irrawaddy-dry-zone-toddy-palm-groves-and-rainwater-ponds-near-bagan/
+### PASS falir-and-the-defective-verb-that-refuses-several-forms
+- titulo: Falir and the defective verb that refuses several forms
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/falir-and-the-defective-verb-that-refuses-several-forms/
 - erro: nenhum

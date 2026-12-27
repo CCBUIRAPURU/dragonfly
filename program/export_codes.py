@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/export_codes.py | TOP 8 backup de codigos | Auditor confere pelo TOP
+# Resumo: exporta copia de seguranca dos codigos.
+# Partes e funcoes, linha exata:
+#   load linha 0037
+#   main linha 0048
+# Entrada: mapas de codigos.
+# Saida: url-registry.json.
+# Quem chama: backup-codes.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Back up the live URL registry to GitHub (Paulo 2026-12-21).
 
 The live code<->URL registry runs in the site's D1 database, because writing

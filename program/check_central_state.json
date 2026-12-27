@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23983,
+  "catalog_total": 23985,
   "checked_total": 23983,
-  "failed": 23927,
-  "passed": 56,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-27T13:54:27Z"
+  "failed": 23919,
+  "passed": 64,
+  "remaining_never_checked": 2,
+  "updated_at": "2026-12-27T14:09:57Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -13488,15 +13488,12 @@
   },
   "aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-can-ninety-five-percent-energy-boundary-yield-chain-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "5bbf83ee8ad242f3",
    "published_at": "2026-12-27T02:14:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Ninety-Five Percent Can: Energy Boundary and Yield Chain Audit for Aluminium Recycling"
   },
   "aluminium-can-recycling-closed-loop-material-chemistry-review": {
@@ -29196,15 +29193,12 @@
   },
   "bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bakery-oven-swap-bill-days-per-loaf-energy-normalisation-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "3049bf6af9a522e6",
    "published_at": "2026-12-27T02:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "After the Oven Swap: Normalising a Bakery Electricity Bill by Days, Loaves and Gas"
   },
   "bakery-owner-free-bread-shelf-refuses-photograph-recipients": {
@@ -32326,15 +32320,12 @@
   },
   "bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/bathroom-wall-infiltration-inspection-hedge-timeline-source-test-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "559cef96f6ab3641",
    "published_at": "2026-12-27T02:01:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Suggests Old Infiltration: Auditing Hedge, Timeline and Source Claims in a Portuguese Bathroom Inspection Report"
   },
   "bathwater-swirling-faster-as-the-tub-drains-through-a-narrow-outlet": {
@@ -77808,15 +77799,12 @@
   },
   "copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/copper-wire-conductivity-ductility-equal-resistance-mass-joint-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "d3b2d2b080ac5d67",
    "published_at": "2026-12-27T02:07:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Copper Wire Beyond Conductivity: Equal Resistance Mass, Ductility and Joint Heat Audit"
   },
   "copperbelt-compound-housing-and-mine-recruitment-near-kitwe": {
@@ -78621,15 +78609,12 @@
   },
   "coronel-medicine-eve-election-ledger-timing-naming-conditionality-audit-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/coronel-medicine-eve-election-ledger-timing-naming-conditionality-audit-history/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/coronel-medicine-eve-election-ledger-timing-naming-conditionality-audit-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/coronel-medicine-eve-election-ledger-timing-naming-conditionality-audit-history/"
-   ],
+   "errors": [],
    "fingerprint": "0938824dbd194d40",
    "published_at": "2026-12-27T02:07:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Medicine on the Eve, Votes in the Ledger: Timing, Naming and Conditionality in a Coronel Audit"
   },
   "coronelismo-vote-herding-local-bosses-first-republic-brazil": {
@@ -132846,7 +132831,7 @@
   },
   "graduation-fund-assurance-contract-sponsor-match-threshold-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/"
@@ -139502,15 +139487,12 @@
   },
   "harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/harbour-tide-shallow-water-overtide-safe-window-asymmetry-audit/"
-   ],
+   "errors": [],
    "fingerprint": "465f2c70e74e93e4",
    "published_at": "2026-12-27T02:02:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Late Opening: Shallow-Water Overtide Asymmetry and the Safe Window over a Harbour Sill"
   },
   "hard-chromium-electrodeposition-from-chromic-acid-baths-onto-piston-rods": {
@@ -147588,7 +147570,7 @@
   },
   "hundred-squares-loop-heading-drift-closure-gap-audit-computer-science": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/hundred-squares-loop-heading-drift-closure-gap-audit-computer-science/"
@@ -167136,7 +167118,7 @@
   },
   "lesson-video-caption-reading-speed-resegmentation-dwell-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/"
@@ -193302,7 +193284,7 @@
   },
   "neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/"
@@ -195742,11 +195724,10 @@
   },
   "night-school-sarau-printed-programme-order-recall-discussion-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Literature",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/night-school-sarau-printed-programme-order-recall-discussion-audit/"
    ],
    "fingerprint": "8633dbedaeb73fb4",
    "published_at": "2026-12-27T02:07:35Z",
@@ -199525,11 +199506,10 @@
   },
   "odd-even-transposition-parallel-card-pairs-round-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/odd-even-transposition-parallel-card-pairs-round-audit-game/"
    ],
    "fingerprint": "02407b5d316ed3a0",
    "published_at": "2026-12-27T02:09:42Z",
@@ -202899,7 +202879,7 @@
   },
   "ordered-shelf-duplicate-copies-leftmost-binary-search-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/"
@@ -220491,15 +220471,12 @@
   },
   "port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/port-rail-warehouse-buffer-wagon-turnaround-village-city-growth-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "66100715671ab0cf",
    "published_at": "2026-12-27T02:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Warehouse Between Ship and Train: Buffer Stock, Wagon Turnaround and Village-to-City Growth"
   },
   "port-railway-warehouses-village-city-geography-review": {
@@ -229965,15 +229942,12 @@
   },
   "quote-reporting-verb-stance-said-claimed-admitted-credibility-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quote-reporting-verb-stance-said-claimed-admitted-credibility-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/quote-reporting-verb-stance-said-claimed-admitted-credibility-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/quote-reporting-verb-stance-said-claimed-admitted-credibility-audit/"
-   ],
+   "errors": [],
    "fingerprint": "dbff29a6c7d18088",
    "published_at": "2026-12-27T02:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Said, Claimed, Admitted: Auditing Reporting-Verb Stance Around Quoted Voices"
   },
   "quotient-filter-remainder-bits-load-factor-run-scan-insertion-shift": {
@@ -248218,7 +248192,7 @@
   },
   "satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Geography",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/"
@@ -252364,7 +252338,7 @@
   },
   "sea-poem-reply-reversed-rhyme-words-answer-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/sea-poem-reply-reversed-rhyme-words-answer-audit/"
@@ -253013,7 +252987,7 @@
   },
   "seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Geography",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/"
@@ -257468,7 +257442,7 @@
   },
   "shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit/"
@@ -271007,7 +270981,7 @@
   },
   "stationery-notebook-stock-rival-shops-newsvendor-competition-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/"
@@ -273099,7 +273073,7 @@
   },
   "streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/streaming-two-screen-limit-four-siblings-refusal-rotation-game-audit/"
@@ -274473,7 +274447,7 @@
   },
   "student-council-poll-sample-turnout-bandwagon-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/student-council-poll-sample-turnout-bandwagon-audit-game/"
@@ -277605,11 +277579,10 @@
   },
   "swan-neck-flask-particle-settling-diffusion-air-entry-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Biology",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/swan-neck-flask-particle-settling-diffusion-air-entry-audit/"
    ],
    "fingerprint": "5cfd7258e8636540",
    "published_at": "2026-12-27T02:09:20Z",
@@ -281736,7 +281709,7 @@
   },
   "ten-swing-pendulum-miscount-turning-point-timing-audit-physics": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/",
-   "checked_at": "2026-12-27T13:54:27Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/"
@@ -291794,11 +291767,10 @@
   },
   "tree-volatile-warning-neighbour-priming-distance-dilution-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T14:09:57Z",
    "discipline": "Dragonfly Biology",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/tree-volatile-warning-neighbour-priming-distance-dilution-audit/"
    ],
    "fingerprint": "fc2e5f04b3464a36",
    "published_at": "2026-12-27T02:14:28Z",

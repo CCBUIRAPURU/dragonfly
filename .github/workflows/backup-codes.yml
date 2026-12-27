@@ -26,4 +26,12 @@ jobs:
           git config user.email '10matematico10@gmail.com'
           git add url-registry.json
           git commit -m 'backup: url-registry from public resolve map (TOP8) [CI Skip]'
-          git push
+          # TOP8 correcao 2026-12-27: producao empurra toda hora; push direto
+          # dava fetch first. Rebase e nova tentativa, sem parar producao.
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            echo "push tentativa $i falhou; espera e tenta de novo"
+            sleep 10
+          done
+          echo '::error::TOP8 backup nao conseguiu push apos 5 tentativas'
+          exit 1

@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 01:11:25 -03",
+  "gerado_em": "2026-12-27 01:17:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23917,
+    "catalogo_total": 23918,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
     "conferidas": 25,
-    "passaram": 24,
-    "falharam": 1,
-    "restantes": 19756
+    "passaram": 25,
+    "falharam": 0,
+    "restantes": 19733
   },
   "prova": {
-    "resultado": "RESULT: 24/25 passed, 1 failed, remaining needing check: 19756",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19733",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -27,24 +27,6 @@
       "title": "How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary",
       "discipline": "Dragonfly Physics",
       "url": "https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "malformed DOI: 10.1049/e",
-        "malformed DOI: 10.1049/e"
-      ]
-    },
-    {
-      "slug": "shmt2-mitochondrial-serine-catabolism-glycine-production",
-      "title": "SHMT2 mitochondrial serine catabolism and glycine production",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -56,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "sorites-tolerance-vague-predicates-and-sharp-boundaries",
-      "title": "Sorites Tolerance, Vague Predicates, and Sharp Boundaries",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sorites-tolerance-vague-predicates-and-sharp-boundaries/",
+      "slug": "car-windshield-fogging-inside-dew-point-saturation-condensation",
+      "title": "Why a Car Windshield Fogs on the Inside: Dew Point, Saturated Vapour Pressure and Defogging by Heating, Air Conditioning and Airflow",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/car-windshield-fogging-inside-dew-point-saturation-condensation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -71,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "perovskite-solar-cell-moisture-degradation-and-encapsulation-edge-seal-permeation",
-      "title": "Perovskite solar cell moisture degradation and encapsulation edge seal permeation",
+      "slug": "alkyd-paint-cobalt-drier-skinning-in-partly-used-cans-during-storage",
+      "title": "Alkyd paint cobalt drier skinning in partly used cans during storage",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/perovskite-solar-cell-moisture-degradation-and-encapsulation-edge-seal-permeation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkyd-paint-cobalt-drier-skinning-in-partly-used-cans-during-storage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -86,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "teresa-cristina-railway-coal-santa-catarina-brazil-1884-1930",
-      "title": "The Teresa Cristina Railway and Coal Mining in Santa Catarina, 1884-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/teresa-cristina-railway-coal-santa-catarina-brazil-1884-1930/",
+      "slug": "saduria-entomon-baltic-glacial-isopod",
+      "title": "Saduria entomon giant isopods persisting as Baltic glacial relicts",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/saduria-entomon-baltic-glacial-isopod/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -101,10 +83,55 @@
       "erros": []
     },
     {
-      "slug": "laterite-plateau-cashew-groves-and-monsoon-runoff-gullies-in-goa-uplands",
-      "title": "Laterite plateau cashew groves and monsoon drainage gullies in Goa uplands",
+      "slug": "pet-bottle-acetaldehyde-generation-during-preform-injection-moulding",
+      "title": "PET bottle acetaldehyde generation during preform injection moulding",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pet-bottle-acetaldehyde-generation-during-preform-injection-moulding/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reported-imperatives-in-safety-briefings-for-volunteers-clearing-flood-debris",
+      "title": "Reported imperatives in safety talks for volunteers clearing storm debris",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/reported-imperatives-in-safety-briefings-for-volunteers-clearing-flood-debris/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "nylon-hydrolysis-molecular-weight-loss-during-melt-processing-moisture",
+      "title": "Nylon hydrolysis molecular weight loss during melt processing moisture",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-hydrolysis-molecular-weight-loss-during-melt-processing-moisture/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deccan-basalt-plateaus-and-tank-irrigation-cascades-near-hyderabad",
+      "title": "Deccan basalt plateaus and tank irrigation cascades near Hyderabad",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/laterite-plateau-cashew-groves-and-monsoon-runoff-gullies-in-goa-uplands/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/deccan-basalt-plateaus-and-tank-irrigation-cascades-near-hyderabad/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -116,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "seed-dispersal-by-hornbills-and-large-seeded-tree-recruitment-in-asian-rainforests",
-      "title": "Seed dispersal by hornbills and large seeded tree recruitment in Asian rainforests",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/seed-dispersal-by-hornbills-and-large-seeded-tree-recruitment-in-asian-rainforests/",
+      "slug": "shalikanatha-mishra-and-prabhakara-theories-of-injunction",
+      "title": "Shalikanatha Mishra and Prabhakara Theories of Injunction",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shalikanatha-mishra-and-prabhakara-theories-of-injunction/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -131,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "speleonectes-lucayensis-remipede-cave-predator",
-      "title": "Speleonectes lucayensis remipedes hunting inside anchialine cave darkness",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/speleonectes-lucayensis-remipede-cave-predator/",
+      "slug": "aspectual-particles-in-phrasal-verbs-used-by-ferry-crews-during-docking",
+      "title": "Aspectual particles in phrasal verbs used by ferry crews during docking",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/aspectual-particles-in-phrasal-verbs-used-by-ferry-crews-during-docking/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -146,25 +173,10 @@
       "erros": []
     },
     {
-      "slug": "araraquara-railway-coffee-northwest-frontier-brazil-1896-1930",
-      "title": "The Araraquara Railway and the Northwest Coffee Frontier, 1896-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/araraquara-railway-coffee-northwest-frontier-brazil-1896-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silicon-anode-volume-expansion-binder-elasticity-and-cycle-retention",
-      "title": "Silicon anode volume expansion binder elasticity and cycle retention",
+      "slug": "pvc-plasticiser-migration-into-fatty-food-contact-materials",
+      "title": "PVC plasticiser migration into fatty food contact materials",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silicon-anode-volume-expansion-binder-elasticity-and-cycle-retention/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pvc-plasticiser-migration-into-fatty-food-contact-materials/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -176,25 +188,10 @@
       "erros": []
     },
     {
-      "slug": "great-western-brazil-railway-pernambuco-sugar-1881-1930",
-      "title": "The Great Western of Brazil Railway and Sugar Districts of Pernambuco, 1881-1930",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/great-western-brazil-railway-pernambuco-sugar-1881-1930/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater",
-      "title": "Stainless steel pitting chloride threshold under deposits in seawater",
+      "slug": "polypropylene-ultraviolet-stabiliser-depletion-in-outdoor-garden-chairs",
+      "title": "Polypropylene ultraviolet stabiliser depletion in outdoor garden chairs",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-steel-pitting-chloride-threshold-under-deposits-in-seawater/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polypropylene-ultraviolet-stabiliser-depletion-in-outdoor-garden-chairs/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -206,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "russian-desman-proboscis-swimming-and-floodplain-burrows-in-eurasian-river-basins",
-      "title": "Russian desman proboscis swimming and floodplain burrows in Eurasian river basins",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/russian-desman-proboscis-swimming-and-floodplain-burrows-in-eurasian-river-basins/",
+      "slug": "sakya-pandita-on-epistemology-vows-and-tibetan-scholasticism",
+      "title": "Sakya Pandita on Epistemology Vows and Tibetan Scholasticism",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sakya-pandita-on-epistemology-vows-and-tibetan-scholasticism/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -221,10 +218,85 @@
       "erros": []
     },
     {
-      "slug": "delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation",
-      "title": "Delatar beside dilatar and the vowel that changes a denunciation",
+      "slug": "wh-exclamatives-in-market-cries-recorded-by-a-travelling-folklorist",
+      "title": "Wh exclamatives in market cries recorded by a travelling folklorist",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/wh-exclamatives-in-market-cries-recorded-by-a-travelling-folklorist/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "native-son-and-a-furnace-that-holds-a-terrible-secret-in-wright",
+      "title": "Native Son and a furnace that holds a terrible secret in Wright",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/native-son-and-a-furnace-that-holds-a-terrible-secret-in-wright/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act",
+      "title": "Cleft it constructions in obituaries that single out one decisive act",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "epoxy-adhesive-cure-shrinkage-on-carbon-composite-joints",
+      "title": "Epoxy adhesive cure shrinkage on carbon composite joints",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-adhesive-cure-shrinkage-on-carbon-composite-joints/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-long-goodbye-and-a-portrait-kept-in-a-quiet-apartment-in-chandler",
+      "title": "The Long Goodbye and a portrait kept in a quiet apartment in Chandler",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-long-goodbye-and-a-portrait-kept-in-a-quiet-apartment-in-chandler/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dar-uma-olhada-and-the-light-verb-that-makes-actions-small",
+      "title": "Dar uma olhada and the light verb that makes actions small",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/delatar-beside-dilatar-and-the-vowel-that-changes-a-denunciation/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-uma-olhada-and-the-light-verb-that-makes-actions-small/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -236,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "art-critique-english-sentence-frames-pupils",
-      "title": "Sentence frames for art critique in English: describing, interpreting and judging pupil artwork",
+      "slug": "expletive-there-in-opening-lines-of-ghost-stories-told-around-a-campfire",
+      "title": "Expletive there in opening lines of ghost stories told around a hearth",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/art-critique-english-sentence-frames-pupils/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/expletive-there-in-opening-lines-of-ghost-stories-told-around-a-campfire/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -251,130 +323,10 @@
       "erros": []
     },
     {
-      "slug": "assessment-command-verbs-english-examinations-pupils",
-      "title": "Teaching pupils to decode assessment command verbs in English examinations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/assessment-command-verbs-english-examinations-pupils/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "coding-pair-programming-english-classroom-talk",
-      "title": "English for pair programming in school coding lessons: negotiating code, bugs and next steps",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/coding-pair-programming-english-classroom-talk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "feedback-conferences-pupils-english-dialogue",
-      "title": "Feedback conferences with pupils in English: dialogue that turns comments into next learning steps",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/feedback-conferences-pupils-english-dialogue/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geography-map-skills-english-directions-scale",
-      "title": "English for geography map skills: directions, scale, symbols and evidence from atlas pages",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/geography-map-skills-english-directions-scale/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "history-source-analysis-english-vocabulary",
-      "title": "English vocabulary for history source analysis: provenance, corroboration and cautious claims in the classroom",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/history-source-analysis-english-vocabulary/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "maths-word-problem-english-language-demands",
-      "title": "The English of mathematics word problems: reading quantities, relations and hidden questions before calculating",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/maths-word-problem-english-language-demands/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "music-ensemble-rehearsal-english-talk",
-      "title": "English talk in school music ensemble rehearsals: counting in, balancing parts and repairing mistakes",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/music-ensemble-rehearsal-english-talk/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "science-lab-safety-english-instructions-pupils",
-      "title": "English instructions for science laboratory safety: warnings, sequencing and pupil confirmation in school practical work",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/science-lab-safety-english-instructions-pupils/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "old-books-vanilla-smell-lignin-degradation-vanillin-volatiles",
-      "title": "Why Old Books Smell Sweet Like Vanilla: Lignin Degradation to Vanillin, Cellulose Hydrolysis and Volatile Organic Compounds",
+      "slug": "silica-scaling-on-geothermal-heat-exchanger-tubes-at-high-enthalpy-wells",
+      "title": "Silica scaling on geothermal heat exchanger tubes at high enthalpy wells",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/old-books-vanilla-smell-lignin-degradation-vanillin-volatiles/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silica-scaling-on-geothermal-heat-exchanger-tubes-at-high-enthalpy-wells/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -386,10 +338,55 @@
       "erros": []
     },
     {
-      "slug": "anodised-aluminium-dye-fading-under-ultraviolet-exposure-on-architectural-panels",
-      "title": "Anodised aluminium dye fading under ultraviolet exposure on architectural panels",
+      "slug": "ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce",
+      "title": "Ulysses and a bar of lemon soap carried through Dublin in Joyce",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "servaline-genet-spotted-coat-and-undergrowth-hunting-in-central-african-forests",
+      "title": "Servaline genet spotted coat and undergrowth hunting in central African forests",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/servaline-genet-spotted-coat-and-undergrowth-hunting-in-central-african-forests/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rare-earth-oxalate-precipitation-purity-in-monazite-leach-liquors",
+      "title": "Rare earth oxalate precipitation purity in monazite leach liquors",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anodised-aluminium-dye-fading-under-ultraviolet-exposure-on-architectural-panels/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rare-earth-oxalate-precipitation-purity-in-monazite-leach-liquors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dropped-slinky-hovering-centre-mass-tension-wave-collapse",
+      "title": "Why a Dropped Slinky Seems to Hover: Centre of Mass, Tension Waves and the Collapsing Spring",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dropped-slinky-hovering-centre-mass-tension-wave-collapse/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

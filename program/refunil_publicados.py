@@ -92,6 +92,7 @@ e removidos ja conferidos; slug ja visto nunca volta para a fila.
 --aplicar sem --local nao apaga nada: so grava a lista de remocao
 (refunil-remocao-<repo>.json) para conferencia.
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import json, sys, os, urllib.request, pathlib, html, re, datetime, bisect
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from pre_test_article import validate, fingerprint, normalize_fingerprint
@@ -231,7 +232,7 @@ def aplicar_local(root, repo, resultado, estado, novos=()):
         if s not in estado[repo + ":removidos"]:
             estado[repo + ":removidos"].append(s)
     hist = estado.setdefault("historico", {})
-    agora = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    agora = relogio.agora_dt().isoformat()
     for r in resultado:
         h = hist.setdefault(r["slug"], {"tentativas": 0})
         h["tentativas"] = int(h.get("tentativas", 0)) + 1

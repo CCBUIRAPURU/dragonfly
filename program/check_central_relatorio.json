@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 00:12:51 -03",
+  "gerado_em": "2026-12-27 00:18:20 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23825,
+    "catalogo_total": 23864,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19711
+    "restantes": 19746
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19711",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19746",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "southern-stingray-sand-burying-camouflage-and-electroreceptive-prey-detection",
-      "title": "Southern stingray (Hypanus americanus): sand burying camouflage and electroreceptive prey detection in the western Atlantic and Caribbean",
+      "slug": "rhinoceros-iguana-pseudo-horns-of-enlarged-scales-a-dewlap-and-a-crest",
+      "title": "Rhinoceros iguana (Cyclura cornuta): pseudo-horns of enlarged scales a dewlap and a crest and conservation in dry rocky scrub",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/southern-stingray-sand-burying-camouflage-and-electroreceptive-prey-detection/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhinoceros-iguana-pseudo-horns-of-enlarged-scales-a-dewlap-and-a-crest/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "spotted-gar-ganoid-armour-ambush-and-swim-bladder-breathing",
-      "title": "Spotted gar (Lepisosteus oculatus): ganoid armour ambush and swim bladder breathing in the Mississippi Basin and Gulf Coast",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spotted-gar-ganoid-armour-ambush-and-swim-bladder-breathing/",
+      "slug": "beer-diacetyl-reduction-during-yeast-maturation-in-cylindroconical-tanks",
+      "title": "Beer diacetyl reduction during yeast maturation in cylindroconical tanks",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/beer-diacetyl-reduction-during-yeast-maturation-in-cylindroconical-tanks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "spotted-wobbegong-carpet-camouflage-ambush-and-reef-site-fidelity",
-      "title": "Spotted wobbegong (Orectolobus maculatus): carpet camouflage ambush and reef site fidelity in eastern and southern Australia",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spotted-wobbegong-carpet-camouflage-ambush-and-reef-site-fidelity/",
+      "slug": "ile-aiye-bloco-afro-salvador-black-carnival-1974-2000",
+      "title": "Ilê Aiyê and the Bloco Afro: Black Consciousness in Salvador Carnival, 1974-2000",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/ile-aiye-bloco-afro-salvador-black-carnival-1974-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "stoat-seasonal-coat-change-and-delayed-implantation",
-      "title": "Stoat (Mustela erminea): seasonal coat change and delayed implantation in northern Eurasia and North America",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stoat-seasonal-coat-change-and-delayed-implantation/",
+      "slug": "irrawaddy-dry-zone-toddy-palm-groves-and-rainwater-ponds-near-bagan",
+      "title": "Irrawaddy dry zone toddy palm groves and rainwater ponds near Bagan",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/irrawaddy-dry-zone-toddy-palm-groves-and-rainwater-ponds-near-bagan/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

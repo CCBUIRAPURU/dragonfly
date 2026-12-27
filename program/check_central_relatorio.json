@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 22:22:31 -03",
+  "gerado_em": "2026-12-26 22:27:40 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23591,
+    "catalogo_total": 23605,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19549
+    "restantes": 19559
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19549",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19559",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "cargo-surveyors-english-draft-surveys-hold-inspection-reports",
-      "title": "Cargo Surveyors in English: Draft Surveys, Hold Inspections and Damage Reports",
+      "slug": "pilot-launch-coxswains-english-boarding-ladders-heavy-weather",
+      "title": "Pilot Launch Coxswains in English: Boarding Ladders, Lee Sides and Heavy Weather",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cargo-surveyors-english-draft-surveys-hold-inspection-reports/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/pilot-launch-coxswains-english-boarding-ladders-heavy-weather/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "dredger-officers-english-trailing-suction-hopper-disposal",
-      "title": "Dredger Officers in English: Trailing Suction, Hopper Loads and Disposal Grounds",
+      "slug": "port-state-control-inspectors-english-deficiencies-detention-reports",
+      "title": "Port State Control Inspectors in English: Deficiencies, Detention and Corrective Action",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/dredger-officers-english-trailing-suction-hopper-disposal/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/port-state-control-inspectors-english-deficiencies-detention-reports/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "family-reading-bags-english-home-school-picture-books",
-      "title": "Family Reading Bags in English: Home-School Picture Books and Talk",
+      "slug": "ship-agents-english-port-clearance-crew-lists-disbursements",
+      "title": "Ship Agents in English: Port Clearance, Crew Lists and Disbursement Accounts",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/family-reading-bags-english-home-school-picture-books/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/ship-agents-english-port-clearance-crew-lists-disbursements/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "mooring-linesmen-english-berthing-lines-snapback-zones",
-      "title": "Mooring Linesmen in English: Berthing Lines, Bollards and Snap-Back Zones",
+      "slug": "tug-masters-english-azimuth-escort-towage-orders",
+      "title": "Tug Masters in English: Azimuth Drives, Escort Towage and Precise Helm Orders",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/mooring-linesmen-english-berthing-lines-snapback-zones/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/tug-masters-english-azimuth-escort-towage-orders/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

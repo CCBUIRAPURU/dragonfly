@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23605,
+  "catalog_total": 23614,
   "checked_total": 18621,
-  "failed": 14584,
-  "passed": 4037,
-  "remaining_never_checked": 4984,
-  "updated_at": "2026-12-27T01:27:39Z"
+  "failed": 14580,
+  "passed": 4041,
+  "remaining_never_checked": 4993,
+  "updated_at": "2026-12-27T01:41:45Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -53287,7 +53287,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -56996,7 +56996,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67689,7 +67689,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -69819,15 +69819,13 @@
    "title": "Edimilson de Almeida Pereira and O Ausente: Absence, Family and Minas Gerais"
   },
   "edinburgh-royal-infirmary-medical-school-1729-1800": {
-   "central_url": "https://d-fly.pages.dev/articles/edinburgh-royal-infirmary-medical-school-1729-1800/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/edinburgh-royal-infirmary-medical-school-1729-1800/",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/edinburgh-royal-infirmary-medical-school-1729-1800/"
-   ],
+   "errors": [],
    "fingerprint": "cf477226b6d5c322",
    "published_at": "2026-12-22T22:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Edinburgh Royal Infirmary and the Making of a Medical School, 1729-1800"
   },
   "edison-pearl-street-station-urban-electric-lighting-new-york-1882-1890": {
@@ -80978,7 +80976,7 @@
   },
   "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -81817,7 +81815,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -86993,15 +86991,13 @@
    "title": "Galois resolvents and root symmetry in quintic equations"
   },
   "galvani-volta-electric-pile-battery-1780-1800": {
-   "central_url": "https://d-fly.pages.dev/articles/galvani-volta-electric-pile-battery-1780-1800/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/galvani-volta-electric-pile-battery-1780-1800/",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/galvani-volta-electric-pile-battery-1780-1800/"
-   ],
+   "errors": [],
    "fingerprint": "e3ef748e126e4a5e",
    "published_at": "2026-12-22T22:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Galvani, Volta and the Electric Pile: Animal Electricity and the Battery, 1780-1800"
   },
   "galvanic-corrosion-between-zinc-coatings-and-exposed-steel-at-scratched-paint-defects": {
@@ -91098,7 +91094,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91347,7 +91343,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -94818,7 +94814,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -98161,7 +98157,7 @@
   },
   "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.3390/p",
@@ -106557,15 +106553,13 @@
    "title": "Subsurface Wave Pathways Mixing Stratified Seawater"
   },
   "internal-wiki-pages-english-ownership-review-dates-stale-audits": {
-   "central_url": "https://d-fly.pages.dev/articles/internal-wiki-pages-english-ownership-review-dates-stale-audits/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-english/articles/internal-wiki-pages-english-ownership-review-dates-stale-audits/",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/internal-wiki-pages-english-ownership-review-dates-stale-audits/"
-   ],
+   "errors": [],
    "fingerprint": "74bb9346a8491c75",
    "published_at": "2026-12-22T22:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Internal Wiki Pages in English: Ownership, Review Dates and Audits of Stale Team Knowledge"
   },
   "international-bureau-weights-measures-metre-convention-prototypes-1875-1960": {
@@ -130361,7 +130355,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -136148,7 +136142,7 @@
   },
   "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -150693,15 +150687,13 @@
    "title": "Pine marten woodland climbing, den trees and red squirrel interactions"
   },
   "pinel-bicetre-asylum-reform-moral-treatment-1793-1826": {
-   "central_url": "https://d-fly.pages.dev/articles/pinel-bicetre-asylum-reform-moral-treatment-1793-1826/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pinel-bicetre-asylum-reform-moral-treatment-1793-1826/",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/pinel-bicetre-asylum-reform-moral-treatment-1793-1826/"
-   ],
+   "errors": [],
    "fingerprint": "43e5f328312a56d5",
    "published_at": "2026-12-22T22:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pinel at Bicetre: Asylum Reform and Moral Treatment, 1793-1826"
   },
   "pingado-and-media-at-a-cafe-counter-and-regional-names-for-a-milky-drink": {
@@ -161272,7 +161264,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -173793,7 +173785,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -177900,7 +177892,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -179675,7 +179667,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -181356,7 +181348,7 @@
   },
   "shmt2-mitochondrial-serine-catabolism-glycine-production": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly Biology",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -183113,7 +183105,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -203090,7 +203082,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -207643,7 +207635,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -208242,7 +208234,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209055,7 +209047,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-27T01:27:39Z",
+   "checked_at": "2026-12-27T01:41:45Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",

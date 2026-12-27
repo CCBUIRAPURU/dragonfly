@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 22:27:40 -03",
+  "gerado_em": "2026-12-26 22:41:45 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23605,
+    "catalogo_total": 23614,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19559
+    "restantes": 19564
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19559",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19564",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "pilot-launch-coxswains-english-boarding-ladders-heavy-weather",
-      "title": "Pilot Launch Coxswains in English: Boarding Ladders, Lee Sides and Heavy Weather",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pilot-launch-coxswains-english-boarding-ladders-heavy-weather/",
+      "slug": "galvani-volta-electric-pile-battery-1780-1800",
+      "title": "Galvani, Volta and the Electric Pile: Animal Electricity and the Battery, 1780-1800",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/galvani-volta-electric-pile-battery-1780-1800/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "port-state-control-inspectors-english-deficiencies-detention-reports",
-      "title": "Port State Control Inspectors in English: Deficiencies, Detention and Corrective Action",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/port-state-control-inspectors-english-deficiencies-detention-reports/",
+      "slug": "pinel-bicetre-asylum-reform-moral-treatment-1793-1826",
+      "title": "Pinel at Bicetre: Asylum Reform and Moral Treatment, 1793-1826",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pinel-bicetre-asylum-reform-moral-treatment-1793-1826/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "ship-agents-english-port-clearance-crew-lists-disbursements",
-      "title": "Ship Agents in English: Port Clearance, Crew Lists and Disbursement Accounts",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/ship-agents-english-port-clearance-crew-lists-disbursements/",
+      "slug": "edinburgh-royal-infirmary-medical-school-1729-1800",
+      "title": "Edinburgh Royal Infirmary and the Making of a Medical School, 1729-1800",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/edinburgh-royal-infirmary-medical-school-1729-1800/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "tug-masters-english-azimuth-escort-towage-orders",
-      "title": "Tug Masters in English: Azimuth Drives, Escort Towage and Precise Helm Orders",
+      "slug": "internal-wiki-pages-english-ownership-review-dates-stale-audits",
+      "title": "Internal Wiki Pages in English: Ownership, Review Dates and Audits of Stale Team Knowledge",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tug-masters-english-azimuth-escort-towage-orders/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/internal-wiki-pages-english-ownership-review-dates-stale-audits/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

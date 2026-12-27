@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 22:27:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 22:41:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23605
+- catalogo_total: 23614
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 22:27:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19559
+- restantes: 19564
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19559
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19564
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 22:27:40 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS pilot-launch-coxswains-english-boarding-ladders-heavy-weather
-- titulo: Pilot Launch Coxswains in English: Boarding Ladders, Lee Sides and Heavy Weather
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pilot-launch-coxswains-english-boarding-ladders-heavy-weather/
+### PASS galvani-volta-electric-pile-battery-1780-1800
+- titulo: Galvani, Volta and the Electric Pile: Animal Electricity and the Battery, 1780-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/galvani-volta-electric-pile-battery-1780-1800/
 - erro: nenhum
 
-### PASS port-state-control-inspectors-english-deficiencies-detention-reports
-- titulo: Port State Control Inspectors in English: Deficiencies, Detention and Corrective Action
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/port-state-control-inspectors-english-deficiencies-detention-reports/
+### PASS pinel-bicetre-asylum-reform-moral-treatment-1793-1826
+- titulo: Pinel at Bicetre: Asylum Reform and Moral Treatment, 1793-1826
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/pinel-bicetre-asylum-reform-moral-treatment-1793-1826/
 - erro: nenhum
 
-### PASS ship-agents-english-port-clearance-crew-lists-disbursements
-- titulo: Ship Agents in English: Port Clearance, Crew Lists and Disbursement Accounts
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/ship-agents-english-port-clearance-crew-lists-disbursements/
+### PASS edinburgh-royal-infirmary-medical-school-1729-1800
+- titulo: Edinburgh Royal Infirmary and the Making of a Medical School, 1729-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/edinburgh-royal-infirmary-medical-school-1729-1800/
 - erro: nenhum
 
-### PASS tug-masters-english-azimuth-escort-towage-orders
-- titulo: Tug Masters in English: Azimuth Drives, Escort Towage and Precise Helm Orders
+### PASS internal-wiki-pages-english-ownership-review-dates-stale-audits
+- titulo: Internal Wiki Pages in English: Ownership, Review Dates and Audits of Stale Team Knowledge
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tug-masters-english-azimuth-escort-towage-orders/
+- url: https://andradepsa.github.io/dragonfly-english/articles/internal-wiki-pages-english-ownership-review-dates-stale-audits/
 - erro: nenhum

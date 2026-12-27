@@ -49,6 +49,11 @@ jobs:
     outputs:
       repos: ${{ steps.l.outputs.repos }}
     steps:
+      - name: Relogio unico pasta central
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/relogio.py -o /tmp/relogio.py
+          python3 /tmp/relogio.py | tee /tmp/relogio.json
+          python3 -c "import json,sys; d=json.load(open('/tmp/relogio.json')); sys.exit(1 if d['alerta_divergencia'] else 0)"
       - id: l
         env:
           REPO_IN: ${{ inputs.repo }}

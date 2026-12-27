@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 16:19:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 16:37:35 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24149
+- catalogo_total: 24151
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 16:19:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23337
+- restantes: 23314
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23337
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23314
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology
-- titulo: The bag on the next seat: territorial claims and civil inattention on commuter trains
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology/
-- erro: nenhum
-
-### PASS karaoke-host-rotation-list-song-choice-applause-sociology
-- titulo: Next singer, please: the karaoke rotation list, song choice and obligatory applause
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/karaoke-host-rotation-list-song-choice-applause-sociology/
-- erro: nenhum
-
-### PASS furniture-anchoring-tip-over-straps-studs-climbing-children
-- titulo: The strap that stops the fall: furniture anchoring, tip-over leverage and climbing children
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/furniture-anchoring-tip-over-straps-studs-climbing-children/
-- erro: nenhum
-
-### PASS locked-medicine-storage-lock-box-child-poisoning-return-disposal
-- titulo: The click that removes access: locked medicine storage, lock boxes and child poisoning
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/locked-medicine-storage-lock-box-child-poisoning-return-disposal/
-- erro: nenhum
-
-### PASS water-heater-thermostat-tap-temperature-scald-prevention-bathing
-- titulo: The dial that buys minutes: water-heater thermostats, tap temperature and scald prevention
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-heater-thermostat-tap-temperature-scald-prevention-bathing/
-- erro: nenhum
-
-### PASS interpolation-search-distribution-shape-probe-collapse-clustered-keys
-- titulo: Interpolation search wins on uniform keys and collapses on clustered keys: a probe-count simulation
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/interpolation-search-distribution-shape-probe-collapse-clustered-keys/
-- erro: nenhum
-
-### PASS payload-escort-speed-scaling-shared-contribution-objective-game-design
-- titulo: Payload Escort Speed Scaling and Shared Contribution in Objective Game Design
+### PASS recipe-discovery-experimentation-failure-cost-crafting-game-design
+- titulo: Recipe Discovery, Experimentation, and Failure Cost in Crafting Game Design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/payload-escort-speed-scaling-shared-contribution-objective-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/recipe-discovery-experimentation-failure-cost-crafting-game-design/
 - erro: nenhum
 
-### PASS surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design
-- titulo: Surrender Vote Thresholds, Comeback Hope and Exit Costs in MOBA Game Design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design/
+### PASS market-stall-pitch-allocation-dawn-tenure-trader-sociology
+- titulo: Pitching up at dawn: stall allocation, tenure and trust in the street market
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/market-stall-pitch-allocation-dawn-tenure-trader-sociology/
 - erro: nenhum
 
-### PASS hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit
-- titulo: Shifting the Hoyle Resonance: Carbon, Oxygen and the Stellar Thermostat Audit
+### PASS rutherford-alpha-scattering-impact-parameter-angle-closest-approach-gold
+- titulo: Rare rebounds, tiny nucleus: alpha scattering angle, impact parameter and closest approach on gold
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/rutherford-alpha-scattering-impact-parameter-angle-closest-approach-gold/
 - erro: nenhum
 
-### PASS autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy
-- titulo: After the Crash: Autonomous Cars, the Black Box, Family Access and Trade Secrets
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy/
+### PASS seebeck-thermoelectric-generator-temperature-difference-load-matching-efficiency
+- titulo: Voltage is linear, power is quadratic: Seebeck generation, load matching and the efficiency ceiling
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/seebeck-thermoelectric-generator-temperature-difference-load-matching-efficiency/
 - erro: nenhum
 
-### PASS mangrove-fringe-width-storm-surge-attenuation-claim-audit-geography
-- titulo: How Wide Is a Shield? Mangrove Fringe Width and Storm Surge Attenuation
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mangrove-fringe-width-storm-surge-attenuation-claim-audit-geography/
-- erro: nenhum
-
-### PASS english-pharmacy-medicine-label-dosage-timing-warning-audit
-- titulo: Take One Every Eight Hours: English Pharmacy Medicine Labels, Dosage, Timing and the Warning Rule
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-pharmacy-medicine-label-dosage-timing-warning-audit/
-- erro: nenhum
-
-### PASS four-star-average-hidden-distribution-one-star-risk-audit
-- titulo: Four Stars, Two Kettles: Hidden Distributions and One-Star Risk in Average Ratings
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/four-star-average-hidden-distribution-one-star-risk-audit/
-- erro: nenhum
-
-### PASS paid-kidney-donor-year-after-follow-up-care-exit-audit-philosophy
-- titulo: The Year After Payment: Paid Kidney Donors, Escrow, Exit and Follow-Up Care
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/paid-kidney-donor-year-after-follow-up-care-exit-audit-philosophy/
-- erro: nenhum
-
-### PASS tordesilhas-meridian-league-conversion-longitude-uncertainty-westward-push-audit-geography
-- titulo: A Line Nobody Could Locate: League Conversion, Longitude Uncertainty and the Westward Push beyond Tordesillas
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tordesilhas-meridian-league-conversion-longitude-uncertainty-westward-push-audit-geography/
-- erro: nenhum
-
-### PASS markov-numbers-vieta-tree-census-trillion-uniqueness
-- titulo: 152 Markov triples below one trillion: Vieta tree census and uniqueness of maxima
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/markov-numbers-vieta-tree-census-trillion-uniqueness/
-- erro: nenhum
-
-### PASS bridging-anaphora-definite-reference-inference-english-discourse-comprehension
-- titulo: The steering wheel was cold: bridging anaphora and definite reference in English discourse
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bridging-anaphora-definite-reference-inference-english-discourse-comprehension/
-- erro: nenhum
-
-### PASS pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition
-- titulo: A longer vowel before the ending: pre-fortis clipping and coda voicing in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition/
-- erro: nenhum
-
-### PASS mof-303-water-harvesting-desert-air-stepped-isotherm-working-capacity
-- titulo: MOF-303 water harvesting from desert air: stepped isotherm and working capacity
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mof-303-water-harvesting-desert-air-stepped-isotherm-working-capacity/
-- erro: nenhum
-
-### PASS branch-predictor-history-aliasing-pattern-accuracy-gshare-local
-- titulo: History helps only when order repeats: local and gshare branch prediction across six patterns
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/branch-predictor-history-aliasing-pattern-accuracy-gshare-local/
-- erro: nenhum
-
-### PASS community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit
-- titulo: Whose Hands Hold the Phone? A Hands-Off Autonomy Ladder Audit of Grandchild-Assisted Mobile Banking
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit/
-- erro: nenhum
-
-### PASS faucet-repair-tutorial-chapter-timestamp-step-skip-safety-audit
-- titulo: The Step Viewers Skip: Chapter Timestamps, Pause Checklists and the Shutoff Gate in a Student Faucet Tutorial
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/faucet-repair-tutorial-chapter-timestamp-step-skip-safety-audit/
-- erro: nenhum
-
-### PASS kitsch-sentimentality-aesthetic-autonomy-taste-philosophy
-- titulo: Tears on cue: kitsch, sentimentality and the autonomy of taste
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/kitsch-sentimentality-aesthetic-autonomy-taste-philosophy/
-- erro: nenhum
-
-### PASS windscale-pile-fire-graphite-annealing-filters-cumbria-1957
-- titulo: Fire in the graphite pile: Windscale, Wigner energy, filters and secrecy in Cumbria, 1957
+### PASS chicago-river-reversal-sanitary-ship-canal-lake-michigan-1900
+- titulo: Reversing a river to save a lake: Chicago, sewage, typhoid and the Sanitary and Ship Canal
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/windscale-pile-fire-graphite-annealing-filters-cumbria-1957/
+- url: https://andradepsa.github.io/dragonfly-history/articles/chicago-river-reversal-sanitary-ship-canal-lake-michigan-1900/
 - erro: nenhum
 
-### PASS implicit-bias-responsibility-control-awareness-repair-philosophy
-- titulo: Responsible without choosing: implicit bias, awareness and the duty of repair
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/implicit-bias-responsibility-control-awareness-repair-philosophy/
+### PASS azolla-filiculoides-nostoc-azollae-vertical-transmission-genome-erosion-leaf-cavity
+- titulo: A Fern That Inherits Its Fertilizer: Vertical Transmission and Genome Erosion in the Azolla-Nostoc Symbiosis
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/azolla-filiculoides-nostoc-azollae-vertical-transmission-genome-erosion-leaf-cavity/
+- erro: nenhum
+
+### PASS elysia-marginata-extreme-autotomy-head-survival-whole-body-regeneration-kleptoplasty
+- titulo: The Head That Rebuilds the Body: Extreme Autotomy and Regeneration in Elysia Sea Slugs
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/elysia-marginata-extreme-autotomy-head-survival-whole-body-regeneration-kleptoplasty/
+- erro: nenhum
+
+### PASS magnetospirillum-gryphiswaldense-mamk-magnetosome-chain-segregation-compass
+- titulo: A Bacterial Compass Built by a Cytoskeleton: MamK, Magnetosome Chains, and Organelle Inheritance
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/magnetospirillum-gryphiswaldense-mamk-magnetosome-chain-segregation-compass/
+- erro: nenhum
+
+### PASS draw-offer-resignation-incentives-online-chess-game-design
+- titulo: Draw Offers and Resignation Incentives in Online Chess Game Design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/draw-offer-resignation-incentives-online-chess-game-design/
+- erro: nenhum
+
+### PASS school-reunion-organising-committee-memory-status-return-sociology
+- titulo: Who organises the reunion: memory, status and return at the school reunion
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/school-reunion-organising-committee-memory-status-return-sociology/
+- erro: nenhum
+
+### PASS booster-seats-belt-fit-routing-posture-rear-seating-children
+- titulo: The cushion that positions the belt: booster seats, belt fit, routing, posture and rear seating
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/booster-seats-belt-fit-routing-posture-rear-seating-children/
+- erro: nenhum
+
+### PASS mertens-function-sign-census-ten-million-mobius-summatory
+- titulo: 1037 after ten million terms: exact Mertens function sign census and Mobius summatory behaviour
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/mertens-function-sign-census-ten-million-mobius-summatory/
+- erro: nenhum
+
+### PASS indefinite-article-a-an-initial-sound-spelling-english-choice
+- titulo: A university, an hour: sound, spelling and the choice of a or an in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/indefinite-article-a-an-initial-sound-spelling-english-choice/
+- erro: nenhum
+
+### PASS serial-comma-apposition-list-ambiguity-english-reading-interpretation
+- titulo: One comma, three readings: serial punctuation, apposition and list ambiguity in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/serial-comma-apposition-list-ambiguity-english-reading-interpretation/
+- erro: nenhum
+
+### PASS ferrate-vi-oxidation-exposure-self-decay-ph-speciation-iron-solids-dosing-window
+- titulo: Ferrate(VI) oxidation exposure under self-decay: pH speciation, contact time and iron solids dosing window
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ferrate-vi-oxidation-exposure-self-decay-ph-speciation-iron-solids-dosing-window/
+- erro: nenhum
+
+### PASS lanthanum-modified-bentonite-phosphorus-inactivation-dose-inventory-humic-alkalinity-limits
+- titulo: Lanthanum-modified bentonite phosphorus inactivation: dose inventory, humic interference and alkalinity limits
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lanthanum-modified-bentonite-phosphorus-inactivation-dose-inventory-humic-alkalinity-limits/
+- erro: nenhum
+
+### PASS zero-valent-iron-trichloroethylene-electron-efficiency-passivation-residence-time-barrier-life
+- titulo: Zero-valent iron trichloroethylene dechlorination: electron efficiency, passivation and barrier residence time
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zero-valent-iron-trichloroethylene-electron-efficiency-passivation-residence-time-barrier-life/
+- erro: nenhum
+
+### PASS peatland-ditch-block-spacing-slope-water-table-rewetting-geography
+- titulo: How close should peat dams be? Ditch block spacing, slope and water table rewetting
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/peatland-ditch-block-spacing-slope-water-table-rewetting-geography/
+- erro: nenhum
+
+### PASS carrier-pigeon-loft-homing-training-message-capsule-weather-game-design
+- titulo: Home is the address: carrier pigeon loft, homing training, message capsule, and weather in game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/carrier-pigeon-loft-homing-training-message-capsule-weather-game-design/
+- erro: nenhum
+
+### PASS charcoal-earth-kiln-mound-vent-control-wood-yield-smoke-game-design
+- titulo: Burning without flame: charcoal earth kiln, mound, vent control, wood yield, and smoke in game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/charcoal-earth-kiln-mound-vent-control-wood-yield-smoke-game-design/
+- erro: nenhum
+
+### PASS dry-stone-wall-through-stones-batter-coping-field-boundary-game-design
+- titulo: Gravity is the mortar: dry stone wall, through stones, batter, coping, and field boundary in game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/dry-stone-wall-through-stones-batter-coping-field-boundary-game-design/
+- erro: nenhum
+
+### PASS sidewalk-vendor-pitch-clear-width-wheelchair-passage-peak-flow-audit-geography
+- titulo: Rotation Cannot Widen a Sidewalk: Vendor Pitch Depth, Clear Width and Wheelchair Passage at Peak Flow
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sidewalk-vendor-pitch-clear-width-wheelchair-passage-peak-flow-audit-geography/
+- erro: nenhum
+
+### PASS forgotten-parenthesis-syntax-error-first-diagnostic-cascade-audit
+- titulo: One Forgotten Parenthesis: First Diagnostics, Cascade Errors and Bracket Matching for Novice Programmers
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/forgotten-parenthesis-syntax-error-first-diagnostic-cascade-audit/
+- erro: nenhum
+
+### PASS pool-fencing-isolation-gates-inspection-child-drowning-prevention
+- titulo: The gate that must latch: pool fencing, isolation barriers, inspection and child drowning prevention
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/pool-fencing-isolation-gates-inspection-child-drowning-prevention/
+- erro: nenhum
+
+### PASS fish-ladder-passage-fraction-compounding-upstream-dams-spawning-audit
+- titulo: Fish Ladders and Compounding Passage Losses: A Spawning Migration Audit
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/fish-ladder-passage-fraction-compounding-upstream-dams-spawning-audit/
 - erro: nenhum

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:51:21 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 22:02:04 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23552
+- catalogo_total: 23556
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 21:51:21 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies
-- titulo: Southern rockhopper penguin red eyes, rock climbing and island colonies
+### PASS sable-antelope-curved-horns-woodland-grazing-and-herd-defence
+- titulo: Sable antelope curved horns, woodland grazing and herd defence
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sable-antelope-curved-horns-woodland-grazing-and-herd-defence/
 - erro: nenhum
 
-### PASS gran-chaco-quebracho-woodland-and-rainwater-tajamares-near-filadelfia
-- titulo: Gran Chaco quebracho woodland and rainwater tajamares near the Chaco town
+### PASS serengeti-lion-canine-distemper-dog-vaccination
+- titulo: Canine distemper in Serengeti lions: domestic dog vaccination as wildlife protection
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/serengeti-lion-canine-distemper-dog-vaccination/
+- erro: nenhum
+
+### PASS ross-seal-siren-calls-antarctic-pack-ice-and-squid-hunting
+- titulo: Ross seal siren calls, Antarctic pack ice and squid hunting
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/ross-seal-siren-calls-antarctic-pack-ice-and-squid-hunting/
+- erro: nenhum
+
+### PASS llanos-gallery-forests-and-dry-season-cattle-lagoons-in-apure-plains
+- titulo: Llanos gallery forests and dry season cattle lagoons in Apure plains
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/gran-chaco-quebracho-woodland-and-rainwater-tajamares-near-filadelfia/
-- erro: nenhum
-
-### PASS sitatunga-swamp-antelope-splayed-hooves-reedbeds-and-water-escape
-- titulo: Sitatunga swamp antelope splayed hooves, reedbeds and water escape
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sitatunga-swamp-antelope-splayed-hooves-reedbeds-and-water-escape/
-- erro: nenhum
-
-### PASS refugee-burden-sharing-and-the-fair-distribution-of-protection
-- titulo: Refugee Burden Sharing and the Fair Distribution of Protection
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/refugee-burden-sharing-and-the-fair-distribution-of-protection/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/llanos-gallery-forests-and-dry-season-cattle-lagoons-in-apure-plains/
 - erro: nenhum

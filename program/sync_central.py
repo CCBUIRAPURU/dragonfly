@@ -60,7 +60,7 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P07-fix-links | parte fix_links | linha 0248
+# INDICE-MARCA dragonfly/program/sync_central.py#P07-fix-links | parte fix_links | linha 0255
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -205,6 +205,13 @@ write(R / "articles-index.json", json.dumps({
     "latest": entries[:12]}, ensure_ascii=False, separators=(",", ":")))
 write(R / "code-registry.json", json.dumps(registry, ensure_ascii=False, indent=1, sort_keys=True))
 write(R / "code-legacy.json", json.dumps(legacy, ensure_ascii=False, indent=1, sort_keys=True))
+# Lacuna 1 (2026-12-27): codigo so no resolver-map nao resolve, pois o
+# resolvedor le so resolve-map.json. Copia os faltantes, sem apagar nada.
+for _k, _url in rmap.items():
+    if _k not in amap:
+        _titulo = _url.rstrip("/").split("/")[-1].replace("-", " ").replace(".html", "") or _url
+        _disc = "Central de Estudos" if "matematico10.com.br" in _url else "Projeto"
+        amap[_k] = {"code": _k, "title": _titulo, "discipline": _disc, "url": _url}
 write(R / "resolver-map.json", json.dumps(rmap, ensure_ascii=False, separators=(",", ":")))
 write(R / "resolve-map.json", json.dumps(amap, ensure_ascii=False, separators=(",", ":")))
 

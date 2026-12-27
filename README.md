@@ -1,7 +1,7 @@
 ## Levantamento fechado/aberto 2026-12-27 14:59 America/Sao_Paulo, andradepsageral3@gmail.com
 
 Sem repetir detalhe ja registrado acima. Fechado com prova ao vivo: sw.js dragonfly-v2 200; BibTeX/RIS attunement 200; queue_guard duplicado 0; mapas publicados 35.076 = 35.076 faltam 0; links amostra 14/14; pagina teste attunement registrada; llms.txt matematico10.com.br 200 e fly 200 (fly ainda 1 mencao Lattes, dono repo fly).
-Fila/diagnostico novo ciclo: sent 6.685, waiting 327.516, invalid 38, total 334.239, relay 200, ultima janela 39 enviados/1 branch moveu reenvia. Producao parada, so postagem automatica.
+Fila/diagnostico forcado seguro 1 rodada 2026-12-27 15:09 America/Sao_Paulo, mesmo ciclo: status = SQL = daemon, sent 6.765, waiting 327.436, invalid 38, total 334.239, divergencia 0, dup slug 0, relay 200, ultima janela 40 enviados/0 falha, daemon+repor vivos. Producao parada, so postagem automatica.
 Vigia unico provado: hook dragonfly-parou-avisa enabled, poll 60s, religa daemon+repor sozinho em silencio (log silent religou); cron dragonfly-fila-hora ausente da lista, removido.
 Home matematico10.com.br 200: travessoes presentes 7 ocorrencias (titulo, og, texto, legenda, link formacao); entrar formacao funciona: link /formacao.html 308 para /formacao 200, titulo Formacao de Paulo Sergio de Andrade. Dono correcao travessoes: conta dona repo MATEMATICO10, aguardando ordem.
 Aberto: schema_version primeiro paper novo publicado (enviados hoje article.json 404, workflow nao publicou; attunement antigo sem versao esperado). Dono: workflow publicador, conferir proximo publicado. Programinha links principal: aguardando aprovacao Paulo espalhar 14 disciplinas. Nada apagado.

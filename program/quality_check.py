@@ -44,6 +44,12 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P05-reference-topic-counts | parte reference_topic_counts | linha 0080
+#   entrada: paper JSON | saida: contagem tema sinonimo sigla base generica | quem chama: quality_report TOP 17 e TOP 18
+#   erro que pega: referencia generica repetida sem relacao, sem alarme falso de base sinonimo e sigla
+#   teste: bom passa ruim barra e amostra real recontada, nada excluir em massa
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 # INDICE-MARCAS-FIM
 """Dragonfly content-quality checker (separate program).
 
@@ -80,6 +86,158 @@ except Exception:
 MIN_SCORE = CFG.get("quality_min_score", 85)
 CRITERION_MIN = CFG.get("quality_criterion_min_fraction", 0.8)
 STOP = set("the a an and or of to in for on with as by is are be this that from it its at".split())
+
+
+# INDICE-MARCA dragonfly/program/quality_check.py#P05-reference-topic-counts
+# Referencia no tema (Paulo 2026-12-27, ajuste apos amostra de 42):
+# conta tema, sinonimo, sigla e base da disciplina ate 2; generica
+# repetida conhecida sem casamento nao conta e, em metade ou mais
+# das referencias, barra. Nada excluir em massa por esta regra.
+_GENERIC_WORDS = set("study studies research analysis review evidence theory theoretical background education learning teaching school student students science scientific journal article paper approach method methods model models framework system systems development history historical social society culture cultural general introduction using based toward towards through between within among".split())
+_SYNONYM_GROUPS = [
+    "whistle edgetone aeroacoustic aeroacoustics kettle steam",
+    "biography life memoir",
+    "flood inundation flooding",
+    "heat thermal temperature heating",
+    "student pupil learner",
+    "teacher educator instructor",
+    "child children kid kids childhood",
+    "insurance insured insurer",
+    "slide playground slippery friction",
+    "power statistical significance",
+    "forest deforestation woodland",
+    "river stream watershed basin",
+    "soil erosion sediment",
+    "climate rainfall precipitation drought",
+    "disease illness infection pathogen virus bacteria",
+    "cell cellular molecular gene genetic dna rna protein",
+    "energy electricity electric voltage current",
+    "gravity gravitational orbit orbital planet",
+    "language linguistic grammar vocabulary reading writing",
+    "poem poetry poet verse novel fiction narrative",
+    "war battle military conflict soldier",
+    "city urban municipality town",
+    "farm farming agriculture agricultural crop harvest",
+    "market trade commerce economic economy price",
+    "game games gameplay player players board video",
+    "music musical song melody rhythm",
+    "art artistic painting drawing aesthetic aesthetics beauty",
+    "ethics ethical moral morality metaphysics epistemology",
+    "community communities inequality stratification",
+    "landscape territory region regional cartography",
+    "chemical reaction molecule compound synthesis",
+    "mechanics quantum relativity thermodynamics optics electromagnetism",
+    "algebra geometry calculus arithmetic probability statistics",
+    "algorithm algorithms software database programming",
+    "health healthy nutrition diet obesity",
+    "water aquatic river lake ocean marine",
+    "animal animals species wildlife fauna",
+    "plant plants vegetation flora seed seeds",
+    "law legal rights justice court",
+    "religion religious sacred church faith",
+    "memory memories remembering forgetting",
+    "digital online internet virtual algorithmic",
+    "work worker workers labour labor employment job jobs",
+    "food eating meal meals cooking recipe",
+    "book books reading library libraries author authors",
+    "woman women female gender feminist",
+    "black afro african racism racial",
+    "indigenous native aboriginal peoples",
+    "migration migrant migrants immigrant immigration refugee",
+    "violence violent abuse aggression",
+    "democracy democratic election elections voting vote",
+]
+_ACRONYMS = {"dna": "deoxyribonucleic acid", "rna": "ribonucleic acid",
+             "lsm": "log structured merge", "bncc": "base nacional comum curricular",
+             "enem": "exame nacional ensino medio", "pisa": "programme international student assessment",
+             "ai": "artificial intelligence", "ia": "inteligencia artificial",
+             "gps": "global positioning system", "cpu": "central processing unit",
+             "sql": "structured query language", "api": "application programming interface",
+             "doi": "digital object identifier", "isbn": "international standard book number",
+             "issn": "international standard serial number", "who": "world health organization",
+             "unesco": "united nations educational scientific cultural organization",
+             "ibge": "instituto brasileiro geografia estatistica",
+             "mec": "ministerio educacao", "usp": "universidade sao paulo"}
+_BASE_BY_DISCIPLINE = {
+    "biology": ["molecular biology of the cell", "campbell biology", "biology campbell", "principles of biology"],
+    "physics": ["fundamentals of physics", "university physics", "physics for scientists and engineers", "conceptual physics"],
+    "chemistry": ["atkins physical chemistry", "physical chemistry", "organic chemistry", "general chemistry", "principles of modern chemistry"],
+    "computer science": ["introduction to algorithms", "computer networks", "operating system concepts", "database system concepts", "artificial intelligence a modern approach", "computer organization and design"],
+    "mathematics": ["calculus early transcendentals", "linear algebra done right", "principles of mathematical analysis", "introduction to probability", "discrete mathematics and its applications"],
+    "english": ["english grammar in use", "how languages are learned", "second language acquisition", "teaching english as a foreign language"],
+    "portuguese": ["gramatica normativa da lingua portuguesa", "linguistica textual", "generos textuais", "letramento"],
+    "history": ["a peoples history", "historia do brasil", "the making of the english working class", "apologia da historia"],
+    "geography": ["geografia critica", "por uma outra globalizacao", "physical geography", "human geography"],
+    "philosophy": ["critique of pure reason", "critica da razao pura", "meditations on first philosophy", "a theory of justice", "nicomachean ethics"],
+    "sociology": ["the sociological imagination", "economy and society", "the rules of sociological method", "distinction a social critique"],
+    "literature": ["theory of literature", "anatomy of criticism", "oral literature in africa", "the hero with a thousand faces"],
+    "general knowledge": ["sapiens a brief history of humankind", "a brief history of time", "thinking fast and slow"],
+    "game": ["rules of play", "game design workshop", "the art of game design", "homo ludens"],
+}
+_GENERIC_REPEATED = [
+    "molecular biology of the cell", "campbell biology", "fundamentals of physics",
+    "introduction to algorithms", "atkins physical chemistry", "university physics",
+    "organic chemistry", "sapiens a brief history of humankind", "thinking fast and slow",
+    "a brief history of time", "introduction to psychology", "principles of economics",
+    "research methods in education", "educational research", "how to write a thesis",
+]
+
+def _stem_words(t):
+    return {w[:6] for w in norm(t) if len(w) >= 4 and w not in STOP and w not in _GENERIC_WORDS}
+
+def _initials(t):
+    skip = {"the", "of", "and", "a", "an", "de", "do", "da", "e", "in", "on", "for", "to"}
+    return "".join(w[0] for w in norm(t) if w not in skip)
+
+def reference_topic_counts(a):
+    """Conta referencias no tema: tema, sinonimo, sigla, base ate 2,
+    generica repetida sem casamento. Retorna dict com indices 1-based."""
+    refs = a.get("references", []) if isinstance(a.get("references"), list) else []
+    kw = a.get("keywords", []) if isinstance(a.get("keywords"), list) else []
+    topic_text = str(a.get("title", "")) + " " + " ".join(k for k in kw if isinstance(k, str))
+    topic = _stem_words(topic_text)
+    # sinonimos: grupo que toca o tema entra inteiro no conjunto
+    syn = set()
+    for group in _SYNONYM_GROUPS:
+        stems = {w[:6] for w in group.split() if len(w) >= 4}
+        if stems & topic:
+            syn |= stems
+    # siglas do paper e nome por extenso conhecido
+    acronyms = {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", topic_text)}
+    acronyms |= {w for w in norm(topic_text) if w in _ACRONYMS}
+    expanded = set()
+    for ac in acronyms:
+        if ac in _ACRONYMS:
+            expanded |= _stem_words(_ACRONYMS[ac])
+    discipline = " ".join(norm(a.get("discipline", "")))
+    base_titles = _BASE_BY_DISCIPLINE.get(discipline, [])
+    by_topic, by_synonym, by_base, generic = [], [], [], []
+    for i, r in enumerate(refs, 1):
+        if not isinstance(r, dict):
+            continue
+        title = str(r.get("title", ""))
+        title_norm = " ".join(norm(title))
+        stems = _stem_words(title)
+        authors = _stem_words(str(r.get("authors", "")))
+        is_generic = any(g in title_norm for g in _GENERIC_REPEATED)
+        if stems & topic or authors & topic:
+            by_topic.append(i)
+        elif any(b in title_norm for b in base_titles):
+            if len(by_base) < 2:
+                by_base.append(i)
+            elif is_generic:
+                generic.append(i)
+        elif stems & (syn | expanded) or _initials(title) in acronyms or                 any(ac in norm(title) and ac in _ACRONYMS for ac in acronyms) or                 any(w in _ACRONYMS and _stem_words(_ACRONYMS[w]) & topic
+                    for w in norm(title)):
+            by_synonym.append(i)
+        elif is_generic:
+            generic.append(i)
+    counted = sorted(set(by_topic + by_synonym + by_base))
+    return {"counted": counted, "by_topic": by_topic,
+            "by_synonym_or_acronym": by_synonym, "by_base": by_base,
+            "generic_repeated": generic,
+            "offtopic": [i for i in range(1, len(refs) + 1) if i not in counted],
+            "topic_words": topic}
 
 # INDICE-MARCA dragonfly/program/quality_check.py#P01-quality-report
 def quality_report(a):
@@ -212,23 +370,18 @@ def quality_report(a):
         sc += 1
     else:
         notes.append(f"reference(s) never cited in the text: {[f'[{i}]' for i in _uncited] if _uncited else 'references list is empty'}; cite each listed reference at least once in a section or remove it and renumber in first-citation order")
-    # On-topic references (Paulo 2026-12-26): generic references outside
-    # the theme do not ground the paper. A reference counts as on-topic
-    # when its title shares a distinctive word (6-letter stem) with the
-    # article title/keywords. Hard failure only when most references
-    # are off-topic (<40% on-topic), so interdisciplinary good papers
-    # with some broad references are not barred by false alarm.
-    _GENERIC = set("study studies research analysis review evidence theory theoretical background education learning teaching school student students science scientific journal article paper approach method methods model models framework system systems development history historical social society culture cultural general introduction using based toward towards through between within among".split())
-    def _topic_words(t):
-        return {w[:6] for w in norm(t) if len(w) >= 4 and w not in STOP and w not in _GENERIC}
-    _topic = _topic_words(a.get("title", "") + " " + " ".join(
-        k for k in a.get("keywords", []) if isinstance(k, str))
-        if isinstance(a.get("keywords"), list) else a.get("title", ""))
-    _ontopic = [i for i, r in enumerate(refs, 1) if isinstance(r, dict)
-                and _topic_words(r.get("title", "")) & _topic]
-    _offtopic = [i for i in range(1, len(refs) + 1) if i not in _ontopic]
-    if refs and len(_ontopic) < 0.4 * len(refs):
-        notes.append(f"off-topic/generic references: only {len(_ontopic)}/{len(refs)} reference titles share a distinctive word with the article title/keywords (off-topic: {[f'[{i}] {refs[i-1].get(chr(39)+'title'+chr(39))!r}' if isinstance(refs[i-1], dict) else f'[{i}]' for i in _offtopic]}); replace generic references with references about this exact theme and cite each one in the text")
+    # On-topic references (Paulo 2026-12-26; ajuste 2026-12-27 apos
+    # amostra de 42): conta tema, sinonimo, sigla e base da disciplina
+    # ate 2; generica repetida conhecida sem casamento nao conta.
+    # Barra dura abaixo de 40% no tema ou metade generica repetida.
+    _rtc = reference_topic_counts(a)
+    _topic = _rtc["topic_words"]
+    _topic_words = _stem_words
+    _ontopic = _rtc["counted"]
+    _offtopic = _rtc["offtopic"]
+    _generic_rep = _rtc["generic_repeated"]
+    if refs and (len(_ontopic) < 0.4 * len(refs) or len(_generic_rep) >= 0.5 * len(refs)):
+        notes.append(f"off-topic/generic references: only {len(_ontopic)}/{len(refs)} references count on this theme (theme {len(_rtc['by_topic'])}, synonym/acronym {len(_rtc['by_synonym_or_acronym'])}, discipline base {len(_rtc['by_base'])} max 2, generic repeated {_generic_rep}); replace generic references {[f'[{i}] {refs[i-1].get(chr(39)+'title'+chr(39))!r}' if isinstance(refs[i-1], dict) else f'[{i}]' for i in _offtopic]} with references about this exact theme and cite each one in the text")
     # currency: literature must include recent work (classics still count
     # for the rest; this is 2 points, not a ban on old sources)
     pub_year = int(a["published_at"][:4]) if isinstance(a.get("published_at"), str) \
@@ -420,8 +573,8 @@ def quality_report(a):
         hard.append("no in-text citations at all: cite references throughout the sections with [n] markers; a reference list alone does not ground the paper")
     if _uncited:
         hard.append(f"reference(s) {[f'[{i}]' for i in _uncited]} never cited in the text; cite each listed reference at least once or remove it and renumber in first-citation order")
-    if refs and len(_ontopic) < 0.4 * len(refs):
-        hard.append(f"generic/off-topic references: only {len(_ontopic)}/{len(refs)} reference titles are about this theme (title/keywords); replace off-topic references {[f'[{i}]' for i in _offtopic]} with references about the exact theme and cite each in the text")
+    if refs and (len(_ontopic) < 0.4 * len(refs) or len(_generic_rep) >= 0.5 * len(refs)):
+        hard.append(f"generic/off-topic references: only {len(_ontopic)}/{len(refs)} references count on this theme (theme {len(_rtc['by_topic'])}, synonym/acronym {len(_rtc['by_synonym_or_acronym'])}, discipline base {len(_rtc['by_base'])} max 2, generic repeated {_generic_rep}); replace off-topic references {[f'[{i}]' for i in _offtopic]} with references about the exact theme and cite each in the text")
     # Extra safe quality gates (Paulo 2026-12-26), only clear cases so
     # good papers are not barred by false alarm.
     _broken = re.findall(r"\b(?:is|are|was|were)\s+(?:a|an|the)\s+(?:during|between|among|within|across)\b|\b(?:parties|studies|results|findings|systems|methods)\s+is\b|\b(the|a|an|of|to|in)\s+\1\b",

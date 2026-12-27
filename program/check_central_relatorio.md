@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 19:03:27 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 19:11:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24234
+- catalogo_total: 24247
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 19:03:27 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 23053
+- restantes: 23042
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23053
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23042
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -28,146 +28,146 @@ Data/hora: 2026-12-27 19:03:27 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/
 - erro: raw/unrendered formula marker: raw LaTeX command
 
-### PASS submarine-sonar-game-listening-for-wrecks-in-a-dark-trench
-- titulo: Submarine sonar game listening for wrecks in a dark trench
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/submarine-sonar-game-listening-for-wrecks-in-a-dark-trench/
-- erro: nenhum
-
-### PASS night-market-haggling-game-balancing-stall-prices-against-closing-time
-- titulo: Night market haggling game balancing stall prices against closing time
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/night-market-haggling-game-balancing-stall-prices-against-closing-time/
-- erro: nenhum
-
-### PASS gagarin-orbited-earth-aboard-vostok-in-1961-and-returned-by-parachute
-- titulo: Gagarin orbited Earth aboard Vostok in 1961 and returned by parachute
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/gagarin-orbited-earth-aboard-vostok-in-1961-and-returned-by-parachute/
-- erro: nenhum
-
-### PASS variable-star-observer-game-timing-eclipse-minima-through-passing-cloud-gaps
-- titulo: Variable star observer game timing eclipse minima through passing cloud gaps
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/variable-star-observer-game-timing-eclipse-minima-through-passing-cloud-gaps/
-- erro: nenhum
-
-### PASS bayeux-tapestry-stitched-the-norman-conquest-of-england-in-coloured-wool
-- titulo: Bayeux Tapestry stitched the Norman conquest of England in coloured wool
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/bayeux-tapestry-stitched-the-norman-conquest-of-england-in-coloured-wool/
-- erro: nenhum
-
-### PASS floating-wetland-coverage-ratio-nutrient-removal-urban-reservoir-geography
-- titulo: How much lake should float: coverage ratio and nutrient removal in an urban reservoir
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/floating-wetland-coverage-ratio-nutrient-removal-urban-reservoir-geography/
-- erro: nenhum
-
-### PASS doppler-cooling-limit-optical-molasses-detuning-capture-velocity-rubidium
-- titulo: A linewidth budget for cold atoms: Doppler cooling limit, capture velocity and scattering rate in optical molasses
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/doppler-cooling-limit-optical-molasses-detuning-capture-velocity-rubidium/
-- erro: nenhum
-
-### PASS ride-application-drivers-build-rest-points-with-toilets-and-sockets
-- titulo: Ride application drivers build rest points with toilets and sockets
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/ride-application-drivers-build-rest-points-with-toilets-and-sockets/
-- erro: nenhum
-
-### PASS neighbours-lend-ladders-and-drills-through-a-building-noticeboard
-- titulo: Neighbours lend ladders and drills through a building noticeboard
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/neighbours-lend-ladders-and-drills-through-a-building-noticeboard/
-- erro: nenhum
-
-### PASS apprentice-barbers-sweep-floors-before-cutting-paying-customers-hair
-- titulo: Apprentice barbers sweep floors before cutting paying customers hair
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/apprentice-barbers-sweep-floors-before-cutting-paying-customers-hair/
-- erro: nenhum
-
-### PASS elevator-inspection-maintenance-doors-entrapment-modernisation-safety
-- titulo: Trust in a small steel room: elevator inspection, door safety, maintenance and modernisation
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/elevator-inspection-maintenance-doors-entrapment-modernisation-safety/
-- erro: nenhum
-
-### PASS flight-recorders-data-voice-survivability-readout-safety-learning
-- titulo: The orange box is a chain: flight data and voice recorders, survivability, readout and safety learning
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/flight-recorders-data-voice-survivability-readout-safety-learning/
-- erro: nenhum
-
-### PASS flashlight-application-requests-location-access-it-does-not-need
-- titulo: A flashlight application requests location access it does not need
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-application-requests-location-access-it-does-not-need/
-- erro: nenhum
-
-### PASS recommendation-software-keeps-showing-videos-about-the-same-subject
-- titulo: Recommendation software keeps showing videos about the same subject
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/recommendation-software-keeps-showing-videos-about-the-same-subject/
-- erro: nenhum
-
-### PASS file-names-with-dates-sort-photographs-into-chronological-order
-- titulo: File names with dates sort photographs into chronological order
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/file-names-with-dates-sort-photographs-into-chronological-order/
-- erro: nenhum
-
-### PASS keyboard-shortcuts-speed-up-spreadsheet-work-for-frequent-users
-- titulo: Keyboard shortcuts speed up spreadsheet work for frequent users
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/keyboard-shortcuts-speed-up-spreadsheet-work-for-frequent-users/
-- erro: nenhum
-
-### PASS voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese
-- titulo: Você viu quem? Wh-in-situ, shared ground, and echo questions in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese/
-- erro: nenhum
-
-### PASS antikythera-mechanism-bronze-gears-calendars-planets-cosmos
-- titulo: A portable cosmos in bronze: the Antikythera Mechanism, calendars, eclipses and planets
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-bronze-gears-calendars-planets-cosmos/
-- erro: nenhum
-
-### PASS boston-molasses-flood-tank-rivets-rheology-north-end-1919
-- titulo: A brown-painted warning: the Boston molasses flood, tank failure and cold rheology, 1919
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/boston-molasses-flood-tank-rivets-rheology-north-end-1919/
-- erro: nenhum
-
-### PASS hydnora-africana-holoparasite-brood-site-mimicry-beetle-imprisonment-euphorbia
-- titulo: A flower that smells of carrion and jails its pollinators: Hydnora africana, holoparasitism and brood-site mimicry in the Karoo
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hydnora-africana-holoparasite-brood-site-mimicry-beetle-imprisonment-euphorbia/
-- erro: nenhum
-
-### PASS octopus-bimaculoides-ada-rna-editing-cold-recoding-kinesin-synaptotagmin
-- titulo: Rewriting proteins without rewriting DNA: temperature-dependent A-to-I RNA editing in the octopus nervous system
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/octopus-bimaculoides-ada-rna-editing-cold-recoding-kinesin-synaptotagmin/
-- erro: nenhum
-
-### PASS ruins-impermanence-aesthetic-value-preservation-curated-decay-philosophy
-- titulo: Beautiful because broken? Ruins, impermanence and the ethics of preservation
+### PASS civil-disobedience-law-conscience-democratic-contestation-philosophy
+- titulo: Civil disobedience and democratic repair: conscience, communication and the limits of legality
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ruins-impermanence-aesthetic-value-preservation-curated-decay-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/civil-disobedience-law-conscience-democratic-contestation-philosophy/
 - erro: nenhum
 
-### PASS rosetta-stone-champollion-young-cartouche-coptic-1822
-- titulo: Reading the writing of the gods: the Rosetta Stone, cartouches, Coptic and decipherment, 1799-1822
+### PASS berlin-airlift-templehof-coal-corridors-blockade-1948-1949
+- titulo: Coal by air through the corridors: the Berlin Airlift, Tempelhof and the blockade, 1948-1949
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rosetta-stone-champollion-young-cartouche-coptic-1822/
+- url: https://andradepsa.github.io/dragonfly-history/articles/berlin-airlift-templehof-coal-corridors-blockade-1948-1949/
 - erro: nenhum
 
-### PASS tay-bridge-disaster-high-girders-cast-iron-wind-1879
-- titulo: Thirteen spans in the storm: the Tay Bridge disaster, cast iron columns and wind loading, 1879
+### PASS halifax-explosion-mont-blanc-imo-collision-narrows-1917
+- titulo: Twenty minutes beside a floating magazine: the Halifax Explosion, Mont-Blanc, Imo and the Narrows in 1917
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tay-bridge-disaster-high-girders-cast-iron-wind-1879/
+- url: https://andradepsa.github.io/dragonfly-history/articles/halifax-explosion-mont-blanc-imo-collision-narrows-1917/
+- erro: nenhum
+
+### PASS kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940
+- titulo: Children alone across the sea: the Kindertransport, unaccompanied refugee rescue and Britain, 1938-1940
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940/
+- erro: nenhum
+
+### PASS benign-envy-admiration-leveling-up-achievement-philosophy
+- titulo: The sting of comparison: benign envy, admiration and levelling up
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/benign-envy-admiration-leveling-up-achievement-philosophy/
+- erro: nenhum
+
+### PASS moral-saints-supererogation-demandingness-ordinary-life-philosophy
+- titulo: How much can morality demand? Moral saints, supererogation and ordinary life
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/moral-saints-supererogation-demandingness-ordinary-life-philosophy/
+- erro: nenhum
+
+### PASS queue-fairness-waiting-time-priority-line-jumping-philosophy
+- titulo: Wait your turn: queue fairness, waiting time and the ethics of priority
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/queue-fairness-waiting-time-priority-line-jumping-philosophy/
+- erro: nenhum
+
+### PASS artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design
+- titulo: Budgeting darkness: artificial light, moth pollination and the designed night
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design/
+- erro: nenhum
+
+### PASS garden-path-reduced-relative-verb-bias-prosody-english-reanalysis
+- titulo: The horse that was raced: verb bias, prosodic boundaries and lingering misinterpretation in English garden-path sentences
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/garden-path-reduced-relative-verb-bias-prosody-english-reanalysis/
+- erro: nenhum
+
+### PASS mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech
+- titulo: Hearing da from ba and ga: McGurk fusion, visual capture and channel reliability in English audiovisual speech
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech/
+- erro: nenhum
+
+### PASS phonemic-restoration-cough-masker-lexical-predictability-english-listening
+- titulo: The cough that completes the word: phonemic restoration, masker plausibility and lexical predictability in English listening
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/phonemic-restoration-cough-masker-lexical-predictability-english-listening/
+- erro: nenhum
+
+### PASS triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants
+- titulo: No triangles, seven colours: exact invariants and verification cost of Mycielski iterates
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants/
+- erro: nenhum
+
+### PASS asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing
+- titulo: Seeing below, hearing behind: eyes, net and auditory ambush in Asianopis subrufa
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing/
+- erro: nenhum
+
+### PASS beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design
+- titulo: Work with the engineer: beaver dams, pond succession and catchment stewardship play
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design/
+- erro: nenhum
+
+### PASS boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing
+- titulo: Eating the mother, carefully: maternal dermatophagy and skin nursing in Boulengerula taitana
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing/
+- erro: nenhum
+
+### PASS sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry
+- titulo: A timed relay in the wash: sodium percarbonate, TAED perhydrolysis and peracetic acid bleaching
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry/
+- erro: nenhum
+
+### PASS green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design
+- titulo: The roof remembers rain: green roof substrate, moisture memory and stormwater play
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design/
+- erro: nenhum
+
+### PASS fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography
+- titulo: Water from a passing cloud: fog mesh area, orientation and household supply on an arid coastal ridge
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography/
+- erro: nenhum
+
+### PASS mangrove-planting-elevation-tidal-inundation-survival-restoration-geography
+- titulo: Planting at the height of the tide: mangrove elevation, inundation hours and seedling survival
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/mangrove-planting-elevation-tidal-inundation-survival-restoration-geography/
+- erro: nenhum
+
+### PASS shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography
+- titulo: A wall that lets the wind through: shelterbelt porosity, height, spacing and crop water saving
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography/
+- erro: nenhum
+
+### PASS typewritten-archive-chronology-makes-vampire-visible-dracula-stoker
+- titulo: The typewritten archive: how chronology makes the vampire visible in Dracula
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/typewritten-archive-chronology-makes-vampire-visible-dracula-stoker/
+- erro: nenhum
+
+### PASS cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment
+- titulo: Living wires in mud: centimetre-scale electron conduction by cable bacteria
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment/
+- erro: nenhum
+
+### PASS hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency
+- titulo: Hiding red blood in a mirrored liver: reversible transparency in Hyalinobatrachium fleischmanni
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency/
+- erro: nenhum
+
+### PASS caption-fading-schedule-video-listening-english-word-segmentation
+- titulo: Turning the subtitles down slowly: caption fading schedules, video listening and English word segmentation
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/caption-fading-schedule-video-listening-english-word-segmentation/
 - erro: nenhum

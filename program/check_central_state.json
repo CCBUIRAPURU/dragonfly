@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24234,
+  "catalog_total": 24247,
   "checked_total": 23983,
-  "failed": 22791,
-  "passed": 1192,
-  "remaining_never_checked": 251,
-  "updated_at": "2026-12-27T22:03:27Z"
+  "failed": 22767,
+  "passed": 1216,
+  "remaining_never_checked": 264,
+  "updated_at": "2026-12-27T22:11:26Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T22:03:27Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -22525,15 +22525,12 @@
   },
   "artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7ff1b4422716841b",
    "published_at": "2026-12-26T13:38:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Budgeting darkness: artificial light, moth pollination and the designed night"
   },
   "artificial-light-pollution-nocturnal-ecosystems-circadian": {
@@ -23042,15 +23039,12 @@
   },
   "asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing/"
-   ],
+   "errors": [],
    "fingerprint": "bc13cf3eac7e71a3",
    "published_at": "2026-12-26T13:37:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seeing below, hearing behind: eyes, net and auditory ambush in Asianopis subrufa"
   },
   "asimov-foundation-psychohistory-seldon-crises": {
@@ -33137,15 +33131,12 @@
   },
   "beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "d7b161e8d051627e",
    "published_at": "2026-12-26T13:37:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Work with the engineer: beaver dams, pond succession and catchment stewardship play"
   },
   "beaver-dam-keeper-fable-holding-releasing-river-moral": {
@@ -34597,15 +34588,12 @@
   },
   "benign-envy-admiration-leveling-up-achievement-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/benign-envy-admiration-leveling-up-achievement-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/benign-envy-admiration-leveling-up-achievement-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/benign-envy-admiration-leveling-up-achievement-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "4843d4874ce7c0bb",
    "published_at": "2026-12-26T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The sting of comparison: benign envy, admiration and levelling up"
   },
   "benin-bronzes-looting-1897-restitution-ownership-museums": {
@@ -35062,15 +35050,12 @@
   },
   "berlin-airlift-templehof-coal-corridors-blockade-1948-1949": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/berlin-airlift-templehof-coal-corridors-blockade-1948-1949/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/berlin-airlift-templehof-coal-corridors-blockade-1948-1949/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/berlin-airlift-templehof-coal-corridors-blockade-1948-1949/"
-   ],
+   "errors": [],
    "fingerprint": "90d58253a56c58b3",
    "published_at": "2026-12-26T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coal by air through the corridors: the Berlin Airlift, Tempelhof and the blockade, 1948-1949"
   },
   "berlin-alexanderplatz-trams-slaughterhouses-and-a-prisoner-against-berlin": {
@@ -42692,15 +42677,12 @@
   },
   "boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing/"
-   ],
+   "errors": [],
    "fingerprint": "edf4def37d124456",
    "published_at": "2026-12-26T13:36:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eating the mother, carefully: maternal dermatophagy and skin nursing in Boulengerula taitana"
   },
   "bound-states-in-the-continuum-in-silicon-nitride-metasurface-resonators": {
@@ -48507,15 +48489,12 @@
   },
   "cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment/"
-   ],
+   "errors": [],
    "fingerprint": "f74bcb2adb4259aa",
    "published_at": "2026-12-26T13:31:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Living wires in mud: centimetre-scale electron conduction by cable bacteria"
   },
   "cable-car-gondola-english-wind-closures-summit-queues": {
@@ -52038,15 +52017,12 @@
   },
   "caption-fading-schedule-video-listening-english-word-segmentation": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/caption-fading-schedule-video-listening-english-word-segmentation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/caption-fading-schedule-video-listening-english-word-segmentation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/caption-fading-schedule-video-listening-english-word-segmentation/"
-   ],
+   "errors": [],
    "fingerprint": "045087f7a455cd8c",
    "published_at": "2026-12-26T13:31:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Turning the subtitles down slowly: caption fading schedules, video listening and English word segmentation"
   },
   "caption-naming-wrong-bridge-flood-photograph-proves": {
@@ -63834,15 +63810,12 @@
   },
   "civil-disobedience-law-conscience-democratic-contestation-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/civil-disobedience-law-conscience-democratic-contestation-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/civil-disobedience-law-conscience-democratic-contestation-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/civil-disobedience-law-conscience-democratic-contestation-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "827716099246c6d6",
    "published_at": "2026-12-26T13:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Civil disobedience and democratic repair: conscience, communication and the limits of legality"
   },
   "civil-inquiry-inquerito-civil-portuguese": {
@@ -118688,15 +118661,12 @@
   },
   "fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography/"
-   ],
+   "errors": [],
    "fingerprint": "a6d7c1e776b2aad4",
    "published_at": "2026-12-26T13:34:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Water from a passing cloud: fog mesh area, orientation and household supply on an arid coastal ridge"
   },
   "fog-net-mesh-density-wind-direction-spacing-village-water-game-design": {
@@ -125383,15 +125353,12 @@
   },
   "garden-path-reduced-relative-verb-bias-prosody-english-reanalysis": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/garden-path-reduced-relative-verb-bias-prosody-english-reanalysis/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/garden-path-reduced-relative-verb-bias-prosody-english-reanalysis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/garden-path-reduced-relative-verb-bias-prosody-english-reanalysis/"
-   ],
+   "errors": [],
    "fingerprint": "5af5857fe4138a48",
    "published_at": "2026-12-26T13:38:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The horse that was raced: verb bias, prosodic boundaries and lingering misinterpretation in English garden-path sentences"
   },
   "garden-pesticide-timing-bloom-pollinator-exposure-review": {
@@ -133823,15 +133790,12 @@
   },
   "green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "c8d21715512cf120",
    "published_at": "2026-12-26T13:35:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The roof remembers rain: green roof substrate, moisture memory and stormwater play"
   },
   "green-roofs-stormwater-insects-city-buildings-review": {
@@ -136883,15 +136847,12 @@
   },
   "halifax-explosion-mont-blanc-imo-collision-narrows-1917": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/halifax-explosion-mont-blanc-imo-collision-narrows-1917/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/halifax-explosion-mont-blanc-imo-collision-narrows-1917/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/halifax-explosion-mont-blanc-imo-collision-narrows-1917/"
-   ],
+   "errors": [],
    "fingerprint": "a8e78ff51a58379e",
    "published_at": "2026-12-26T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twenty minutes beside a floating magazine: the Halifax Explosion, Mont-Blanc, Imo and the Narrows in 1917"
   },
   "halimeda-tuna-calcified-green-alga-reef-sand-production": {
@@ -146375,15 +146336,12 @@
   },
   "hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency/"
-   ],
+   "errors": [],
    "fingerprint": "6770c5cb6f6dd64f",
    "published_at": "2026-12-26T13:31:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hiding red blood in a mirrored liver: reversible transparency in Hyalinobatrachium fleischmanni"
   },
   "hybrid-inviability-through-dobzhansky-muller-incompatibilities-blocks-gene-flow": {
@@ -158853,15 +158811,12 @@
   },
   "kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940/"
-   ],
+   "errors": [],
    "fingerprint": "275c249ef5908d65",
    "published_at": "2026-12-26T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Children alone across the sea: the Kindertransport, unaccompanied refugee rescue and Britain, 1938-1940"
   },
   "kindzu-notebooks-frame-reading-muidinga-review": {
@@ -174494,15 +174449,12 @@
   },
   "mangrove-planting-elevation-tidal-inundation-survival-restoration-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mangrove-planting-elevation-tidal-inundation-survival-restoration-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-planting-elevation-tidal-inundation-survival-restoration-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-planting-elevation-tidal-inundation-survival-restoration-geography/"
-   ],
+   "errors": [],
    "fingerprint": "f5359fd70147cee0",
    "published_at": "2026-12-26T13:34:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Planting at the height of the tide: mangrove elevation, inundation hours and seedling survival"
   },
   "mangrove-pneumatophores-oxygenating-roots-buried-in-anoxic-mud": {
@@ -177990,15 +177942,12 @@
   },
   "mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech/"
-   ],
+   "errors": [],
    "fingerprint": "f6a0391b7815f95a",
    "published_at": "2026-12-26T13:38:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hearing da from ba and ga: McGurk fusion, visual capture and channel reliability in English audiovisual speech"
   },
   "mcluhan-medium-extensions-numbing-retrieval": {
@@ -186020,15 +185969,12 @@
   },
   "moral-saints-supererogation-demandingness-ordinary-life-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/moral-saints-supererogation-demandingness-ordinary-life-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-saints-supererogation-demandingness-ordinary-life-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-saints-supererogation-demandingness-ordinary-life-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "79fa00f3f2e7b2df",
    "published_at": "2026-12-26T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How much can morality demand? Moral saints, supererogation and ordinary life"
   },
   "moral-testimony-deference-pessimism": {
@@ -210983,15 +210929,12 @@
   },
   "phonemic-restoration-cough-masker-lexical-predictability-english-listening": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/phonemic-restoration-cough-masker-lexical-predictability-english-listening/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/phonemic-restoration-cough-masker-lexical-predictability-english-listening/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/phonemic-restoration-cough-masker-lexical-predictability-english-listening/"
-   ],
+   "errors": [],
    "fingerprint": "8c2dcd95512e419a",
    "published_at": "2026-12-26T13:38:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The cough that completes the word: phonemic restoration, masker plausibility and lexical predictability in English listening"
   },
   "phones-stored-during-lessons-family-argument-portuguese-review": {
@@ -226996,15 +226939,12 @@
   },
   "queue-fairness-waiting-time-priority-line-jumping-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/queue-fairness-waiting-time-priority-line-jumping-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/queue-fairness-waiting-time-priority-line-jumping-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/queue-fairness-waiting-time-priority-line-jumping-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "81dff5571cb72206",
    "published_at": "2026-12-26T13:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wait your turn: queue fairness, waiting time and the ethics of priority"
   },
   "queue-jumping-at-a-bakery-counter-and-the-fairness-of-first-come-rules": {
@@ -255397,15 +255337,12 @@
   },
   "shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography/"
-   ],
+   "errors": [],
    "fingerprint": "ff990b7a2cb5704a",
    "published_at": "2026-12-26T13:34:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A wall that lets the wind through: shelterbelt porosity, height, spacing and crop water saving"
   },
   "shelterin-telomere-protection-trf2-dna-damage": {
@@ -261676,15 +261613,12 @@
   },
   "sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry/"
-   ],
+   "errors": [],
    "fingerprint": "45624b26f57a2302",
    "published_at": "2026-12-26T13:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A timed relay in the wash: sodium percarbonate, TAED perhydrolysis and peracetic acid bleaching"
   },
   "sodium-potassium-atpase-electrogenic-pumping-cardiac-glycosides": {
@@ -288766,15 +288700,12 @@
   },
   "triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants/"
-   ],
+   "errors": [],
    "fingerprint": "f3cca9b7936eb59e",
    "published_at": "2026-12-26T13:37:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "No triangles, seven colours: exact invariants and verification cost of Mycielski iterates"
   },
   "triangle-shirtwaist-fire-factory-laws-new-york-1911-1914": {
@@ -291256,15 +291187,12 @@
   },
   "typewritten-archive-chronology-makes-vampire-visible-dracula-stoker": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/typewritten-archive-chronology-makes-vampire-visible-dracula-stoker/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:11:26Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/typewritten-archive-chronology-makes-vampire-visible-dracula-stoker/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/typewritten-archive-chronology-makes-vampire-visible-dracula-stoker/"
-   ],
+   "errors": [],
    "fingerprint": "445775f702a9ff4c",
    "published_at": "2026-12-26T13:34:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The typewritten archive: how chronology makes the vampire visible in Dracula"
   },
   "typing-games-and-touch-typing-fluency-letter-drills-disguised-as-racing-and-defence-games": {

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24225,
+  "catalog_total": 24229,
   "checked_total": 23983,
-  "failed": 22935,
-  "passed": 1048,
-  "remaining_never_checked": 242,
-  "updated_at": "2026-12-27T21:02:57Z"
+  "failed": 22911,
+  "passed": 1072,
+  "remaining_never_checked": 246,
+  "updated_at": "2026-12-27T21:11:18Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T21:02:57Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -12761,15 +12761,12 @@
   },
   "alpha-tocopherol-protecting-seed-oils-from-rancid-flavours-during-warm-storage": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alpha-tocopherol-protecting-seed-oils-from-rancid-flavours-during-warm-storage/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/alpha-tocopherol-protecting-seed-oils-from-rancid-flavours-during-warm-storage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/alpha-tocopherol-protecting-seed-oils-from-rancid-flavours-during-warm-storage/"
-   ],
+   "errors": [],
    "fingerprint": "38fdad37315cf7fd",
    "published_at": "2026-12-26T15:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alpha tocopherol protecting seed oils from rancid flavours during warm storage"
   },
   "alphabet-book-design-letter-sound-exemplars": {
@@ -18032,15 +18029,12 @@
   },
   "antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece/"
-   ],
+   "errors": [],
    "fingerprint": "b173910ffcb639a8",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Antikythera mechanism modelled planetary motions with bronze gears in ancient Greece"
   },
   "antimatter-positron-dirac": {
@@ -67584,15 +67578,12 @@
   },
   "code-of-hammurabi-carved-laws-on-basalt-stele-in-ancient-babylon": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/code-of-hammurabi-carved-laws-on-basalt-stele-in-ancient-babylon/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/code-of-hammurabi-carved-laws-on-basalt-stele-in-ancient-babylon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/code-of-hammurabi-carved-laws-on-basalt-stele-in-ancient-babylon/"
-   ],
+   "errors": [],
    "fingerprint": "56ee59df8bac0a2e",
    "published_at": "2026-12-26T15:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Code of Hammurabi carved laws on basalt stele in ancient Babylon"
   },
   "code-review-comments-that-teach-without-shaming-the-author-of-the-change": {
@@ -136612,15 +136603,12 @@
   },
   "hagia-sophia-dome-raised-over-constantinople-under-justinian-in-537": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/hagia-sophia-dome-raised-over-constantinople-under-justinian-in-537/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/hagia-sophia-dome-raised-over-constantinople-under-justinian-in-537/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/hagia-sophia-dome-raised-over-constantinople-under-justinian-in-537/"
-   ],
+   "errors": [],
    "fingerprint": "bc0b42213bef1ed9",
    "published_at": "2026-12-26T15:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hagia Sophia dome raised over Constantinople under Justinian in 537"
   },
   "hahn-banach-separation-and-supporting-hyperplanes-for-convex-bodies": {
@@ -147421,15 +147409,12 @@
   },
   "hypermarkets-drawing-weekly-shoppers-away-from-high-street-food-shops": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/hypermarkets-drawing-weekly-shoppers-away-from-high-street-food-shops/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/hypermarkets-drawing-weekly-shoppers-away-from-high-street-food-shops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/hypermarkets-drawing-weekly-shoppers-away-from-high-street-food-shops/"
-   ],
+   "errors": [],
    "fingerprint": "d67d54d2a3b663fe",
    "published_at": "2026-12-26T15:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hypermarkets drawing weekly shoppers away from high street food shops"
   },
   "hypernyms-on-supermarket-aisle-signs-and-the-word-that-covers-the-shelf": {
@@ -150030,15 +150015,12 @@
   },
   "indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive/"
-   ],
+   "errors": [],
    "fingerprint": "56a56ecee01bf873",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indigenous language teachers record elders telling river stories for a community archive"
   },
   "indigenous-peoples-brazil-demarcation": {
@@ -150768,15 +150750,12 @@
   },
   "infrared-remote-game-aiming-coded-pulses-past-a-covered-television-sensor": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/infrared-remote-game-aiming-coded-pulses-past-a-covered-television-sensor/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/infrared-remote-game-aiming-coded-pulses-past-a-covered-television-sensor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/infrared-remote-game-aiming-coded-pulses-past-a-covered-television-sensor/"
-   ],
+   "errors": [],
    "fingerprint": "7d760d072f2a8424",
    "published_at": "2026-12-26T15:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Infrared remote game aiming coded pulses past a covered television sensor"
   },
   "infrared-spectral-blanketing-by-heavy-r-process-ejecta": {
@@ -194718,15 +194697,12 @@
   },
   "no-language-stands-above-another-evolution-ladder-textbook-poster-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/no-language-stands-above-another-evolution-ladder-textbook-poster-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/no-language-stands-above-another-evolution-ladder-textbook-poster-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/no-language-stands-above-another-evolution-ladder-textbook-poster-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "fe0dc38983360515",
    "published_at": "2026-12-26T15:53:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "No Language Stands Above Another: Auditing the Evolution Ladder in a Textbook Poster"
   },
   "no-lugar-de-and-the-substitute-who-keeps-a-class-running": {
@@ -198974,28 +198950,22 @@
   },
   "one-icu-bed-two-patients-single-score-allocation-game-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/one-icu-bed-two-patients-single-score-allocation-game-refusal/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/one-icu-bed-two-patients-single-score-allocation-game-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/one-icu-bed-two-patients-single-score-allocation-game-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "7d3494da02f37f33",
    "published_at": "2026-12-26T15:47:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One ICU Bed and Two Patients: Why a Single Score Must Refuse to Decide Alone"
   },
   "one-lie-higher-lower-host-searching-game-interval-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/one-lie-higher-lower-host-searching-game-interval-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/one-lie-higher-lower-host-searching-game-interval-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/one-lie-higher-lower-host-searching-game-interval-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e2957a5c97ffbeec",
    "published_at": "2026-12-26T15:54:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Lie in the Higher-or-Lower Game: Counting Patterns and Tracking Candidates"
   },
   "one-lobby-many-machines-crossplay-platform-walls-friendship-consoles": {
@@ -202631,15 +202601,12 @@
   },
   "overnight-software-updates-reboot-exam-computers-during-morning-tests": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/overnight-software-updates-reboot-exam-computers-during-morning-tests/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/overnight-software-updates-reboot-exam-computers-during-morning-tests/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/overnight-software-updates-reboot-exam-computers-during-morning-tests/"
-   ],
+   "errors": [],
    "fingerprint": "976db17f8b668e09",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Overnight software updates reboot exam computers during morning tests"
   },
   "overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control": {
@@ -209466,15 +209433,12 @@
   },
   "peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters/"
-   ],
+   "errors": [],
    "fingerprint": "a9296126d605456f",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peroxyoxalate glow sticks releasing light when hydrogen peroxide meets oxalate esters"
   },
   "perrin-pseudoprimes-census-one-million-two-exceptions": {
@@ -214058,15 +214022,12 @@
   },
   "pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "447a3bcf9f33451a",
    "published_at": "2026-12-26T15:53:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Leaf Logo Meets a Cool Bin: Auditing a PLA Compostable Bag by Degree Hours"
   },
   "placebo-deception-clinical-trials-authorised-concealment-and-trust": {
@@ -226095,15 +226056,12 @@
   },
   "qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering/"
-   ],
+   "errors": [],
    "fingerprint": "dfff9222b43beaba",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "QR code menus exclude diners without smartphones from restaurant ordering"
   },
   "qr-code-restaurant-menu-accessibility-portuguese-dining": {
@@ -243969,15 +243927,12 @@
   },
   "saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations/"
-   ],
+   "errors": [],
    "fingerprint": "05794515e4550076",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saiga antelopes collapsing from bacterial disease during calving aggregations"
   },
   "saiga-steppe-nose-migration-disease-and-recovery": {
@@ -246029,15 +245984,12 @@
   },
   "saturday-library-opening-letter-concession-pilot-review-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/saturday-library-opening-letter-concession-pilot-review-audit-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/saturday-library-opening-letter-concession-pilot-review-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/saturday-library-opening-letter-concession-pilot-review-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "c7cd3c986fdd318b",
    "published_at": "2026-12-26T15:54:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saturday Library Opening Letter Audit: Concession, Pilot and Review in Portuguese"
   },
   "saudade-untranslatable-longing": {
@@ -256355,15 +256307,12 @@
   },
   "shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit/"
-   ],
+   "errors": [],
    "fingerprint": "8ecbd54f2ffc6b5a",
    "published_at": "2026-12-26T15:54:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Weekly Window and the Missing Sizes: A Displayed-versus-Stocked Audit of Belonging in Clothing Shops"
   },
   "shopkeeper-returns-excess-change-elderly-customer-ethics-review": {
@@ -264679,15 +264628,12 @@
   },
   "spam-filters-quarantine-school-admission-emails-from-anxious-parents": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/spam-filters-quarantine-school-admission-emails-from-anxious-parents/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/spam-filters-quarantine-school-admission-emails-from-anxious-parents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/spam-filters-quarantine-school-admission-emails-from-anxious-parents/"
-   ],
+   "errors": [],
    "fingerprint": "220d59eae0156892",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spam filters quarantine school admission emails from anxious parents"
   },
   "spanglish-code-switching-latino-bilingual-repertoires-united-states": {
@@ -264705,15 +264651,12 @@
   },
   "spanish-armada-scattered-by-storms-and-english-fireships-in-1588": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/spanish-armada-scattered-by-storms-and-english-fireships-in-1588/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/spanish-armada-scattered-by-storms-and-english-fireships-in-1588/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/spanish-armada-scattered-by-storms-and-english-fireships-in-1588/"
-   ],
+   "errors": [],
    "fingerprint": "548cd2c55a5c752d",
    "published_at": "2026-12-26T15:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spanish Armada scattered by storms and English fireships in 1588"
   },
   "spanish-civil-war-nonintervention-committee-1936-1939-diplomacy": {
@@ -273756,15 +273699,12 @@
   },
   "sungrazing-comet-perihelion-roche-limit-solar-heating-survival-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/sungrazing-comet-perihelion-roche-limit-solar-heating-survival-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/sungrazing-comet-perihelion-roche-limit-solar-heating-survival-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/sungrazing-comet-perihelion-roche-limit-solar-heating-survival-audit/"
-   ],
+   "errors": [],
    "fingerprint": "bcf7ddf1f1e7f702",
    "published_at": "2026-12-26T15:47:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Too Close to the Sun: A Perihelion Survival Audit of a Sungrazing Comet"
   },
   "sunlight-fading-a-curtain-edge-and-the-dyes-that-surrender-to-ultraviolet": {
@@ -284452,15 +284392,12 @@
   },
   "tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit/"
-   ],
+   "errors": [],
    "fingerprint": "697270edc1938576",
    "published_at": "2026-12-26T15:53:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Flood, a Thousand Tilapia: Auditing Cage Escape and Propagule Pressure in a Native Fish Lagoon"
   },
   "tilapia-introduction-native-fish-lagoon-biology-review": {
@@ -292036,15 +291973,12 @@
   },
   "ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies/"
-   ],
+   "errors": [],
    "fingerprint": "bb923c4733081960",
    "published_at": "2026-12-26T15:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ultramarine blue holding sulfur radicals inside sodalite cages in painted skies"
   },
   "ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands": {
@@ -304004,15 +303938,12 @@
   },
   "widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes/"
-   ],
+   "errors": [],
    "fingerprint": "d239c35d2c041599",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Widows in a rural parish rotate care visits to neighbours recovering from strokes"
   },
   "widows-in-a-village-choir-reserve-front-seats-for-neighbours-with-poor-hearing": {
@@ -306531,15 +306462,12 @@
   },
   "xanthan-gum-keeping-salad-dressing-thick-at-rest-yet-pouring-thin-under-shear": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/xanthan-gum-keeping-salad-dressing-thick-at-rest-yet-pouring-thin-under-shear/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T21:11:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/xanthan-gum-keeping-salad-dressing-thick-at-rest-yet-pouring-thin-under-shear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/xanthan-gum-keeping-salad-dressing-thick-at-rest-yet-pouring-thin-under-shear/"
-   ],
+   "errors": [],
    "fingerprint": "a994f3a5adea6e79",
    "published_at": "2026-12-26T15:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Xanthan gum keeping salad dressing thick at rest yet pouring thin under shear"
   },
   "xanthoria-orange-lichen-nitrogen-bark": {

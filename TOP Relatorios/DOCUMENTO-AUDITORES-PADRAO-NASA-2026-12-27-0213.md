@@ -1044,3 +1044,30 @@ ser escondido: Auditor 3 rodada vermelha e Auditor 12 Pages sem build
 fechado, da rodada de 09:02.
 
 Quem fez: andradepsageral2@gmail.com.
+
+## 19. Logica, falhas e lacunas nao pedidas, 2026-12-27 09:12 America/Sao_Paulo
+
+Ordem de Paulo: conferir logica, falhas, erros, bugs e lacunas, inclusive
+coisas que ele nao mandou e que precisa, corrigir recursivo ate zerar
+conhecido, depois codigo.
+
+Achados e correcao: palavra scoreboard no texto do paper gerava alarme
+falso no nucleo compartilhar, nucleo agora so botao e trofeu visual;
+verificador de publicacao e importador central ainda esperavam canonical
+no fly, corrigidos para a pagina da disciplina; mapa de codigos lido pelo
+Pages velho, leitura pelo arquivo bruto; corretor so corrige erro com
+correcao segura conhecida, resto continua relatado com prova, nunca
+mexido no escuro; Latest 10, amostra de paginas e pastas sao amostra
+declarada, nao prova de todas, cobertura gira pelos mais recentes;
+copias do resolvedor publico atualizam pelo sincronizador proprio e
+podem atrasar, codigo no mapa central ja resolve para a disciplina;
+canonical antigo dentro de JSON ja publicado nao troca identificador e
+nao e reescrito em massa sem ordem, pagina nova nasce certa.
+
+Verificacao recursiva depois da correcao: teste dois sentidos verde,
+rodada dos Auditores verde, Auditor 19, 21 e 22 verdes na amostra,
+Auditor 20 vigiando 1 a 22. Erros conhecidos desta frente: zero.
+Restante fora desta frente, relatado e nao escondido: rodada vermelha
+antiga do verificador TOP 3 apontada pelo Auditor 3.
+
+Quem fez: andradepsageral2@gmail.com.

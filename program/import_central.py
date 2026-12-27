@@ -26,7 +26,7 @@ def main():
             if obj is None:
                 quarantine.append({"slug": slug, "discipline": p.get("discipline",""), "reason": "no article.json source in discipline"}); continue
             obj.setdefault("code", a.get("code",""))
-            obj["canonical"] = f"https://andradepsa.github.io/fly/articles/{slug}/"
+            obj["canonical"] = f"{base}/articles/{slug}/"
             obj["pdf_url"] = f"{base}/articles/{slug}/article.pdf"
             obj["tex_url"] = f"{base}/articles/{slug}/article.tex"
             (data / f"{slug}.json").write_text(json.dumps(obj, ensure_ascii=False, separators=(",",":")), encoding="utf-8")

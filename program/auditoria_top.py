@@ -637,7 +637,7 @@ def nucleos_pagina(html, slug, codigo, repo):
       ("doi-inteiro", not doi_cortado(h)),
       ("referencias", "reference" in hl),
       ("menu-home", "home" in hl),
-      ("sem-compartilhar-trofeu", not re.search(r">\s*share\s*<|share-button|scoreboard|🏆", hl)),
+      ("sem-compartilhar-trofeu", not re.search(r">\s*share\s*<|share-button|🏆", hl)),
       ("canonical-disciplina", f"andradepsa.github.io/{repo}/articles/{slug}/" in h),
     ]
 

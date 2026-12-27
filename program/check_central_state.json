@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24152,
+  "catalog_total": 24153,
   "checked_total": 23983,
-  "failed": 23109,
-  "passed": 874,
-  "remaining_never_checked": 169,
-  "updated_at": "2026-12-27T19:51:42Z"
+  "failed": 23084,
+  "passed": 899,
+  "remaining_never_checked": 170,
+  "updated_at": "2026-12-27T20:19:10Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -9065,15 +9065,12 @@
   },
   "age-pyramid-cohort-bulge-school-classroom-demand-lag-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/age-pyramid-cohort-bulge-school-classroom-demand-lag-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/age-pyramid-cohort-bulge-school-classroom-demand-lag-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/age-pyramid-cohort-bulge-school-classroom-demand-lag-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "5e10cefd27b63a13",
    "published_at": "2026-12-26T16:45:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Pyramid Is a Timetable: Cohort Bulge, Classroom Peaks and the Separate-Peaks Fallacy"
   },
   "age-pyramid-new-neighbourhood-old-neighbourhood-shared-scale": {
@@ -9400,15 +9397,12 @@
   },
   "agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/agrivoltaic-row-spacing-ground-cover-ratio-crop-yield-floor-geography/"
-   ],
+   "errors": [],
    "fingerprint": "2f8ace2b82e5db88",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How far apart must the rows stand? Agrivoltaic spacing, ground cover ratio and the crop yield floor"
   },
   "agrivoltaic-shade-lettuce-yield-trials": {
@@ -14064,15 +14058,12 @@
   },
   "amber-insect-morphological-stasis-cryptic-evolution-dna-decay-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/amber-insect-morphological-stasis-cryptic-evolution-dna-decay-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/amber-insect-morphological-stasis-cryptic-evolution-dna-decay-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/amber-insect-morphological-stasis-cryptic-evolution-dna-decay-audit/"
-   ],
+   "errors": [],
    "fingerprint": "49fb57d3d6db88d8",
    "published_at": "2026-12-26T16:35:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amber Insects and the Myth of No Evolution: A Stasis Audit"
   },
   "amber-trapped-insects-keep-ancient-wings-beside-modern-relatives": {
@@ -15247,15 +15238,12 @@
   },
   "anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/anabaena-heterocyst-patterning-hetr-pats-septal-junction-nitrogen-fixation/"
-   ],
+   "errors": [],
    "fingerprint": "eb020ef00c60dab5",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spaced division of labour in Anabaena: HetR activation, PatS inhibition, septal junctions and heterocyst patterning"
   },
   "anacoluthon-in-live-interviews-and-the-abandoned-sentence-start": {
@@ -26868,15 +26856,12 @@
   },
   "avalanche-protection-forest-gap-length-slope-release-geometry-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/avalanche-protection-forest-gap-length-slope-release-geometry-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/avalanche-protection-forest-gap-length-slope-release-geometry-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/avalanche-protection-forest-gap-length-slope-release-geometry-geography/"
-   ],
+   "errors": [],
    "fingerprint": "7f7783abc75f7778",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When a clearing becomes a release area: gap length, slope angle and avalanche geometry in protection forests"
   },
   "avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design": {
@@ -30276,15 +30261,12 @@
   },
   "bank-queue-choral-cue-breath-ticket-refrain-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/bank-queue-choral-cue-breath-ticket-refrain-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/bank-queue-choral-cue-breath-ticket-refrain-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/bank-queue-choral-cue-breath-ticket-refrain-audit/"
-   ],
+   "errors": [],
    "fingerprint": "9907f8e71820e079",
    "published_at": "2026-12-26T16:45:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Next Ticket, Together: A Cue, Breath and Refrain Audit of a Bank Queue Choral Poem"
   },
   "bank-queue-chronicle-character-relay-cohesion-thematic-progression": {
@@ -54603,15 +54585,12 @@
   },
   "casimir-pressure-plate-separation-fourth-power-roughness-material-correction": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/casimir-pressure-plate-separation-fourth-power-roughness-material-correction/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/casimir-pressure-plate-separation-fourth-power-roughness-material-correction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/casimir-pressure-plate-separation-fourth-power-roughness-material-correction/"
-   ],
+   "errors": [],
    "fingerprint": "fa02e0ecb1215e87",
    "published_at": "2026-12-26T16:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Casimir pressure across nanometre gaps: fourth power scaling, sphere force and separation sensitivity"
   },
   "casino-loyalty-cards-and-pensioners-at-the-slot-machines": {
@@ -92675,15 +92654,12 @@
   },
   "diversity-seal-starting-offer-anchor-raise-compounding-pay-band-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/diversity-seal-starting-offer-anchor-raise-compounding-pay-band-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/diversity-seal-starting-offer-anchor-raise-compounding-pay-band-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/diversity-seal-starting-offer-anchor-raise-compounding-pay-band-audit/"
-   ],
+   "errors": [],
    "fingerprint": "84086e868994ce53",
    "published_at": "2026-12-26T16:35:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Seal and the Starting Offer: Raise Compounding in a Diversity Pay-Band Audit"
   },
   "diverted-tokamak-edge-pedestal-collapse-onset-under-resonant-perturbation-spectra": {
@@ -116717,15 +116693,12 @@
   },
   "firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/firefly-synchronous-flashing-darkness-light-pollution-habitat-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "98427acbe08073ab",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping the dark chorus: synchronous firefly flashing, light pollution, and habitat in game design"
   },
   "fireground-radio-english-incident-command-mayday-accountability": {
@@ -118809,15 +118782,12 @@
   },
   "fm-index-checkpoint-spacing-alphabet-size-rank-scan-memory": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fm-index-checkpoint-spacing-alphabet-size-rank-scan-memory/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/fm-index-checkpoint-spacing-alphabet-size-rank-scan-memory/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/fm-index-checkpoint-spacing-alphabet-size-rank-scan-memory/"
-   ],
+   "errors": [],
    "fingerprint": "6485726bbdd23ed6",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Checkpoint spacing is not portable: alphabet size, rank scans and FM-index memory"
   },
   "fm-radio-telescopic-antenna": {
@@ -140336,15 +140306,12 @@
   },
   "hedgerow-laying-coppice-rotation-connectivity-basal-flora-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hedgerow-laying-coppice-rotation-connectivity-basal-flora-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hedgerow-laying-coppice-rotation-connectivity-basal-flora-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hedgerow-laying-coppice-rotation-connectivity-basal-flora-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "9b8bf786d2fcae86",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutting to keep it alive: hedgerow laying, coppice rotation, and connectivity in game design"
   },
   "hedgerow-planting-volunteers-english-whips-guards-watering": {
@@ -141506,15 +141473,12 @@
   },
   "heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/heterocephalus-glaber-high-molecular-mass-hyaluronan-contact-inhibition-longevity/"
-   ],
+   "errors": [],
    "fingerprint": "8c0ac97e99b71494",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stacked prevention in Heterocephalus glaber: high-molecular-mass hyaluronan, contact inhibition, proteostasis and longevity"
   },
   "heterochromatin-hp1-h3k9-methylation-gene-silencing": {
@@ -156673,15 +156637,12 @@
   },
   "june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-stack-table-pack-rounding-spare-cost-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "d47e51b8a55707a3",
    "published_at": "2026-12-26T16:36:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stacks, Packs and Spare Seats: Rounding a Chair and Table Rental"
   },
   "june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics": {
@@ -162872,15 +162833,12 @@
   },
   "laptop-charger-blanket-bed-desk-thermal-derating-charge-time-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/laptop-charger-blanket-bed-desk-thermal-derating-charge-time-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/laptop-charger-blanket-bed-desk-thermal-derating-charge-time-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/laptop-charger-blanket-bed-desk-thermal-derating-charge-time-audit/"
-   ],
+   "errors": [],
    "fingerprint": "05ea3f4c5506fe35",
    "published_at": "2026-12-26T16:36:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desk, Bedding, or Blanket: How Placement Derates a 65 W Laptop Charger and Stretches Charging Time"
   },
   "laptop-fan-noise-overheating-reports-english-vent-checks-thermal-paste-repair-decisions": {
@@ -169044,15 +169002,12 @@
   },
   "lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting/"
-   ],
+   "errors": [],
    "fingerprint": "22dd4e3aefdcf4f3",
    "published_at": "2026-12-26T16:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lithium-sulfur batteries: polysulfide shuttle control under lean-electrolyte mass accounting"
   },
   "lithops-living-stones-window-leaves-desert": {
@@ -191677,15 +191632,12 @@
   },
   "negative-polarity-any-licensing-distance-interference-english-judgement": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/negative-polarity-any-licensing-distance-interference-english-judgement/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/negative-polarity-any-licensing-distance-interference-english-judgement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/negative-polarity-any-licensing-distance-interference-english-judgement/"
-   ],
+   "errors": [],
    "fingerprint": "67cc030e5995c28f",
    "published_at": "2026-12-26T16:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Finding the licence: distance, interference and negative polarity any in English judgement"
   },
   "negative-polarity-items-downward-entailment": {
@@ -200618,15 +200570,12 @@
   },
   "optimal-golomb-rulers-exact-census-nine-marks-uniqueness": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/optimal-golomb-rulers-exact-census-nine-marks-uniqueness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/optimal-golomb-rulers-exact-census-nine-marks-uniqueness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/optimal-golomb-rulers-exact-census-nine-marks-uniqueness/"
-   ],
+   "errors": [],
    "fingerprint": "b2528459ed1a93ee",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Optimal Golomb rulers up to nine marks: exact census, uniqueness and proof cost"
   },
   "optimal-transport-couplings-and-wasserstein-distances-between-distributions": {
@@ -209280,15 +209229,12 @@
   },
   "periodic-vehicle-inspection-roadworthiness-defects-emissions-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/periodic-vehicle-inspection-roadworthiness-defects-emissions-trust/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/periodic-vehicle-inspection-roadworthiness-defects-emissions-trust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/periodic-vehicle-inspection-roadworthiness-defects-emissions-trust/"
-   ],
+   "errors": [],
    "fingerprint": "233ac386ee8fb761",
    "published_at": "2026-12-26T16:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The certificate on the ramp: periodic vehicle inspection, roadworthiness, defects, emissions and trust"
   },
   "periodical-cicada-emergence-overwhelms-predators-through-satiation-pulses": {
@@ -226293,15 +226239,12 @@
   },
   "qanat-mother-well-gradient-shafts-aquifer-water-rotation-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/qanat-mother-well-gradient-shafts-aquifer-water-rotation-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/qanat-mother-well-gradient-shafts-aquifer-water-rotation-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/qanat-mother-well-gradient-shafts-aquifer-water-rotation-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "c8f917c6f74a2684",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Water by gravity alone: qanat gradient, mother well, and water rotation in game design"
   },
   "qanat-shafts-and-pistachio-orchards-around-rafsanjan-desert-towns": {
@@ -249434,15 +249377,12 @@
   },
   "schwa-reduction-function-words-noise-predictability-english-intelligibility": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/schwa-reduction-function-words-noise-predictability-english-intelligibility/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/schwa-reduction-function-words-noise-predictability-english-intelligibility/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/schwa-reduction-function-words-noise-predictability-english-intelligibility/"
-   ],
+   "errors": [],
    "fingerprint": "5c50e4e4694fb6eb",
    "published_at": "2026-12-26T16:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weak vowels, strong expectations: schwa reduction, noise and predictability in English intelligibility"
   },
   "schwa-syncope-post-tonic-deletion-frequency-predictability-english-speech": {
@@ -253256,15 +253196,12 @@
   },
   "senao-versus-se-nao-exception-conditional-negation-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/senao-versus-se-nao-exception-conditional-negation-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/senao-versus-se-nao-exception-conditional-negation-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/senao-versus-se-nao-exception-conditional-negation-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "fe83970ccbe1ac65",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Senão or se não: exception, correction, and conditional negation in Brazilian Portuguese"
   },
   "sending-a-parcel-abroad-at-the-post-office-and-completing-a-customs-form": {
@@ -254300,15 +254237,12 @@
   },
   "sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sessao-cessao-secao-homophone-spelling-semantic-fields-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "231a99a3f5f3b556",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sessão, cessão, seção: homophone spelling and semantic fields in Brazilian Portuguese"
   },
   "session-types-verifying-message-order-between-a-payment-terminal-and-its-host": {
@@ -288961,15 +288895,12 @@
   },
   "tras-versus-traz-backward-place-verb-carry-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tras-versus-traz-backward-place-verb-carry-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/tras-versus-traz-backward-place-verb-carry-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/tras-versus-traz-backward-place-verb-carry-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "b77f7709cde282ca",
    "published_at": "2026-12-26T16:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trás or traz: backward place and the verb carry in Brazilian Portuguese"
   },
   "trata-se-de-and-the-notice-that-names-what-the-meeting-is-about": {
@@ -293897,15 +293828,12 @@
   },
   "unwitnessed-extra-change-elderly-customer-dignity-honesty-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/unwitnessed-extra-change-elderly-customer-dignity-honesty-audit-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/unwitnessed-extra-change-elderly-customer-dignity-honesty-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/unwitnessed-extra-change-elderly-customer-dignity-honesty-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "e31e1efe57763e59",
    "published_at": "2026-12-26T16:45:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Returning Extra Change Without Shame: Auditing Unwitnessed Honesty and Dignity at the Till"
   },
   "updating-a-voter-registration-after-moving-house-and-the-deadline-before-an-election": {
@@ -300477,15 +300405,12 @@
   },
   "warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T20:19:10Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "b9f25642a63fa2fe",
    "published_at": "2026-12-26T16:35:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Warm Crucible That Gains Mass: Convection Drift on an Analytical Balance"
   },
   "warm-hub-welcome-notices-english-free-heat-food-dignity-without-stigma": {

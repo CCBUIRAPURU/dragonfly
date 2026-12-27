@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 03:22:11 -03",
+  "gerado_em": "2026-12-27 03:39:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23944,
+    "catalogo_total": 23948,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19559
+    "restantes": 19538
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19559",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19538",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "secretin-ductal-bicarbonate-pancreatic-neutralisation",
-      "title": "Secretin signalling and ductal bicarbonate secretion neutralising duodenal acid",
+      "slug": "sry-sox9-cascade-testis-determination-sex-development",
+      "title": "SRY and SOX9 cascade in testis determination and sex development",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/secretin-ductal-bicarbonate-pancreatic-neutralisation/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sry-sox9-cascade-testis-determination-sex-development/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,40 +38,10 @@
       "erros": []
     },
     {
-      "slug": "partial-evaluation-futamura-projections-deriving-compilers-from-interpreters",
-      "title": "Partial evaluation Futamura projections deriving compilers from interpreters",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/partial-evaluation-futamura-projections-deriving-compilers-from-interpreters/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "jamais-and-the-emphatic-never-that-raises-the-stakes",
-      "title": "Jamais and the emphatic never that raises the stakes",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/jamais-and-the-emphatic-never-that-raises-the-stakes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gelatin-dessert-setting-melting-collagen-triple-helix-gel",
-      "title": "Why a Gelatin Dessert Sets in the Fridge and Melts Again: Collagen Triple Helices in a Thermoreversible Gel",
+      "slug": "alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates",
+      "title": "Alkali silica reaction gel expansion in dam concrete aggregates",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gelatin-dessert-setting-melting-collagen-triple-helix-gel/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,115 +53,10 @@
       "erros": []
     },
     {
-      "slug": "lytton-commission-manchurian-crisis-1931-1933-league-fact-finding",
-      "title": "The Lytton Commission and the Manchurian Crisis, 1931-1933: Fact-Finding Without Enforcement",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lytton-commission-manchurian-crisis-1931-1933-league-fact-finding/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "annual-killifish-eggs-surviving-dry-ponds-until-rains-return",
-      "title": "Annual pond minnow eggs surviving dry ponds until rains return",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/annual-killifish-eggs-surviving-dry-ponds-until-rains-return/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "equality-saturation-e-graphs-rewriting-programs-without-committing-to-one-form",
-      "title": "Equality saturation e graphs rewriting programs without committing to one form",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/equality-saturation-e-graphs-rewriting-programs-without-committing-to-one-form/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pendulum-clock-running-slow-hot-weather-thermal-expansion-rod",
-      "title": "Why a Pendulum Clock Runs Slow in Hot Weather: Thermal Expansion of the Rod and the Seconds-per-Day Error",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/pendulum-clock-running-slow-hot-weather-thermal-expansion-rod/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-jeito-nenhum-and-the-refusal-built-on-manner-and-none",
-      "title": "De jeito nenhum and the refusal built on manner and none",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/de-jeito-nenhum-and-the-refusal-built-on-manner-and-none/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "zgc-coloured-pointers-encoding-metadata-inside-heap-references-for-relocation",
-      "title": "ZGC coloured pointers encoding metadata inside heap references for relocation",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/zgc-coloured-pointers-encoding-metadata-inside-heap-references-for-relocation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vpn-failure-reports-english-symptoms-diagnostics-escalation-support",
-      "title": "VPN Failure Reports in English: Connection Symptoms, Diagnostic Checks and Escalation to Network Support",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/vpn-failure-reports-english-symptoms-diagnostics-escalation-support/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation",
-      "title": "Why cooked shrimp turn pink: astaxanthin unmasked when carotenoproteins denature",
+      "slug": "aluminium-smelting-anode-effect-emissions-and-alumina-feeding-control",
+      "title": "Aluminium smelting anode effect emissions and alumina feeding control",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cooked-shrimp-turning-pink-astaxanthin-carotenoprotein-denaturation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-smelting-anode-effect-emissions-and-alumina-feeding-control/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "responsibilist-virtue-epistemology-intellectual-character",
-      "title": "Responsibilist virtue epistemology, intellectual character and the ethics of belief formation",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/responsibilist-virtue-epistemology-intellectual-character/",
+      "slug": "ammonia-synthesis-catalyst-poisoning-by-oxygenates-in-green-hydrogen-feeds",
+      "title": "Ammonia synthesis catalyst poisoning by oxygenates in green hydrogen feeds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-synthesis-catalyst-poisoning-by-oxygenates-in-green-hydrogen-feeds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "paddlefish-rostrum-electroreceptors-detecting-plankton-swarms-in-rivers",
-      "title": "Paddle species rostrum electroreceptors detecting plankton swarms in rivers",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paddlefish-rostrum-electroreceptors-detecting-plankton-swarms-in-rivers/",
+      "slug": "anaerobic-digestion-ammonia-inhibition-in-poultry-manure-reactors",
+      "title": "Anaerobic digestion ammonia inhibition in poultry manure reactors",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/anaerobic-digestion-ammonia-inhibition-in-poultry-manure-reactors/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "tri-colour-marking-invariants-guiding-incremental-garbage-collection-cycles",
-      "title": "Tri colour marking invariants guiding incremental garbage collection cycles",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tri-colour-marking-invariants-guiding-incremental-garbage-collection-cycles/",
+      "slug": "aqueous-zinc-ion-battery-dendrite-growth-on-zinc-anodes",
+      "title": "Aqueous zinc ion battery dendrite growth on zinc anodes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aqueous-zinc-ion-battery-dendrite-growth-on-zinc-anodes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "nem-pensar-and-the-refusal-that-closes-the-door-early",
-      "title": "Nem pensar and the refusal that closes the door early",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nem-pensar-and-the-refusal-that-closes-the-door-early/",
+      "slug": "arsenic-removal-by-ferric-coagulation-in-reducing-groundwaters",
+      "title": "Arsenic removal by ferric coagulation in reducing groundwaters",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/arsenic-removal-by-ferric-coagulation-in-reducing-groundwaters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "hindley-milner-algorithm-w-unifying-type-variables-during-inference",
-      "title": "Hindley Milner algorithm W unifying type variables during inference",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hindley-milner-algorithm-w-unifying-type-variables-during-inference/",
+      "slug": "asphalt-binder-oxidative-ageing-and-rejuvenator-diffusion",
+      "title": "Asphalt binder oxidative ageing and rejuvenator diffusion",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/asphalt-binder-oxidative-ageing-and-rejuvenator-diffusion/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "inselberg-granite-domes-and-seasonal-pans-in-the-matobo-hills",
-      "title": "Inselberg granite domes and seasonal pans in the Matobo hills",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/inselberg-granite-domes-and-seasonal-pans-in-the-matobo-hills/",
+      "slug": "battery-recycling-black-mass-leaching-selectivity-for-lithium-over-nickel",
+      "title": "Battery recycling black mass leaching selectivity for lithium over nickel",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/battery-recycling-black-mass-leaching-selectivity-for-lithium-over-nickel/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "shadow-libraries-access-piracy",
-      "title": "Shadow Libraries: Pirated Scholarship and the Price of Knowledge",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shadow-libraries-access-piracy/",
+      "slug": "beer-haze-formation-from-polyphenol-protein-complexes-during-storage",
+      "title": "Beer haze formation from polyphenol protein complexes during storage",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/beer-haze-formation-from-polyphenol-protein-complexes-during-storage/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "senegal-galago-vertical-clinging-with-powerful-hind-limb-leaps-between-branches-acacia-woodland",
-      "title": "Senegal galago: large forward-facing eyes and folded ears and life in acacia woodland and riverine thickets",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/senegal-galago-vertical-clinging-with-powerful-hind-limb-leaps-between-branches-acacia-woodland/",
+      "slug": "biochar-adsorption-of-lead-and-cadmium-from-stormwater-runoff",
+      "title": "Biochar adsorption of lead and cadmium from stormwater runoff",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/biochar-adsorption-of-lead-and-cadmium-from-stormwater-runoff/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "retrotrapezoid-nucleus-central-chemoreceptors-carbon-dioxide-ventilation",
-      "title": "Retrotrapezoid nucleus central chemoreceptors and carbon dioxide ventilatory drive",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/retrotrapezoid-nucleus-central-chemoreceptors-carbon-dioxide-ventilation/",
+      "slug": "biogas-upgrading-amine-scrubbing-solvent-degradation-by-oxygen-ingress",
+      "title": "Biogas upgrading amine scrubbing solvent degradation by oxygen ingress",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/biogas-upgrading-amine-scrubbing-solvent-degradation-by-oxygen-ingress/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "robertsonian-translocation-segregation-down-syndrome-recurrence",
-      "title": "Robertsonian translocation segregation and recurrence risk for Down syndrome",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/robertsonian-translocation-segregation-down-syndrome-recurrence/",
+      "slug": "copper-electrorefining-anode-slime-passivation-by-lead-sulphate",
+      "title": "Copper electrorefining anode slime passivation by lead sulphate",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/copper-electrorefining-anode-slime-passivation-by-lead-sulphate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "romk-bk-channel-potassium-secretion-collecting-duct",
-      "title": "ROMK and BK channel potassium secretion in the collecting duct",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/romk-bk-channel-potassium-secretion-collecting-duct/",
+      "slug": "detergent-enzyme-stain-removal-and-bleach-activator-perhydrolysis",
+      "title": "Detergent enzyme stain removal and bleach activator perhydrolysis",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/detergent-enzyme-stain-removal-and-bleach-activator-perhydrolysis/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "signal-peptidase-complex-cleavage-secretory-signal-peptides",
-      "title": "Signal peptidase complex cleavage of secretory protein signal peptides",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/signal-peptidase-complex-cleavage-secretory-signal-peptides/",
+      "slug": "enamel-coating-fish-scale-defects-from-hydrogen-in-steel-substrates",
+      "title": "Enamel coating fish scale defects from hydrogen in steel substrates",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/enamel-coating-fish-scale-defects-from-hydrogen-in-steel-substrates/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +248,145 @@
       "erros": []
     },
     {
-      "slug": "somatostatin-delta-cell-paracrine-pancreatic-hormone-secretion",
-      "title": "Somatostatin delta cell paracrine restraint of pancreatic hormone secretion",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/somatostatin-delta-cell-paracrine-pancreatic-hormone-secretion/",
+      "slug": "ethanol-distillation-fusel-oil-separation-in-rectifying-columns",
+      "title": "Ethanol distillation fusel oil separation in rectifying columns",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ethanol-distillation-fusel-oil-separation-in-rectifying-columns/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fischer-tropsch-wax-plugging-in-slurry-bubble-column-reactors",
+      "title": "Fischer Tropsch wax plugging in slurry bubble column reactors",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fischer-tropsch-wax-plugging-in-slurry-bubble-column-reactors/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fluoride-removal-by-activated-alumina-regeneration-with-caustic-soda",
+      "title": "Fluoride removal by activated alumina regeneration with caustic soda",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-removal-by-activated-alumina-regeneration-with-caustic-soda/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glass-furnace-refractory-corrosion-by-molten-soda-lime-glass",
+      "title": "Glass furnace refractory corrosion by molten soda lime glass",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glass-furnace-refractory-corrosion-by-molten-soda-lime-glass/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gypsum-plaster-setting-retardation-by-citric-acid-additions",
+      "title": "Gypsum plaster setting retardation by citric acid additions",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gypsum-plaster-setting-retardation-by-citric-acid-additions/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hydrodesulphurisation-catalyst-deactivation-by-nitrogen-compounds-in-diesel-feeds",
+      "title": "Hydrodesulphurisation catalyst deactivation by nitrogen compounds in diesel feeds",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hydrodesulphurisation-catalyst-deactivation-by-nitrogen-compounds-in-diesel-feeds/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging",
+      "title": "Inkjet ink pigment dispersion stability and nozzle clogging",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "landfill-leachate-ammonia-stripping-and-scaling-in-packed-towers",
+      "title": "Landfill leachate ammonia stripping and scaling in packed towers",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/landfill-leachate-ammonia-stripping-and-scaling-in-packed-towers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "leather-chrome-tanning-exhaustion-and-wet-blue-quality",
+      "title": "Leather chrome tanning exhaustion and wet blue quality",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/leather-chrome-tanning-exhaustion-and-wet-blue-quality/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lipase-catalysed-biodiesel-transesterification-with-methanol-inhibition",
+      "title": "Lipase catalysed biodiesel transesterification with methanol inhibition",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lipase-catalysed-biodiesel-transesterification-with-methanol-inhibition/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,6 +1,7 @@
-# Auditor 1 ate Auditor 18, Auditor N confere TOP N (Paulo, 2026-12-27): vigia sem gastar token de IA.
-# Relatorio so em erro real novo, na pasta "TOP Relatorios".
-name: Auditor 1 a 18
+# Auditor 1 ate Auditor 20 padrao NASA/SCRUB (Paulo, 2026-12-27): Auditor N confere TOP N,
+# 3 conferencias proprias, somente leitura, sem gastar token de IA, TOP intacto.
+# Relatorio so em erro real novo, na pasta "TOP Relatorios". Sem erro, nenhum relatorio.
+name: Auditor 1 a 20
 on:
   schedule:
     - cron: '37 */6 * * *'
@@ -14,7 +15,7 @@ concurrency:
 jobs:
   auditar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,7 +31,7 @@ jobs:
         run: |
           python3 program/auditoria_top.py --self-test
           python3 program/auditoria_top.py
-      - name: Commit so se houver relatorio novo
+      - name: Commit so se houver relatorio ou estado novo
         run: |
           git add "TOP Relatorios"
           if git diff --cached --quiet; then echo 'sem erro novo, nenhum relatorio'; exit 0; fi

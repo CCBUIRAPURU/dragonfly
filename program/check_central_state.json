@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24148,
+  "catalog_total": 24149,
   "checked_total": 23983,
-  "failed": 23184,
-  "passed": 799,
-  "remaining_never_checked": 165,
-  "updated_at": "2026-12-27T18:43:24Z"
+  "failed": 23159,
+  "passed": 824,
+  "remaining_never_checked": 166,
+  "updated_at": "2026-12-27T19:19:13Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -26575,15 +26575,12 @@
   },
   "autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/autonomous-car-crash-black-box-family-access-trade-secret-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "070f16d37315b5d4",
    "published_at": "2026-12-26T17:22:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "After the Crash: Autonomous Cars, the Black Box, Family Access and Trade Secrets"
   },
   "autonomous-car-pedestrian-passenger-binary-choice-refusal": {
@@ -43732,15 +43729,12 @@
   },
   "branch-predictor-history-aliasing-pattern-accuracy-gshare-local": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/branch-predictor-history-aliasing-pattern-accuracy-gshare-local/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/branch-predictor-history-aliasing-pattern-accuracy-gshare-local/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/branch-predictor-history-aliasing-pattern-accuracy-gshare-local/"
-   ],
+   "errors": [],
    "fingerprint": "b639e7c041f88e55",
    "published_at": "2026-12-26T17:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "History helps only when order repeats: local and gshare branch prediction across six patterns"
   },
   "branching-dialogue-and-illusion-of-choice-converging-branches-and-flagged-variables": {
@@ -45042,15 +45036,12 @@
   },
   "bridging-anaphora-definite-reference-inference-english-discourse-comprehension": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bridging-anaphora-definite-reference-inference-english-discourse-comprehension/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bridging-anaphora-definite-reference-inference-english-discourse-comprehension/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bridging-anaphora-definite-reference-inference-english-discourse-comprehension/"
-   ],
+   "errors": [],
    "fingerprint": "4b236e964b555286",
    "published_at": "2026-12-26T17:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The steering wheel was cold: bridging anaphora and definite reference in English discourse"
   },
   "bridging-inference-pronoun-event-reference-reading": {
@@ -70958,15 +70949,12 @@
   },
   "community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b979b8575c2cc657",
    "published_at": "2026-12-26T17:09:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whose Hands Hold the Phone? A Hands-Off Autonomy Ladder Audit of Grandchild-Assisted Mobile Banking"
   },
   "community-choir-attendance-voice-part-balance-and-concert-readiness-counts": {
@@ -71869,15 +71857,12 @@
   },
   "commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/commuter-train-bag-on-seat-territorial-claim-civil-inattention-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "a9b7eaa25db1d393",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The bag on the next seat: territorial claims and civil inattention on commuter trains"
   },
   "commuting-time-poverty-transit-access": {
@@ -104817,15 +104802,12 @@
   },
   "english-pharmacy-medicine-label-dosage-timing-warning-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-pharmacy-medicine-label-dosage-timing-warning-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-pharmacy-medicine-label-dosage-timing-warning-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-pharmacy-medicine-label-dosage-timing-warning-audit/"
-   ],
+   "errors": [],
    "fingerprint": "2ea6e54e7b2a72e2",
    "published_at": "2026-12-26T17:15:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Take One Every Eight Hours: English Pharmacy Medicine Labels, Dosage, Timing and the Warning Rule"
   },
   "english-phrasal-verbs-up-out-off-instruction-manuals-safety": {
@@ -113374,15 +113356,12 @@
   },
   "faucet-repair-tutorial-chapter-timestamp-step-skip-safety-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/faucet-repair-tutorial-chapter-timestamp-step-skip-safety-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/faucet-repair-tutorial-chapter-timestamp-step-skip-safety-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/faucet-repair-tutorial-chapter-timestamp-step-skip-safety-audit/"
-   ],
+   "errors": [],
    "fingerprint": "5fb503e91da7c41c",
    "published_at": "2026-12-26T17:09:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Step Viewers Skip: Chapter Timestamps, Pause Checklists and the Shutoff Gate in a Student Faucet Tutorial"
   },
   "faucet-repair-tutorial-tool-step-dependency-order-audit": {
@@ -121671,15 +121650,12 @@
   },
   "four-star-average-hidden-distribution-one-star-risk-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/four-star-average-hidden-distribution-one-star-risk-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/four-star-average-hidden-distribution-one-star-risk-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/four-star-average-hidden-distribution-one-star-risk-audit/"
-   ],
+   "errors": [],
    "fingerprint": "aea393862bb35ca3",
    "published_at": "2026-12-26T17:15:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Four Stars, Two Kettles: Hidden Distributions and One-Star Risk in Average Ratings"
   },
   "four-three-two-task-repetition-spoken-fluency-english-lessons": {
@@ -124263,15 +124239,12 @@
   },
   "furniture-anchoring-tip-over-straps-studs-climbing-children": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/furniture-anchoring-tip-over-straps-studs-climbing-children/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/furniture-anchoring-tip-over-straps-studs-climbing-children/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/furniture-anchoring-tip-over-straps-studs-climbing-children/"
-   ],
+   "errors": [],
    "fingerprint": "34433ebfc989995f",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The strap that stops the fall: furniture anchoring, tip-over leverage and climbing children"
   },
   "furniture-assembly-diagrams-without-words-reversed-step": {
@@ -145719,15 +145692,12 @@
   },
   "hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/hoyle-resonance-energy-shift-carbon-oxygen-ratio-triple-alpha-audit/"
-   ],
+   "errors": [],
    "fingerprint": "67aee324f4baa15c",
    "published_at": "2026-12-26T17:23:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shifting the Hoyle Resonance: Carbon, Oxygen and the Stellar Thermostat Audit"
   },
   "hplc-retention-reversed-phase-selectivity": {
@@ -149323,15 +149293,12 @@
   },
   "implicit-bias-responsibility-control-awareness-repair-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/implicit-bias-responsibility-control-awareness-repair-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/implicit-bias-responsibility-control-awareness-repair-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/implicit-bias-responsibility-control-awareness-repair-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "9e3593a25e35d88a",
    "published_at": "2026-12-26T17:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Responsible without choosing: implicit bias, awareness and the duty of repair"
   },
   "import-rules-and-residency-in-esports-foreign-player-limits-and-academy-development": {
@@ -152630,15 +152597,12 @@
   },
   "interpolation-search-distribution-shape-probe-collapse-clustered-keys": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/interpolation-search-distribution-shape-probe-collapse-clustered-keys/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/interpolation-search-distribution-shape-probe-collapse-clustered-keys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/interpolation-search-distribution-shape-probe-collapse-clustered-keys/"
-   ],
+   "errors": [],
    "fingerprint": "b22147adbdf56bc5",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Interpolation search wins on uniform keys and collapses on clustered keys: a probe-count simulation"
   },
   "interpreters-public-offices-bolivia-official-languages-constitution": {
@@ -157793,15 +157757,12 @@
   },
   "karaoke-host-rotation-list-song-choice-applause-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/karaoke-host-rotation-list-song-choice-applause-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/karaoke-host-rotation-list-song-choice-applause-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/karaoke-host-rotation-list-song-choice-applause-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "5898e6fdc2057c76",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Next singer, please: the karaoke rotation list, song choice and obligatory applause"
   },
   "karaoke-hosts-queue-songs-notebook-apps-rank-singers": {
@@ -159900,15 +159861,12 @@
   },
   "kitsch-sentimentality-aesthetic-autonomy-taste-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/kitsch-sentimentality-aesthetic-autonomy-taste-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/kitsch-sentimentality-aesthetic-autonomy-taste-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/kitsch-sentimentality-aesthetic-autonomy-taste-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "2b0ff50a79b39788",
    "published_at": "2026-12-26T17:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tears on cue: kitsch, sentimentality and the autonomy of taste"
   },
   "kitsch-sentimentality-garden-gnomes-taste": {
@@ -170147,15 +170105,12 @@
   },
   "locked-medicine-storage-lock-box-child-poisoning-return-disposal": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/locked-medicine-storage-lock-box-child-poisoning-return-disposal/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/locked-medicine-storage-lock-box-child-poisoning-return-disposal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/locked-medicine-storage-lock-box-child-poisoning-return-disposal/"
-   ],
+   "errors": [],
    "fingerprint": "b7a6b4514604ff8c",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The click that removes access: locked medicine storage, lock boxes and child poisoning"
   },
   "lockpicking-minigames-sweet-spot-tension-feedback-skill": {
@@ -174951,15 +174906,12 @@
   },
   "mangrove-fringe-width-storm-surge-attenuation-claim-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mangrove-fringe-width-storm-surge-attenuation-claim-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-fringe-width-storm-surge-attenuation-claim-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-fringe-width-storm-surge-attenuation-claim-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "2a89177f632cd5c8",
    "published_at": "2026-12-26T17:15:59Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How Wide Is a Shield? Mangrove Fringe Width and Storm Surge Attenuation"
   },
   "mangrove-killifish-emersion-gill-remodeling-cutaneous-ammonia-kryptolebias": {
@@ -177188,15 +177140,12 @@
   },
   "markov-numbers-vieta-tree-census-trillion-uniqueness": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/markov-numbers-vieta-tree-census-trillion-uniqueness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/markov-numbers-vieta-tree-census-trillion-uniqueness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/markov-numbers-vieta-tree-census-trillion-uniqueness/"
-   ],
+   "errors": [],
    "fingerprint": "3e7ce091355ba2dd",
    "published_at": "2026-12-26T17:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "152 Markov triples below one trillion: Vieta tree census and uniqueness of maxima"
   },
   "markov-weather-sunny-rainy-transition-chain": {
@@ -185382,15 +185331,12 @@
   },
   "mof-303-water-harvesting-desert-air-stepped-isotherm-working-capacity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mof-303-water-harvesting-desert-air-stepped-isotherm-working-capacity/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/mof-303-water-harvesting-desert-air-stepped-isotherm-working-capacity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/mof-303-water-harvesting-desert-air-stepped-isotherm-working-capacity/"
-   ],
+   "errors": [],
    "fingerprint": "bc194d7b27a66f1e",
    "published_at": "2026-12-26T17:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "MOF-303 water harvesting from desert air: stepped isotherm and working capacity"
   },
   "mogadishu-cloth-ivory-monsoon-port-1200-1500": {
@@ -203839,15 +203785,12 @@
   },
   "paid-kidney-donor-year-after-follow-up-care-exit-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/paid-kidney-donor-year-after-follow-up-care-exit-audit-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/paid-kidney-donor-year-after-follow-up-care-exit-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/paid-kidney-donor-year-after-follow-up-care-exit-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "67b19f333d9e36f9",
    "published_at": "2026-12-26T17:14:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Year After Payment: Paid Kidney Donors, Escrow, Exit and Follow-Up Care"
   },
   "paid-living-kidney-donor-economic-pressure-consent-care-philosophy": {
@@ -207676,15 +207619,12 @@
   },
   "payload-escort-speed-scaling-shared-contribution-objective-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/payload-escort-speed-scaling-shared-contribution-objective-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/payload-escort-speed-scaling-shared-contribution-objective-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/payload-escort-speed-scaling-shared-contribution-objective-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "54b6e2769cb474fe",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Payload Escort Speed Scaling and Shared Contribution in Objective Game Design"
   },
   "payment-by-results-school-inspection-revised-code-england-1862-1897": {
@@ -220918,15 +220858,12 @@
   },
   "pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/pre-fortis-clipping-vowel-duration-coda-voicing-english-recognition/"
-   ],
+   "errors": [],
    "fingerprint": "b6209322c2565697",
    "published_at": "2026-12-26T17:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A longer vowel before the ending: pre-fortis clipping and coda voicing in English"
   },
   "pre-pos-anti-hyphen-reform": {
@@ -275420,15 +275357,12 @@
   },
   "surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/surrender-vote-threshold-comeback-hope-exit-cost-moba-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "508384556ad01204",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Surrender Vote Thresholds, Comeback Hope and Exit Costs in MOBA Game Design"
   },
   "surrogate-endpoints-clinical-evidence": {
@@ -287093,15 +287027,12 @@
   },
   "tordesilhas-meridian-league-conversion-longitude-uncertainty-westward-push-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tordesilhas-meridian-league-conversion-longitude-uncertainty-westward-push-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tordesilhas-meridian-league-conversion-longitude-uncertainty-westward-push-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tordesilhas-meridian-league-conversion-longitude-uncertainty-westward-push-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "8222cece1df67ee2",
    "published_at": "2026-12-26T17:10:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Line Nobody Could Locate: League Conversion, Longitude Uncertainty and the Westward Push beyond Tordesillas"
   },
   "tordesillas-line-bandeirantes-western-frontier-geography-review": {
@@ -301210,15 +301141,12 @@
   },
   "water-heater-thermostat-tap-temperature-scald-prevention-bathing": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-heater-thermostat-tap-temperature-scald-prevention-bathing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-heater-thermostat-tap-temperature-scald-prevention-bathing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/water-heater-thermostat-tap-temperature-scald-prevention-bathing/"
-   ],
+   "errors": [],
    "fingerprint": "1da61efb31fa9e7d",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The dial that buys minutes: water-heater thermostats, tap temperature and scald prevention"
   },
   "water-jets-from-toxotes-mouths-knocking-beetles-from-mangrove-leaves": {
@@ -305491,15 +305419,12 @@
   },
   "windscale-pile-fire-graphite-annealing-filters-cumbria-1957": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/windscale-pile-fire-graphite-annealing-filters-cumbria-1957/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T19:19:13Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/windscale-pile-fire-graphite-annealing-filters-cumbria-1957/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/windscale-pile-fire-graphite-annealing-filters-cumbria-1957/"
-   ],
+   "errors": [],
    "fingerprint": "0fcb705047dab88e",
    "published_at": "2026-12-26T17:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fire in the graphite pile: Windscale, Wigner energy, filters and secrecy in Cumbria, 1957"
   },
   "wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air": {

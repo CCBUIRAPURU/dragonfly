@@ -65,6 +65,7 @@ Uso: dispatch_gate.py REPO WORKFLOW [--min-interval 300] [--jitter-max 30]
 Token em CENTRAL_SYNC_TOKEN. Sempre sai 0: paper ja publicado, aviso
 falhando nao pode derrubar a rodada.
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import argparse
 import datetime
 import json
@@ -138,7 +139,7 @@ def main():
         print(f"[trava] NAO CHAMOU {args.repo}/{args.workflow}: "
               f"leitura das rodadas http={code}, sem prova nao dispara")
         return 0
-    now = datetime.datetime.now(datetime.timezone.utc)
+    now = relogio.agora_dt()
     call, reason = decide(data.get("workflow_runs", []), now, args.min_interval)
     if not call:
         print(f"[trava] NAO CHAMOU {args.repo}/{args.workflow}: {reason}")

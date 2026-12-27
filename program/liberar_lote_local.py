@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/liberar_lote_local.py | TOP 10 fila da maquina | Auditor confere pelo TOP
+# Resumo: libera lote local para a fila.
+# Partes e funcoes, linha exata:
+#   conferir linha 0031
+#   main linha 0040
+# Entrada: papers locais.
+# Saida: lote na fila.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Liberador local oficial Dragonfly (Paulo 2026-12-22).
 Le o pacote exportado pela pagina oficial submit.html (fila local de cada IA), confere de novo,
 libera ate 50 papers NO TOTAL por rodada de 5 minutos por IA, somando todas as disciplinas e dividindo os 50 entre elas (2 disciplinas: 25 e 25; 14: tambem dividir os 50), nunca 50 de cada disciplina, nunca 700, nunca tudo de uma vez. Correcao Paulo 2026-12-23 00:28 America/Sao_Paulo, testado local antes de subir.

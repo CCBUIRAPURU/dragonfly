@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/instalar_fila.py | TOP 10 fila da maquina | Auditor confere pelo TOP
+# Resumo: instala a fila na maquina da IA.
+# Partes e funcoes, linha exata:
+#   ligar_servico linha 0033
+#   main linha 0076
+# Entrada: pacote da fila.
+# Saida: fila instalada.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Instalador da fila Dragonfly sem aprovacao/login (2026-12-24, Paulo).
 
 Uso, de dentro do repo dragonfly:

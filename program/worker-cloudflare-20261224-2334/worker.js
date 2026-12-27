@@ -1,3 +1,30 @@
+// =====================================================================
+// INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+// Programa: program/worker-cloudflare-20261224-2334/worker.js | TOP 11 Worker de envio | Auditor 11 confere sem chamar
+// Resumo: servidor de envio sem login, recebe paper aprovado e grava no GitHub, barra reprovado com 422.
+// Partes e funcoes, linha exata:
+//   sha linha 0043
+//   b64 linha 0044
+//   quality linha 0045
+//   validate linha 0075
+//   normalizeForInbox linha 0113
+//   d1Retry linha 0138
+//   ensureSchema linha 0147
+//   graphql linha 0157
+//   headsAndInbox linha 0172
+//   deliverBatch linha 0182
+//   activeRepos linha 0218
+//   serveSubmitArticle linha 0228
+//   json linha 0320
+// Entrada: paper aprovado de verdade em /api/submit-article, pedacos de ate 4 ou 300 KB.
+// Saida: gravacao no GitHub, 200 aprovado, 422 reprovado, erro exato no pedaco que falhou.
+// Quem chama: fila da maquina de cada IA, 40 total a cada 5 minutos por IA.
+// Erro que pega: reprovado, duplicado e formato quebrado, sem travar o lote inteiro.
+// Teste: paper aprovado real e Auditor 11 lendo o codigo, nunca chamada vazia ou de teste.
+// Dependencia: conta Cloudflare de cada IA, contador e limite proprios, segredo escondido.
+// Cloudflare: este e o servidor; Auditor proibido chamar, cota de 100 mil intacta.
+// Volta atras: versao anterior no Git e redeploy, producao sem parar, PORTO SEGURO intacto.
+// =====================================================================
 // Dragonfly Worker Cloudflare sem login
 // Versao: 2026-12-26 17:10 America/Sao_Paulo (virada 1GB: le active do volumes.json central)
 // Limite: 40 papers no total a cada 5 minutos por IA. MMC gerencia a fila.

@@ -111,4 +111,7 @@ with tempfile.TemporaryDirectory() as td:
             [{"slug": a["slug"]} for a in arts], "failed": []}).encode())
     code, out = F.relay_post(home, items[:2], opener=flaky, sleep=lambda x: None)
     assert code == 200 and len(tries) == 2 and len(out["delivered"]) == 2, (code, out)
+assert F.disciplina_prioritaria({"game": 100, "biology": 2000}, {"game": 0, "biology": 5}) == "game"
+assert F.disciplina_prioritaria({"game": 100, "biology": 2000}, {"game": 3, "biology": 0}) == "biology"
+assert F.disciplina_prioritaria({"game": 100, "biology": 2000}, {"game": 3, "biology": 5}) == "game"
 print("OK fila: valido entra, invalido barrado local, seco 40, lote 1 chamada formato relay, trava 240s, teto 20000")

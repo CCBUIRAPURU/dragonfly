@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 22:13:16 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 22:22:31 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23577
+- catalogo_total: 23591
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 22:13:16 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19539
+- restantes: 19549
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19539
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19549
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 22:13:16 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance
-- titulo: Why a sourdough starter rises, falls and turns tangy: yeast gas, bacterial acids and the gluten that holds them
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sourdough-starter-rising-falling-lactic-acetic-acid-yeast-bacteria-balance/
+### PASS cargo-surveyors-english-draft-surveys-hold-inspection-reports
+- titulo: Cargo Surveyors in English: Draft Surveys, Hold Inspections and Damage Reports
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/cargo-surveyors-english-draft-surveys-hold-inspection-reports/
 - erro: nenhum
 
-### PASS serendipita-indica-root-endophyte-growth-promotion-in-barley
-- titulo: Serendipita indica root endophyte growth promotion in barley
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/serendipita-indica-root-endophyte-growth-promotion-in-barley/
+### PASS dredger-officers-english-trailing-suction-hopper-disposal
+- titulo: Dredger Officers in English: Trailing Suction, Hopper Loads and Disposal Grounds
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dredger-officers-english-trailing-suction-hopper-disposal/
 - erro: nenhum
 
-### PASS ribbon-seal-banded-coat-ice-edge-breeding-and-bering-sea-diving
-- titulo: Ribbon seal banded coat, ice-edge breeding and Bering Sea diving
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/ribbon-seal-banded-coat-ice-edge-breeding-and-bering-sea-diving/
+### PASS family-reading-bags-english-home-school-picture-books
+- titulo: Family Reading Bags in English: Home-School Picture Books and Talk
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/family-reading-bags-english-home-school-picture-books/
 - erro: nenhum
 
-### PASS streptococcus-mutans-glucan-biofilms-and-dental-caries-formation
-- titulo: Streptococcus mutans glucan biofilms and dental caries formation
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/streptococcus-mutans-glucan-biofilms-and-dental-caries-formation/
+### PASS mooring-linesmen-english-berthing-lines-snapback-zones
+- titulo: Mooring Linesmen in English: Berthing Lines, Bollards and Snap-Back Zones
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/mooring-linesmen-english-berthing-lines-snapback-zones/
 - erro: nenhum

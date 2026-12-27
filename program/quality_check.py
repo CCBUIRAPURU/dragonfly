@@ -1,4 +1,21 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/quality_check.py | TOP 17 qualidade | Auditor confere pelo TOP
+# Resumo: verificador de qualidade, referencia, tema e molde.
+# Partes e funcoes, linha exata:
+#   quality_report linha 0050
+#   correction_block linha 0442
+#   format_report linha 0465
+# Entrada: article.json.
+# Saida: aprovado ou barrado com motivo.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly content-quality checker (separate program).
 
 Objective score 0-100 with a per-criterion report. Fully local and

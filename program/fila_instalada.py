@@ -1,4 +1,32 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/fila_instalada.py | TOP 10 fila da maquina | Auditor confere pelo TOP
+# Resumo: fila de um milhao na maquina da IA, postador 40 a cada 5 minutos.
+# Partes e funcoes, linha exata:
+#   norm_discipline linha 0062
+#   normalize_article linha 0085
+#   validate_article linha 0098
+#   connect linha 0158
+#   enqueue linha 0167
+#   mmc_schedule linha 0190
+#   choose linha 0198
+#   status linha 0206
+#   submitter_id linha 0216
+#   to_relay_format linha 0239
+#   relay_post linha 0258
+#   send_window linha 0295
+#   daemon linha 0364
+#   load_items linha 0387
+# Entrada: papers aprovados na maquina.
+# Saida: envio ao servidor dedicado.
+# Quem chama: manual ou importado por outro programa, conferir antes de apagar.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly fila instalada na maquina da IA (producao, 2026-12-24).
 
 Ordem de Paulo: no navegador a fila continua 50; instalado na maquina

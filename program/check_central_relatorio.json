@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 20:53:38 -03",
+  "gerado_em": "2026-12-26 21:01:19 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23430,
+    "catalogo_total": 23441,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 5,
     "falharam": 20,
-    "restantes": 19437
+    "restantes": 19443
   },
   "prova": {
-    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19437",
+    "resultado": "RESULT: 5/25 passed, 20 failed, remaining needing check: 19443",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -383,40 +383,10 @@
       ]
     },
     {
-      "slug": "majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java",
-      "title": "Majapahit rice tax villages and ferry crossing tolls in eastern Java",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ayutthaya-royal-warehouse-monopolies-and-river-customs-posts",
-      "title": "Ayutthaya royal warehouse monopolies and river customs posts",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/ayutthaya-royal-warehouse-monopolies-and-river-customs-posts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation",
-      "title": "Why hand sanitiser gel feels cool and works: ethanol, water, carbomer and protein denaturation",
+      "slug": "superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation",
+      "title": "Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -428,10 +398,10 @@
       "erros": []
     },
     {
-      "slug": "vijayanagara-temple-tank-endowments-and-nayaka-tribute-payments",
-      "title": "Vijayanagara temple tank endowments and nayaka tribute payments",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/vijayanagara-temple-tank-endowments-and-nayaka-tribute-payments/",
+      "slug": "gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset",
+      "title": "Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -443,10 +413,40 @@
       "erros": []
     },
     {
-      "slug": "maratha-deshmukh-rights-and-village-revenue-shares-in-the-deccan",
-      "title": "Maratha deshmukh rights and village revenue shares in the Deccan",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/maratha-deshmukh-rights-and-village-revenue-shares-in-the-deccan/",
+      "slug": "garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day",
+      "title": "Why garlic breath lasts until tomorrow: allyl methyl sulfide from gut to blood to lungs",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation",
+      "title": "Smallmouth bass rocky rivers, nest guarding and bronze predation",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "representationalism-transparency-and-whether-experience-presents-only-worldly-properties",
+      "title": "Representationalism, Transparency, and Whether Experience Presents Only Worldly Properties",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/representationalism-transparency-and-whether-experience-presents-only-worldly-properties/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

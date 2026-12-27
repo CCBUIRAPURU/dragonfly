@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 20:53:38 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:01:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23430
+- catalogo_total: 23441
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 20:53:38 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 5
 - falharam: 20
-- restantes: 19437
+- restantes: 19443
 
 ## Prova
-- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19437
+- resultado: RESULT: 5/25 passed, 20 failed, remaining needing check: 19443
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -162,32 +162,32 @@ Data/hora: 2026-12-26 20:53:38 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.1049/e
 - erro: malformed DOI: 10.1049/e
 
-### PASS majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java
-- titulo: Majapahit rice tax villages and ferry crossing tolls in eastern Java
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/majapahit-rice-tax-villages-and-ferry-crossing-tolls-in-eastern-java/
-- erro: nenhum
-
-### PASS ayutthaya-royal-warehouse-monopolies-and-river-customs-posts
-- titulo: Ayutthaya royal warehouse monopolies and river customs posts
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/ayutthaya-royal-warehouse-monopolies-and-river-customs-posts/
-- erro: nenhum
-
-### PASS hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation
-- titulo: Why hand sanitiser gel feels cool and works: ethanol, water, carbomer and protein denaturation
+### PASS superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation
+- titulo: Why superglue bonds skin instantly: cyanoacrylate, surface moisture and anionic polymerisation
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/hand-sanitiser-gel-cool-feeling-ethanol-carbomer-protein-denaturation/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/superglue-bonding-skin-instantly-cyanoacrylate-moisture-anionic-polymerisation/
 - erro: nenhum
 
-### PASS vijayanagara-temple-tank-endowments-and-nayaka-tribute-payments
-- titulo: Vijayanagara temple tank endowments and nayaka tribute payments
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/vijayanagara-temple-tank-endowments-and-nayaka-tribute-payments/
+### PASS gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset
+- titulo: Why GPS satellite clocks gain time: gravity beating motion by thirty-eight microseconds a day
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/gps-satellite-clocks-gaining-time-relativity-gravity-motion-offset/
 - erro: nenhum
 
-### PASS maratha-deshmukh-rights-and-village-revenue-shares-in-the-deccan
-- titulo: Maratha deshmukh rights and village revenue shares in the Deccan
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/maratha-deshmukh-rights-and-village-revenue-shares-in-the-deccan/
+### PASS garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day
+- titulo: Why garlic breath lasts until tomorrow: allyl methyl sulfide from gut to blood to lungs
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/garlic-breath-allyl-methyl-sulfide-blood-lungs-next-day/
+- erro: nenhum
+
+### PASS smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation
+- titulo: Smallmouth bass rocky rivers, nest guarding and bronze predation
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/smallmouth-bass-rocky-rivers-nest-guarding-and-bronze-predation/
+- erro: nenhum
+
+### PASS representationalism-transparency-and-whether-experience-presents-only-worldly-properties
+- titulo: Representationalism, Transparency, and Whether Experience Presents Only Worldly Properties
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/representationalism-transparency-and-whether-experience-presents-only-worldly-properties/
 - erro: nenhum

@@ -1,9 +1,18 @@
 # TOP Relatorios
 
-Pasta unica dos relatorios TOP 1 a TOP 18 (Paulo, 2026-12-27).
+Pasta unica dos relatorios TOP 1 a TOP 20 (Paulo, 2026-12-27).
 
 Nome padrao: `AuditorX-dia-mes-ano-horario.md`, exemplo `Auditor3-27-12-2026-0105.md`.
-Auditor 1 confere TOP 1, Auditor 2 confere TOP 2, assim por diante ate Auditor 18 confere TOP 18.
+Auditor 1 confere TOP 1, Auditor 2 confere TOP 2, assim por diante, na ordem,
+ate Auditor 19 confere TOP 19. TOP 19 e arquivos do paper (Paulo, 2026-12-27
+08:59): pasta de cada paper com article.json, article.pdf, article.tex e
+index.html juntos, nenhum vazio ou corrompido, JSON valido, PDF abre, LaTeX
+nao vazio, titulo, disciplina, slug e codigo batendo nos quatro, codigo
+resolvendo para a propria pagina, pasta orfa ou duplicada e erro real, com
+espera de 10 minutos de montagem sem alarme falso. Auditor 20 e o auditor
+dos Auditores (Paulo, 2026-12-27 09:01): confere se cada Auditor 1 a 19
+rodou, terminou, entregou veredito e nao ficou mudo; mudo ou sem prova e
+erro real com prova.
 
 Regra: relatorio so quando o programa `program/auditoria_top.py` acha erro
 real novo, com prova. Sem erro, nenhum relatorio. Erro repetido nao gera
@@ -11,5 +20,16 @@ relatorio novo, para nao encher nem prejudicar o projeto. Cancelado,
 rodando e atraso de lote nao sao erro. Auditoria extremamente rigorosa,
 sem pelo em ovo e sem alarme falso.
 
-andradepsa vigia a maquina TOP 1 ao TOP 18 e avisa a central.
-Central (andradepsageral2@gmail.com) faz a manutencao.
+Padrao NASA/SCRUB desde 2026-12-27 05:24 America/Sao_Paulo, autorizado por
+Paulo subir quando terminar: cada Auditor com 3 conferencias proprias,
+formato unico, gravidade, baseline so erro novo, calar so com motivo, quem
+e quando em `supressoes.json`, sem prova vai para quarentena no
+`estado.json`, impressao digital encadeada, TOP 1 a 20 sem alteracao,
+producao sem parar, sem chamar Cloudflare vazio. Auditor 10 e 11 sao
+dependentes declarados. Documento completo nesta pasta:
+`DOCUMENTO-AUDITORES-PADRAO-NASA-2026-12-27-0213.md`.
+
+andradepsa olha os relatorios dos Auditores, confronta relatorio com TOP e
+Auditor so em caso de erro, separa erro real de alarme falso e avisa a
+central com prova. Sem erro real, silencio.
+Central (andradepsageral2@gmail.com) faz a manutencao da maquina.

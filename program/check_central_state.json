@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24099,
+  "catalog_total": 24115,
   "checked_total": 23983,
-  "failed": 23434,
-  "passed": 549,
-  "remaining_never_checked": 116,
-  "updated_at": "2026-12-27T17:16:58Z"
+  "failed": 23409,
+  "passed": 574,
+  "remaining_never_checked": 132,
+  "updated_at": "2026-12-27T17:25:59Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -8544,15 +8544,12 @@
   },
   "afinal-after-all-finally-justification-expectation-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "a3967ec8b45038a1",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Afinal as After All and Finally: Justification, Expectation and the Last Word in Brazilian Portuguese"
   },
   "afinal-and-the-reminder-that-a-reason-was-there-all-along": {
@@ -16695,15 +16692,12 @@
   },
   "animal-sentience-precaution-uncertainty-suffering-duties-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/animal-sentience-precaution-uncertainty-suffering-duties-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/animal-sentience-precaution-uncertainty-suffering-duties-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/animal-sentience-precaution-uncertainty-suffering-duties-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "168e73e7609073d5",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Precaution at the edge of sentience: uncertainty, suffering, and duties to animals"
   },
   "animal-shelter-dog-cat-food-linear-system-mathematics-review": {
@@ -26581,15 +26575,12 @@
   },
   "automorphic-numbers-idempotents-census-fifteen-digits-bases": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/"
-   ],
+   "errors": [],
    "fingerprint": "959a5d8cfc7fe074",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Automorphic numbers censused: idempotents to fifteen digits and across bases two to sixteen"
   },
   "automotive-assembly-lines-english-torque-traceability-rework-tags": {
@@ -32805,15 +32796,12 @@
   },
   "bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome/"
-   ],
+   "errors": [],
    "fingerprint": "723328235a4f3e88",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Periplasmic predation and the attack-phase life cycle of Bdellovibrio bacteriovorus"
   },
   "bdellovibrio-bacteriovorus-predatory-bacteria-prey-invasion": {
@@ -38774,15 +38762,12 @@
   },
   "blackmail-paradox-wrongful-leverage-threats-offers-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "18bf375f4618c52a",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blackmail and wrongful leverage: why lawful threats become coercive"
   },
   "blackout-poetry-erasure-newspaper-classroom-making": {
@@ -39743,15 +39728,12 @@
   },
   "bloom-filter-bits-per-key-probe-count-overload-false-positive-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/"
-   ],
+   "errors": [],
    "fingerprint": "6bb80bfda9b713b7",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bloom filter sizing by bits per key, probe count and overload false positive cost"
   },
   "bloom-filter-false-positives-when-checking-archived-photograph-identifiers": {
@@ -50756,15 +50738,12 @@
   },
   "camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "8c99eb9fe8966426",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Imagining Sisyphus without consolation: Camus, revolt, and finite meaning"
   },
   "camus-and-the-absurd-beside-a-lighthouse-painter-repainting-salt-worn-railings": {
@@ -68490,15 +68469,12 @@
   },
   "cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "a2e342fe03812c11",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cognitive enhancement, fairness, and authenticity under institutional pressure"
   },
   "cognitive-load-dual-coding-maps-geography": {
@@ -87343,15 +87319,12 @@
   },
   "deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly/"
-   ],
+   "errors": [],
    "fingerprint": "c0c3778b36770fb7",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Manganese antioxidant protection and double-strand break reassembly in Deinococcus radiodurans radiation resistance"
   },
   "deir-el-medina-tomb-artisans-strikes-ramesside-egypt": {
@@ -90693,15 +90666,12 @@
   },
   "dice-mitigation-reroll-tokens-probability-control-board-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "ff50904051691433",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bending Chance Without Breaking It: Dice Mitigation, Reroll Tokens, and Probability Control in Board Games"
   },
   "dice-regulation-and-medieval-gambling-law-ordinances-loaded-dice-and-moral-panics": {
@@ -105934,15 +105904,12 @@
   },
   "enquanto-simultaneity-contrast-duration-window-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "c8c20fcac0a67549",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Enquanto as a Duration Window: Simultaneity, Contrast and Pending Time in Brazilian Portuguese"
   },
   "enright-gathering-veronica-brother": {
@@ -134147,15 +134114,12 @@
   },
   "great-zimbabwe-stone-walls-shona-authorship-colonial-denial": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/great-zimbabwe-stone-walls-shona-authorship-colonial-denial/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/great-zimbabwe-stone-walls-shona-authorship-colonial-denial/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/great-zimbabwe-stone-walls-shona-authorship-colonial-denial/"
-   ],
+   "errors": [],
    "fingerprint": "b282d494b12ffe41",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Houses of stone reclaimed: Great Zimbabwe, Shona authorship and colonial denial"
   },
   "greater-bilby-burrows-desert-ears-and-seed-dispersal": {
@@ -154781,15 +154745,12 @@
   },
   "island-ferry-foot-passenger-queue-weather-lifeline-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "a82940489b7ea527",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waiting for the lifeline: foot passengers, weather and fairness on the island ferry"
   },
   "island-ferry-timetable-frequency-mainland-access-thresholds-geography": {
@@ -163855,15 +163816,12 @@
   },
   "latin-squares-reduced-census-six-symmetry-intercalates-transversals": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/"
-   ],
+   "errors": [],
    "fingerprint": "1b9f05862518b117",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Latin squares to order six: exact census of symmetry, intercalates and transversals"
   },
   "latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position": {
@@ -170405,15 +170363,12 @@
   },
   "locative-inversion-presentational-verb-class-english-word-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/"
-   ],
+   "errors": [],
    "fingerprint": "18ce6a1dc31b06ee",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Locative inversion in English: presentational verbs, scene setting and subject placement"
   },
   "lock-contention-in-a-ticket-counter-shared-by-many-browser-tabs": {
@@ -188876,15 +188831,12 @@
   },
   "multi-use-cards-opportunity-cost-hand-management-board-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "cb6f8ec694d88fac",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Card, Several Lives: Multi-Use Cards, Opportunity Cost, and Hand Management in Board Games"
   },
   "multiball-ball-save-jackpot-risk-pinball-design": {
@@ -208706,15 +208658,12 @@
   },
   "pedestrian-countdown-signals-crossing-speed-older-pedestrians": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/"
-   ],
+   "errors": [],
    "fingerprint": "10328bf37f349d3a",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pedestrian countdown signals, crossing speed and older pedestrians at junctions"
   },
   "pedestrian-crossings-history-general-knowledge": {
@@ -225965,15 +225914,12 @@
   },
   "public-piano-station-concourse-performance-permission-audience-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "d6fbeebc4199417a",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Permission to play: the public piano, strangers and audience-making in the station concourse"
   },
   "public-playground-inspection-surfacing-maintenance-child-safety": {
@@ -230979,15 +230925,12 @@
   },
   "rapa-nui-moai-transport-collapse-debate-deforestation": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-transport-collapse-debate-deforestation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-transport-collapse-debate-deforestation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-transport-collapse-debate-deforestation/"
-   ],
+   "errors": [],
    "fingerprint": "edb3f0aeee3a08b6",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Walking statues, not a suicide note: Rapa Nui, moai transport and the collapse debate"
   },
   "rapid-decay-equations-explicit-step-limits": {
@@ -250158,15 +250101,12 @@
   },
   "schur-colourings-sum-free-census-two-three-colours-weak": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/"
-   ],
+   "errors": [],
    "fingerprint": "4755e5985dba3a57",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sum-free colourings censused: Schur profiles for two and three colours, classical and weak"
   },
   "schurman-learned-women-education-languages": {
@@ -252860,15 +252800,12 @@
   },
   "seed-library-envelope-borrowing-return-germination-trust-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "4a0b935f889675b5",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The envelope that must come back: seed libraries, slow reciprocity and trust across seasons"
   },
   "seed-library-exchange-envelopes-and-the-provenance-notes-gardeners-trust": {
@@ -269021,15 +268958,12 @@
   },
   "stair-handrails-lighting-step-edges-falls-homes": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/"
-   ],
+   "errors": [],
    "fingerprint": "a78306f9fe5ca849",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stair handrails, lighting and step edges: reducing falls in the home"
   },
   "staircase-nim-odd-steps-cold-positions-winning-moves-census": {
@@ -277632,15 +277566,12 @@
   },
   "tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography/"
-   ],
+   "errors": [],
    "fingerprint": "ea717331710d535e",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The hollow that makes its own weather: tafoni cavity depth, salt weathering and aspect in coastal sandstone"
   },
   "tag-imperatives-in-first-aid-posters-beside-a-climbing-wall": {
@@ -281247,15 +281178,12 @@
   },
   "terraforming-mars-planetary-protection-preservation-stewardship-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "434cd819d98d5d60",
    "published_at": "2026-12-26T20:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Terraforming Mars: planetary protection, preservation, and stewardship"
   },
   "terraria-digging-building-and-fighting-bosses-that-transform-the-world-state": {
@@ -309968,15 +309896,12 @@
   },
   "zong-massacre-insurance-gregson-gilbert-1781-1783": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/zong-massacre-insurance-gregson-gilbert-1781-1783/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T17:25:59Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/zong-massacre-insurance-gregson-gilbert-1781-1783/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/zong-massacre-insurance-gregson-gilbert-1781-1783/"
-   ],
+   "errors": [],
    "fingerprint": "abe61e0a8e4fa2f9",
    "published_at": "2026-12-26T19:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cargo that was people: the Zong massacre, insurance and Gregson v Gilbert, 1781-1783"
   },
   "zoo-keepers-preparing-enrichment-puzzles-for-primates": {

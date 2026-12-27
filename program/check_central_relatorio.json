@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 14:16:59 -03",
+  "gerado_em": "2026-12-27 14:26:00 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24099,
+    "catalogo_total": 24115,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23562
+    "restantes": 23553
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23562",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23553",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "van-eck-sequence-memory-distance-census-two-million",
-      "title": "Van Eck sequence and memory distance: zeros, first appearances and growth to two million terms",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/van-eck-sequence-memory-distance-census-two-million/",
+      "slug": "blackmail-paradox-wrongful-leverage-threats-offers-philosophy",
+      "title": "Blackmail and wrongful leverage: why lawful threats become coercive",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/blackmail-paradox-wrongful-leverage-threats-offers-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "look-and-say-audioactive-decay-conway-constant-sixty-generations",
-      "title": "Look-and-say audioactive decay: Conway constant, digit frequencies and sixty exact generations",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/look-and-say-audioactive-decay-conway-constant-sixty-generations/",
+      "slug": "cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy",
+      "title": "Cognitive enhancement, fairness, and authenticity under institutional pressure",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cognitive-enhancement-fairness-authenticity-pressure-agency-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "perrin-pseudoprimes-census-one-million-two-exceptions",
-      "title": "Perrin pseudoprimes below one million: the recurrence primality test and its two exceptions",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/perrin-pseudoprimes-census-one-million-two-exceptions/",
+      "slug": "terraforming-mars-planetary-protection-preservation-stewardship-philosophy",
+      "title": "Terraforming Mars: planetary protection, preservation, and stewardship",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/terraforming-mars-planetary-protection-preservation-stewardship-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,85 +68,10 @@
       "erros": []
     },
     {
-      "slug": "conditional-inversion-had-were-should-formal-english-grammar",
-      "title": "Conditional Inversion with Had, Were, and Should in Formal English Grammar",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/conditional-inversion-had-were-should-formal-english-grammar/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cenote-ring-fracture-halocline-depth-freshwater-lens-yucatan-geography",
-      "title": "Cenote Ring Fracture, Halocline Depth and the Freshwater Lens of Yucatán",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cenote-ring-fracture-halocline-depth-freshwater-lens-yucatan-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "loess-thickness-decay-grain-size-fining-downwind-paleowind-geography",
-      "title": "Loess Thickness Decay, Grain-Size Fining and Downwind Paleowind Reconstruction",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/loess-thickness-decay-grain-size-fining-downwind-paleowind-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography",
-      "title": "Esker Bead Spacing, Ridge Continuity and Sediment Backfilling in Subglacial Conduits",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/esker-bead-spacing-ridge-continuity-sediment-backfilling-conduit-retreat-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "limulus-polyphemus-amebocyte-lysate-factor-c-endotoxin-coagulation",
-      "title": "Blue Blood as a Biosensor: Factor C, Amebocyte Lysate and Endotoxin Detection in Limulus polyphemus",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/limulus-polyphemus-amebocyte-lysate-factor-c-endotoxin-coagulation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology",
-      "title": "Five minutes at the small table: parent-teacher evening slots, advocacy and overhearing",
+      "slug": "public-piano-station-concourse-performance-permission-audience-sociology",
+      "title": "Permission to play: the public piano, strangers and audience-making in the station concourse",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/parent-teacher-evening-five-minute-slot-advocacy-overhearing-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/public-piano-station-concourse-performance-permission-audience-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +83,40 @@
       "erros": []
     },
     {
-      "slug": "cash-rounding-coin-denominations-small-change-payments",
-      "title": "Cash rounding and coin denominations: small change, prices and payments",
+      "slug": "seed-library-envelope-borrowing-return-germination-trust-sociology",
+      "title": "The envelope that must come back: seed libraries, slow reciprocity and trust across seasons",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/seed-library-envelope-borrowing-return-germination-trust-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "island-ferry-foot-passenger-queue-weather-lifeline-sociology",
+      "title": "Waiting for the lifeline: foot passengers, weather and fairness on the island ferry",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/island-ferry-foot-passenger-queue-weather-lifeline-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pedestrian-countdown-signals-crossing-speed-older-pedestrians",
+      "title": "Pedestrian countdown signals, crossing speed and older pedestrians at junctions",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cash-rounding-coin-denominations-small-change-payments/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pedestrian-countdown-signals-crossing-speed-older-pedestrians/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "traffic-sign-shapes-colours-symbols-legibility-recognition",
-      "title": "Traffic sign shapes, colours and symbols: legibility and recognition on the road",
+      "slug": "stair-handrails-lighting-step-edges-falls-homes",
+      "title": "Stair handrails, lighting and step edges: reducing falls in the home",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/traffic-sign-shapes-colours-symbols-legibility-recognition/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/stair-handrails-lighting-step-edges-falls-homes/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "arithmetic-coding-interval-width-renormalisation-adaptation-cost",
-      "title": "Arithmetic coding interval width, renormalisation and adaptation cost",
+      "slug": "bloom-filter-bits-per-key-probe-count-overload-false-positive-cost",
+      "title": "Bloom filter sizing by bits per key, probe count and overload false positive cost",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/arithmetic-coding-interval-width-renormalisation-adaptation-cost/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bloom-filter-bits-per-key-probe-count-overload-false-positive-cost/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "cartographer-blank-map-annotation-exploration-game-design",
-      "title": "Drawing the Unknown: Blank Maps, Player Annotation, and Exploration in Games",
+      "slug": "multi-use-cards-opportunity-cost-hand-management-board-game-design",
+      "title": "One Card, Several Lives: Multi-Use Cards, Opportunity Cost, and Hand Management in Board Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cartographer-blank-map-annotation-exploration-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/multi-use-cards-opportunity-cost-hand-management-board-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "marionette-string-physics-puppet-control-game-design",
-      "title": "Held by Threads: Marionette String Physics and Indirect Control in Games",
+      "slug": "dice-mitigation-reroll-tokens-probability-control-board-game-design",
+      "title": "Bending Chance Without Breaking It: Dice Mitigation, Reroll Tokens, and Probability Control in Board Games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/marionette-string-physics-puppet-control-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dice-mitigation-reroll-tokens-probability-control-board-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,25 +188,10 @@
       "erros": []
     },
     {
-      "slug": "migratory-bird-flocking-v-formation-energy-game-design",
-      "title": "Saving Wings Together: V Formation, Energy, and Cooperative Flight in Games",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/migratory-bird-flocking-v-formation-energy-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "de-bruijn-sequences-lyndon-words-cycle-counts-census",
-      "title": "Binary de Bruijn sequences and Lyndon words: cycle counts, construction and census",
+      "slug": "latin-squares-reduced-census-six-symmetry-intercalates-transversals",
+      "title": "Latin squares to order six: exact census of symmetry, intercalates and transversals",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/de-bruijn-sequences-lyndon-words-cycle-counts-census/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-reduced-census-six-symmetry-intercalates-transversals/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "somos-sequences-laurent-phenomenon-integer-terms-growth",
-      "title": "Somos sequences and the Laurent phenomenon: integer terms, elliptic growth and census",
+      "slug": "automorphic-numbers-idempotents-census-fifteen-digits-bases",
+      "title": "Automorphic numbers censused: idempotents to fifteen digits and across bases two to sixteen",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/somos-sequences-laurent-phenomenon-integer-terms-growth/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/automorphic-numbers-idempotents-census-fifteen-digits-bases/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +218,55 @@
       "erros": []
     },
     {
-      "slug": "linking-intrusive-r-sandhi-nonrhotic-english-hiatus-vowel-boundary",
-      "title": "Linking R and Intrusive R in Non-Rhotic English: Hiatus, Sandhi, and Social Evaluation",
+      "slug": "schur-colourings-sum-free-census-two-three-colours-weak",
+      "title": "Sum-free colourings censused: Schur profiles for two and three colours, classical and weak",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schur-colourings-sum-free-census-two-three-colours-weak/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "enquanto-simultaneity-contrast-duration-window-brazilian-portuguese",
+      "title": "Enquanto as a Duration Window: Simultaneity, Contrast and Pending Time in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/enquanto-simultaneity-contrast-duration-window-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "afinal-after-all-finally-justification-expectation-brazilian-portuguese",
+      "title": "Afinal as After All and Finally: Justification, Expectation and the Last Word in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/afinal-after-all-finally-justification-expectation-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "locative-inversion-presentational-verb-class-english-word-order",
+      "title": "Locative inversion in English: presentational verbs, scene setting and subject placement",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/linking-intrusive-r-sandhi-nonrhotic-english-hiatus-vowel-boundary/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/locative-inversion-presentational-verb-class-english-word-order/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,55 +278,10 @@
       "erros": []
     },
     {
-      "slug": "methanol-carbonylation-iridium-iodide-water-inventory-acetic-acid-selectivity-ledger",
-      "title": "Methanol Carbonylation with Iridium and Iodide: Water Inventory, Promoter Action and Acetic Acid Selectivity",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/methanol-carbonylation-iridium-iodide-water-inventory-acetic-acid-selectivity-ledger/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blackbody-cavity-spectral-radiance-peak-wavelength-temperature-emissivity-aperture",
-      "title": "Blackbody cavity spectral radiance, peak wavelength, temperature, and aperture emissivity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/blackbody-cavity-spectral-radiance-peak-wavelength-temperature-emissivity-aperture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cavendish-torsion-balance-gravitational-constant-fibre-period-mass-separation",
-      "title": "Cavendish torsion balance, gravitational constant, fibre period, and mass separation",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/cavendish-torsion-balance-gravitational-constant-fibre-period-mass-separation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "benin-bronzes-looting-1897-restitution-ownership-museums",
-      "title": "The Benin Bronzes after 1897: looting, museum ownership and restitution",
+      "slug": "great-zimbabwe-stone-walls-shona-authorship-colonial-denial",
+      "title": "Houses of stone reclaimed: Great Zimbabwe, Shona authorship and colonial denial",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/benin-bronzes-looting-1897-restitution-ownership-museums/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/great-zimbabwe-stone-walls-shona-authorship-colonial-denial/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "luddites-machine-breaking-textile-workers-england-1811-1816",
-      "title": "The Luddites reconsidered: machine-breaking, textile work and bargaining power",
+      "slug": "rapa-nui-moai-transport-collapse-debate-deforestation",
+      "title": "Walking statues, not a suicide note: Rapa Nui, moai transport and the collapse debate",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/luddites-machine-breaking-textile-workers-england-1811-1816/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/rapa-nui-moai-transport-collapse-debate-deforestation/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "palmares-quilombo-zumbi-maroon-state-brazil-1605-1695",
-      "title": "Palmares and Zumbi: a maroon state, colonial war and Afro-Brazilian memory",
+      "slug": "zong-massacre-insurance-gregson-gilbert-1781-1783",
+      "title": "Cargo that was people: the Zong massacre, insurance and Gregson v Gilbert, 1781-1783",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/palmares-quilombo-zumbi-maroon-state-brazil-1605-1695/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/zong-massacre-insurance-gregson-gilbert-1781-1783/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +323,70 @@
       "erros": []
     },
     {
-      "slug": "dark-sky-reserve-buffer-width-skyglow-decay-settlement-lighting-geography",
-      "title": "Dark-Sky Reserve Buffer Width, Skyglow Decay and Settlement Lighting",
+      "slug": "tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography",
+      "title": "The hollow that makes its own weather: tafoni cavity depth, salt weathering and aspect in coastal sandstone",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dark-sky-reserve-buffer-width-skyglow-decay-settlement-lighting-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/tafoni-cavity-depth-salt-weathering-aspect-coastal-sandstone-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly",
+      "title": "Manganese antioxidant protection and double-strand break reassembly in Deinococcus radiodurans radiation resistance",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/deinococcus-radiodurans-manganese-antioxidant-proteome-double-strand-break-reassembly/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome",
+      "title": "Periplasmic predation and the attack-phase life cycle of Bdellovibrio bacteriovorus",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bdellovibrio-bacteriovorus-periplasmic-predation-bdelloplast-attack-phase-genome/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy",
+      "title": "Imagining Sisyphus without consolation: Camus, revolt, and finite meaning",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/camus-absurd-sisyphus-revolt-lucidity-meaning-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "animal-sentience-precaution-uncertainty-suffering-duties-philosophy",
+      "title": "Precaution at the edge of sentience: uncertainty, suffering, and duties to animals",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/animal-sentience-precaution-uncertainty-suffering-duties-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

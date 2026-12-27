@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 14:37:49 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 14:42:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 14:37:49 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23510
+- restantes: 23485
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23510
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23485
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS split-radix-fft-operation-count-cache-vectorisation-regimes
-- titulo: Split-radix FFT savings: when fewer operations become faster transforms
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/split-radix-fft-operation-count-cache-vectorisation-regimes/
-- erro: nenhum
-
-### PASS ricart-agrawala-mutual-exclusion-message-cost-failure-regimes
-- titulo: Ricart-Agrawala mutual exclusion: message cost, fairness, and failure regimes
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ricart-agrawala-mutual-exclusion-message-cost-failure-regimes/
-- erro: nenhum
-
-### PASS fragments-shored-against-ruin-eliot-waste-land-recurrence
-- titulo: Fragments shored against ruin: recurrence and adjacency in The Waste Land
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/fragments-shored-against-ruin-eliot-waste-land-recurrence/
-- erro: nenhum
-
-### PASS braille-six-dot-cell-tactile-reading-literacy-displays
-- titulo: Six dots for literacy: the Braille cell, tactile reading, hand movement and refreshable displays
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/braille-six-dot-cell-tactile-reading-literacy-displays/
-- erro: nenhum
-
-### PASS morse-code-timing-rhythm-assistive-communication-emergency-signalling
-- titulo: Dots, dashes and disciplined silence: Morse code timing, rhythm, assistive communication and emergency signalling
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/morse-code-timing-rhythm-assistive-communication-emergency-signalling/
-- erro: nenhum
-
-### PASS used-to-versus-would-discontinued-habit-past-state-english
-- titulo: Used to and would: discontinued habits, past states and narrative routine in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/used-to-versus-would-discontinued-habit-past-state-english/
-- erro: nenhum
-
-### PASS in-case-versus-if-precaution-conditional-english-grammar
-- titulo: In case and if: precaution, contingency and the timing of action in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/in-case-versus-if-precaution-conditional-english-grammar/
-- erro: nenhum
-
-### PASS bpe-merge-count-vocabulary-size-sequence-length-embedding-cost
-- titulo: Merges buy shorter sequences: byte-pair encoding vocabulary size and embedding cost
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bpe-merge-count-vocabulary-size-sequence-length-embedding-cost/
-- erro: nenhum
-
-### PASS nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation
-- titulo: One string, exponentially many parses: nested quantifiers and catastrophic backtracking
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/nested-quantifier-regex-catastrophic-backtracking-ambiguity-nfa-simulation/
-- erro: nenhum
-
-### PASS narcissistic-numbers-digit-multiset-census-ten-digits
-- titulo: Narcissistic numbers by digit multisets: an exact census to ten digits
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/narcissistic-numbers-digit-multiset-census-ten-digits/
-- erro: nenhum
-
-### PASS bell-numbers-set-partitions-census-hundred-ratios-congruences
-- titulo: Bell numbers to one hundred: growth, ratios, block concentration and congruences
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bell-numbers-set-partitions-census-hundred-ratios-congruences/
-- erro: nenhum
-
-### PASS thue-morse-prefix-census-balance-runs-blocks-shifts
-- titulo: Thue-Morse prefix census: balance, runs, blocks and shift agreement to 2^20 terms
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/thue-morse-prefix-census-balance-runs-blocks-shifts/
-- erro: nenhum
-
-### PASS todes-elu-neutral-e-agreement-cascade-brazilian-portuguese
-- titulo: Todes and elu in Brazilian Portuguese: the neutral -e and its agreement cascade
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/todes-elu-neutral-e-agreement-cascade-brazilian-portuguese/
-- erro: nenhum
-
-### PASS so-que-expectation-denial-adversative-brazilian-portuguese-conversation
-- titulo: Só que in Brazilian Portuguese conversation: expectation denial beyond simple contrast
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/so-que-expectation-denial-adversative-brazilian-portuguese-conversation/
-- erro: nenhum
-
-### PASS coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm
-- titulo: Spent coffee grounds activated carbon for methylene blue adsorption from water: isotherms, pores and regeneration
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/coffee-grounds-activated-carbon-methylene-blue-adsorption-isotherm/
-- erro: nenhum
-
-### PASS guernica-bombing-condor-legion-picasso-memory-1937
-- titulo: Ruins, denial and an icon: the bombing of Guernica, Picasso and memory, 1937 to the present
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/guernica-bombing-condor-legion-picasso-memory-1937/
-- erro: nenhum
-
-### PASS alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography
-- titulo: When the channel leaves: alluvial fan avulsion, nodal points and slope advantage hazard
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/alluvial-fan-avulsion-nodal-point-slope-advantage-hazard-geography/
-- erro: nenhum
-
-### PASS microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry
-- titulo: A harpoon fired from a spore: microsporidian polar tube ejection, host cell invasion and reductive evolution
+### PASS prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity
+- titulo: The smallest phototroph runs an ocean: Prochlorococcus streamlined genomes, light ecotypes and microdiversity
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/microsporidian-polar-tube-invasion-spore-ejection-host-cell-entry/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/prochlorococcus-streamlined-genome-light-ecotypes-ocean-photosynthesis-microdiversity/
 - erro: nenhum
 
-### PASS airport-multi-faith-prayer-room-threshold-neutrality-sociology
-- titulo: Behind the plain door: threshold neutrality in the airport multi-faith prayer room
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/airport-multi-faith-prayer-room-threshold-neutrality-sociology/
+### PASS adaptive-radix-tree-node-fanout-path-compression-ordered-index
+- titulo: Adaptive radix trees: node fanout, path compression and ordered main-memory indexing
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/adaptive-radix-tree-node-fanout-path-compression-ordered-index/
 - erro: nenhum
 
-### PASS travertine-barrage-growth-pool-step-morphology-karst-river-geography
-- titulo: Dams built by water itself: travertine barrage growth and pool-step morphology in karst rivers
+### PASS backgammon-doubling-cube-take-point-gammon-price-match-equity-design
+- titulo: Owning the cube: take points, gammon price, and match equity in backgammon design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/backgammon-doubling-cube-take-point-gammon-price-match-equity-design/
+- erro: nenhum
+
+### PASS augmentative-ao-ona-amigao-golaco-evaluative-portuguese
+- titulo: Amigão, golaço and chorão: the Portuguese augmentative as evaluative amplifier
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/augmentative-ao-ona-amigao-golaco-evaluative-portuguese/
+- erro: nenhum
+
+### PASS oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese
+- titulo: Oxalá, tomara que and quem dera: grading hope with the Portuguese subjunctive
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/oxala-tomara-quem-dera-optative-wish-subjunctive-portuguese/
+- erro: nenhum
+
+### PASS yardang-proportion-wind-erosion-feedback-qaidam-geography
+- titulo: Yardang proportion and spacing as wind erosion feedback in cohesive desert sediment
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/travertine-barrage-growth-pool-step-morphology-karst-river-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/yardang-proportion-wind-erosion-feedback-qaidam-geography/
 - erro: nenhum
 
-### PASS ship-of-theseus-gradual-replacement-material-constitution-philosophy
-- titulo: The Ship of Theseus: gradual replacement, material constitution, and persistence
+### PASS levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger
+- titulo: Hydrogen-source ledgers for levulinic acid conversion to gamma-valerolactone: mass intensity, selectivity and catalyst lifetime
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/levulinic-acid-gamma-valerolactone-hydrogen-source-mass-intensity-catalyst-lifetime-ledger/
+- erro: nenhum
+
+### PASS ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget
+- titulo: Oxygen inventory budgets for aqueous Ti3C2Tx MXene oxidation: dissolved gas, headspace, concentration and flake edges
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ti3c2tx-mxene-aqueous-oxidation-dissolved-oxygen-headspace-inventory-budget/
+- erro: nenhum
+
+### PASS dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming
+- titulo: A society built by hunger: Dictyostelium discoideum aggregation, stalk altruism, cheating and bacterial farming
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/dictyostelium-discoideum-aggregation-stalk-altruism-cheating-bacterial-farming/
+- erro: nenhum
+
+### PASS gaslighting-epistemic-self-trust-testimony-power-philosophy
+- titulo: Gaslighting and epistemic self-trust: testimony, power and dependence
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ship-of-theseus-gradual-replacement-material-constitution-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gaslighting-epistemic-self-trust-testimony-power-philosophy/
 - erro: nenhum
 
-### PASS drainage-divide-migration-chi-contrast-river-capture-timescale-geography
-- titulo: Divides that walk: chi contrast, drainage divide migration and river capture timescale
+### PASS supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology
+- titulo: The yellow-sticker hour: supermarket reduction crowds, fairness, stigma and food waste
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-yellow-sticker-reduction-crowd-fairness-stigma-sociology/
+- erro: nenhum
+
+### PASS kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases
+- titulo: Kundt tube dust heaps as a ruler: rod resonance and speed of sound in gases
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/kundt-tube-dust-heap-spacing-rod-resonance-speed-sound-gases/
+- erro: nenhum
+
+### PASS lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss
+- titulo: Lee disc heat flow in poor conductors: steady state, cooling slope and edge losses
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/lee-disc-thermal-conductivity-poor-conductor-cooling-slope-edge-loss/
+- erro: nenhum
+
+### PASS public-benches-rest-walking-older-adults-exclusion-design
+- titulo: A place to sit down: public benches, rest, walking, older adults and exclusion by design
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-benches-rest-walking-older-adults-exclusion-design/
+- erro: nenhum
+
+### PASS bottom-k-sketch-size-cardinality-jaccard-error-merging
+- titulo: Bottom-k sketch size, cardinality and Jaccard error under merging
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bottom-k-sketch-size-cardinality-jaccard-error-merging/
+- erro: nenhum
+
+### PASS public-swimming-pools-water-air-disinfection-bathers-health
+- titulo: Clear water, shared air: public swimming pools, disinfection, bathers and health
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-swimming-pools-water-air-disinfection-bathers-health/
+- erro: nenhum
+
+### PASS ovo-ovos-metaphony-vowel-alternation-plural-portuguese
+- titulo: Ovo and ovos: metaphony vowel alternation in Portuguese plurals
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ovo-ovos-metaphony-vowel-alternation-plural-portuguese/
+- erro: nenhum
+
+### PASS oxbow-lake-cutoff-meander-neck-width-migration-rate-slope-advantage-geography
+- titulo: How long until the loop is abandoned: neck width, migration and slope advantage in oxbow cutoff
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/drainage-divide-migration-chi-contrast-river-capture-timescale-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lake-cutoff-meander-neck-width-migration-rate-slope-advantage-geography/
 - erro: nenhum
 
-### PASS one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks
-- titulo: One-dimensional Wasserstein distance: empirical convergence constants and exact quantile benchmarks
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/one-dimensional-wasserstein-distance-empirical-convergence-quantile-benchmarks/
+### PASS rural-demand-responsive-transport-booking-lead-time-pooling-occupancy-geography
+- titulo: Pooling thin demand: booking lead time, occupancy and cost in rural demand-responsive transport
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/rural-demand-responsive-transport-booking-lead-time-pooling-occupancy-geography/
 - erro: nenhum
 
-### PASS generic-you-versus-one-english-norms-resonance-distance-pronoun-choice
-- titulo: Generic you versus one in English: norms, resonance and distance
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/generic-you-versus-one-english-norms-resonance-distance-pronoun-choice/
+### PASS outdoor-gym-park-equipment-age-territory-sociability-sociology
+- titulo: Eight machines on a rubber mat: territory, age, and sociability at the park outdoor gym
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/outdoor-gym-park-equipment-age-territory-sociability-sociology/
 - erro: nenhum
 
-### PASS inka-khipu-accounting-census-tribute-storehouse-taxation
-- titulo: Counting without letters: Inka khipu accounting, census, storehouses and taxation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/inka-khipu-accounting-census-tribute-storehouse-taxation/
+### PASS village-pantomime-rehearsal-casting-ritual-belonging-sociology
+- titulo: The dame, the chorus, and the raffle: village pantomime as a ritual of belonging
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/village-pantomime-rehearsal-casting-ritual-belonging-sociology/
+- erro: nenhum
+
+### PASS waking-night-carer-handover-log-vigilance-intimacy-sociology
+- titulo: Staying awake so others can sleep: the waking-night carer, the handover log, and guarded rest
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/waking-night-carer-handover-log-vigilance-intimacy-sociology/
+- erro: nenhum
+
+### PASS kiss-on-lips-silent-prisoner-grand-inquisitor-karamazov-dostoevsky
+- titulo: The kiss that interrupts the system: silence and freedom in the Grand Inquisitor
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/kiss-on-lips-silent-prisoner-grand-inquisitor-karamazov-dostoevsky/
+- erro: nenhum
+
+### PASS binding-promise-tokens-negotiation-trade-enforcement-board-game-design
+- titulo: What a promise costs: bonds, memory, and credible negotiation in board games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/binding-promise-tokens-negotiation-trade-enforcement-board-game-design/
+- erro: nenhum
+
+### PASS tactile-shape-texture-coding-blind-players-board-game-components-accessibility-design
+- titulo: Telling tokens by touch: shape, texture, and category limits in board games
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/tactile-shape-texture-coding-blind-players-board-game-components-accessibility-design/
 - erro: nenhum

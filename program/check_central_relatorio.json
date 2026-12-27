@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:36:58 -03",
+  "gerado_em": "2026-12-26 23:45:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23739,
+    "catalogo_total": 23763,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19649
+    "restantes": 19669
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19649",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19669",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,40 +401,10 @@
       ]
     },
     {
-      "slug": "carer-support-groups-english-respite-guilt-practical-planning",
-      "title": "English for Carer Support Groups: Respite, Guilt and Practical Planning Conversations",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/carer-support-groups-english-respite-guilt-practical-planning/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles",
-      "title": "Ice cream lactose sandiness crystal growth during heat shock cycles",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "danish-tranquebar-east-india-trade-1620-1800",
-      "title": "Danish Tranquebar and Small-State East India Trade, 1620-1800",
+      "slug": "goa-cartaz-passes-portuguese-estado-india-1505-1640",
+      "title": "Goa, Cartaz Passes and the Portuguese Estado da India, 1505-1640",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/danish-tranquebar-east-india-trade-1620-1800/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/goa-cartaz-passes-portuguese-estado-india-1505-1640/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +416,40 @@
       "erros": []
     },
     {
-      "slug": "dutch-west-india-company-recife-sugar-1624-1654",
-      "title": "The Dutch West India Company, Recife and Brazilian Sugar, 1624-1654",
+      "slug": "grao-para-maranhao-company-amazon-1755-1778",
+      "title": "The Grao-Para and Maranhao Company and Amazon Trade, 1755-1778",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dutch-west-india-company-recife-sugar-1624-1654/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/grao-para-maranhao-company-amazon-1755-1778/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "levant-company-aleppo-ottoman-trade-1581-1800",
+      "title": "The Levant Company, Aleppo and Ottoman Trade, 1581-1800",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/levant-company-aleppo-ottoman-trade-1581-1800/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "madras-fort-st-george-east-india-company-1639-1746",
+      "title": "Madras, Fort St George and the English East India Company, 1639-1746",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/madras-fort-st-george-east-india-company-1639-1746/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

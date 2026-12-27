@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:36:58 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:45:34 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23739
+- catalogo_total: 23763
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:36:58 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19649
+- restantes: 19669
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19649
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19669
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:36:58 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS carer-support-groups-english-respite-guilt-practical-planning
-- titulo: English for Carer Support Groups: Respite, Guilt and Practical Planning Conversations
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/carer-support-groups-english-respite-guilt-practical-planning/
-- erro: nenhum
-
-### PASS ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles
-- titulo: Ice cream lactose sandiness crystal growth during heat shock cycles
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles/
-- erro: nenhum
-
-### PASS danish-tranquebar-east-india-trade-1620-1800
-- titulo: Danish Tranquebar and Small-State East India Trade, 1620-1800
+### PASS goa-cartaz-passes-portuguese-estado-india-1505-1640
+- titulo: Goa, Cartaz Passes and the Portuguese Estado da India, 1505-1640
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/danish-tranquebar-east-india-trade-1620-1800/
+- url: https://andradepsa.github.io/dragonfly-history/articles/goa-cartaz-passes-portuguese-estado-india-1505-1640/
 - erro: nenhum
 
-### PASS dutch-west-india-company-recife-sugar-1624-1654
-- titulo: The Dutch West India Company, Recife and Brazilian Sugar, 1624-1654
+### PASS grao-para-maranhao-company-amazon-1755-1778
+- titulo: The Grao-Para and Maranhao Company and Amazon Trade, 1755-1778
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/dutch-west-india-company-recife-sugar-1624-1654/
+- url: https://andradepsa.github.io/dragonfly-history/articles/grao-para-maranhao-company-amazon-1755-1778/
+- erro: nenhum
+
+### PASS levant-company-aleppo-ottoman-trade-1581-1800
+- titulo: The Levant Company, Aleppo and Ottoman Trade, 1581-1800
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/levant-company-aleppo-ottoman-trade-1581-1800/
+- erro: nenhum
+
+### PASS madras-fort-st-george-east-india-company-1639-1746
+- titulo: Madras, Fort St George and the English East India Company, 1639-1746
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/madras-fort-st-george-east-india-company-1639-1746/
 - erro: nenhum

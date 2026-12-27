@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23980,
+  "catalog_total": 23983,
   "checked_total": 23983,
-  "failed": 23955,
-  "passed": 28,
+  "failed": 23939,
+  "passed": 44,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-27T13:26:57Z"
+  "updated_at": "2026-12-27T13:33:50Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -20589,15 +20589,12 @@
   },
   "aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit/"
-   ],
+   "errors": [],
    "fingerprint": "da51676fb33eeae3",
    "published_at": "2026-12-27T02:53:22Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Old Water, Young Springs: Auditing Aquifer Age, Capture and the Recovery Debt After Pumping Stops"
   },
   "aquifer-recharge-pumping-water-table-badge-audit": {
@@ -49797,15 +49794,12 @@
   },
   "calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "352105cd9bda4740",
    "published_at": "2026-12-27T02:54:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Missing Thirty-Eight Milligrams: Mass Balance and Recovery Loss in a White Precipitate"
   },
   "calcium-carbonate-tablets-neutralising-excess-stomach-acid": {
@@ -57414,14 +57408,12 @@
   },
   "centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3b32c22a3bec5c74",
    "published_at": "2026-12-27T03:01:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saving Withdrawals, Losing the River: Centre-Pivot Efficiency, Consumptive Use and Return Flows in a Dry Season"
   },
   "centre-pivot-irrigation-river-drying-dry-season-review": {
@@ -78010,14 +78002,12 @@
   },
   "coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit/"
-   ],
+   "errors": [],
    "fingerprint": "6ce982d6de489986",
    "published_at": "2026-12-27T03:15:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "White but Not Empty: Lipid Reserves, Heterotrophic Feeding and the Bleached Coral Recovery Window"
   },
   "coral-bleaching-symbiont-expulsion-thermal-stress": {
@@ -78334,14 +78324,12 @@
   },
   "cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature/"
-   ],
+   "errors": [],
    "fingerprint": "6cc7a5de498b2df6",
    "published_at": "2026-12-27T03:21:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pass the Page: Page-Turn Pauses and Illustration Pointing in Grandparent-Grandchild Cordel Reading"
   },
   "cordel-lampiao-cangaco-myth": {
@@ -118591,15 +118579,12 @@
   },
   "flashlight-first-light-permission-prompt-order-denial-recovery-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-first-light-permission-prompt-order-denial-recovery-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-first-light-permission-prompt-order-denial-recovery-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-first-light-permission-prompt-order-denial-recovery-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1df7e753517c9c5f",
    "published_at": "2026-12-27T02:41:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Light Before Location: Auditing Permission Prompt Order and Denial Recovery in a Flashlight Application"
   },
   "flat-pack-furniture-assembly-instructions-english-diagrams-fixings-sequence": {
@@ -120291,15 +120276,12 @@
   },
   "food-budget-share-income-quintile-own-production-meals-away-audit-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/food-budget-share-income-quintile-own-production-meals-away-audit-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/food-budget-share-income-quintile-own-production-meals-away-audit-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/food-budget-share-income-quintile-own-production-meals-away-audit-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "d74e78e94ebbd0c4",
    "published_at": "2026-12-27T02:46:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "More Money, Smaller Share: Food Budgets, Own Production and Residual Freedom across Income Quintiles"
   },
   "food-colour-candy-acceptable-daily-intake-children-chemistry-review": {
@@ -130090,15 +130072,12 @@
   },
   "gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "0070d37c128cd934",
    "published_at": "2026-12-27T02:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Falling Gini, Rising Fortunes: A Stock and Flow Audit of Income Compression and Top Wealth Concentration"
   },
   "ginkgo-biloba-living-fossil-dioecious-trees-resilience": {
@@ -132885,7 +132864,7 @@
   },
   "graduation-fund-assurance-contract-sponsor-match-threshold-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/graduation-fund-assurance-contract-sponsor-match-threshold-game/"
@@ -150997,15 +150976,12 @@
   },
   "independent-journalist-silent-edit-correction-note-version-history-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/independent-journalist-silent-edit-correction-note-version-history-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/independent-journalist-silent-edit-correction-note-version-history-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/independent-journalist-silent-edit-correction-note-version-history-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e347cb9e4cbb92bd",
    "published_at": "2026-12-27T02:52:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Edited After Midnight, Corrected Nowhere: Silent Edits and Missing Correction Notes in Independent Online Journalism"
   },
   "index-selection-for-archive-catalogue-searches-mixing-names-dates-and-places": {
@@ -155065,15 +155041,12 @@
   },
   "ironic-headline-screenshot-share-context-strip-literal-reading-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/ironic-headline-screenshot-share-context-strip-literal-reading-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/ironic-headline-screenshot-share-context-strip-literal-reading-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/ironic-headline-screenshot-share-context-strip-literal-reading-audit/"
-   ],
+   "errors": [],
    "fingerprint": "2cbc727cd71dbac6",
    "published_at": "2026-12-27T02:46:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wonderful, Six Months Late: How a Screenshot Strips an Ironic Headline of Its Context"
   },
   "ironing-a-linen-shirt-collar-on-a-padded-board": {
@@ -157834,15 +157807,12 @@
   },
   "june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "5d3244c1a333308a",
    "published_at": "2026-12-27T02:41:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Discount That Invented Six Chairs: A Festival Rental Invoice Audit"
   },
   "june-festival-chairs-tables-rental-linear-system-review": {
@@ -166879,15 +166849,12 @@
   },
   "lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "a51bd7449c867d97",
    "published_at": "2026-12-27T02:35:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three Lemons and a Threshold: Series Stacks, Internal Resistance and the Red LED"
   },
   "lemon-juice-copper-electrodes-test-lamp-review": {
@@ -167191,7 +167158,7 @@
   },
   "lesson-video-caption-reading-speed-resegmentation-dwell-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/lesson-video-caption-reading-speed-resegmentation-dwell-audit/"
@@ -184019,15 +183986,12 @@
   },
   "microscope-image-resize-scale-bar-crop-magnification-label-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-image-resize-scale-bar-crop-magnification-label-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-image-resize-scale-bar-crop-magnification-label-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-image-resize-scale-bar-crop-magnification-label-audit/"
-   ],
+   "errors": [],
    "fingerprint": "8096fa9739161601",
    "published_at": "2026-12-27T02:41:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "False Colour, Missing Scale Bar: Auditing a Resized Microscope Image and Its Magnification Label"
   },
   "microscope-photograph-tinted-purple-textbook-caption-lost": {
@@ -193363,7 +193327,7 @@
   },
   "neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature/"
@@ -202960,7 +202924,7 @@
   },
   "ordered-shelf-duplicate-copies-leftmost-binary-search-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Computer Science",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ordered-shelf-duplicate-copies-leftmost-binary-search-audit/"
@@ -235138,15 +235102,12 @@
   },
   "refused-bribe-lost-tender-silence-record-protection-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/refused-bribe-lost-tender-silence-record-protection-audit-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/refused-bribe-lost-tender-silence-record-protection-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/refused-bribe-lost-tender-silence-record-protection-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "6f442ce4a80773a1",
    "published_at": "2026-12-27T02:41:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Refused Bribe: Losing a Tender Without Losing the Record"
   },
   "refusing-a-free-hotel-upgrade-while-other-guests-wait": {
@@ -247069,15 +247030,12 @@
   },
   "salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "4695dfbea4357332",
    "published_at": "2026-12-27T02:47:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bubbles at Both Electrodes: Charge, Gas Volume and Faraday Efficiency in Salt-Water Electrolysis"
   },
   "salt-weathering-honeycombs-on-maltese-limestone-shores": {
@@ -248288,7 +248246,7 @@
   },
   "satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Geography",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography/"
@@ -253084,11 +253042,10 @@
   },
   "seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Geography",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/"
    ],
    "fingerprint": "0e816acb5330be65",
    "published_at": "2026-12-27T02:41:38Z",
@@ -257530,15 +257487,12 @@
   },
   "shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/",
-   "checked_at": "2026-12-27T11:16:41Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "broken link/asset HTTP 404: https://andradepsa.github.io",
-    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "1cf2bcd4495bd7b3",
    "published_at": "2026-12-27T02:54:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Tank That Held Twenty Sessions: A Shared Laundry Water Audit"
   },
   "shared-market-spreadsheet-six-fresh-stalls-threshold-rotation-game-audit": {
@@ -271086,7 +271040,7 @@
   },
   "stationery-notebook-stock-rival-shops-newsvendor-competition-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/",
-   "checked_at": "2026-12-27T13:26:57Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Game",
    "errors": [
     "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/"
@@ -274553,11 +274507,10 @@
   },
   "student-council-poll-sample-turnout-bandwagon-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Game",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/student-council-poll-sample-turnout-bandwagon-audit-game/"
    ],
    "fingerprint": "2f40cb8faf50651e",
    "published_at": "2026-12-27T02:54:34Z",
@@ -281820,11 +281773,10 @@
   },
   "ten-swing-pendulum-miscount-turning-point-timing-audit-physics": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T13:33:50Z",
    "discipline": "Dragonfly Physics",
    "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/"
+    "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/"
    ],
    "fingerprint": "b0c47ede6e44bc33",
    "published_at": "2026-12-27T02:41:53Z",

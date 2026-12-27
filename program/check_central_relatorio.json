@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 10:26:58 -03",
+  "gerado_em": "2026-12-27 10:33:51 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23980,
+    "catalogo_total": 23983,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,111 +14,19 @@
     "conferidas": 25,
     "passaram": 16,
     "falharam": 9,
-    "restantes": 23955
+    "restantes": 23942
   },
   "prova": {
-    "resultado": "RESULT: 16/25 passed, 9 failed, remaining needing check: 23955",
+    "resultado": "RESULT: 16/25 passed, 9 failed, remaining needing check: 23942",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "location-trail-purpose-creep-insurer-landlord-screening-audit-philosophy",
-      "title": "The Trail That Changed Jobs: Purpose Creep from Weather Warnings to Insurance and Landlord Screening",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/location-trail-purpose-creep-insurer-landlord-screening-audit-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "legume-nodule-carbon-cost-nitrogen-fixation-exchange-audit",
-      "title": "Paying Sugar for Nitrogen: The Legume Nodule Exchange Rate Under Rich Soil and Shade",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/legume-nodule-carbon-cost-nitrogen-fixation-exchange-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "gender-pay-gap-diversity-seal-bonus-promotion-audit-sociology",
-      "title": "The Seal on the Wall, the Gap in the Payslip: Base Salary, Bonuses and Promotion Queues in a Diversity-Certified Firm",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/gender-pay-gap-diversity-seal-bonus-promotion-audit-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "energy-cartogram-small-state-tile-grid-label-legibility-threshold-audit-geography",
-      "title": "Small States, Vanishing Names: Label Legibility Thresholds in Energy Cartograms",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/energy-cartogram-small-state-tile-grid-label-legibility-threshold-audit-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "atm-note-cassette-greedy-dispensing-exact-change-audit",
-      "title": "Enough Cash, Wrong Notes: Auditing Greedy Dispensing Against Exact Change in a Limited ATM Cassette Model",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/atm-note-cassette-greedy-dispensing-exact-change-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature",
       "title": "Pass the Page: Page-Turn Pauses and Illustration Pointing in Grandparent-Grandchild Cordel Reading",
       "discipline": "Dragonfly Literature",
       "url": "https://andradepsa.github.io/dragonfly-literature/articles/cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/cordel-folheto-grandparents-grandchildren-page-turn-pause-illustration-pointing-audit-literature/"
-      ]
-    },
-    {
-      "slug": "news-chart-truncated-axis-baseline-exaggeration-ratio-audit",
-      "title": "Four Percent Drawn as Eighty: Truncated Axis Floors and the Exaggeration Ratio in News Bar Charts",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/news-chart-truncated-axis-baseline-exaggeration-ratio-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -134,17 +42,15 @@
       "title": "White but Not Empty: Lipid Reserves, Heterotrophic Feeding and the Bleached Coral Recovery Window",
       "discipline": "Dragonfly Biology",
       "url": "https://andradepsa.github.io/dragonfly-biology/articles/coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit/",
-      "status": "FAIL",
+      "status": "PASS",
       "categorias": {
-        "pagina": "FAIL",
+        "pagina": "PASS",
         "json": "PASS",
         "pdf": "PASS",
         "latex": "PASS",
         "indexador": "PASS"
       },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/coral-bleaching-lipid-reserve-heterotrophic-feeding-recovery-window-audit/"
-      ]
+      "erros": []
     },
     {
       "slug": "ordered-shelf-duplicate-copies-leftmost-binary-search-audit",
@@ -164,81 +70,6 @@
       ]
     },
     {
-      "slug": "flood-pin-cluster-radius-confirmation-threshold-street-extent-audit-geography",
-      "title": "Cluster Radius and Confirmation Thresholds in Collaborative Flood Maps",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/flood-pin-cluster-radius-confirmation-threshold-street-extent-audit-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "remote-programmer-dollar-fee-evening-overlap-self-funded-protection-audit-sociology",
-      "title": "Twice the Salary, Fewer Units per Hour? Dollar Fees, Evening Overlap and Self-Funded Protection in Remote Programming Work",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/remote-programmer-dollar-fee-evening-overlap-self-funded-protection-audit-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "saltwater-iron-nail-oxygen-budget-mass-loss-ranking-audit-chemistry",
-      "title": "The Sealed Jar Sets the Speed Limit: An Oxygen Budget Audit for a Saltwater Iron Nail",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/saltwater-iron-nail-oxygen-budget-mass-loss-ranking-audit-chemistry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "group-photo-caption-left-to-right-name-order-crop-mismatch-audit",
-      "title": "Five Names, Four Faces: Left-to-Right Caption Order, Cropping and Visual Misidentification in a Group Photograph",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/group-photo-caption-left-to-right-name-order-crop-mismatch-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "faucet-repair-tutorial-tool-step-dependency-order-audit",
-      "title": "The Wrench Appears Too Late: Auditing Tool and Step Dependencies in a Student Faucet Repair Tutorial",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/faucet-repair-tutorial-tool-step-dependency-order-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "stationery-notebook-stock-rival-shops-newsvendor-competition-game",
       "title": "The Notebook Shelf That Grew Too Tall: Rival Stationery Shops and the Back-to-School Stocking Game",
       "discipline": "Dragonfly Game",
@@ -254,21 +85,6 @@
       "erros": [
         "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/stationery-notebook-stock-rival-shops-newsvendor-competition-game/"
       ]
-    },
-    {
-      "slug": "street-lighting-displacement-dark-adjacent-street-safety-ledger-audit-philosophy",
-      "title": "Safer Here, Darker There? Street Lighting, Displacement, and the Safety Ledger",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/street-lighting-displacement-dark-adjacent-street-safety-ledger-audit-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
     },
     {
       "slug": "satellite-revisit-cloud-cover-fishbone-deforestation-detection-lag-area-audit-geography",
@@ -292,38 +108,6 @@
       "title": "Saving Withdrawals, Losing the River: Centre-Pivot Efficiency, Consumptive Use and Return Flows in a Dry Season",
       "discipline": "Dragonfly Biology",
       "url": "https://andradepsa.github.io/dragonfly-biology/articles/centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit/"
-      ]
-    },
-    {
-      "slug": "colonial-blacksmith-tool-mark-repair-ledger-audit-history",
-      "title": "The Mark Is Not the Maker: Auditing Blacksmith Tools, Hammer Marks and Repair Ledgers in Colonial Minas",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/colonial-blacksmith-tool-mark-repair-ledger-audit-history/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "contour-bund-spacing-slope-segments-rainfall-threshold-maintenance-labour-audit-geography",
-      "title": "Contour Bund Spacing by Slope Segment: Rainfall Thresholds, Soil Erosion Protection and Maintenance Labour",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/contour-bund-spacing-slope-segments-rainfall-threshold-maintenance-labour-audit-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -369,21 +153,6 @@
       ]
     },
     {
-      "slug": "graduation-fund-late-joiner-dropout-equalisation-audit-mathematics",
-      "title": "The Late Joiner and the Leaver: A Graduation Fund Equalisation Audit",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/graduation-fund-late-joiner-dropout-equalisation-audit-mathematics/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
       "slug": "neighbourhood-fanzine-resident-story-byline-nickname-attribution-audit-literature",
       "title": "A Name, a Street, a Nickname: Byline Attribution in a Neighbourhood Fanzine",
       "discipline": "Dragonfly Literature",
@@ -401,10 +170,241 @@
       ]
     },
     {
-      "slug": "potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry",
-      "title": "The Crystals That Stayed Dissolved: A Mother-Liquor Yield Audit for Cooling Potassium Nitrate",
+      "slug": "shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics",
+      "title": "The Tank That Held Twenty Sessions: A Shared Laundry Water Audit",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry",
+      "title": "The Missing Thirty-Eight Milligrams: Mass Balance and Recovery Loss in a White Precipitate",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "student-council-poll-sample-turnout-bandwagon-audit-game",
+      "title": "The Poll That Elects Its Own Leader: Sampling, Turnout and Mobilization in a Student Council Election",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/student-council-poll-sample-turnout-bandwagon-audit-game/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/student-council-poll-sample-turnout-bandwagon-audit-game/"
+      ]
+    },
+    {
+      "slug": "aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit",
+      "title": "Old Water, Young Springs: Auditing Aquifer Age, Capture and the Recovery Debt After Pumping Stops",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/aquifer-age-tracer-young-fraction-spring-capture-recovery-debt-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "independent-journalist-silent-edit-correction-note-version-history-audit",
+      "title": "Edited After Midnight, Corrected Nowhere: Silent Edits and Missing Correction Notes in Independent Online Journalism",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/independent-journalist-silent-edit-correction-note-version-history-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology",
+      "title": "Falling Gini, Rising Fortunes: A Stock and Flow Audit of Income Compression and Top Wealth Concentration",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/gini-income-fall-top-wealth-stock-flow-topcoding-audit-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry",
+      "title": "Bubbles at Both Electrodes: Charge, Gas Volume and Faraday Efficiency in Salt-Water Electrolysis",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ironic-headline-screenshot-share-context-strip-literal-reading-audit",
+      "title": "Wonderful, Six Months Late: How a Screenshot Strips an Ironic Headline of Its Context",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/ironic-headline-screenshot-share-context-strip-literal-reading-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "food-budget-share-income-quintile-own-production-meals-away-audit-sociology",
+      "title": "More Money, Smaller Share: Food Budgets, Own Production and Residual Freedom across Income Quintiles",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/food-budget-share-income-quintile-own-production-meals-away-audit-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ten-swing-pendulum-miscount-turning-point-timing-audit-physics",
+      "title": "Ten Swings, One Miscount: Turning-Point Timing and Cycle-Count Slips in a Simple Pendulum",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/ten-swing-pendulum-miscount-turning-point-timing-audit-physics/"
+      ]
+    },
+    {
+      "slug": "flashlight-first-light-permission-prompt-order-denial-recovery-audit",
+      "title": "Light Before Location: Auditing Permission Prompt Order and Denial Recovery in a Flashlight Application",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-first-light-permission-prompt-order-denial-recovery-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography",
+      "title": "Present in February, Absent in August: Seasonal Occupancy, Housing and Clinic Load among European Retirees",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/"
+      ]
+    },
+    {
+      "slug": "refused-bribe-lost-tender-silence-record-protection-audit-philosophy",
+      "title": "The Refused Bribe: Losing a Tender Without Losing the Record",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/refused-bribe-lost-tender-silence-record-protection-audit-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "microscope-image-resize-scale-bar-crop-magnification-label-audit",
+      "title": "False Colour, Missing Scale Bar: Auditing a Resized Microscope Image and Its Magnification Label",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-image-resize-scale-bar-crop-magnification-label-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics",
+      "title": "The Discount That Invented Six Chairs: A Festival Rental Invoice Audit",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/june-festival-chair-table-discount-invoice-mix-identification-audit-mathematics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry",
+      "title": "Three Lemons and a Threshold: Series Stacks, Internal Resistance and the Red LED",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

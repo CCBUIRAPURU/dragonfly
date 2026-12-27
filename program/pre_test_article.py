@@ -64,6 +64,7 @@ Any article type, international paper format, English only, 10-15 pages.
 Many tests at once: structure, size, citations, declarations, references,
 readability, internal repetition and language. All must pass.
 Usage: python3 program/pre_test_article.py article.json"""
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import json,sys,re,hashlib,datetime,unicodedata
 from common import (CFG,word_count,norm,parse_published_at,sentences,
                     shingles,sim,cited_numbers,expected_sections,
@@ -105,7 +106,7 @@ def validate(a):
     if a.get("bncc") and not re.fullmatch(r"EM13[A-Z]{2,3}\d{3}",a["bncc"]): e.append(f"invalid BNCC code {a['bncc']!r}: format EM13 + 2-3 uppercase letters + 3 digits (e.g. EM13MAT507), or omit bncc")
     _pub=parse_published_at(a)
     if _pub is None: e.append(f'published_at required as valid day/month/year + Greenwich time in UTC, e.g. "2026-12-20T22:05:00Z" (got {a.get("published_at")!r}; local offsets like -03:00 are rejected)')
-    elif _pub>datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(minutes=5): e.append(f"published_at {a.get('published_at')!r} is in the future (now {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%dT%H:%M:%SZ} UTC): set it to a past UTC time")
+    elif _pub>relogio.agora_dt()+datetime.timedelta(minutes=5): e.append(f"published_at {a.get('published_at')!r} is in the future (now {relogio.agora_dt():%Y-%m-%dT%H:%M:%SZ} UTC): set it to a past UTC time")
     ab=a.get("abstract",""); abw=len(ab.split())
     if not (150<=abw<=250): e.append(f"abstract must be 150-250 words (has {abw}: {'add at least '+str(150-abw) if abw<150 else 'cut at least '+str(abw-250)} words)")
     low=ab.lower()

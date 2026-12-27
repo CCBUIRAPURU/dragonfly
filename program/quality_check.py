@@ -72,6 +72,11 @@ from common import (CFG, word_count, norm, sentences as _sentences,
                     cited_numbers as _cited, expected_sections as _expected,
                     recognized_source as _recognized)
 
+try:
+    from barreiras_loteB import verificar as _barreira_loteB
+except Exception:
+    _barreira_loteB = None
+
 MIN_SCORE = CFG.get("quality_min_score", 85)
 CRITERION_MIN = CFG.get("quality_criterion_min_fraction", 0.8)
 STOP = set("the a an and or of to in for on with as by is are be this that from it its at".split())
@@ -463,6 +468,16 @@ def quality_report(a):
                             _table_errors.append(f"percentage over 100 in column {_h!r}: {_r[_ci]!r} (swapped indicator)")
     if _table_errors:
         hard.append("table indicator error: " + "; ".join(sorted(set(_table_errors))) + "; fix the table values/labels")
+    _lac = a.get("lacunas") if isinstance(a.get("lacunas"), dict) else {}
+    if _lac and _barreira_loteB is None:
+        hard.append("barreiras lote B: modulo ausente com registro presente, barrado por seguranca")
+    for _item, _reg in sorted(_lac.items(), key=lambda kv: str(kv[0])):
+        try:
+            _n = int(_item)
+        except Exception:
+            hard.append(f"barreiras lote B: item invalido {_item!r}")
+            continue
+        hard.extend(_barreira_loteB(_n, _reg))
     return {"score": score, "min_score": MIN_SCORE,
             "criterion_min_fraction": CRITERION_MIN,
             "weak_criteria": weak, "hard_failures": hard,

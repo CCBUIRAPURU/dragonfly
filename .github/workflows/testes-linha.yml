@@ -41,3 +41,4 @@ jobs:
           python3 estado_codigo.py --self-test
           python3 -m unittest test_barreiras_lacunas_lote2
           python3 testar_barreiras_lacunas_lote3.py
+          python3 testar_barreiras_loteB.py

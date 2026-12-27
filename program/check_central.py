@@ -222,6 +222,7 @@ Exit 1 with the exact error per paper.
 Usage: python3 program/check_central.py [--recent N] [--slugs a,b]
        python3 program/check_central.py --self-test
 """
+import relogio  # relogio unico pasta central, nenhum relogio proprio
 import argparse, hashlib, html as htmlmod, json, re, sys, time
 from pathlib import Path as _P
 sys.path.insert(0, str(_P(__file__).resolve().parent / "vendor"))
@@ -276,7 +277,7 @@ def fingerprint(paper):
 
 # INDICE-MARCA dragonfly/program/check_central.py#P05-now-iso
 def now_iso():
-    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return relogio.agora_dt().strftime("%Y-%m-%dT%H:%M:%SZ")
 
 # ---------- JSON validation (the JSON forms the page) ----------
 # INDICE-MARCA dragonfly/program/check_central.py#P06-validate-json
@@ -622,7 +623,7 @@ def needs_check(paper, entry):
                                     "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     except Exception:
         return True
-    return datetime.now(timezone.utc) - checked > timedelta(days=STALE_DAYS)
+    return relogio.agora_dt() - checked > timedelta(days=STALE_DAYS)
 
 # INDICE-MARCA dragonfly/program/check_central.py#P17-select-papers
 def select_papers(catalog, state, recent, slugs):
@@ -777,7 +778,7 @@ def _now_sp():
         tz = ZoneInfo('America/Sao_Paulo')
     except Exception:
         tz = timezone(timedelta(hours=-3))
-    return datetime.now(tz).strftime('%Y-%m-%d %H:%M:%S %Z')
+    return relogio.agora_dt(tz).strftime('%Y-%m-%d %H:%M:%S %Z')
 
 # INDICE-MARCA dragonfly/program/check_central.py#P22-build-report
 def build_report(entrada, paginas, resumo, prova):

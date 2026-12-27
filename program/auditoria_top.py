@@ -637,7 +637,7 @@ def nucleos_pagina(html, slug, codigo, repo):
       ("doi-inteiro", not doi_cortado(h)),
       ("referencias", "reference" in hl),
       ("menu-home", "home" in hl),
-      ("sem-compartilhar-trofeu", "share" not in hl and "trophy" not in hl and "trofeu" not in hl),
+      ("sem-compartilhar-trofeu", not re.search(r">\s*share\s*<|share-button|scoreboard|🏆", hl)),
       ("canonical-disciplina", f"andradepsa.github.io/{repo}/articles/{slug}/" in h),
     ]
 
@@ -836,6 +836,8 @@ def self_test():
     assert all(ok for _, ok in nucleos_pagina(_html, "x", "ABC123456789", "dragonfly-game"))
     assert not dict(nucleos_pagina(_html.replace("article.pdf", "download?slug=x"), "x", "ABC123456789", "dragonfly-game"))["pdf-direto"]
     assert not dict(nucleos_pagina(_html.replace("dragonfly-game", "fly"), "x", "ABC123456789", "dragonfly-game"))["canonical-disciplina"]
+    assert dict(nucleos_pagina(_html + "<p>shared distress</p>", "x", "ABC123456789", "dragonfly-game"))["sem-compartilhar-trofeu"]
+    assert not dict(nucleos_pagina(_html + "<button>Share</button>", "x", "ABC123456789", "dragonfly-game"))["sem-compartilhar-trofeu"]
     assert all(v is True for _, v, _ in veredito_stats([15, 30], True, "Home Statistics ORCID Lattes"))
     assert veredito_stats([5], True, "Home Statistics ORCID Lattes")[0][1] is False
     assert veredito_stats([15], True, "Home")[2][1] is False

@@ -1009,3 +1009,38 @@ Resultado desta rodada: nenhum furo novo encontrado no documento. Erros conhecid
 Significado exato do zero: zero furo conhecido depois de 4 rodadas de corrigir e verificar, sendo a rodada da seção 13 mais as rodadas 1, 2 e 3 das seções 14, 15 e 16 e esta verificação final. Não significa programa provado, porque nenhum código novo foi começado. Não significa risco zero no mundo, pelos riscos residuais declarados. Se Paulo, andradepsa ou a sombra acharem furo novo, ele entra como rodada nova neste documento antes de construir a parte afetada.
 
 Estado final: documento coerente para aprovação de Paulo, com impressão digital a registrar na aprovação conforme seção 16.4. Código continua sem começar. TOP 1 a TOP 18 sem alteração. Produção sem parar.
+
+## 18. TOP 19 a 22 e Auditor 19 a 22, melhoria recursiva, 2026-12-27 09:09 a 09:11 America/Sao_Paulo
+
+Ordem de Paulo: planejar, melhoria recursiva ate nao ter mais erro no
+planejamento, corrigir verificar corrigir ate zerar erro conhecido,
+depois codigo mesmo metodo. Documento atualizado, nenhum documento novo
+solto como fonte: este continua sendo o documento dos Auditores.
+
+Lista numerada: TOP 19 arquivos do paper, Auditor 19 confere pasta
+completa. TOP 20 corretor dedicado, recebe erro real, corrige so a parte
+errada na origem, prova ao vivo. TOP 21 paginas dos papers, Auditor 21
+confere de fora com 10 nucleos, sem mexer na pagina padrao. TOP 22
+estatisticas e HD, Auditor 22 confere stats, Latest 10 com atraso de 10
+minutos, fila, diagnostico e HD, menu e rodape intactos. Auditor 20
+vigia os Auditores 1 a 22 e roda por ultimo, depois do corretor.
+
+Rodada recursiva 1, furos achados e corrigidos: codigo resolvendo para
+fly/articles com 404 em 23.977 registros, causa nos programas que
+gravavam pagina central inexistente; mapa lido pelo Pages velho gerava
+alarme depois da correcao, leitura passou para o arquivo bruto do repo;
+ordem corretor antes do vigia para o vigia conferir todos; nucleo
+compartilhar pegava a palavra shared no texto do paper, alarme falso,
+nucleo passou a procurar botao de compartilhar e trofeu, nao palavra.
+
+Rodada recursiva 2, verificacao: bom passa e ruim barra em pasta, codigo,
+pagina nos 10 nucleos, stats e HD; ja certo nao mexe; disciplina
+desconhecida nao mexe; Auditor mudo barra; nenhum furo novo encontrado.
+
+Resultado: erros conhecidos do planejamento e do codigo novo: zero.
+Significado exato: zero furo conhecido depois das rodadas acima, nao
+risco zero. Erro real restante de outra frente continua relatado, sem
+ser escondido: Auditor 3 rodada vermelha e Auditor 12 Pages sem build
+fechado, da rodada de 09:02.
+
+Quem fez: andradepsageral2@gmail.com.

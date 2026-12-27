@@ -512,9 +512,10 @@ _disc_all = ["Mathematics","Portuguese","English","Chemistry","Physics","History
 # static HTML never claims 0 / "no articles" when articles exist. In a
 # discipline repo the other disciplines are not local: neutral loading text.
 _today_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-# Latest links wait 60s after published_at: the article page may still be
-# propagating on GitHub Pages, and linking earlier shows a 404.
-_sb_cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(seconds=60)
+# Latest links wait 600s after published_at: GitHub Pages builds take
+# minutes and frequent commits supersede builds (85 of last 100 errored in
+# Geography 2026-12-27), so linking earlier shows a 404.
+_sb_cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(seconds=600)
 def _sb_old_enough(a):
     try:
         _t = datetime.datetime.fromisoformat(str(a.get("published_at", "")).replace("Z", "+00:00"))
@@ -590,7 +591,7 @@ async function load(){{
   }}).join("");
   document.getElementById("today-total").textContent=tt;
   var allSp=Object.values(spans).flat().sort();document.getElementById("span-total").textContent=allSp.length?allSp[0]+"–"+allSp[allSp.length-1]:"—";
-  var latest=latestAll.filter(function(a){{var t=Date.parse(a.published_at||"");return isNaN(t)||t<=Date.now()-60000}}).sort(function(a,b){{return String(b.published_at||"").localeCompare(String(a.published_at||""))}}).slice(0,10);
+  var latest=latestAll.filter(function(a){{var t=Date.parse(a.published_at||"");return isNaN(t)||t<=Date.now()-600000}}).sort(function(a,b){{return String(b.published_at||"").localeCompare(String(a.published_at||""))}}).slice(0,10);
   document.getElementById("latest").innerHTML=latest.length?latest.map(function(a){{
     var when=a.published_long||a.published_at||"";
     return '<li><a href="'+esc(a.base||"")+'articles/'+encodeURIComponent(a.slug||"")+'/">'+esc(a.title)+'</a> — '+esc(a.discipline)+(when?' · '+esc(when):"")+'</li>';

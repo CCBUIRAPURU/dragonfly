@@ -10,16 +10,10 @@
    "regra": "verificador-rodada",
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
-  },
-  "e41dab0f6c4be5b0": {
-   "primeiro": "2026-12-27",
-   "regra": "indice-completo",
-   "top": 35,
-   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "0e496961418527e20e192ac197ef29f35db6105bffa2500264a957ce77d7407f",
- "impressao_anterior": "8d70302b735ce193376f34f5873f3a4eb429f34afd329e8e58672218a91307cc",
+ "impressao": "93c528d85ea87bcfd4ded80609907d64c3e61180ddc7d1586e17f272d961b097",
+ "impressao_anterior": "0e496961418527e20e192ac197ef29f35db6105bffa2500264a957ce77d7407f",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -190,7 +184,7 @@
   "35": [
    true,
    true,
-   false
+   true
   ],
   "4": [
    true,

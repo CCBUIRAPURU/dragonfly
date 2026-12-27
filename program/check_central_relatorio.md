@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 19:30:12 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 19:39:44 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24253
+- catalogo_total: 24254
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 19:30:12 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 24
 - falharam: 1
-- restantes: 23000
+- restantes: 22977
 
 ## Prova
-- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 23000
+- resultado: RESULT: 24/25 passed, 1 failed, remaining needing check: 22977
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -28,146 +28,146 @@ Data/hora: 2026-12-27 19:30:12 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/
 - erro: raw/unrendered formula marker: raw LaTeX command
 
-### PASS public-defibrillators-aed-placement-registration-readiness-chain
-- titulo: The cabinet is not the rescue: public defibrillators, registration, readiness and the chain of survival
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-defibrillators-aed-placement-registration-readiness-chain/
+### PASS irrigation-canal-rotation-scheduling-tail-end-water-equity-geography
+- titulo: Last in line, first in turn: canal rotation scheduling and tail-end water equity
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/irrigation-canal-rotation-scheduling-tail-end-water-equity-geography/
 - erro: nenhum
 
-### PASS lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy
-- titulo: Knowing it is a dream: lucid dreaming, moral responsibility and rehearsal of character
+### PASS mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography
+- titulo: Longer is gentler: switchback grade, drainage bars and mountain trail erosion
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography/
+- erro: nenhum
+
+### PASS belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause
+- titulo: Losing water to survive ice: cryoprotective dehydration, freezing and diapause in Belgica antarctica
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause/
+- erro: nenhum
+
+### PASS euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence
+- titulo: Renewed every dawn: crypt bottlenecks, expulsion and luminescence in the squid-Vibrio symbiosis
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence/
+- erro: nenhum
+
+### PASS xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair
+- titulo: A seed programme in a leaf: desiccation, raffinose protection and repair in Xerophyta viscosa
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair/
+- erro: nenhum
+
+### PASS diffuse-climate-harm-individual-responsibility-fair-shares-philosophy
+- titulo: One flight, billions of emitters: diffuse climate harm, individual responsibility and fair shares
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/diffuse-climate-harm-individual-responsibility-fair-shares-philosophy/
 - erro: nenhum
 
-### PASS street-addressing-house-numbers-postal-codes-register
-- titulo: Finding the right door: street names, house numbers, postal codes and the address register
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/street-addressing-house-numbers-postal-codes-register/
+### PASS octopus-farming-sentience-precaution-moral-status-philosophy
+- titulo: Farming a mind unlike ours: octopus sentience, precaution and moral status
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/octopus-farming-sentience-precaution-moral-status-philosophy/
 - erro: nenhum
 
-### PASS seed-libraries-lending-return-germination-local-varieties
-- titulo: Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-libraries-lending-return-germination-local-varieties/
-- erro: nenhum
-
-### PASS island-ferry-timetable-frequency-mainland-access-thresholds-geography
-- titulo: The last boat home: ferry frequency, waiting time and mainland access thresholds
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/island-ferry-timetable-frequency-mainland-access-thresholds-geography/
-- erro: nenhum
-
-### PASS urban-allotment-plot-size-waiting-list-food-access-geography
-- titulo: How big should a plot be: allotment size, waiting lists and urban food access
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/urban-allotment-plot-size-waiting-list-food-access-geography/
-- erro: nenhum
-
-### PASS adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer
-- titulo: Drying, shattering and repairing the genome: desiccation and DNA repair in Adineta vaga
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer/
-- erro: nenhum
-
-### PASS symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt
-- titulo: Melting snow with mitochondrial heat: thermoregulation and alternative oxidase in Symplocarpus foetidus
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt/
-- erro: nenhum
-
-### PASS alternating-sign-matrices-refined-enumeration-first-row-minus-ones
-- titulo: Beyond permutations: refined enumeration and minus-one counts in alternating sign matrices
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/alternating-sign-matrices-refined-enumeration-first-row-minus-ones/
-- erro: nenhum
-
-### PASS cemetery-grave-tending-tenure-expression-care-sociology
-- titulo: Tenure, expression and care: governing remembrance in the municipal cemetery
+### PASS dog-park-delegated-vigilance-gate-play-repair-sociology
+- titulo: Delegated vigilance: gates, play, sanction and repair in the unstaffed dog park
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/cemetery-grave-tending-tenure-expression-care-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/dog-park-delegated-vigilance-gate-play-repair-sociology/
 - erro: nenhum
 
-### PASS preserved-indecision-fascicles-variants-emily-dickinson-manuscripts
-- titulo: Preserved indecision: fascicles and variants in Emily Dickinson
+### PASS sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop
+- titulo: Permuted mourning: sestina rotation and domestic grief in Elizabeth Bishop
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/preserved-indecision-fascicles-variants-emily-dickinson-manuscripts/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop/
 - erro: nenhum
 
-### PASS spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry
-- titulo: Deep Tread, Old Rubber: Auditing a Spare Tyre by Date Code, Heat and Ozone Before an Emergency
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry/
+### PASS food-hygiene-ratings-display-inspection-consumer-trust
+- titulo: The sticker in the window: food hygiene ratings, mandatory display and trust
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-hygiene-ratings-display-inspection-consumer-trust/
 - erro: nenhum
 
-### PASS fog-net-mesh-density-wind-direction-spacing-village-water-game-design
-- titulo: Catching a cloud: fog net mesh density, wind direction and spacing in a village water game
+### PASS portable-fire-extinguisher-inspection-maintenance-training-readiness
+- titulo: The red cylinder by the door: portable fire extinguisher inspection, maintenance and readiness
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/portable-fire-extinguisher-inspection-maintenance-training-readiness/
+- erro: nenhum
+
+### PASS public-playground-inspection-surfacing-maintenance-child-safety
+- titulo: Climb, fall, try again: playground inspection, surfacing and maintenance
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-playground-inspection-surfacing-maintenance-child-safety/
+- erro: nenhum
+
+### PASS peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design
+- titulo: Raising the water table: ditch blocking, carbon and methane in a peatland game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fog-net-mesh-density-wind-direction-spacing-village-water-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design/
 - erro: nenhum
 
-### PASS grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design
-- titulo: The right air: grain silo aeration, equilibrium moisture and hot-spot spoilage in a storage game
+### PASS vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design
+- titulo: Borrowed warmth: frost fans, inversion layers and bud damage in a vineyard game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design/
 - erro: nenhum
 
-### PASS key-handover-message-thread-infinitive-confirmation-custody-portuguese
-- titulo: Deliver the Keys by Six: Infinitive, Commitment and Confirmation in a Portuguese Work Message Thread
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/key-handover-message-thread-infinitive-confirmation-custody-portuguese/
-- erro: nenhum
-
-### PASS three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography
-- titulo: Three Signs, One Locked Door: Midnight Pharmacy Rotas and Temporal Access from the Periphery
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography/
-- erro: nenhum
-
-### PASS bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese
-- titulo: Cachorro é mamífero: bare singular generics and kind reference in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese/
-- erro: nenhum
-
-### PASS existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese
-- titulo: Tem or há: existential presentation, register and agreement in Brazilian Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese/
-- erro: nenhum
-
-### PASS narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer
-- titulo: Hearing the same voice on the same topic: narrow listening, repetition and comprehension transfer in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer/
-- erro: nenhum
-
-### PASS pragmatic-request-mitigation-downgraders-grounders-english-appropriateness
-- titulo: Asking without imposing: pragmatic request mitigation, downgraders and grounders in English appropriateness
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/pragmatic-request-mitigation-downgraders-grounders-english-appropriateness/
-- erro: nenhum
-
-### PASS photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing
-- titulo: The bath that makes silver permanent: thiosulfate fixer, silver halide complexes and archival washing
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing/
-- erro: nenhum
-
-### PASS adhesive-tape-peel-angle-speed-kendall-force-removal
-- titulo: Fold it back and go slow: peel angle, speed and Kendall force in adhesive tape removal
+### PASS ultraviolet-well-water-dose-attenuation-turbidity-claim-audit
+- titulo: Clear Water Is Not a Dose: Auditing Ultraviolet Well-Water Disinfection Against Attenuation and Depth
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/adhesive-tape-peel-angle-speed-kendall-force-removal/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ultraviolet-well-water-dose-attenuation-turbidity-claim-audit/
 - erro: nenhum
 
-### PASS knocker-uppers-paid-waking-industrial-britain-time-discipline
-- titulo: Knocked up at dawn: knocker-uppers, paid waking and time discipline in industrial Britain
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/knocker-uppers-paid-waking-industrial-britain-time-discipline/
+### PASS npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication
+- titulo: Fourteen Is Not Phosphorus: Reading the Oxide Convention on a Fertiliser Bag Before Dosing a Small Plot
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication/
 - erro: nenhum
 
-### PASS coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography
-- titulo: How many doors in a dune: boardwalk access spacing, trampling and vegetation recovery
+### PASS clothing-repair-counter-beside-weekly-changing-shop-window
+- titulo: The Counter Beside the Window: Clothing Repair Against Weekly Fashion Turnover
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/clothing-repair-counter-beside-weekly-changing-shop-window/
+- erro: nenhum
+
+### PASS post-trial-access-drug-tested-poor-community-exploitation-philosophy
+- titulo: After the Last Dose: Post-Trial Access, Exploitation, and Fair Benefits in Research with Poor Communities
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/post-trial-access-drug-tested-poor-community-exploitation-philosophy/
+- erro: nenhum
+
+### PASS ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics
+- titulo: Sixteen Times Taller, Thirty-Seven Percent Larger: Truncated Axes in an Ice-Cream Shop Sales Chart
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics/
+- erro: nenhum
+
+### PASS water-quality-report-community-poster-chemistry-communication
+- titulo: From Laboratory Table to Community Poster: Summarising a Water Quality Report Without Losing the Chemistry
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/water-quality-report-community-poster-chemistry-communication/
+- erro: nenhum
+
+### PASS false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit
+- titulo: When Purple Means Nothing: Auditing False-Colour Microscope Captions for Colour-Vision and Greyscale Readers
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit/
+- erro: nenhum
+
+### PASS accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography
+- titulo: Resting Landings on a Switchback Trail: Reading a Topographic Profile for an Accessible Viewpoint
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography/
+- erro: nenhum
+
+### PASS families-waiting-outside-public-exam-centre-sharing-shade-food-information
+- titulo: Shade, Water and News at the Gate: Families Waiting Outside a Public Exam Centre
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/families-waiting-outside-public-exam-centre-sharing-shade-food-information/
+- erro: nenhum
+
+### PASS spider-mender-fable-visible-thread-torn-nets-trustworthy-mend
+- titulo: The Spider Mender: Visible Thread and the Trustworthy Mend
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/
 - erro: nenhum

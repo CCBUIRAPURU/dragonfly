@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24253,
+  "catalog_total": 24254,
   "checked_total": 23983,
-  "failed": 22719,
-  "passed": 1264,
-  "remaining_never_checked": 270,
-  "updated_at": "2026-12-27T22:30:12Z"
+  "failed": 22695,
+  "passed": 1288,
+  "remaining_never_checked": 271,
+  "updated_at": "2026-12-27T22:39:44Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -244,7 +244,7 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T22:30:12Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "raw/unrendered formula marker: raw LaTeX command"
@@ -5913,15 +5913,12 @@
   },
   "accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography/"
-   ],
+   "errors": [],
    "fingerprint": "f51870712bba27dc",
    "published_at": "2026-12-26T13:02:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Resting Landings on a Switchback Trail: Reading a Topographic Profile for an Accessible Viewpoint"
   },
   "acclimation-reversible-physiology-seasonal-adjustment": {
@@ -33978,15 +33975,12 @@
   },
   "belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause/"
-   ],
+   "errors": [],
    "fingerprint": "d6d726480e965b5e",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Losing water to survive ice: cryoprotective dehydration, freezing and diapause in Belgica antarctica"
   },
   "believing-a-dream-warned-you-about-a-journey": {
@@ -66342,15 +66336,12 @@
   },
   "clothing-repair-counter-beside-weekly-changing-shop-window": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/clothing-repair-counter-beside-weekly-changing-shop-window/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/clothing-repair-counter-beside-weekly-changing-shop-window/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/clothing-repair-counter-beside-weekly-changing-shop-window/"
-   ],
+   "errors": [],
    "fingerprint": "42a566f2ca95e331",
    "published_at": "2026-12-26T13:09:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Counter Beside the Window: Clothing Repair Against Weekly Fashion Turnover"
   },
   "cloud-file-school-computer-access-control-review": {
@@ -90712,15 +90703,12 @@
   },
   "diffuse-climate-harm-individual-responsibility-fair-shares-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/diffuse-climate-harm-individual-responsibility-fair-shares-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/diffuse-climate-harm-individual-responsibility-fair-shares-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/diffuse-climate-harm-individual-responsibility-fair-shares-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "850f10a97f245513",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One flight, billions of emitters: diffuse climate harm, individual responsibility and fair shares"
   },
   "diffusion-model-noise-schedules-controlling-reverse-denoising-steps": {
@@ -93095,15 +93083,12 @@
   },
   "dog-park-delegated-vigilance-gate-play-repair-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/dog-park-delegated-vigilance-gate-play-repair-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/dog-park-delegated-vigilance-gate-play-repair-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/dog-park-delegated-vigilance-gate-play-repair-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "c3b92e1c32e92acf",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Delegated vigilance: gates, play, sanction and repair in the unstaffed dog park"
   },
   "dog-parks-owner-friendships-conflicts-unruly-animals": {
@@ -108531,15 +108516,12 @@
   },
   "euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence/"
-   ],
+   "errors": [],
    "fingerprint": "e2e468364640921e",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Renewed every dawn: crypt bottlenecks, expulsion and luminescence in the squid-Vibrio symbiosis"
   },
   "eurasian-badger-setts-earthworms-and-tuberculosis": {
@@ -111530,15 +111512,12 @@
   },
   "false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b0e792f0ad31d3dc",
    "published_at": "2026-12-26T13:02:20Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When Purple Means Nothing: Auditing False-Colour Microscope Captions for Colour-Vision and Greyscale Readers"
   },
   "false-colour-microscopy-image-caption-disclosure-review": {
@@ -111657,15 +111636,12 @@
   },
   "families-waiting-outside-public-exam-centre-sharing-shade-food-information": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/families-waiting-outside-public-exam-centre-sharing-shade-food-information/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/families-waiting-outside-public-exam-centre-sharing-shade-food-information/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/families-waiting-outside-public-exam-centre-sharing-shade-food-information/"
-   ],
+   "errors": [],
    "fingerprint": "058266d1080204a1",
    "published_at": "2026-12-26T13:01:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shade, Water and News at the Gate: Families Waiting Outside a Public Exam Centre"
   },
   "family-archivists-attic-photographs-deciding-which-ancestors-survive": {
@@ -119205,15 +119181,12 @@
   },
   "food-hygiene-ratings-display-inspection-consumer-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-hygiene-ratings-display-inspection-consumer-trust/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-hygiene-ratings-display-inspection-consumer-trust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-hygiene-ratings-display-inspection-consumer-trust/"
-   ],
+   "errors": [],
    "fingerprint": "11bc55f28b21ac7f",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The sticker in the window: food hygiene ratings, mandatory display and trust"
   },
   "food-irradiation-strawberries": {
@@ -147655,15 +147628,12 @@
   },
   "ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics/"
-   ],
+   "errors": [],
    "fingerprint": "43d55a729c90b5a0",
    "published_at": "2026-12-26T13:02:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sixteen Times Taller, Thirty-Seven Percent Larger: Truncated Axes in an Ice-Cream Shop Sales Chart"
   },
   "ice-cube-floating-most-bulk-hidden-below-water": {
@@ -153606,15 +153576,12 @@
   },
   "irrigation-canal-rotation-scheduling-tail-end-water-equity-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/irrigation-canal-rotation-scheduling-tail-end-water-equity-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/irrigation-canal-rotation-scheduling-tail-end-water-equity-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/irrigation-canal-rotation-scheduling-tail-end-water-equity-geography/"
-   ],
+   "errors": [],
    "fingerprint": "bd210bf933b23c84",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Last in line, first in turn: canal rotation scheduling and tail-end water equity"
   },
   "irrigation-canal-seepage-waterlogging-and-salt-on-irrigated-fields": {
@@ -187043,15 +187010,12 @@
   },
   "mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography/"
-   ],
+   "errors": [],
    "fingerprint": "f4617ce24ae72d70",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Longer is gentler: switchback grade, drainage bars and mountain trail erosion"
   },
   "mountaineer-turning-back-summit-wisdom": {
@@ -195741,15 +195705,12 @@
   },
   "npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication/"
-   ],
+   "errors": [],
    "fingerprint": "cbb1efc324ff334c",
    "published_at": "2026-12-26T13:09:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fourteen Is Not Phosphorus: Reading the Oxide Convention on a Fertiliser Bag Before Dosing a Small Plot"
   },
   "nte-participles-estudante-presidente-seguinte": {
@@ -197289,15 +197250,12 @@
   },
   "octopus-farming-sentience-precaution-moral-status-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/octopus-farming-sentience-precaution-moral-status-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/octopus-farming-sentience-precaution-moral-status-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/octopus-farming-sentience-precaution-moral-status-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "907543f8189f5d78",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Farming a mind unlike ours: octopus sentience, precaution and moral status"
   },
   "octopus-intelligence-arms-camouflage-and-learning": {
@@ -207237,15 +207195,12 @@
   },
   "peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "e5b5696f7273d947",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Raising the water table: ditch blocking, carbon and methane in a peatland game"
   },
   "peatland-methane-release-by-methanogen-archaea-in-waterlogged-soils": {
@@ -218135,15 +218090,12 @@
   },
   "portable-fire-extinguisher-inspection-maintenance-training-readiness": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/portable-fire-extinguisher-inspection-maintenance-training-readiness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/portable-fire-extinguisher-inspection-maintenance-training-readiness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/portable-fire-extinguisher-inspection-maintenance-training-readiness/"
-   ],
+   "errors": [],
    "fingerprint": "03b6bc1c83c1404e",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The red cylinder by the door: portable fire extinguisher inspection, maintenance and readiness"
   },
   "portable-x-ray-emission-matrix-bias-in-soil-lead-screening": {
@@ -219062,15 +219014,12 @@
   },
   "post-trial-access-drug-tested-poor-community-exploitation-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/post-trial-access-drug-tested-poor-community-exploitation-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/post-trial-access-drug-tested-poor-community-exploitation-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/post-trial-access-drug-tested-poor-community-exploitation-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "482c21777da4990f",
    "published_at": "2026-12-26T13:02:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "After the Last Dose: Post-Trial Access, Exploitation, and Fair Benefits in Research with Poor Communities"
   },
   "post-trial-access-investigational-medicines-host-communities": {
@@ -224507,15 +224456,12 @@
   },
   "public-playground-inspection-surfacing-maintenance-child-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-playground-inspection-surfacing-maintenance-child-safety/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-playground-inspection-surfacing-maintenance-child-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-playground-inspection-surfacing-maintenance-child-safety/"
-   ],
+   "errors": [],
    "fingerprint": "4b198f2b5be24fbf",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Climb, fall, try again: playground inspection, surfacing and maintenance"
   },
   "public-procurement-tender-notices-english-eligibility-award-criteria": {
@@ -253428,15 +253374,12 @@
   },
   "sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop/"
-   ],
+   "errors": [],
    "fingerprint": "b5f7a618c0fa96df",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Permuted mourning: sestina rotation and domestic grief in Elizabeth Bishop"
   },
   "set-bonus-tier-gear-design": {
@@ -265292,15 +265235,12 @@
   },
   "spider-mender-fable-visible-thread-torn-nets-trustworthy-mend": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/"
-   ],
+   "errors": [],
    "fingerprint": "eb7b55e435535e3e",
    "published_at": "2026-12-26T13:01:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Spider Mender: Visible Thread and the Trustworthy Mend"
   },
   "spider-silk-webs-hunting-and-biomaterials": {
@@ -291592,15 +291532,12 @@
   },
   "ultraviolet-well-water-dose-attenuation-turbidity-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ultraviolet-well-water-dose-attenuation-turbidity-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ultraviolet-well-water-dose-attenuation-turbidity-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ultraviolet-well-water-dose-attenuation-turbidity-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "63758c6efde25a26",
    "published_at": "2026-12-26T13:10:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clear Water Is Not a Dose: Auditing Ultraviolet Well-Water Disinfection Against Attenuation and Depth"
   },
   "ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce": {
@@ -296734,15 +296671,12 @@
   },
   "vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "efe7f4416fd604ec",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borrowed warmth: frost fans, inversion layers and bud damage in a vineyard game"
   },
   "vineyard-pickers-moving-along-rows-at-harvest-dawn": {
@@ -299979,15 +299913,12 @@
   },
   "water-quality-report-community-poster-chemistry-communication": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/water-quality-report-community-poster-chemistry-communication/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/water-quality-report-community-poster-chemistry-communication/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/water-quality-report-community-poster-chemistry-communication/"
-   ],
+   "errors": [],
    "fingerprint": "1ff035e7f34522bf",
    "published_at": "2026-12-26T13:02:34Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Laboratory Table to Community Poster: Summarising a Water Quality Report Without Losing the Chemistry"
   },
   "water-quality-report-community-poster-forty-nine-tokens-game": {
@@ -305993,15 +305924,12 @@
   },
   "xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T22:39:44Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair/"
-   ],
+   "errors": [],
    "fingerprint": "86984dc23e20c41f",
    "published_at": "2026-12-26T13:11:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A seed programme in a leaf: desiccation, raffinose protection and repair in Xerophyta viscosa"
   },
   "xiangqi-cannons-and-river-boundaries-the-cannon-needing-a-screen-to-capture": {

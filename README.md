@@ -749,3 +749,15 @@ diagnostico e HD com dados automaticos, menu e rodape intactos. Auditor
 PLANEJAMENTO-TOP19-22-AUDITOR19-22-2026-12-27-0909.md.
 
 TOP 23 pasta dos codigos identificador (Paulo, 2026-12-27 09:14): Auditor 23 confere codigo e URL juntos, mesmo codigo mesma URL, sem duplicado, sem orfao de paper, resolvendo certo, backup batendo. Auditor 20 vigia ate 23.
+
+## Correcoes central 2026-12-27 America/Sao_Paulo
+
+Quem fez: andradepsageral3@gmail.com, Paulo confirmou SIM, uma por vez com prova e registro na fonte unica, sem quebrar nada.
+
+1. sw.js cache v1 para v2 no repo dragonfly, commit 4cfc6cf.
+2. BibTeX/RIS amostra attunement Dragonfly-zGP6V0u7Qqbm em dragonfly-game: article.bib e article.ris, commit de2225b.
+3. queue_guard.py instalado em ~/.dragonfly-fila-app/ nesta maquina, compile ok, duplicado por slug 0, daemon e repor vivos.
+4. Diagnostico batendo com a fila instalada: waiting 328.130, sent 6.071, invalid 38, total 334.239.
+5. TOP2 links amostra attunement: href igual ao texto visivel inteiro sem criar outro link, URL da referencia igual ao DOI, canonical GitHub Pages, rodape perene, commit de2225b. Gerador atual ja tinha _ref_html corrigido e canonical paper_url; a pagina amostra era antiga.
+
+Falta: prova Pages propagada ao vivo.

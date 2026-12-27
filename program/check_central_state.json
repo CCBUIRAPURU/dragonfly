@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24145,
+  "catalog_total": 24148,
   "checked_total": 23983,
-  "failed": 23209,
-  "passed": 774,
-  "remaining_never_checked": 162,
-  "updated_at": "2026-12-27T18:30:05Z"
+  "failed": 23184,
+  "passed": 799,
+  "remaining_never_checked": 165,
+  "updated_at": "2026-12-27T18:43:24Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -12770,15 +12770,12 @@
   },
   "alpha-player-quarterbacking-cooperative-board-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/alpha-player-quarterbacking-cooperative-board-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/alpha-player-quarterbacking-cooperative-board-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/alpha-player-quarterbacking-cooperative-board-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "b51c8b8517a6739e",
    "published_at": "2026-12-26T17:32:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alpha Player Quarterbacking in Cooperative Board Games: Private Information, Turn Ownership, and Discussion Design"
   },
   "alpha-tocopherol-protecting-seed-oils-from-rancid-flavours-during-warm-storage": {
@@ -34539,15 +34536,12 @@
   },
   "bem-grande-bem-que-avisei-intensifier-stance-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bem-grande-bem-que-avisei-intensifier-stance-brazilian-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/bem-grande-bem-que-avisei-intensifier-stance-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/bem-grande-bem-que-avisei-intensifier-stance-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "5de75dbd8aa9f3a9",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bem grande, bem que eu avisei: degree, precision, and stance in Brazilian Portuguese bem"
   },
   "bem-nasal-diphthong-song-lyrics": {
@@ -80336,15 +80330,12 @@
   },
   "creaky-voice-phrase-final-boundary-english-phonation-perception": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/creaky-voice-phrase-final-boundary-english-phonation-perception/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/creaky-voice-phrase-final-boundary-english-phonation-perception/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/creaky-voice-phrase-final-boundary-english-phonation-perception/"
-   ],
+   "errors": [],
    "fingerprint": "2745e972d690973f",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The rough ending: creaky voice, phrase position and boundary perception in English"
   },
   "cream-of-tartar-stabilising-egg-white-foam-in-a-meringue-bowl": {
@@ -81877,15 +81868,12 @@
   },
   "cu-ssz-13-hydrothermal-aging-dealumination-copper-agglomeration-ammonia-scr": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cu-ssz-13-hydrothermal-aging-dealumination-copper-agglomeration-ammonia-scr/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cu-ssz-13-hydrothermal-aging-dealumination-copper-agglomeration-ammonia-scr/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cu-ssz-13-hydrothermal-aging-dealumination-copper-agglomeration-ammonia-scr/"
-   ],
+   "errors": [],
    "fingerprint": "99dfde551802bb65",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cu-SSZ-13 hydrothermal aging: dealumination, copper agglomeration and ammonia SCR durability"
   },
   "cuban-hutia-island-scrub-herbivory-family-groups-and-hunting-pressure": {
@@ -85951,15 +85939,12 @@
   },
   "dead-pet-clone-surrogate-donor-hidden-cost-contract-promise-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/dead-pet-clone-surrogate-donor-hidden-cost-contract-promise-audit-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/dead-pet-clone-surrogate-donor-hidden-cost-contract-promise-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/dead-pet-clone-surrogate-donor-hidden-cost-contract-promise-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "ccd916738a606b15",
    "published_at": "2026-12-26T17:29:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Apartment-Priced Clone: Dead Pets, Hidden Surrogates and the Contract Promise"
   },
   "dead-pet-cloning-apartment-price-fifty-four-tokens-claim-game": {
@@ -99703,15 +99688,12 @@
   },
   "ekg-sequence-prime-delay-census-two-hundred-thousand": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ekg-sequence-prime-delay-census-two-hundred-thousand/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/ekg-sequence-prime-delay-census-two-hundred-thousand/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/ekg-sequence-prime-delay-census-two-hundred-thousand/"
-   ],
+   "errors": [],
    "fingerprint": "ae02f00acf3cb2a9",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Prime delay in the EKG sequence: exact census of 200,000 greedy coprime-avoiding terms"
   },
   "el-deafo-graphic-memoir-deafness-superpower": {
@@ -111236,15 +111218,12 @@
   },
   "fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit/"
-   ],
+   "errors": [],
    "fingerprint": "478cdcc88013f883",
    "published_at": "2026-12-26T17:36:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Black Cloth, White Cloth, One Infrared Reading: A Fabric Lamp-Heating Emissivity Audit"
   },
   "fabricio-corsaletti-leblon-king-kong-everyday-poetry": {
@@ -115516,15 +115495,12 @@
   },
   "fiberglass-roof-water-tank-ultraviolet-chalking-resin-erosion-strength-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fiberglass-roof-water-tank-ultraviolet-chalking-resin-erosion-strength-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/fiberglass-roof-water-tank-ultraviolet-chalking-resin-erosion-strength-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/fiberglass-roof-water-tank-ultraviolet-chalking-resin-erosion-strength-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "d8f1abb6b2bb89c4",
    "published_at": "2026-12-26T17:36:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "White but Not Necessarily Weak: Ultraviolet Chalking, Gelcoat Erosion and Strength Reserve in a Fiberglass Roof Water Tank"
   },
   "fibonacci-heaps-decrease-key-operations-in-road-network-shortest-path-searches": {
@@ -180229,15 +180205,12 @@
   },
   "memory-cafe-singing-familiar-song-dementia-belonging-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/memory-cafe-singing-familiar-song-dementia-belonging-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/memory-cafe-singing-familiar-song-dementia-belonging-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/memory-cafe-singing-familiar-song-dementia-belonging-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "6c21b2051e3eccf1",
    "published_at": "2026-12-26T17:31:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Held by the chorus: familiar song, dementia and belonging in the memory cafe"
   },
   "memory-cgroup-reclaim-stalls-in-a-containerised-gradebook-service": {
@@ -186589,15 +186562,12 @@
   },
   "moral-encroachment-belief-stakes-wronging-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/moral-encroachment-belief-stakes-wronging-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-encroachment-belief-stakes-wronging-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-encroachment-belief-stakes-wronging-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "a5cac261ac2ed437",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Believing too quickly: moral encroachment, stakes and wronging by belief"
   },
   "moral-licensing-good-deeds-later-indulgence": {
@@ -186719,15 +186689,12 @@
   },
   "moral-testimony-understanding-deference-autonomy-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/moral-testimony-understanding-deference-autonomy-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-testimony-understanding-deference-autonomy-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/moral-testimony-understanding-deference-autonomy-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "7efc8d72ff2a3155",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Trusting another conscience: moral testimony, understanding and autonomy"
   },
   "moral-uncertainty-hedging-theories-fanaticism-threshold-philosophy": {
@@ -195596,15 +195563,12 @@
   },
   "nonidentity-problem-future-people-harm-without-victim-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/nonidentity-problem-future-people-harm-without-victim-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/nonidentity-problem-future-people-harm-without-victim-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/nonidentity-problem-future-people-harm-without-victim-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "5ccc999c7c591b64",
    "published_at": "2026-12-26T17:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Harm without a victim: the nonidentity problem and future people"
   },
   "nonlinear-microscopy-biological-imaging": {
@@ -199538,15 +199502,12 @@
   },
   "one-more-video-phone-in-bed-sleep-displacement-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/one-more-video-phone-in-bed-sleep-displacement-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/one-more-video-phone-in-bed-sleep-displacement-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/one-more-video-phone-in-bed-sleep-displacement-audit-game/"
-   ],
+   "errors": [],
    "fingerprint": "a97a477727048118",
    "published_at": "2026-12-26T17:36:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One More Video in Bed: Continuation Chance, Sleep Displacement and a Stopping Audit Game"
   },
   "one-price-many-wallets-regional-pricing-currency-crises-access-games": {
@@ -205663,15 +205624,12 @@
   },
   "parcel-locker-spacing-walking-catchment-car-collection-emissions-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/parcel-locker-spacing-walking-catchment-car-collection-emissions-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/parcel-locker-spacing-walking-catchment-car-collection-emissions-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/parcel-locker-spacing-walking-catchment-car-collection-emissions-geography/"
-   ],
+   "errors": [],
    "fingerprint": "c583497ffa43f82d",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How close must parcel lockers be before walking collection beats the delivery van?"
   },
   "parcel-locker-technicians-clearing-jammed-doors-in-apartment-lobbies": {
@@ -209780,15 +209738,12 @@
   },
   "permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography/"
-   ],
+   "errors": [],
    "fingerprint": "8840a76ee582b7c0",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How often must permeable pavement be cleaned before clogging defeats the storm?"
   },
   "permeable-paving-front-gardens-and-the-runoff-from-driveways-replacing-lawns": {
@@ -212907,15 +212862,12 @@
   },
   "phylloxera-grafting-american-rootstock-french-vineyards-1863-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/phylloxera-grafting-american-rootstock-french-vineyards-1863-1900/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/phylloxera-grafting-american-rootstock-french-vineyards-1863-1900/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/phylloxera-grafting-american-rootstock-french-vineyards-1863-1900/"
-   ],
+   "errors": [],
    "fingerprint": "1fa28931afb0de9a",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grafting against phylloxera: American rootstocks and the remaking of French vineyards, 1863-1900"
   },
   "phylogenetic-diversity-evolutionary-history-conservation-metric": {
@@ -222719,15 +222671,12 @@
   },
   "prison-visiting-hall-table-allocation-kinship-surveillance-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/prison-visiting-hall-table-allocation-kinship-surveillance-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/prison-visiting-hall-table-allocation-kinship-surveillance-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/prison-visiting-hall-table-allocation-kinship-surveillance-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "65dd48f45a49c296",
    "published_at": "2026-12-26T17:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borrowed tables: allocation, surveillance and kinship in the prison visiting hall"
   },
   "prison-visitors-queueing-for-security-checks-on-a-visiting-morning": {
@@ -229793,15 +229742,12 @@
   },
   "rain-sulfate-sulfur-isotope-source-apportionment-volcano-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/rain-sulfate-sulfur-isotope-source-apportionment-volcano-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/rain-sulfate-sulfur-isotope-source-apportionment-volcano-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/rain-sulfate-sulfur-isotope-source-apportionment-volcano-audit/"
-   ],
+   "errors": [],
    "fingerprint": "2ea64a15c71fc49e",
    "published_at": "2026-12-26T17:29:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whose Sulfur Fell in the Rain? Auditing Volcanic Source Claims with Sulfur Isotopes"
   },
   "rainbow-arc-sun-behind-observer-raindrop-refraction": {
@@ -247011,15 +246957,12 @@
   },
   "scalar-implicature-some-not-all-alternatives-english-pragmatic-inference": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/scalar-implicature-some-not-all-alternatives-english-pragmatic-inference/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/scalar-implicature-some-not-all-alternatives-english-pragmatic-inference/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/scalar-implicature-some-not-all-alternatives-english-pragmatic-inference/"
-   ],
+   "errors": [],
    "fingerprint": "92a3de15f840d4b6",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Some but not all: scalar implicature, alternatives and context in English pragmatic inference"
   },
   "scale-satire-and-unreliable-travel-in-gulliver-travels-by-jonathan-swift": {
@@ -260540,15 +260483,12 @@
   },
   "sluicing-wh-remnant-antecedent-recoverability-english-ellipsis": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sluicing-wh-remnant-antecedent-recoverability-english-ellipsis/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sluicing-wh-remnant-antecedent-recoverability-english-ellipsis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sluicing-wh-remnant-antecedent-recoverability-english-ellipsis/"
-   ],
+   "errors": [],
    "fingerprint": "208946b8ba23cac9",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "I do not know who: sluicing, wh-remnants and antecedent recovery in English ellipsis"
   },
   "slurs-and-expressive-content-in-reclaimed-in-group-use": {
@@ -260800,15 +260740,12 @@
   },
   "smallpox-eradication-surveillance-containment-who-1967-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/smallpox-eradication-surveillance-containment-who-1967-1980/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/smallpox-eradication-surveillance-containment-who-1967-1980/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/smallpox-eradication-surveillance-containment-who-1967-1980/"
-   ],
+   "errors": [],
    "fingerprint": "dcb4e026dc235340",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Surveillance and containment: how the World Health Organization eradicated smallpox, 1967-1980"
   },
   "smalltooth-sawfish-rostrum-hunting-estuary-nurseries-and-recovery": {
@@ -268186,15 +268123,12 @@
   },
   "stack-sortable-permutations-statistic-census-length-nine": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/stack-sortable-permutations-statistic-census-length-nine/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/stack-sortable-permutations-statistic-census-length-nine/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/stack-sortable-permutations-statistic-census-length-nine/"
-   ],
+   "errors": [],
    "fingerprint": "5c53151c7b608988",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stack-sortable permutations to length nine: exact census of descents, excedances and inversions"
   },
   "stacking-a-log-pile-in-a-shady-corner-for-beetles": {
@@ -283622,15 +283556,12 @@
   },
   "thermionic-emission-richardson-dushman-work-function-temperature-current-density": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermionic-emission-richardson-dushman-work-function-temperature-current-density/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermionic-emission-richardson-dushman-work-function-temperature-current-density/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermionic-emission-richardson-dushman-work-function-temperature-current-density/"
-   ],
+   "errors": [],
    "fingerprint": "eb03904686d23b6e",
    "published_at": "2026-12-26T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electrons boiled from a hot surface: thermionic emission, work function and temperature"
   },
   "thermite-reaction-between-iron-oxide-and-aluminium-powder-toward-molten-iron": {
@@ -293518,15 +293449,12 @@
   },
   "unfinished-key-deferred-verification-casaubon-middlemarch-eliot": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/unfinished-key-deferred-verification-casaubon-middlemarch-eliot/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/unfinished-key-deferred-verification-casaubon-middlemarch-eliot/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/unfinished-key-deferred-verification-casaubon-middlemarch-eliot/"
-   ],
+   "errors": [],
    "fingerprint": "3b52ddfea732b312",
    "published_at": "2026-12-26T17:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The unfinished Key: deferred verification, custodial labour and Casaubon in George Eliot Middlemarch"
   },
   "uniao-industria-macadam-road-petropolis-juiz-de-fora-1856-1879": {
@@ -298875,15 +298803,12 @@
   },
   "voice-robot-accent-repeat-burden-human-escalation-queue-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/voice-robot-accent-repeat-burden-human-escalation-queue-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:43:24Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/voice-robot-accent-repeat-burden-human-escalation-queue-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/voice-robot-accent-repeat-burden-human-escalation-queue-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b965c05fa5ec203a",
    "published_at": "2026-12-26T17:29:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Please Repeat: A Repeat-Burden Audit of Voice Robots That Mishear Regional Accents"
   },
   "voiced-protagonists-and-authored-identity-performance-accent-and-fixed-personality": {

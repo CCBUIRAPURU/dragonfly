@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 15:30:05 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 15:43:24 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24145
+- catalogo_total: 24148
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 15:30:05 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23383
+- restantes: 23361
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23383
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23361
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography
-- titulo: Thirty metres above the frost: cold-air drainage, thermal belts and orchard siting
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/cold-air-drainage-frost-hollow-orchard-elevation-inversion-geography/
-- erro: nenhum
-
-### PASS reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography
-- titulo: The delta is coming for the intake: reservoir sedimentation, trap efficiency and time to encroachment
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/reservoir-delta-progradation-sediment-trap-efficiency-intake-distance-geography/
-- erro: nenhum
-
-### PASS bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction
-- titulo: A Nucleus Inside a Plastid: Nucleomorph Retention in Bigelowiella natans
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bigelowiella-natans-chlorarachniophyte-nucleomorph-secondary-endosymbiosis-genome-reduction/
-- erro: nenhum
-
-### PASS mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium
-- titulo: Bacteria as Oars: Symbiotic Locomotion in Mixotricha paradoxa
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/mixotricha-paradoxa-termite-gut-spirochete-symbiotic-locomotion-consortium/
-- erro: nenhum
-
-### PASS university-graduation-ceremony-name-reading-family-recognition-sociology
-- titulo: Called by Name: Family Recognition and Institutional Farewell in the University Graduation Ceremony
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/university-graduation-ceremony-name-reading-family-recognition-sociology/
-- erro: nenhum
-
-### PASS embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne
-- titulo: The letter she embroidered: how Hester Prynne rewrites a punishment into a sign in Hawthorne
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne/
-- erro: nenhum
-
-### PASS community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity
-- titulo: A measured dose in the tap: community water fluoridation, concentration monitoring, caries and fluorosis
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-water-fluoridation-concentration-monitoring-caries-fluorosis-equity/
-- erro: nenhum
-
-### PASS speed-humps-residential-streets-child-pedestrian-injury-traffic-calming
-- titulo: A bump that slows the street: speed humps, residential traffic calming and child pedestrian injury
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/speed-humps-residential-streets-child-pedestrian-injury-traffic-calming/
-- erro: nenhum
-
-### PASS ducci-binary-tuples-attractors-periods-basins-census-sixteen
-- titulo: Collapse or cycle: an exact census of binary Ducci attractors, periods and basins
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-binary-tuples-attractors-periods-basins-census-sixteen/
-- erro: nenhum
-
-### PASS gilbreath-triangle-prime-differences-erosion-settling-rows-census
-- titulo: Erosion in the Gilbreath triangle: settling rows and distributions for prime windows
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/gilbreath-triangle-prime-differences-erosion-settling-rows-census/
-- erro: nenhum
-
-### PASS stanley-sequence-s01-greedy-ternary-gaps-counting-census
-- titulo: Greedy choice writes in base three: a census of the Stanley sequence S(0,1)
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stanley-sequence-s01-greedy-ternary-gaps-counting-census/
-- erro: nenhum
-
-### PASS food-date-labels-quality-safety-confusion-household-waste
-- titulo: A date is not a verdict: food date labels, quality, safety and household waste
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-date-labels-quality-safety-confusion-household-waste/
-- erro: nenhum
-
-### PASS life-jackets-fit-fastening-wearing-drowning-prevention-boats
-- titulo: Buoyancy only counts when worn: life jackets, fit, fastening and drowning prevention on boats
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/life-jackets-fit-fastening-wearing-drowning-prevention-boats/
-- erro: nenhum
-
-### PASS harshad-numbers-census-ten-million-runs-gaps-density
-- titulo: 806095 Harshad numbers to ten million: density, runs and the largest gap
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/harshad-numbers-census-ten-million-runs-gaps-density/
-- erro: nenhum
-
-### PASS wythoff-pairs-million-beatty-partition-gaps-mex
-- titulo: One million Wythoff pairs: Beatty partition, gap frequencies and mex agreement
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/wythoff-pairs-million-beatty-partition-gaps-mex/
-- erro: nenhum
-
-### PASS este-esse-isso-demonstrative-reference-writing-portuguese
-- titulo: Este, esse, isso: demonstrative reference in Portuguese writing
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/este-esse-isso-demonstrative-reference-writing-portuguese/
-- erro: nenhum
-
-### PASS pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese
-- titulo: Pegou e saiu: pseudo-coordination and sudden onset in Portuguese
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/pegou-e-saiu-pegar-pseudo-coordination-narrative-portuguese/
-- erro: nenhum
-
-### PASS conceptual-pacts-partner-specific-reference-english-dialogue-alignment
-- titulo: The bent thing again: conceptual pacts and partner-specific reference in English dialogue
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/conceptual-pacts-partner-specific-reference-english-dialogue-alignment/
-- erro: nenhum
-
-### PASS sound-symbolism-vowel-size-shape-english-nonce-word-matching
-- titulo: Bouba is round and kiki is spiky: sound symbolism in English nonce-word matching
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sound-symbolism-vowel-size-shape-english-nonce-word-matching/
-- erro: nenhum
-
-### PASS manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability
-- titulo: Manganese oxide formaldehyde mineralisation: humidity, formate and durability
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxide-formaldehyde-mineralisation-humidity-formate-durability/
-- erro: nenhum
-
-### PASS krakatoa-eruption-telegraph-tsunami-global-observation-1883
-- titulo: Krakatoa in 1883: eruption, tsunami, telegraph news and the making of global observation
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/krakatoa-eruption-telegraph-tsunami-global-observation-1883/
-- erro: nenhum
-
-### PASS pompeii-excavation-fiorelli-plaster-casts-urban-history-1863
-- titulo: Pompeii after Fiorelli: excavation, plaster casts and the recovery of a Roman city
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pompeii-excavation-fiorelli-plaster-casts-urban-history-1863/
-- erro: nenhum
-
-### PASS salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development
-- titulo: A Colony Switched On by Bacteria: Rosette Development in the Choanoflagellate Salpingoeca rosetta
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/salpingoeca-rosetta-choanoflagellate-rosette-colony-bacterial-signal-development/
-- erro: nenhum
-
-### PASS tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork
-- titulo: A Bacterium Inside a Bacterium Inside an Insect: The Nested Tremblaya-Moranella Symbiosis of Mealybugs
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/tremblaya-princeps-moranella-endobia-nested-symbiosis-mealybug-genome-patchwork/
-- erro: nenhum
-
-### PASS lying-to-protect-victim-sincerity-duty-beneficence-philosophy
-- titulo: The murderer at the door: lying, sincerity and forfeited entitlement
+### PASS nonidentity-problem-future-people-harm-without-victim-philosophy
+- titulo: Harm without a victim: the nonidentity problem and future people
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lying-to-protect-victim-sincerity-duty-beneficence-philosophy/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nonidentity-problem-future-people-harm-without-victim-philosophy/
+- erro: nenhum
+
+### PASS fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit
+- titulo: Black Cloth, White Cloth, One Infrared Reading: A Fabric Lamp-Heating Emissivity Audit
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/fabric-lamp-heating-infrared-thermometer-emissivity-colour-audit/
+- erro: nenhum
+
+### PASS fiberglass-roof-water-tank-ultraviolet-chalking-resin-erosion-strength-audit-chemistry
+- titulo: White but Not Necessarily Weak: Ultraviolet Chalking, Gelcoat Erosion and Strength Reserve in a Fiberglass Roof Water Tank
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/fiberglass-roof-water-tank-ultraviolet-chalking-resin-erosion-strength-audit-chemistry/
+- erro: nenhum
+
+### PASS one-more-video-phone-in-bed-sleep-displacement-audit-game
+- titulo: One More Video in Bed: Continuation Chance, Sleep Displacement and a Stopping Audit Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/one-more-video-phone-in-bed-sleep-displacement-audit-game/
+- erro: nenhum
+
+### PASS unfinished-key-deferred-verification-casaubon-middlemarch-eliot
+- titulo: The unfinished Key: deferred verification, custodial labour and Casaubon in George Eliot Middlemarch
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/unfinished-key-deferred-verification-casaubon-middlemarch-eliot/
+- erro: nenhum
+
+### PASS alpha-player-quarterbacking-cooperative-board-game-design
+- titulo: Alpha Player Quarterbacking in Cooperative Board Games: Private Information, Turn Ownership, and Discussion Design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/alpha-player-quarterbacking-cooperative-board-game-design/
+- erro: nenhum
+
+### PASS memory-cafe-singing-familiar-song-dementia-belonging-sociology
+- titulo: Held by the chorus: familiar song, dementia and belonging in the memory cafe
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/memory-cafe-singing-familiar-song-dementia-belonging-sociology/
+- erro: nenhum
+
+### PASS prison-visiting-hall-table-allocation-kinship-surveillance-sociology
+- titulo: Borrowed tables: allocation, surveillance and kinship in the prison visiting hall
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/prison-visiting-hall-table-allocation-kinship-surveillance-sociology/
+- erro: nenhum
+
+### PASS rain-sulfate-sulfur-isotope-source-apportionment-volcano-audit
+- titulo: Whose Sulfur Fell in the Rain? Auditing Volcanic Source Claims with Sulfur Isotopes
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/rain-sulfate-sulfur-isotope-source-apportionment-volcano-audit/
+- erro: nenhum
+
+### PASS dead-pet-clone-surrogate-donor-hidden-cost-contract-promise-audit-philosophy
+- titulo: The Apartment-Priced Clone: Dead Pets, Hidden Surrogates and the Contract Promise
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/dead-pet-clone-surrogate-donor-hidden-cost-contract-promise-audit-philosophy/
+- erro: nenhum
+
+### PASS voice-robot-accent-repeat-burden-human-escalation-queue-audit
+- titulo: Please Repeat: A Repeat-Burden Audit of Voice Robots That Mishear Regional Accents
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/voice-robot-accent-repeat-burden-human-escalation-queue-audit/
+- erro: nenhum
+
+### PASS ekg-sequence-prime-delay-census-two-hundred-thousand
+- titulo: Prime delay in the EKG sequence: exact census of 200,000 greedy coprime-avoiding terms
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ekg-sequence-prime-delay-census-two-hundred-thousand/
+- erro: nenhum
+
+### PASS stack-sortable-permutations-statistic-census-length-nine
+- titulo: Stack-sortable permutations to length nine: exact census of descents, excedances and inversions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/stack-sortable-permutations-statistic-census-length-nine/
+- erro: nenhum
+
+### PASS bem-grande-bem-que-avisei-intensifier-stance-brazilian-portuguese
+- titulo: Bem grande, bem que eu avisei: degree, precision, and stance in Brazilian Portuguese bem
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bem-grande-bem-que-avisei-intensifier-stance-brazilian-portuguese/
+- erro: nenhum
+
+### PASS creaky-voice-phrase-final-boundary-english-phonation-perception
+- titulo: The rough ending: creaky voice, phrase position and boundary perception in English
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/creaky-voice-phrase-final-boundary-english-phonation-perception/
+- erro: nenhum
+
+### PASS scalar-implicature-some-not-all-alternatives-english-pragmatic-inference
+- titulo: Some but not all: scalar implicature, alternatives and context in English pragmatic inference
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/scalar-implicature-some-not-all-alternatives-english-pragmatic-inference/
+- erro: nenhum
+
+### PASS sluicing-wh-remnant-antecedent-recoverability-english-ellipsis
+- titulo: I do not know who: sluicing, wh-remnants and antecedent recovery in English ellipsis
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/sluicing-wh-remnant-antecedent-recoverability-english-ellipsis/
+- erro: nenhum
+
+### PASS cu-ssz-13-hydrothermal-aging-dealumination-copper-agglomeration-ammonia-scr
+- titulo: Cu-SSZ-13 hydrothermal aging: dealumination, copper agglomeration and ammonia SCR durability
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cu-ssz-13-hydrothermal-aging-dealumination-copper-agglomeration-ammonia-scr/
+- erro: nenhum
+
+### PASS thermionic-emission-richardson-dushman-work-function-temperature-current-density
+- titulo: Electrons boiled from a hot surface: thermionic emission, work function and temperature
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/thermionic-emission-richardson-dushman-work-function-temperature-current-density/
+- erro: nenhum
+
+### PASS phylloxera-grafting-american-rootstock-french-vineyards-1863-1900
+- titulo: Grafting against phylloxera: American rootstocks and the remaking of French vineyards, 1863-1900
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/phylloxera-grafting-american-rootstock-french-vineyards-1863-1900/
+- erro: nenhum
+
+### PASS smallpox-eradication-surveillance-containment-who-1967-1980
+- titulo: Surveillance and containment: how the World Health Organization eradicated smallpox, 1967-1980
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/smallpox-eradication-surveillance-containment-who-1967-1980/
+- erro: nenhum
+
+### PASS parcel-locker-spacing-walking-catchment-car-collection-emissions-geography
+- titulo: How close must parcel lockers be before walking collection beats the delivery van?
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/parcel-locker-spacing-walking-catchment-car-collection-emissions-geography/
+- erro: nenhum
+
+### PASS permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography
+- titulo: How often must permeable pavement be cleaned before clogging defeats the storm?
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/permeable-pavement-cleaning-interval-clogging-infiltration-threshold-geography/
+- erro: nenhum
+
+### PASS moral-encroachment-belief-stakes-wronging-philosophy
+- titulo: Believing too quickly: moral encroachment, stakes and wronging by belief
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/moral-encroachment-belief-stakes-wronging-philosophy/
+- erro: nenhum
+
+### PASS moral-testimony-understanding-deference-autonomy-philosophy
+- titulo: Trusting another conscience: moral testimony, understanding and autonomy
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/moral-testimony-understanding-deference-autonomy-philosophy/
 - erro: nenhum

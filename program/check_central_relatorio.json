@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 13:25:30 -03",
+  "gerado_em": "2026-12-27 13:36:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24056,
+    "catalogo_total": 24066,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,124 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23669
+    "restantes": 23654
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23669",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23654",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "pedestrian-signal-clearance-crossing-width-walking-speed-geography",
-      "title": "Pedestrian Signal Clearance, Crossing Width and Walking Speed",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pedestrian-signal-clearance-crossing-width-walking-speed-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "floating-solar-coverage-reservoir-evaporation-cooling-geography",
-      "title": "Floating Solar Coverage, Reservoir Evaporation and Surface Cooling",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/floating-solar-coverage-reservoir-evaporation-cooling-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "broken-unicorn-horn-glass-menagerie-laura-wingfield-williams",
-      "title": "A horn broken, a horse made ordinary: the glass unicorn and Laura Wingfield in The Glass Menagerie",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/broken-unicorn-horn-glass-menagerie-laura-wingfield-williams/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dead-rats-stairwells-oran-plague-camus-denial",
-      "title": "Rats on the stairs: dead animals, denial and the slow naming of plague in Oran",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/dead-rats-stairwells-oran-plague-camus-denial/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "transition-edge-sensor-microcalorimeter-energy-resolution-thermal-conductance-feedback",
-      "title": "Transition-Edge Sensor Microcalorimeters: Energy Resolution, Thermal Conductance and Feedback",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/transition-edge-sensor-microcalorimeter-energy-resolution-thermal-conductance-feedback/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wittgenstein-rule-following-quus-practice-correction-philosophy",
-      "title": "Following a Rule After Quus: Practice, Correction and Correct Continuation",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/wittgenstein-rule-following-quus-practice-correction-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sunscreen-spf-scale-transmitted-ultraviolet-marginal-gain-census",
-      "title": "The Sunscreen SPF Scale: Transmitted Ultraviolet and Marginal Gain Census",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sunscreen-spf-scale-transmitted-ultraviolet-marginal-gain-census/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "odontodactylus-scyllarus-mantis-shrimp-polychromatic-scanning-colour-classification",
-      "title": "Odontodactylus scyllarus Polychromatic Scanning: Twelve Channels for Colour Classification",
+      "slug": "loxodonta-africana-tp53-retrogene-expansion-apoptosis-threshold-cancer-resistance",
+      "title": "African Elephant TP53 Retrogene Expansion and the Apoptosis Threshold in Cancer Resistance",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/odontodactylus-scyllarus-mantis-shrimp-polychromatic-scanning-colour-classification/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/loxodonta-africana-tp53-retrogene-expansion-apoptosis-threshold-cancer-resistance/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +38,40 @@
       "erros": []
     },
     {
-      "slug": "euclid-game-golden-ratio-losing-pairs-optimal-length-census",
-      "title": "The Euclid Game and the Golden Ratio: Losing Pairs, Grundy Values and Optimal Lengths",
+      "slug": "normal-magic-squares-order-four-pandiagonal-associative-determinant-census",
+      "title": "Normal Magic Squares of Order Four: Pandiagonal, Associative and Determinant Census of All 7,040 Squares",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/normal-magic-squares-order-four-pandiagonal-associative-determinant-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apollonian-circle-packing-curvature-residues-ten-generations-census",
+      "title": "Apollonian Circle Packing Curvatures, Residue Classes and Growth Across Ten Generations",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/apollonian-circle-packing-curvature-residues-ten-generations-census/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chomp-poisoned-chocolate-rectangle-winning-bites-uniqueness-census",
+      "title": "Chomp on a Poisoned Chocolate Rectangle: Winning Opening Bites, Uniqueness and Losing Profiles to Ten by Ten",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/euclid-game-golden-ratio-losing-pairs-optimal-length-census/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/chomp-poisoned-chocolate-rectangle-winning-bites-uniqueness-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "aqui-ai-ali-la-ca-spatial-deixis-person-orientation-brazilian-portuguese",
-      "title": "Here, There by You, and Over There: Person-Oriented Spatial Deixis in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/aqui-ai-ali-la-ca-spatial-deixis-person-orientation-brazilian-portuguese/",
+      "slug": "mastermind-opening-guess-feedback-partition-entropy-worst-case-census",
+      "title": "Mastermind Opening Guesses: Feedback Partitions, Entropy, Expected Remainder and the Worst-Case Champion",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/mastermind-opening-guess-feedback-partition-entropy-worst-case-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "fazer-causative-infinitive-causee-subjecthood-brazilian-portuguese",
-      "title": "Making Someone Act in Brazilian Portuguese: Fazer, the Causee, and the Inflected Infinitive",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fazer-causative-infinitive-causee-subjecthood-brazilian-portuguese/",
+      "slug": "node-kayles-path-grundy-period-thirty-four-winning-moves-census",
+      "title": "Node Kayles on a Path: Grundy Values, Period Thirty-Four and Winning Opening Moves to Length Two Thousand",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/node-kayles-path-grundy-period-thirty-four-winning-moves-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -188,130 +113,10 @@
       "erros": []
     },
     {
-      "slug": "algorithmic-warehouse-shift-allocation-temporal-risk-care-sociology",
-      "title": "The Roster in the Kitchen: Algorithmic Shift Allocation and Temporal Risk in Warehouses",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/algorithmic-warehouse-shift-allocation-temporal-risk-care-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "flood-buyout-offers-attachment-fairness-neighbourhood-departure-sociology",
-      "title": "The Letter After the Flood: Buyout Offers, Fairness and Neighbourhood Departure",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/flood-buyout-offers-attachment-fairness-neighbourhood-departure-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "social-prescribing-link-worker-threshold-trust-belonging-sociology",
-      "title": "Beyond Signposting: Link Workers, Threshold Work and Belonging in Social Prescribing",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/social-prescribing-link-worker-threshold-trust-belonging-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volcanic-ash-roof-load-rainfall-retention-pitch-span-geography",
-      "title": "Rainfall Retention, Roof Pitch and Span in Volcanic Ash Collapse Risk",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/volcanic-ash-roof-load-rainfall-retention-pitch-span-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lithium-brine-pond-evaporation-salar-drawdown-wetland-geography",
-      "title": "Evaporation Ponds, Wellfield Geometry and Wetland Drawdown in Lithium Salares",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/lithium-brine-pond-evaporation-salar-drawdown-wetland-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hypercorrection-between-you-and-i-pronoun-case-english-prestige-monitoring",
-      "title": "Between You and I: Prestige Monitoring and Pronoun Case Hypercorrection in English Coordination",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hypercorrection-between-you-and-i-pronoun-case-english-prestige-monitoring/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "because-noun-construction-causal-compression-register-english-internet-discourse",
-      "title": "Because Science: Causal Compression, Recoverability and Register in the English Because Noun Construction",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/because-noun-construction-causal-compression-register-english-internet-discourse/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "english-noun-noun-compound-stress-semantic-relation-ambiguity-interpretation",
-      "title": "Left Stress and Hidden Relations: Stress Placement and Relational Ambiguity in English Noun Noun Compounds",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-noun-noun-compound-stress-semantic-relation-ambiguity-interpretation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "beaufort-wind-force-scale-band-widths-pressure-formula-census",
-      "title": "The Beaufort Wind Force Scale: Band Widths, Pressure Growth and Formula Census",
+      "slug": "check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census",
+      "title": "Check Digits in Everyday Codes: Error Detection in GTIN, ISBN, ISSN and Luhn Systems",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/beaufort-wind-force-scale-band-widths-pressure-formula-census/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "abo-rh-blood-group-inheritance-possible-impossible-children-census",
-      "title": "ABO and Rh Blood Group Inheritance: A Census of Possible and Impossible Children",
+      "slug": "gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth",
+      "title": "The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/abo-rh-blood-group-inheritance-possible-impossible-children-census/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "superconducting-nanowire-single-photon-detector-jitter-dark-count-efficiency",
-      "title": "Superconducting Nanowire Single-Photon Detectors: Timing Jitter, Dark Counts and Efficiency",
+      "slug": "hohmann-transfer-delta-v-radius-ratio-transfer-time-normalised-ledger",
+      "title": "Hohmann Transfer Delta-V, Radius Ratio and Transfer Time: A Normalised Ledger from Geostationary Orbit to Mars",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/superconducting-nanowire-single-photon-detector-jitter-dark-count-efficiency/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hohmann-transfer-delta-v-radius-ratio-transfer-time-normalised-ledger/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "layered-robes-colour-screens-mediated-seeing-genji-murasaki",
-      "title": "Colour through cloth: layered robes, screens and mediated seeing in The Tale of Genji",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/layered-robes-colour-screens-mediated-seeing-genji-murasaki/",
+      "slug": "tokugawa-sankin-kotai-alternate-attendance-daimyo-edo-control",
+      "title": "Hostages on the Highway: Sankin-Kotai, Daimyo Processions and Tokugawa Control of Japan",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tokugawa-sankin-kotai-alternate-attendance-daimyo-edo-control/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "trichlorosilane-siemens-polysilicon-conversion-recycle-chlorine-energy-ledger",
-      "title": "Trichlorosilane Conversion, Recycle Circulation and Chlorine Closure in Siemens Polysilicon",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/trichlorosilane-siemens-polysilicon-conversion-recycle-chlorine-energy-ledger/",
+      "slug": "supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography",
+      "title": "When a Supraglacial Lake Can Split the Ice: Lake Volume, Crack Storage and Ice Thickness",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/supraglacial-lake-volume-hydrofracture-crack-storage-ice-thickness-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +188,205 @@
       "erros": []
     },
     {
-      "slug": "hydra-vulgaris-wnt-head-organizer-stem-cell-turnover-negligible-senescence",
-      "title": "Hydra vulgaris Wnt Head Organizer, Stem-Cell Turnover and Negligible Senescence",
+      "slug": "street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography",
+      "title": "How Street Canyon Aspect Ratio Governs Ventilation, Pollutant Residence and Sky View",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/street-canyon-aspect-ratio-ventilation-pollutant-residence-sky-view-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography",
+      "title": "The Summit Trap: Elevational Shift, Area Shrinkage and Climate Velocity on Mountains",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-summit-trap-elevational-shift-area-shrinkage-climate-velocity-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly",
+      "title": "Glue That Oscillates, Then Hardens: Velvet Worm Slime Jet Oscillation and Nanoglobule Fibre Assembly in Euperipatoides rowelli",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/hydra-vulgaris-wnt-head-organizer-stem-cell-turnover-negligible-senescence/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/euperipatoides-rowelli-velvet-worm-slime-jet-oscillation-nanoglobule-fibre-assembly/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "estou-a-fazer-estou-fazendo-progressive-periphrasis-european-brazilian-portuguese",
+      "title": "Estou a fazer or estou fazendo: The Progressive Periphrasis in European and Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/estou-a-fazer-estou-fazendo-progressive-periphrasis-european-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "camisas-rosa-olhos-castanhos-color-adjective-agreement-portuguese",
+      "title": "Camisas rosa or camisas rosas: Colour Adjective Agreement and Invariability in Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/camisas-rosa-olhos-castanhos-color-adjective-agreement-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dei-lhe-o-livro-dative-clitic-lhes-para-ele-brazilian-portuguese",
+      "title": "Dei-lhe o livro or dei o livro para ele: The Dative Clitic lhe in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dei-lhe-o-livro-dative-clitic-lhes-para-ele-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "algorithmic-tenant-screening-score-opacity-contestability-housing-sociology",
+      "title": "Algorithmic Tenant Screening, Score Opacity and Contestability in Private Renting",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/algorithmic-tenant-screening-score-opacity-contestability-housing-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "prepaid-smart-meter-self-disconnection-energy-poverty-household-sociology",
+      "title": "Prepaid Smart Meters, Self-Disconnection and Metered Responsibility in Energy Poverty",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/prepaid-smart-meter-self-disconnection-energy-poverty-household-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "school-locked-phone-pouch-attention-trust-safeguarding-sociology",
+      "title": "Locked Phone Pouches in Schools: Attention, Trust and Proportionate Disconnection",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-locked-phone-pouch-attention-trust-safeguarding-sociology/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty",
+      "title": "Rudin-Shapiro Signs, Exact Block Sums and Vanishing Autocorrelation in a Million-Term Census",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/rudin-shapiro-signs-block-sums-autocorrelation-census-two-power-twenty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cedilla-c-spelling-decision-before-a-o-u-portuguese",
+      "title": "The Cedilla in Portuguese Spelling: Why ç Appears Only before a, o and u",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cedilla-c-spelling-decision-before-a-o-u-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese",
+      "title": "Segunda-feira to Sexta-feira: Ordinal Weekday Names and the Portuguese Calendar Week",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/segunda-feira-weekday-names-ordinal-feira-sabado-domingo-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese",
+      "title": "The Silent u in Portuguese que, qui, gue and gui after the Loss of the Trema",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/silent-u-que-qui-gue-gui-trema-removal-pronounced-u-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity",
+      "title": "Ultraviolet hydrogen peroxide treatment: the hydroxyl radical scavenging ledger of organic carbon and alkalinity",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

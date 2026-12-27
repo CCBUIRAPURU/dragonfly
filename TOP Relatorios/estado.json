@@ -11,15 +11,15 @@
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
   },
-  "579991b16c93727c": {
+  "963a68a1a22a521b": {
    "primeiro": "2026-12-27",
-   "regra": "nucleos-padrao",
-   "top": 21,
+   "regra": "pages-fecha",
+   "top": 12,
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "9d2aaaf491a02546a4e50f9868a230e013659087aee7d7487c0763337137c72b",
- "impressao_anterior": "69e72eac73cea695185f1ddb83bc6e7f8f9b2e75d1132237236aff7ae8e34576",
+ "impressao": "373307a5c2cdb6a100f5c61f6503e41713209913cad420b028c0504d377b5e31",
+ "impressao_anterior": "9d2aaaf491a02546a4e50f9868a230e013659087aee7d7487c0763337137c72b",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -56,7 +56,7 @@
   ],
   "12": [
    true,
-   true,
+   false,
    true
   ],
   "13": [
@@ -107,7 +107,7 @@
   "21": [
    true,
    true,
-   false
+   true
   ],
   "22": [
    true,

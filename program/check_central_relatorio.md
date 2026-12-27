@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:45:34 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:51:19 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:45:34 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19669
+- restantes: 19665
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19669
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19665
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:45:34 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS goa-cartaz-passes-portuguese-estado-india-1505-1640
-- titulo: Goa, Cartaz Passes and the Portuguese Estado da India, 1505-1640
+### PASS oktoberfest-blumenau-german-immigrant-festival-1984-2000
+- titulo: Oktoberfest in Blumenau: German Immigrant Heritage, Beer and Tourism, 1984-2000
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/goa-cartaz-passes-portuguese-estado-india-1505-1640/
+- url: https://andradepsa.github.io/dragonfly-history/articles/oktoberfest-blumenau-german-immigrant-festival-1984-2000/
 - erro: nenhum
 
-### PASS grao-para-maranhao-company-amazon-1755-1778
-- titulo: The Grao-Para and Maranhao Company and Amazon Trade, 1755-1778
+### PASS pondicherry-french-compagnie-indes-1674-1761
+- titulo: Pondicherry and the French Compagnie des Indes, 1674-1761
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/grao-para-maranhao-company-amazon-1755-1778/
+- url: https://andradepsa.github.io/dragonfly-history/articles/pondicherry-french-compagnie-indes-1674-1761/
 - erro: nenhum
 
-### PASS levant-company-aleppo-ottoman-trade-1581-1800
-- titulo: The Levant Company, Aleppo and Ottoman Trade, 1581-1800
+### PASS royal-african-company-gold-coast-forts-1672-1750
+- titulo: The Royal African Company and Gold Coast Forts, 1672-1750
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/levant-company-aleppo-ottoman-trade-1581-1800/
+- url: https://andradepsa.github.io/dragonfly-history/articles/royal-african-company-gold-coast-forts-1672-1750/
 - erro: nenhum
 
-### PASS madras-fort-st-george-east-india-company-1639-1746
-- titulo: Madras, Fort St George and the English East India Company, 1639-1746
+### PASS seville-casa-contratacion-fleet-system-1503-1717
+- titulo: Seville, the Casa de Contratacion and the Spanish Fleet System, 1503-1717
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/madras-fort-st-george-east-india-company-1639-1746/
+- url: https://andradepsa.github.io/dragonfly-history/articles/seville-casa-contratacion-fleet-system-1503-1717/
 - erro: nenhum

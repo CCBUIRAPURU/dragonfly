@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:45:34 -03",
+  "gerado_em": "2026-12-26 23:51:19 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19669
+    "restantes": 19665
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19669",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19665",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "goa-cartaz-passes-portuguese-estado-india-1505-1640",
-      "title": "Goa, Cartaz Passes and the Portuguese Estado da India, 1505-1640",
+      "slug": "oktoberfest-blumenau-german-immigrant-festival-1984-2000",
+      "title": "Oktoberfest in Blumenau: German Immigrant Heritage, Beer and Tourism, 1984-2000",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/goa-cartaz-passes-portuguese-estado-india-1505-1640/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/oktoberfest-blumenau-german-immigrant-festival-1984-2000/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "grao-para-maranhao-company-amazon-1755-1778",
-      "title": "The Grao-Para and Maranhao Company and Amazon Trade, 1755-1778",
+      "slug": "pondicherry-french-compagnie-indes-1674-1761",
+      "title": "Pondicherry and the French Compagnie des Indes, 1674-1761",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/grao-para-maranhao-company-amazon-1755-1778/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/pondicherry-french-compagnie-indes-1674-1761/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "levant-company-aleppo-ottoman-trade-1581-1800",
-      "title": "The Levant Company, Aleppo and Ottoman Trade, 1581-1800",
+      "slug": "royal-african-company-gold-coast-forts-1672-1750",
+      "title": "The Royal African Company and Gold Coast Forts, 1672-1750",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/levant-company-aleppo-ottoman-trade-1581-1800/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/royal-african-company-gold-coast-forts-1672-1750/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "madras-fort-st-george-east-india-company-1639-1746",
-      "title": "Madras, Fort St George and the English East India Company, 1639-1746",
+      "slug": "seville-casa-contratacion-fleet-system-1503-1717",
+      "title": "Seville, the Casa de Contratacion and the Spanish Fleet System, 1503-1717",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/madras-fort-st-george-east-india-company-1639-1746/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/seville-casa-contratacion-fleet-system-1503-1717/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

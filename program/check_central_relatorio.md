@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 01:17:40 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 01:40:10 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23918
+- catalogo_total: 23920
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 01:17:40 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19733
+- restantes: 19710
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19733
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19710
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS fibre-optic-cable-light-bending-total-internal-reflection-critical-angle
-- titulo: How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/
-- erro: nenhum
-
-### PASS car-windshield-fogging-inside-dew-point-saturation-condensation
-- titulo: Why a Car Windshield Fogs on the Inside: Dew Point, Saturated Vapour Pressure and Defogging by Heating, Air Conditioning and Airflow
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/car-windshield-fogging-inside-dew-point-saturation-condensation/
-- erro: nenhum
-
-### PASS alkyd-paint-cobalt-drier-skinning-in-partly-used-cans-during-storage
-- titulo: Alkyd paint cobalt drier skinning in partly used cans during storage
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/alkyd-paint-cobalt-drier-skinning-in-partly-used-cans-during-storage/
-- erro: nenhum
-
-### PASS saduria-entomon-baltic-glacial-isopod
-- titulo: Saduria entomon giant isopods persisting as Baltic glacial relicts
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/saduria-entomon-baltic-glacial-isopod/
-- erro: nenhum
-
-### PASS pet-bottle-acetaldehyde-generation-during-preform-injection-moulding
-- titulo: PET bottle acetaldehyde generation during preform injection moulding
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pet-bottle-acetaldehyde-generation-during-preform-injection-moulding/
-- erro: nenhum
-
-### PASS reported-imperatives-in-safety-briefings-for-volunteers-clearing-flood-debris
-- titulo: Reported imperatives in safety talks for volunteers clearing storm debris
+### PASS concessive-clauses-in-referee-reports-that-praise-a-manuscript-yet-demand-revision
+- titulo: Concessive clauses in referee reports that praise a manuscript yet demand revision
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/reported-imperatives-in-safety-briefings-for-volunteers-clearing-flood-debris/
+- url: https://andradepsa.github.io/dragonfly-english/articles/concessive-clauses-in-referee-reports-that-praise-a-manuscript-yet-demand-revision/
 - erro: nenhum
 
-### PASS nylon-hydrolysis-molecular-weight-loss-during-melt-processing-moisture
-- titulo: Nylon hydrolysis molecular weight loss during melt processing moisture
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-hydrolysis-molecular-weight-loss-during-melt-processing-moisture/
-- erro: nenhum
-
-### PASS deccan-basalt-plateaus-and-tank-irrigation-cascades-near-hyderabad
-- titulo: Deccan basalt plateaus and tank irrigation cascades near Hyderabad
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/deccan-basalt-plateaus-and-tank-irrigation-cascades-near-hyderabad/
-- erro: nenhum
-
-### PASS shalikanatha-mishra-and-prabhakara-theories-of-injunction
-- titulo: Shalikanatha Mishra and Prabhakara Theories of Injunction
+### PASS second-chambers-bicameral-revision-delay
+- titulo: Second Chambers and Bicameral Revision: Cooling Delay or Democratic Deadweight
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/shalikanatha-mishra-and-prabhakara-theories-of-injunction/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/second-chambers-bicameral-revision-delay/
 - erro: nenhum
 
-### PASS aspectual-particles-in-phrasal-verbs-used-by-ferry-crews-during-docking
-- titulo: Aspectual particles in phrasal verbs used by ferry crews during docking
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/aspectual-particles-in-phrasal-verbs-used-by-ferry-crews-during-docking/
-- erro: nenhum
-
-### PASS pvc-plasticiser-migration-into-fatty-food-contact-materials
-- titulo: PVC plasticiser migration into fatty food contact materials
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pvc-plasticiser-migration-into-fatty-food-contact-materials/
-- erro: nenhum
-
-### PASS polypropylene-ultraviolet-stabiliser-depletion-in-outdoor-garden-chairs
-- titulo: Polypropylene ultraviolet stabiliser depletion in outdoor garden chairs
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/polypropylene-ultraviolet-stabiliser-depletion-in-outdoor-garden-chairs/
-- erro: nenhum
-
-### PASS sakya-pandita-on-epistemology-vows-and-tibetan-scholasticism
-- titulo: Sakya Pandita on Epistemology Vows and Tibetan Scholasticism
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sakya-pandita-on-epistemology-vows-and-tibetan-scholasticism/
-- erro: nenhum
-
-### PASS wh-exclamatives-in-market-cries-recorded-by-a-travelling-folklorist
-- titulo: Wh exclamatives in market cries recorded by a travelling folklorist
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wh-exclamatives-in-market-cries-recorded-by-a-travelling-folklorist/
-- erro: nenhum
-
-### PASS native-son-and-a-furnace-that-holds-a-terrible-secret-in-wright
-- titulo: Native Son and a furnace that holds a terrible secret in Wright
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/native-son-and-a-furnace-that-holds-a-terrible-secret-in-wright/
-- erro: nenhum
-
-### PASS cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act
-- titulo: Cleft it constructions in obituaries that single out one decisive act
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act/
-- erro: nenhum
-
-### PASS epoxy-adhesive-cure-shrinkage-on-carbon-composite-joints
-- titulo: Epoxy adhesive cure shrinkage on carbon composite joints
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-adhesive-cure-shrinkage-on-carbon-composite-joints/
-- erro: nenhum
-
-### PASS the-long-goodbye-and-a-portrait-kept-in-a-quiet-apartment-in-chandler
-- titulo: The Long Goodbye and a portrait kept in a quiet apartment in Chandler
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-long-goodbye-and-a-portrait-kept-in-a-quiet-apartment-in-chandler/
-- erro: nenhum
-
-### PASS dar-uma-olhada-and-the-light-verb-that-makes-actions-small
-- titulo: Dar uma olhada and the light verb that makes actions small
+### PASS vou-indo-and-the-gradual-departure-that-softens-goodbye
+- titulo: Vou indo and the gradual departure that softens goodbye
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/dar-uma-olhada-and-the-light-verb-that-makes-actions-small/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/vou-indo-and-the-gradual-departure-that-softens-goodbye/
 - erro: nenhum
 
-### PASS expletive-there-in-opening-lines-of-ghost-stories-told-around-a-campfire
-- titulo: Expletive there in opening lines of ghost stories told around a hearth
+### PASS result-clauses-with-so-that-in-recipes-for-preserving-autumn-plums
+- titulo: Result clauses with so that in recipes for preserving autumn plums
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/expletive-there-in-opening-lines-of-ghost-stories-told-around-a-campfire/
+- url: https://andradepsa.github.io/dragonfly-english/articles/result-clauses-with-so-that-in-recipes-for-preserving-autumn-plums/
 - erro: nenhum
 
-### PASS silica-scaling-on-geothermal-heat-exchanger-tubes-at-high-enthalpy-wells
-- titulo: Silica scaling on geothermal heat exchanger tubes at high enthalpy wells
+### PASS nickel-sulphate-crystallisation-impurity-entrainment-in-battery-grade-salts
+- titulo: Nickel sulphate crystallisation impurity entrainment in battery grade salts
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/silica-scaling-on-geothermal-heat-exchanger-tubes-at-high-enthalpy-wells/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulphate-crystallisation-impurity-entrainment-in-battery-grade-salts/
 - erro: nenhum
 
-### PASS ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce
-- titulo: Ulysses and a bar of lemon soap carried through Dublin in Joyce
+### PASS causative-have-in-renovation-diaries-about-rewiring-an-old-terrace-house
+- titulo: Causative have in renovation diaries about rewiring an old terrace house
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/causative-have-in-renovation-diaries-about-rewiring-an-old-terrace-house/
+- erro: nenhum
+
+### PASS zinc-electrowinning-acid-mist-suppression-by-surfactant-dosing-control
+- titulo: Zinc electrowinning acid mist suppression by surfactant dosing control
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-acid-mist-suppression-by-surfactant-dosing-control/
+- erro: nenhum
+
+### PASS past-habitual-would-in-memoirs-of-summers-spent-on-a-family-farm
+- titulo: Past habitual would in memoirs of summers spent on a family farm
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/past-habitual-would-in-memoirs-of-summers-spent-on-a-family-farm/
+- erro: nenhum
+
+### PASS sodium-chlorate-electrolysis-dichromate-role-in-cathode-hydrogen-overvoltage
+- titulo: Sodium chlorate electrolysis dichromate role in cathode hydrogen overvoltage
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-dichromate-role-in-cathode-hydrogen-overvoltage/
+- erro: nenhum
+
+### PASS tender-is-the-night-and-a-beach-arranged-like-a-stage-set-in-fitzgerald
+- titulo: Tender Is the Night and a beach arranged like a stage set by the author
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/tender-is-the-night-and-a-beach-arranged-like-a-stage-set-in-fitzgerald/
 - erro: nenhum
 
-### PASS servaline-genet-spotted-coat-and-undergrowth-hunting-in-central-african-forests
-- titulo: Servaline genet spotted coat and undergrowth hunting in central African forests
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/servaline-genet-spotted-coat-and-undergrowth-hunting-in-central-african-forests/
-- erro: nenhum
-
-### PASS rare-earth-oxalate-precipitation-purity-in-monazite-leach-liquors
-- titulo: Rare earth oxalate precipitation purity in monazite leach liquors
+### PASS lime-kiln-ring-formation-from-alkali-sulphate-condensation-in-refractory-zones
+- titulo: Lime kiln ring formation from alkali sulphate condensation in refractory zones
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/rare-earth-oxalate-precipitation-purity-in-monazite-leach-liquors/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lime-kiln-ring-formation-from-alkali-sulphate-condensation-in-refractory-zones/
 - erro: nenhum
 
-### PASS dropped-slinky-hovering-centre-mass-tension-wave-collapse
-- titulo: Why a Dropped Slinky Seems to Hover: Centre of Mass, Tension Waves and the Collapsing Spring
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/dropped-slinky-hovering-centre-mass-tension-wave-collapse/
+### PASS self-touch-tickle-attenuation-predictive-cancellation
+- titulo: Why We Cannot Tickle Ourselves: Predictive Cancellation of Self-Touch
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/self-touch-tickle-attenuation-predictive-cancellation/
+- erro: nenhum
+
+### PASS double-modals-in-oral-histories-recorded-in-a-former-mining-valley
+- titulo: Double modals in oral histories recorded in a former mining valley
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/double-modals-in-oral-histories-recorded-in-a-former-mining-valley/
+- erro: nenhum
+
+### PASS steel-slag-carbonation-curing-blocks-and-vanadium-leaching-risk
+- titulo: Steel slag carbonation curing blocks and vanadium leaching risk
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/steel-slag-carbonation-curing-blocks-and-vanadium-leaching-risk/
+- erro: nenhum
+
+### PASS negative-concord-in-dialect-dialogue-transcribed-for-a-local-history-archive
+- titulo: Negative concord in dialect dialogue transcribed for a local history archive
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/negative-concord-in-dialect-dialogue-transcribed-for-a-local-history-archive/
+- erro: nenhum
+
+### PASS phosphogypsum-stack-pore-water-acidity-and-radium-mobility-controls
+- titulo: Phosphogypsum stack pore water acidity and radium mobility controls
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/phosphogypsum-stack-pore-water-acidity-and-radium-mobility-controls/
+- erro: nenhum
+
+### PASS pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts
+- titulo: Pamir high pasture yak herds and glacial lake watch posts
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts/
+- erro: nenhum
+
+### PASS shipibo-kene-design-knowledge-healing
+- titulo: Shipibo kene: design, song and knowledge in Amazonian healing
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/shipibo-kene-design-knowledge-healing/
+- erro: nenhum
+
+### PASS stomphia-coccinea-swimming-anemone-escape
+- titulo: Stomphia coccinea swimming anemones escaping starfish by flexing away
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stomphia-coccinea-swimming-anemone-escape/
+- erro: nenhum
+
+### PASS preposition-stranding-in-questions-asked-by-children-on-a-nature-trail
+- titulo: Preposition stranding in questions asked by children on a nature trail
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/preposition-stranding-in-questions-asked-by-children-on-a-nature-trail/
+- erro: nenhum
+
+### PASS caustic-evaporation-salt-scaling-in-multi-stage-evaporator-trains
+- titulo: Caustic evaporation salt scaling in multi stage evaporator trains
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/caustic-evaporation-salt-scaling-in-multi-stage-evaporator-trains/
+- erro: nenhum
+
+### PASS dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce
+- titulo: Dubliners and snow falling over the living and the dead in Joyce
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce/
+- erro: nenhum
+
+### PASS adverb-placement-in-instructions-for-assembling-a-greenhouse-frame
+- titulo: Adverb placement in instructions for assembling a greenhouse frame
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/adverb-placement-in-instructions-for-assembling-a-greenhouse-frame/
+- erro: nenhum
+
+### PASS the-secret-agent-and-a-bomb-carried-through-london-fog-in-conrad
+- titulo: The Secret Agent and a bomb carried through London fog in Conrad
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/the-secret-agent-and-a-bomb-carried-through-london-fog-in-conrad/
+- erro: nenhum
+
+### PASS genitive-alternation-in-museum-captions-about-portraits-and-their-sitters
+- titulo: Genitive alternation in museum captions about portraits and their sitters
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/genitive-alternation-in-museum-captions-about-portraits-and-their-sitters/
 - erro: nenhum

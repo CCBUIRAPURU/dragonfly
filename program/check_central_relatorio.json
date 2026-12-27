@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 01:17:40 -03",
+  "gerado_em": "2026-12-27 01:40:10 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23918,
+    "catalogo_total": 23920,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,94 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19733
+    "restantes": 19710
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19733",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19710",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle",
-      "title": "How a fibre-optic cable carries light around bends: total internal reflection at the core-cladding boundary",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "car-windshield-fogging-inside-dew-point-saturation-condensation",
-      "title": "Why a Car Windshield Fogs on the Inside: Dew Point, Saturated Vapour Pressure and Defogging by Heating, Air Conditioning and Airflow",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/car-windshield-fogging-inside-dew-point-saturation-condensation/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "alkyd-paint-cobalt-drier-skinning-in-partly-used-cans-during-storage",
-      "title": "Alkyd paint cobalt drier skinning in partly used cans during storage",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/alkyd-paint-cobalt-drier-skinning-in-partly-used-cans-during-storage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "saduria-entomon-baltic-glacial-isopod",
-      "title": "Saduria entomon giant isopods persisting as Baltic glacial relicts",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/saduria-entomon-baltic-glacial-isopod/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pet-bottle-acetaldehyde-generation-during-preform-injection-moulding",
-      "title": "PET bottle acetaldehyde generation during preform injection moulding",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pet-bottle-acetaldehyde-generation-during-preform-injection-moulding/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reported-imperatives-in-safety-briefings-for-volunteers-clearing-flood-debris",
-      "title": "Reported imperatives in safety talks for volunteers clearing storm debris",
+      "slug": "concessive-clauses-in-referee-reports-that-praise-a-manuscript-yet-demand-revision",
+      "title": "Concessive clauses in referee reports that praise a manuscript yet demand revision",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/reported-imperatives-in-safety-briefings-for-volunteers-clearing-flood-debris/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/concessive-clauses-in-referee-reports-that-praise-a-manuscript-yet-demand-revision/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,40 +38,10 @@
       "erros": []
     },
     {
-      "slug": "nylon-hydrolysis-molecular-weight-loss-during-melt-processing-moisture",
-      "title": "Nylon hydrolysis molecular weight loss during melt processing moisture",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nylon-hydrolysis-molecular-weight-loss-during-melt-processing-moisture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "deccan-basalt-plateaus-and-tank-irrigation-cascades-near-hyderabad",
-      "title": "Deccan basalt plateaus and tank irrigation cascades near Hyderabad",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/deccan-basalt-plateaus-and-tank-irrigation-cascades-near-hyderabad/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shalikanatha-mishra-and-prabhakara-theories-of-injunction",
-      "title": "Shalikanatha Mishra and Prabhakara Theories of Injunction",
+      "slug": "second-chambers-bicameral-revision-delay",
+      "title": "Second Chambers and Bicameral Revision: Cooling Delay or Democratic Deadweight",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shalikanatha-mishra-and-prabhakara-theories-of-injunction/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/second-chambers-bicameral-revision-delay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,145 +53,10 @@
       "erros": []
     },
     {
-      "slug": "aspectual-particles-in-phrasal-verbs-used-by-ferry-crews-during-docking",
-      "title": "Aspectual particles in phrasal verbs used by ferry crews during docking",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/aspectual-particles-in-phrasal-verbs-used-by-ferry-crews-during-docking/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pvc-plasticiser-migration-into-fatty-food-contact-materials",
-      "title": "PVC plasticiser migration into fatty food contact materials",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pvc-plasticiser-migration-into-fatty-food-contact-materials/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polypropylene-ultraviolet-stabiliser-depletion-in-outdoor-garden-chairs",
-      "title": "Polypropylene ultraviolet stabiliser depletion in outdoor garden chairs",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polypropylene-ultraviolet-stabiliser-depletion-in-outdoor-garden-chairs/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sakya-pandita-on-epistemology-vows-and-tibetan-scholasticism",
-      "title": "Sakya Pandita on Epistemology Vows and Tibetan Scholasticism",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sakya-pandita-on-epistemology-vows-and-tibetan-scholasticism/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wh-exclamatives-in-market-cries-recorded-by-a-travelling-folklorist",
-      "title": "Wh exclamatives in market cries recorded by a travelling folklorist",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/wh-exclamatives-in-market-cries-recorded-by-a-travelling-folklorist/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "native-son-and-a-furnace-that-holds-a-terrible-secret-in-wright",
-      "title": "Native Son and a furnace that holds a terrible secret in Wright",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/native-son-and-a-furnace-that-holds-a-terrible-secret-in-wright/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act",
-      "title": "Cleft it constructions in obituaries that single out one decisive act",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/cleft-it-constructions-in-obituaries-that-single-out-one-decisive-act/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "epoxy-adhesive-cure-shrinkage-on-carbon-composite-joints",
-      "title": "Epoxy adhesive cure shrinkage on carbon composite joints",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/epoxy-adhesive-cure-shrinkage-on-carbon-composite-joints/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-long-goodbye-and-a-portrait-kept-in-a-quiet-apartment-in-chandler",
-      "title": "The Long Goodbye and a portrait kept in a quiet apartment in Chandler",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-long-goodbye-and-a-portrait-kept-in-a-quiet-apartment-in-chandler/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dar-uma-olhada-and-the-light-verb-that-makes-actions-small",
-      "title": "Dar uma olhada and the light verb that makes actions small",
+      "slug": "vou-indo-and-the-gradual-departure-that-softens-goodbye",
+      "title": "Vou indo and the gradual departure that softens goodbye",
       "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dar-uma-olhada-and-the-light-verb-that-makes-actions-small/",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vou-indo-and-the-gradual-departure-that-softens-goodbye/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "expletive-there-in-opening-lines-of-ghost-stories-told-around-a-campfire",
-      "title": "Expletive there in opening lines of ghost stories told around a hearth",
+      "slug": "result-clauses-with-so-that-in-recipes-for-preserving-autumn-plums",
+      "title": "Result clauses with so that in recipes for preserving autumn plums",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/expletive-there-in-opening-lines-of-ghost-stories-told-around-a-campfire/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/result-clauses-with-so-that-in-recipes-for-preserving-autumn-plums/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "silica-scaling-on-geothermal-heat-exchanger-tubes-at-high-enthalpy-wells",
-      "title": "Silica scaling on geothermal heat exchanger tubes at high enthalpy wells",
+      "slug": "nickel-sulphate-crystallisation-impurity-entrainment-in-battery-grade-salts",
+      "title": "Nickel sulphate crystallisation impurity entrainment in battery grade salts",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/silica-scaling-on-geothermal-heat-exchanger-tubes-at-high-enthalpy-wells/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nickel-sulphate-crystallisation-impurity-entrainment-in-battery-grade-salts/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +98,70 @@
       "erros": []
     },
     {
-      "slug": "ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce",
-      "title": "Ulysses and a bar of lemon soap carried through Dublin in Joyce",
+      "slug": "causative-have-in-renovation-diaries-about-rewiring-an-old-terrace-house",
+      "title": "Causative have in renovation diaries about rewiring an old terrace house",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/causative-have-in-renovation-diaries-about-rewiring-an-old-terrace-house/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zinc-electrowinning-acid-mist-suppression-by-surfactant-dosing-control",
+      "title": "Zinc electrowinning acid mist suppression by surfactant dosing control",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-electrowinning-acid-mist-suppression-by-surfactant-dosing-control/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "past-habitual-would-in-memoirs-of-summers-spent-on-a-family-farm",
+      "title": "Past habitual would in memoirs of summers spent on a family farm",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/past-habitual-would-in-memoirs-of-summers-spent-on-a-family-farm/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sodium-chlorate-electrolysis-dichromate-role-in-cathode-hydrogen-overvoltage",
+      "title": "Sodium chlorate electrolysis dichromate role in cathode hydrogen overvoltage",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-chlorate-electrolysis-dichromate-role-in-cathode-hydrogen-overvoltage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tender-is-the-night-and-a-beach-arranged-like-a-stage-set-in-fitzgerald",
+      "title": "Tender Is the Night and a beach arranged like a stage set by the author",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ulysses-and-a-bar-of-lemon-soap-carried-through-dublin-in-joyce/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/tender-is-the-night-and-a-beach-arranged-like-a-stage-set-in-fitzgerald/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,25 +173,10 @@
       "erros": []
     },
     {
-      "slug": "servaline-genet-spotted-coat-and-undergrowth-hunting-in-central-african-forests",
-      "title": "Servaline genet spotted coat and undergrowth hunting in central African forests",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/servaline-genet-spotted-coat-and-undergrowth-hunting-in-central-african-forests/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rare-earth-oxalate-precipitation-purity-in-monazite-leach-liquors",
-      "title": "Rare earth oxalate precipitation purity in monazite leach liquors",
+      "slug": "lime-kiln-ring-formation-from-alkali-sulphate-condensation-in-refractory-zones",
+      "title": "Lime kiln ring formation from alkali sulphate condensation in refractory zones",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rare-earth-oxalate-precipitation-purity-in-monazite-leach-liquors/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lime-kiln-ring-formation-from-alkali-sulphate-condensation-in-refractory-zones/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +188,205 @@
       "erros": []
     },
     {
-      "slug": "dropped-slinky-hovering-centre-mass-tension-wave-collapse",
-      "title": "Why a Dropped Slinky Seems to Hover: Centre of Mass, Tension Waves and the Collapsing Spring",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dropped-slinky-hovering-centre-mass-tension-wave-collapse/",
+      "slug": "self-touch-tickle-attenuation-predictive-cancellation",
+      "title": "Why We Cannot Tickle Ourselves: Predictive Cancellation of Self-Touch",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/self-touch-tickle-attenuation-predictive-cancellation/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "double-modals-in-oral-histories-recorded-in-a-former-mining-valley",
+      "title": "Double modals in oral histories recorded in a former mining valley",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/double-modals-in-oral-histories-recorded-in-a-former-mining-valley/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "steel-slag-carbonation-curing-blocks-and-vanadium-leaching-risk",
+      "title": "Steel slag carbonation curing blocks and vanadium leaching risk",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/steel-slag-carbonation-curing-blocks-and-vanadium-leaching-risk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "negative-concord-in-dialect-dialogue-transcribed-for-a-local-history-archive",
+      "title": "Negative concord in dialect dialogue transcribed for a local history archive",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/negative-concord-in-dialect-dialogue-transcribed-for-a-local-history-archive/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phosphogypsum-stack-pore-water-acidity-and-radium-mobility-controls",
+      "title": "Phosphogypsum stack pore water acidity and radium mobility controls",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/phosphogypsum-stack-pore-water-acidity-and-radium-mobility-controls/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts",
+      "title": "Pamir high pasture yak herds and glacial lake watch posts",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pamir-high-pasture-yak-herds-and-glacial-lake-watch-posts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shipibo-kene-design-knowledge-healing",
+      "title": "Shipibo kene: design, song and knowledge in Amazonian healing",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shipibo-kene-design-knowledge-healing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stomphia-coccinea-swimming-anemone-escape",
+      "title": "Stomphia coccinea swimming anemones escaping starfish by flexing away",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stomphia-coccinea-swimming-anemone-escape/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "preposition-stranding-in-questions-asked-by-children-on-a-nature-trail",
+      "title": "Preposition stranding in questions asked by children on a nature trail",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/preposition-stranding-in-questions-asked-by-children-on-a-nature-trail/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "caustic-evaporation-salt-scaling-in-multi-stage-evaporator-trains",
+      "title": "Caustic evaporation salt scaling in multi stage evaporator trains",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/caustic-evaporation-salt-scaling-in-multi-stage-evaporator-trains/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce",
+      "title": "Dubliners and snow falling over the living and the dead in Joyce",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "adverb-placement-in-instructions-for-assembling-a-greenhouse-frame",
+      "title": "Adverb placement in instructions for assembling a greenhouse frame",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/adverb-placement-in-instructions-for-assembling-a-greenhouse-frame/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "the-secret-agent-and-a-bomb-carried-through-london-fog-in-conrad",
+      "title": "The Secret Agent and a bomb carried through London fog in Conrad",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-secret-agent-and-a-bomb-carried-through-london-fog-in-conrad/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "genitive-alternation-in-museum-captions-about-portraits-and-their-sitters",
+      "title": "Genitive alternation in museum captions about portraits and their sitters",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/genitive-alternation-in-museum-captions-about-portraits-and-their-sitters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

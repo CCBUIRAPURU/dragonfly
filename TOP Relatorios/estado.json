@@ -11,22 +11,24 @@
    "top": 3,
    "ultimo_relatorio": "2026-12-27"
   },
-  "963a68a1a22a521b": {
+  "669eac3a34270258": {
    "primeiro": "2026-12-27",
-   "regra": "pages-fecha",
-   "top": 12,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "bb8be04954ce26ab": {
-   "primeiro": "2026-12-27",
-   "regra": "pages-fecha-build",
-   "top": 30,
+   "regra": "nenhum-mudo",
+   "top": 20,
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "3ea429de42117576dee60951164289ab114597be3a7e351998b92acf4d6f3a35",
- "impressao_anterior": "832ff2042acc250aab9f5ddd4147ea033571232a44c642079850d27909d0de6b",
+ "impressao": "2ea7fb63241d41f77bca8bb6b4ed3d53987f80b59af74027ba48a33095ecfb89",
+ "impressao_anterior": "3ea429de42117576dee60951164289ab114597be3a7e351998b92acf4d6f3a35",
  "quarentena": {
+  "09ab55e007f2f7c1": {
+   "regra": "pages-fecha",
+   "top": 12
+  },
+  "09c6d2a12f9e343e": {
+   "regra": "nucleos-conteudo",
+   "top": 21
+  },
   "194aefc610d7467d": {
    "regra": "bom-passa",
    "top": 17
@@ -35,28 +37,188 @@
    "regra": "sem-reserva-dependente",
    "top": 10
   },
+  "1a7d8fe9aa923354": {
+   "regra": "auditor-mudo",
+   "top": 5
+  },
+  "1bd2db277d8767ca": {
+   "regra": "auditor-mudo",
+   "top": 13
+  },
+  "2e26d09f6a7344af": {
+   "regra": "paper-completo",
+   "top": 12
+  },
+  "2e8b83e49b12c039": {
+   "regra": "ultimo-lote-recente",
+   "top": 5
+  },
+  "2e9da659ce458f6a": {
+   "regra": "headers-cache-curto",
+   "top": 26
+  },
+  "3b033d1f8a3461f9": {
+   "regra": "auditor-mudo",
+   "top": 19
+  },
+  "3c8e49d19f841614": {
+   "regra": "codigo-conhecido-resolve",
+   "top": 4
+  },
+  "467eec63cd110748": {
+   "regra": "amostra-sem-erro-velho",
+   "top": 18
+  },
+  "510b6cb43b5f6d1c": {
+   "regra": "auditor-mudo",
+   "top": 21
+  },
+  "5e8a88b90cfaeedd": {
+   "regra": "origem-pagina-bate",
+   "top": 3
+  },
+  "6b23bd6cebab4f14": {
+   "regra": "amostra-padrao-unico",
+   "top": 34
+  },
+  "6c33bad5fc664db4": {
+   "regra": "codigo-propria-pagina",
+   "top": 19
+  },
+  "77b3157e071b7d0b": {
+   "regra": "latex-completo",
+   "top": 13
+  },
+  "79a94252fe641a48": {
+   "regra": "auditor-mudo",
+   "top": 2
+  },
+  "7c2946ccb4b3132e": {
+   "regra": "pdf-abre",
+   "top": 13
+  },
+  "827c3a9f225f4b0b": {
+   "regra": "pages-fecha-build",
+   "top": 30
+  },
+  "82b8bccc2a067835": {
+   "regra": "home-unica-aviso",
+   "top": 34
+  },
+  "835bf89c28f98ae1": {
+   "regra": "readme-completo-atual",
+   "top": 25
+  },
+  "83d2987290537d3a": {
+   "regra": "ativa-abaixo-1gb",
+   "top": 9
+  },
+  "861981a03a16915a": {
+   "regra": "paginas-abrem",
+   "top": 21
+  },
+  "879afbef82a27bf7": {
+   "regra": "doi-caminho-separado",
+   "top": 3
+  },
+  "8d0467ffa8c21aa7": {
+   "regra": "organograma-atual",
+   "top": 25
+  },
+  "8e38d53bf6ab8fd3": {
+   "regra": "nucleos-padrao",
+   "top": 21
+  },
+  "8eec87ff59df05e8": {
+   "regra": "formato-paper-novo",
+   "top": 1
+  },
   "9159e675429133b8": {
    "regra": "cota-dependente",
    "top": 11
+  },
+  "af2d164cb57c7718": {
+   "regra": "razao-menor-maior",
+   "top": 28
+  },
+  "b0d89e4cd5fe30cc": {
+   "regra": "auditor-mudo",
+   "top": 28
+  },
+  "b21b215b73d03368": {
+   "regra": "nenhuma-vermelha-escondida",
+   "top": 28
   },
   "b5c96f8f5ea62648": {
    "regra": "chave-nome-data",
    "top": 29
   },
+  "b8804720a11f6676": {
+   "regra": "codigo-certo-acha",
+   "top": 16
+  },
+  "c435c1e76c54f6d7": {
+   "regra": "disciplina-soma-total",
+   "top": 5
+  },
   "c475b4594335629d": {
    "regra": "velho-para-decisao",
    "top": 31
   },
+  "c8a96d4c83c9d039": {
+   "regra": "doi-completo",
+   "top": 2
+  },
   "cc3736706a7208ed": {
    "regra": "generica-barra",
    "top": 17
+  },
+  "cca8751f2b85a302": {
+   "regra": "total-andando",
+   "top": 5
+  },
+  "ccecc5a874286848": {
+   "regra": "pagina-gerada-inteira",
+   "top": 2
+  },
+  "d6861623fb5a9aaf": {
+   "regra": "volumes-estrutura",
+   "top": 9
+  },
+  "d7b25c9bdba2e391": {
+   "regra": "pasta-json-pdf",
+   "top": 19
+  },
+  "e291b45b45a78171": {
+   "regra": "compilou-juntos",
+   "top": 13
+  },
+  "e4371b6e86a38dba": {
+   "regra": "pdf-latex-diretos",
+   "top": 2
+  },
+  "eb16a26b8e3ea04c": {
+   "regra": "pasta-tex-index",
+   "top": 19
+  },
+  "efd8e016e2fac51d": {
+   "regra": "shards-batem-total",
+   "top": 27
+  },
+  "f458853f2afa8fed": {
+   "regra": "central-bate",
+   "top": 14
+  },
+  "f9d38b098f48a96b": {
+   "regra": "quatorze-com-paper",
+   "top": 28
   }
  },
  "resumo": {
   "1": [
    true,
    true,
-   true
+   null
   ],
   "10": [
    true,
@@ -70,18 +232,18 @@
   ],
   "12": [
    true,
-   false,
-   true
+   null,
+   null
   ],
   "13": [
-   true,
-   true,
-   true
+   null,
+   null,
+   null
   ],
   "14": [
    true,
    true,
-   true
+   null
   ],
   "15": [
    true,
@@ -89,7 +251,7 @@
    true
   ],
   "16": [
-   true,
+   null,
    true,
    true
   ],
@@ -100,28 +262,28 @@
   ],
   "18": [
    true,
-   true,
+   null,
    true
   ],
   "19": [
-   true,
-   true,
-   true
+   null,
+   null,
+   null
   ],
   "2": [
-   true,
-   true,
-   true
+   null,
+   null,
+   null
   ],
   "20": [
    true,
-   true,
+   false,
    true
   ],
   "21": [
-   true,
-   true,
-   true
+   null,
+   null,
+   null
   ],
   "22": [
    true,
@@ -139,24 +301,24 @@
    true
   ],
   "25": [
-   true,
-   true,
+   null,
+   null,
    true
   ],
   "26": [
-   true,
+   null,
    true,
    true
   ],
   "27": [
    true,
    true,
-   true
+   null
   ],
   "28": [
-   true,
-   true,
-   true
+   null,
+   null,
+   null
   ],
   "29": [
    null,
@@ -165,13 +327,13 @@
   ],
   "3": [
    false,
-   true,
-   true
+   null,
+   null
   ],
   "30": [
    true,
    true,
-   false
+   null
   ],
   "31": [
    true,
@@ -189,9 +351,9 @@
    true
   ],
   "34": [
+   null,
    true,
-   true,
-   true
+   null
   ],
   "35": [
    true,
@@ -199,14 +361,14 @@
    true
   ],
   "4": [
-   true,
+   null,
    true,
    true
   ],
   "5": [
-   true,
-   true,
-   true
+   null,
+   null,
+   null
   ],
   "6": [
    true,
@@ -224,8 +386,8 @@
    true
   ],
   "9": [
-   true,
-   true,
+   null,
+   null,
    true
   ]
  },

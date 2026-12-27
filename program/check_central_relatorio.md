@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 00:34:45 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 00:41:18 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23880
+- catalogo_total: 23914
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 00:34:45 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19750
+- restantes: 19780
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19750
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19780
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-27 00:34:45 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS reinforcement-and-premating-isolation-in-sympatric-stickleback-species-pairs
-- titulo: Reinforcement and premating isolation in sympatric stickleback species pairs
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/reinforcement-and-premating-isolation-in-sympatric-stickleback-species-pairs/
+### PASS prever-beside-prover-and-the-future-seen-against-supplies-provided
+- titulo: Prever beside prover and the future seen against supplies provided
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/prever-beside-prover-and-the-future-seen-against-supplies-provided/
 - erro: nenhum
 
-### PASS song-xing-desires-few-insult-not-shame
-- titulo: Song Xing: few desires, and insult is not disgrace
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/song-xing-desires-few-insult-not-shame/
-- erro: nenhum
-
-### PASS wood-preservative-copper-leaching-from-decking-boards-in-wet-weather
-- titulo: Wood preservative copper leaching from decking boards in wet weather
+### PASS tea-stains-mug-polyphenol-oxidation-iron-complex-film
+- titulo: Why tea stains a mug: polyphenol oxidation, iron complexes and the ceramic film
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wood-preservative-copper-leaching-from-decking-boards-in-wet-weather/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tea-stains-mug-polyphenol-oxidation-iron-complex-film/
 - erro: nenhum
 
-### PASS paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940
-- titulo: The Paulista Railway, Eucalyptus Plantations and Sleeper Supply, 1904-1940
+### PASS paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage
+- titulo: Paper acid hydrolysis cellulose depolymerisation in archive storage
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage/
+- erro: nenhum
+
+### PASS eloy-chaves-law-railway-pensions-brazil-1923-1930
+- titulo: The Eloy Chaves Law and Railway Workers Pensions in Brazil, 1923-1930
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940/
+- url: https://andradepsa.github.io/dragonfly-history/articles/eloy-chaves-law-railway-pensions-brazil-1923-1930/
 - erro: nenhum

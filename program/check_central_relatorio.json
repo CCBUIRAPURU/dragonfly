@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 00:34:45 -03",
+  "gerado_em": "2026-12-27 00:41:18 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23880,
+    "catalogo_total": 23914,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19750
+    "restantes": 19780
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19750",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19780",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "reinforcement-and-premating-isolation-in-sympatric-stickleback-species-pairs",
-      "title": "Reinforcement and premating isolation in sympatric stickleback species pairs",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/reinforcement-and-premating-isolation-in-sympatric-stickleback-species-pairs/",
+      "slug": "prever-beside-prover-and-the-future-seen-against-supplies-provided",
+      "title": "Prever beside prover and the future seen against supplies provided",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/prever-beside-prover-and-the-future-seen-against-supplies-provided/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,25 +416,10 @@
       "erros": []
     },
     {
-      "slug": "song-xing-desires-few-insult-not-shame",
-      "title": "Song Xing: few desires, and insult is not disgrace",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/song-xing-desires-few-insult-not-shame/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "wood-preservative-copper-leaching-from-decking-boards-in-wet-weather",
-      "title": "Wood preservative copper leaching from decking boards in wet weather",
+      "slug": "tea-stains-mug-polyphenol-oxidation-iron-complex-film",
+      "title": "Why tea stains a mug: polyphenol oxidation, iron complexes and the ceramic film",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wood-preservative-copper-leaching-from-decking-boards-in-wet-weather/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tea-stains-mug-polyphenol-oxidation-iron-complex-film/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +431,25 @@
       "erros": []
     },
     {
-      "slug": "paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940",
-      "title": "The Paulista Railway, Eucalyptus Plantations and Sleeper Supply, 1904-1940",
+      "slug": "paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage",
+      "title": "Paper acid hydrolysis cellulose depolymerisation in archive storage",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/paper-acid-hydrolysis-cellulose-depolymerisation-in-archive-storage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "eloy-chaves-law-railway-pensions-brazil-1923-1930",
+      "title": "The Eloy Chaves Law and Railway Workers Pensions in Brazil, 1923-1930",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/eloy-chaves-law-railway-pensions-brazil-1923-1930/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

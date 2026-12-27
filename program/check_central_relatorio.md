@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 08:10:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 08:16:42 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23969
+- catalogo_total: 21827
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 08:10:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 0
 - falharam: 25
-- restantes: 23944
+- restantes: 21802
 
 ## Prova
-- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 23944
+- resultado: RESULT: 0/25 passed, 25 failed, remaining needing check: 21802
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -148,13 +148,6 @@ Data/hora: 2026-12-27 08:10:30 -03 (America/Sao_Paulo)
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/centre-pivot-efficiency-consumptive-use-return-flow-depletion-audit/
 
-### FAIL colonial-blacksmith-tool-mark-repair-ledger-audit-history
-- titulo: The Mark Is Not the Maker: Auditing Blacksmith Tools, Hammer Marks and Repair Ledgers in Colonial Minas
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/colonial-blacksmith-tool-mark-repair-ledger-audit-history/
-- erro: broken link/asset HTTP 404: https://andradepsa.github.io
-- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/colonial-blacksmith-tool-mark-repair-ledger-audit-history/
-
 ### FAIL contour-bund-spacing-slope-segments-rainfall-threshold-maintenance-labour-audit-geography
 - titulo: Contour Bund Spacing by Slope Segment: Rainfall Thresholds, Soil Erosion Protection and Maintenance Labour
 - disciplina: Dragonfly Geography
@@ -196,3 +189,10 @@ Data/hora: 2026-12-27 08:10:30 -03 (America/Sao_Paulo)
 - url: https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry/
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io
 - erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry/
+
+### FAIL shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics
+- titulo: The Tank That Held Twenty Sessions: A Shared Laundry Water Audit
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io
+- erro: broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 08:10:30 -03",
+  "gerado_em": "2026-12-27 08:16:42 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23969,
+    "catalogo_total": 21827,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 0,
     "falharam": 25,
-    "restantes": 23944
+    "restantes": 21802
   },
   "prova": {
-    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 23944",
+    "resultado": "RESULT: 0/25 passed, 25 failed, remaining needing check: 21802",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -347,24 +347,6 @@
       ]
     },
     {
-      "slug": "colonial-blacksmith-tool-mark-repair-ledger-audit-history",
-      "title": "The Mark Is Not the Maker: Auditing Blacksmith Tools, Hammer Marks and Repair Ledgers in Colonial Minas",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/colonial-blacksmith-tool-mark-repair-ledger-audit-history/",
-      "status": "FAIL",
-      "categorias": {
-        "pagina": "FAIL",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": [
-        "broken link/asset HTTP 404: https://andradepsa.github.io",
-        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/colonial-blacksmith-tool-mark-repair-ledger-audit-history/"
-      ]
-    },
-    {
       "slug": "contour-bund-spacing-slope-segments-rainfall-threshold-maintenance-labour-audit-geography",
       "title": "Contour Bund Spacing by Slope Segment: Rainfall Thresholds, Soil Erosion Protection and Maintenance Labour",
       "discipline": "Dragonfly Geography",
@@ -470,6 +452,24 @@
       "erros": [
         "broken link/asset HTTP 404: https://andradepsa.github.io",
         "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry/"
+      ]
+    },
+    {
+      "slug": "shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics",
+      "title": "The Tank That Held Twenty Sessions: A Shared Laundry Water Audit",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/",
+      "status": "FAIL",
+      "categorias": {
+        "pagina": "FAIL",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": [
+        "broken link/asset HTTP 404: https://andradepsa.github.io",
+        "broken link/asset HTTP 404: https://andradepsa.github.io/fly/articles/shared-laundry-tank-peak-draw-refill-queue-fair-share-audit-mathematics/"
       ]
     }
   ]

@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 21:44:13 -03",
+  "gerado_em": "2026-12-26 21:51:21 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23531,
+    "catalogo_total": 23552,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19505
+    "restantes": 19522
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19505",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19522",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "sandhill-crane-bugling-calls-wetland-dances-and-continental-migration",
-      "title": "Sandhill crane bugling calls, wetland dances and continental migration",
+      "slug": "southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies",
+      "title": "Southern rockhopper penguin red eyes, rock climbing and island colonies",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sandhill-crane-bugling-calls-wetland-dances-and-continental-migration/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,25 +416,10 @@
       "erros": []
     },
     {
-      "slug": "chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief",
-      "title": "Why chilli peppers burn: capsaicin, the TRPV1 heat channel, Scoville units and why milk beats water",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "guiana-shield-tepuis-and-blackwater-rivers-of-the-gran-sabana",
-      "title": "Guiana shield tepuis and blackwater rivers of the Gran Sabana",
+      "slug": "gran-chaco-quebracho-woodland-and-rainwater-tajamares-near-filadelfia",
+      "title": "Gran Chaco quebracho woodland and rainwater tajamares near the Chaco town",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/guiana-shield-tepuis-and-blackwater-rivers-of-the-gran-sabana/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/gran-chaco-quebracho-woodland-and-rainwater-tajamares-near-filadelfia/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +431,25 @@
       "erros": []
     },
     {
-      "slug": "regent-honeyeater-flocking-collapses-below-social-information-thresholds",
-      "title": "Regent honeyeater flocking collapses below social information thresholds",
+      "slug": "sitatunga-swamp-antelope-splayed-hooves-reedbeds-and-water-escape",
+      "title": "Sitatunga swamp antelope splayed hooves, reedbeds and water escape",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/regent-honeyeater-flocking-collapses-below-social-information-thresholds/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sitatunga-swamp-antelope-splayed-hooves-reedbeds-and-water-escape/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "refugee-burden-sharing-and-the-fair-distribution-of-protection",
+      "title": "Refugee Burden Sharing and the Fair Distribution of Protection",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/refugee-burden-sharing-and-the-fair-distribution-of-protection/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:44:13 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:51:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23531
+- catalogo_total: 23552
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 21:44:13 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19505
+- restantes: 19522
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19505
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19522
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 21:44:13 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS sandhill-crane-bugling-calls-wetland-dances-and-continental-migration
-- titulo: Sandhill crane bugling calls, wetland dances and continental migration
+### PASS southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies
+- titulo: Southern rockhopper penguin red eyes, rock climbing and island colonies
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sandhill-crane-bugling-calls-wetland-dances-and-continental-migration/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/southern-rockhopper-penguin-red-eyes-rock-climbing-and-island-colonies/
 - erro: nenhum
 
-### PASS chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief
-- titulo: Why chilli peppers burn: capsaicin, the TRPV1 heat channel, Scoville units and why milk beats water
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief/
-- erro: nenhum
-
-### PASS guiana-shield-tepuis-and-blackwater-rivers-of-the-gran-sabana
-- titulo: Guiana shield tepuis and blackwater rivers of the Gran Sabana
+### PASS gran-chaco-quebracho-woodland-and-rainwater-tajamares-near-filadelfia
+- titulo: Gran Chaco quebracho woodland and rainwater tajamares near the Chaco town
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/guiana-shield-tepuis-and-blackwater-rivers-of-the-gran-sabana/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/gran-chaco-quebracho-woodland-and-rainwater-tajamares-near-filadelfia/
 - erro: nenhum
 
-### PASS regent-honeyeater-flocking-collapses-below-social-information-thresholds
-- titulo: Regent honeyeater flocking collapses below social information thresholds
+### PASS sitatunga-swamp-antelope-splayed-hooves-reedbeds-and-water-escape
+- titulo: Sitatunga swamp antelope splayed hooves, reedbeds and water escape
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/regent-honeyeater-flocking-collapses-below-social-information-thresholds/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sitatunga-swamp-antelope-splayed-hooves-reedbeds-and-water-escape/
+- erro: nenhum
+
+### PASS refugee-burden-sharing-and-the-fair-distribution-of-protection
+- titulo: Refugee Burden Sharing and the Fair Distribution of Protection
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/refugee-burden-sharing-and-the-fair-distribution-of-protection/
 - erro: nenhum

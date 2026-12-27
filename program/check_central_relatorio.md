@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 01:50:00 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 02:09:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 01:50:00 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19688
+- restantes: 19663
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19688
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19663
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen
-- titulo: Why Iron Rusts Faster in Salt Water: Electrochemical Corrosion, Oxygen and Chloride
+### PASS selenate-reduction-to-elemental-selenium-in-anaerobic-bioreactors-treating-mine-water
+- titulo: Selenate reduction to elemental selenium in anaerobic bioreactors treating mine water
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/selenate-reduction-to-elemental-selenium-in-anaerobic-bioreactors-treating-mine-water/
 - erro: nenhum
 
-### PASS tailings-pond-cyanide-photolysis-and-thiocyanate-persistence-under-sunlight
-- titulo: Tailings pond cyanide photolysis and thiocyanate persistence under sunlight
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tailings-pond-cyanide-photolysis-and-thiocyanate-persistence-under-sunlight/
-- erro: nenhum
-
-### PASS lightning-rod-protecting-building-electric-field-grounding-surge
-- titulo: Why a Lightning Rod Protects a Building: Electric Field, Leader Attachment, Low-Impedance Path, Earthing, Bonding and Surge Limits
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/lightning-rod-protecting-building-electric-field-grounding-surge/
-- erro: nenhum
-
-### PASS hei-de-conseguir-and-the-resolve-carried-by-haver-plus-infinitive
-- titulo: Hei de conseguir and the resolve carried by haver plus verb form
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/hei-de-conseguir-and-the-resolve-carried-by-haver-plus-infinitive/
-- erro: nenhum
-
-### PASS participle-clauses-in-auction-catalogues-describing-restored-oak-furniture
-- titulo: Participle clauses in auction catalogues describing restored oak furniture
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/participle-clauses-in-auction-catalogues-describing-restored-oak-furniture/
-- erro: nenhum
-
-### PASS pfas-precursor-transformation-in-aerobic-soil-microcosms
-- titulo: PFAS precursor transformation in aerobic soil microcosms
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/pfas-precursor-transformation-in-aerobic-soil-microcosms/
-- erro: nenhum
-
-### PASS the-turn-of-the-screw-and-a-governess-who-may-invent-her-ghosts-in-james
-- titulo: The Turn of the Screw and a governess who may invent her ghosts in James
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/the-turn-of-the-screw-and-a-governess-who-may-invent-her-ghosts-in-james/
-- erro: nenhum
-
-### PASS seo-gyeongdeok-and-the-monism-of-material-force-in-joseon-thought
-- titulo: Seo Gyeongdeok and the Monism of Material Force in Joseon Thought
+### PASS renaming-streets-colonial-names
+- titulo: Renaming Streets: Colonial Names on the Map and Who Decides
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/seo-gyeongdeok-and-the-monism-of-material-force-in-joseon-thought/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-streets-colonial-names/
 - erro: nenhum
 
-### PASS bare-infinitives-after-verbs-of-perception-in-birdwatching-field-notes
-- titulo: Bare verb forms after verbs of perception in birdwatching outdoor notes
+### PASS sarus-crane-wetland-pair-bonds-unison-calls-and-rice-field-nesting-in-south-asia
+- titulo: Sarus crane wetland pair bonds, unison calls and rice field nesting in South Asia
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sarus-crane-wetland-pair-bonds-unison-calls-and-rice-field-nesting-in-south-asia/
+- erro: nenhum
+
+### PASS shortfin-mako-speed-regional-endothermy-and-overfishing-of-the-fastest-shark
+- titulo: Shortfin mako speed, regional endothermy and overfishing of the fastest shark
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/shortfin-mako-speed-regional-endothermy-and-overfishing-of-the-fastest-shark/
+- erro: nenhum
+
+### PASS spotted-eagle-ray-reef-cruising-shell-crushing-and-leaping-in-tropical-coastal-seas
+- titulo: Spotted eagle ray reef cruising, shell crushing and leaping in tropical coastal seas
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spotted-eagle-ray-reef-cruising-shell-crushing-and-leaping-in-tropical-coastal-seas/
+- erro: nenhum
+
+### PASS stoplight-parrotfish-reef-grazing-sand-production-and-sex-change-in-caribbean-coral-reefs
+- titulo: Stoplight parrotfish reef grazing, sand production and sex change in Caribbean coral reefs
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stoplight-parrotfish-reef-grazing-sand-production-and-sex-change-in-caribbean-coral-reefs/
+- erro: nenhum
+
+### PASS digital-whiteboard-sticky-notes-english-clustering-remote-workshops
+- titulo: Digital Whiteboard Sticky Notes in English: Clustering Ideas and Facilitating Remote Workshops
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bare-infinitives-after-verbs-of-perception-in-birdwatching-field-notes/
+- url: https://andradepsa.github.io/dragonfly-english/articles/digital-whiteboard-sticky-notes-english-clustering-remote-workshops/
 - erro: nenhum
 
-### PASS walden-and-a-bean-field-hoed-as-philosophy-in-thoreau
-- titulo: Walden and a bean plot hoed as philosophy in Thoreau
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/walden-and-a-bean-field-hoed-as-philosophy-in-thoreau/
-- erro: nenhum
-
-### PASS auxiliary-do-in-emphatic-denials-during-a-neighbourhood-mediation-session
-- titulo: Auxiliary do in emphatic denials during a neighbourhood mediation session
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/auxiliary-do-in-emphatic-denials-during-a-neighbourhood-mediation-session/
-- erro: nenhum
-
-### PASS lead-phosphate-mineral-conversion-on-corroded-drinking-water-pipes
-- titulo: Lead phosphate mineral conversion on corroded drinking water pipes
+### PASS antimony-leaching-from-polyethylene-terephthalate-bottles-in-summer-heat
+- titulo: Antimony leaching from polyethylene terephthalate bottles in summer heat
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lead-phosphate-mineral-conversion-on-corroded-drinking-water-pipes/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/antimony-leaching-from-polyethylene-terephthalate-bottles-in-summer-heat/
 - erro: nenhum
 
-### PASS bartleby-the-scrivener-and-a-refusal-that-empties-an-office-in-melville
-- titulo: Bartleby the Scrivener and a refusal that empties a workplace in Melville
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bartleby-the-scrivener-and-a-refusal-that-empties-an-office-in-melville/
-- erro: nenhum
-
-### PASS elliptical-comparatives-in-wine-tasting-notes-written-by-amateur-judges
-- titulo: Elliptical comparatives in wine tasting notes written by amateur judges
+### PASS split-infinitives-in-style-guides-written-for-community-newspaper-volunteers
+- titulo: Split verb forms in style guides written for community newspaper volunteers
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/elliptical-comparatives-in-wine-tasting-notes-written-by-amateur-judges/
+- url: https://andradepsa.github.io/dragonfly-english/articles/split-infinitives-in-style-guides-written-for-community-newspaper-volunteers/
 - erro: nenhum
 
-### PASS manganese-oxidation-by-ozone-in-reservoir-water-treatment-plants
-- titulo: Manganese oxidation by ozone in reservoir water treatment plants
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxidation-by-ozone-in-reservoir-water-treatment-plants/
-- erro: nenhum
-
-### PASS budapest-memorandum-1994-ukraine-nuclear-disarmament-security-assurances
-- titulo: The Budapest Memorandum of 1994: Ukrainian Nuclear Disarmament and Security Assurances
+### PASS quadripartite-agreement-berlin-1971-access-status-detente
+- titulo: The Quadripartite Agreement on Berlin, 1971: Access, Status and the Practice of Detente
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/budapest-memorandum-1994-ukraine-nuclear-disarmament-security-assurances/
+- url: https://andradepsa.github.io/dragonfly-history/articles/quadripartite-agreement-berlin-1971-access-status-detente/
 - erro: nenhum
 
-### PASS taklamakan-yardang-ridges-and-poplar-shelterbelts-near-dunhuang
-- titulo: Taklamakan yardang ridges and poplar shelterbelts near Dunhuang
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/taklamakan-yardang-ridges-and-poplar-shelterbelts-near-dunhuang/
-- erro: nenhum
-
-### PASS reparations-slavery-descendants-funds
-- titulo: Reparations for Slavery: Who Owes What to Descendants Generations Later
+### PASS richard-fitzralph-on-dominion-grace-and-the-mendicant-controversy
+- titulo: Richard FitzRalph on Dominion Grace and the Mendicant Controversy
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/reparations-slavery-descendants-funds/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/richard-fitzralph-on-dominion-grace-and-the-mendicant-controversy/
 - erro: nenhum
 
-### PASS discourse-markers-in-podcast-interviews-with-retired-lighthouse-engineers
-- titulo: Discourse markers in podcast interviews with retired lighthouse engineers
+### PASS rhizopus-stolonifer-black-bread-mould-sporangia
+- titulo: Rhizopus stolonifer growth, sporangia and food spoilage
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/rhizopus-stolonifer-black-bread-mould-sporangia/
+- erro: nenhum
+
+### PASS dangling-participles-in-harbour-notices-that-warn-walkers-about-slippery-steps
+- titulo: Dangling participles in harbour notices that warn walkers about slippery steps
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/discourse-markers-in-podcast-interviews-with-retired-lighthouse-engineers/
+- url: https://andradepsa.github.io/dragonfly-english/articles/dangling-participles-in-harbour-notices-that-warn-walkers-about-slippery-steps/
 - erro: nenhum
 
-### PASS strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint
-- titulo: Why a Strong Chlorine Smell Means Chloramines: Combined Chlorine and Breakpoint in Indoor Pools
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint/
+### PASS cranford-and-a-lace-collar-guarded-like-capital-by-widows-in-gaskell
+- titulo: Cranford and a lace collar guarded like capital by widows in Gaskell
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/cranford-and-a-lace-collar-guarded-like-capital-by-widows-in-gaskell/
 - erro: nenhum
 
-### PASS boron-rejection-by-polyamide-membranes-across-ph-and-temperature-ranges
-- titulo: Boron rejection by polyamide membranes across pH and temperature ranges
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/boron-rejection-by-polyamide-membranes-across-ph-and-temperature-ranges/
+### PASS na-moral-and-the-slang-oath-that-claims-honesty
+- titulo: Na moral and the slang oath that claims honesty
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/na-moral-and-the-slang-oath-that-claims-honesty/
 - erro: nenhum
 
-### PASS spinning-top-staying-upright-precession-angular-momentum-torque-friction
-- titulo: Why a Spinning Top Stays Upright and Precesses: Angular Momentum, Gravitational Torque, Nutation, Friction and the Final Fall
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/spinning-top-staying-upright-precession-angular-momentum-torque-friction/
-- erro: nenhum
-
-### PASS sampling-intentions-optional-stopping-and-the-evidential-irrelevance-claim
-- titulo: Sampling Intentions, Optional Stopping, and the Evidential Irrelevance Claim
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sampling-intentions-optional-stopping-and-the-evidential-irrelevance-claim/
-- erro: nenhum
-
-### PASS sigier-brabant-double-truth-condemnation-1277
-- titulo: Sigier of Brabant and the condemnation of 1277: philosophy under censure
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/sigier-brabant-double-truth-condemnation-1277/
-- erro: nenhum
-
-### PASS hedging-adverbs-in-weather-forecasts-read-before-a-regatta-on-a-tidal-river
-- titulo: Hedging adverbs in weather forecasts read before a regatta on a tidal river
+### PASS mandative-subjunctive-in-grant-panel-minutes-that-record-conditions-for-funding
+- titulo: Mandative subjunctive in grant panel minutes that record conditions for funding
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/hedging-adverbs-in-weather-forecasts-read-before-a-regatta-on-a-tidal-river/
+- url: https://andradepsa.github.io/dragonfly-english/articles/mandative-subjunctive-in-grant-panel-minutes-that-record-conditions-for-funding/
+- erro: nenhum
+
+### PASS account-recovery-codes-english-storage-loss-warnings-support
+- titulo: Explaining Account Recovery Codes in English: Safe Storage, Loss Warnings and Support
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/account-recovery-codes-english-storage-loss-warnings-support/
+- erro: nenhum
+
+### PASS acl-return-to-sport-english-physiotherapists-hop-tests-confidence
+- titulo: ACL return to sport in English: physiotherapists, hop tests and confidence
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/acl-return-to-sport-english-physiotherapists-hop-tests-confidence/
+- erro: nenhum
+
+### PASS api-rate-limit-warnings-english-developer-dashboards-quota-resets
+- titulo: Warning Developers About API Rate Limits in English: Quotas, Resets and Retry Guidance
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/api-rate-limit-warnings-english-developer-dashboards-quota-resets/
+- erro: nenhum
+
+### PASS aqua-fitness-instructors-english-buoyancy-cues-older-adults
+- titulo: Aqua fitness instructors in English: buoyancy cues for older adults
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/aqua-fitness-instructors-english-buoyancy-cues-older-adults/
+- erro: nenhum
+
+### PASS basketball-table-officials-english-shot-clock-scorebook-announcements
+- titulo: Basketball table officials in English: shot clock, scorebook and announcements
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/basketball-table-officials-english-shot-clock-scorebook-announcements/
+- erro: nenhum
+
+### PASS bat-detector-walk-leaders-english-heterodyne-tuning-roost-distance
+- titulo: Bat Detector Walk Leaders in English: Heterodyne Tuning, Roost Distance and Quiet Listening
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bat-detector-walk-leaders-english-heterodyne-tuning-roost-distance/
+- erro: nenhum
+
+### PASS boxing-corner-coaches-english-between-rounds-instructions-cuts
+- titulo: Boxing corner coaches in English: between-rounds instructions and cuts
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/boxing-corner-coaches-english-between-rounds-instructions-cuts/
+- erro: nenhum
+
+### PASS diffusion-tube-volunteers-english-nitrogen-dioxide-sites-exposure-dates
+- titulo: Diffusion Tube Volunteers in English: Nitrogen Dioxide Sites, Exposure Dates and Blank Controls
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/diffusion-tube-volunteers-english-nitrogen-dioxide-sites-exposure-dates/
+- erro: nenhum
+
+### PASS dune-fencing-teams-english-chestnut-paling-sand-trapping
+- titulo: Dune Fencing Teams in English: Chestnut Paling, Sand Trapping and Marram Protection
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/dune-fencing-teams-english-chestnut-paling-sand-trapping/
 - erro: nenhum

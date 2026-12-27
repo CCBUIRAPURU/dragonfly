@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 01:50:00 -03",
+  "gerado_em": "2026-12-27 02:09:38 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 19688
+    "restantes": 19663
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19688",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 19663",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen",
-      "title": "Why Iron Rusts Faster in Salt Water: Electrochemical Corrosion, Oxygen and Chloride",
+      "slug": "selenate-reduction-to-elemental-selenium-in-anaerobic-bioreactors-treating-mine-water",
+      "title": "Selenate reduction to elemental selenium in anaerobic bioreactors treating mine water",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/iron-rusting-faster-salt-water-electrochemical-corrosion-oxygen/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/selenate-reduction-to-elemental-selenium-in-anaerobic-bioreactors-treating-mine-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,100 +38,10 @@
       "erros": []
     },
     {
-      "slug": "tailings-pond-cyanide-photolysis-and-thiocyanate-persistence-under-sunlight",
-      "title": "Tailings pond cyanide photolysis and thiocyanate persistence under sunlight",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tailings-pond-cyanide-photolysis-and-thiocyanate-persistence-under-sunlight/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lightning-rod-protecting-building-electric-field-grounding-surge",
-      "title": "Why a Lightning Rod Protects a Building: Electric Field, Leader Attachment, Low-Impedance Path, Earthing, Bonding and Surge Limits",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/lightning-rod-protecting-building-electric-field-grounding-surge/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hei-de-conseguir-and-the-resolve-carried-by-haver-plus-infinitive",
-      "title": "Hei de conseguir and the resolve carried by haver plus verb form",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/hei-de-conseguir-and-the-resolve-carried-by-haver-plus-infinitive/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "participle-clauses-in-auction-catalogues-describing-restored-oak-furniture",
-      "title": "Participle clauses in auction catalogues describing restored oak furniture",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/participle-clauses-in-auction-catalogues-describing-restored-oak-furniture/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pfas-precursor-transformation-in-aerobic-soil-microcosms",
-      "title": "PFAS precursor transformation in aerobic soil microcosms",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pfas-precursor-transformation-in-aerobic-soil-microcosms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "the-turn-of-the-screw-and-a-governess-who-may-invent-her-ghosts-in-james",
-      "title": "The Turn of the Screw and a governess who may invent her ghosts in James",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/the-turn-of-the-screw-and-a-governess-who-may-invent-her-ghosts-in-james/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seo-gyeongdeok-and-the-monism-of-material-force-in-joseon-thought",
-      "title": "Seo Gyeongdeok and the Monism of Material Force in Joseon Thought",
+      "slug": "renaming-streets-colonial-names",
+      "title": "Renaming Streets: Colonial Names on the Map and Who Decides",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/seo-gyeongdeok-and-the-monism-of-material-force-in-joseon-thought/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/renaming-streets-colonial-names/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +53,70 @@
       "erros": []
     },
     {
-      "slug": "bare-infinitives-after-verbs-of-perception-in-birdwatching-field-notes",
-      "title": "Bare verb forms after verbs of perception in birdwatching outdoor notes",
+      "slug": "sarus-crane-wetland-pair-bonds-unison-calls-and-rice-field-nesting-in-south-asia",
+      "title": "Sarus crane wetland pair bonds, unison calls and rice field nesting in South Asia",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/sarus-crane-wetland-pair-bonds-unison-calls-and-rice-field-nesting-in-south-asia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shortfin-mako-speed-regional-endothermy-and-overfishing-of-the-fastest-shark",
+      "title": "Shortfin mako speed, regional endothermy and overfishing of the fastest shark",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shortfin-mako-speed-regional-endothermy-and-overfishing-of-the-fastest-shark/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "spotted-eagle-ray-reef-cruising-shell-crushing-and-leaping-in-tropical-coastal-seas",
+      "title": "Spotted eagle ray reef cruising, shell crushing and leaping in tropical coastal seas",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/spotted-eagle-ray-reef-cruising-shell-crushing-and-leaping-in-tropical-coastal-seas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stoplight-parrotfish-reef-grazing-sand-production-and-sex-change-in-caribbean-coral-reefs",
+      "title": "Stoplight parrotfish reef grazing, sand production and sex change in Caribbean coral reefs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/stoplight-parrotfish-reef-grazing-sand-production-and-sex-change-in-caribbean-coral-reefs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "digital-whiteboard-sticky-notes-english-clustering-remote-workshops",
+      "title": "Digital Whiteboard Sticky Notes in English: Clustering Ideas and Facilitating Remote Workshops",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bare-infinitives-after-verbs-of-perception-in-birdwatching-field-notes/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/digital-whiteboard-sticky-notes-english-clustering-remote-workshops/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,40 +128,10 @@
       "erros": []
     },
     {
-      "slug": "walden-and-a-bean-field-hoed-as-philosophy-in-thoreau",
-      "title": "Walden and a bean plot hoed as philosophy in Thoreau",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/walden-and-a-bean-field-hoed-as-philosophy-in-thoreau/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "auxiliary-do-in-emphatic-denials-during-a-neighbourhood-mediation-session",
-      "title": "Auxiliary do in emphatic denials during a neighbourhood mediation session",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/auxiliary-do-in-emphatic-denials-during-a-neighbourhood-mediation-session/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lead-phosphate-mineral-conversion-on-corroded-drinking-water-pipes",
-      "title": "Lead phosphate mineral conversion on corroded drinking water pipes",
+      "slug": "antimony-leaching-from-polyethylene-terephthalate-bottles-in-summer-heat",
+      "title": "Antimony leaching from polyethylene terephthalate bottles in summer heat",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/lead-phosphate-mineral-conversion-on-corroded-drinking-water-pipes/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/antimony-leaching-from-polyethylene-terephthalate-bottles-in-summer-heat/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,25 +143,10 @@
       "erros": []
     },
     {
-      "slug": "bartleby-the-scrivener-and-a-refusal-that-empties-an-office-in-melville",
-      "title": "Bartleby the Scrivener and a refusal that empties a workplace in Melville",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/bartleby-the-scrivener-and-a-refusal-that-empties-an-office-in-melville/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elliptical-comparatives-in-wine-tasting-notes-written-by-amateur-judges",
-      "title": "Elliptical comparatives in wine tasting notes written by amateur judges",
+      "slug": "split-infinitives-in-style-guides-written-for-community-newspaper-volunteers",
+      "title": "Split verb forms in style guides written for community newspaper volunteers",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/elliptical-comparatives-in-wine-tasting-notes-written-by-amateur-judges/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/split-infinitives-in-style-guides-written-for-community-newspaper-volunteers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,25 +158,10 @@
       "erros": []
     },
     {
-      "slug": "manganese-oxidation-by-ozone-in-reservoir-water-treatment-plants",
-      "title": "Manganese oxidation by ozone in reservoir water treatment plants",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/manganese-oxidation-by-ozone-in-reservoir-water-treatment-plants/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "budapest-memorandum-1994-ukraine-nuclear-disarmament-security-assurances",
-      "title": "The Budapest Memorandum of 1994: Ukrainian Nuclear Disarmament and Security Assurances",
+      "slug": "quadripartite-agreement-berlin-1971-access-status-detente",
+      "title": "The Quadripartite Agreement on Berlin, 1971: Access, Status and the Practice of Detente",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/budapest-memorandum-1994-ukraine-nuclear-disarmament-security-assurances/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/quadripartite-agreement-berlin-1971-access-status-detente/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,25 +173,10 @@
       "erros": []
     },
     {
-      "slug": "taklamakan-yardang-ridges-and-poplar-shelterbelts-near-dunhuang",
-      "title": "Taklamakan yardang ridges and poplar shelterbelts near Dunhuang",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/taklamakan-yardang-ridges-and-poplar-shelterbelts-near-dunhuang/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reparations-slavery-descendants-funds",
-      "title": "Reparations for Slavery: Who Owes What to Descendants Generations Later",
+      "slug": "richard-fitzralph-on-dominion-grace-and-the-mendicant-controversy",
+      "title": "Richard FitzRalph on Dominion Grace and the Mendicant Controversy",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/reparations-slavery-descendants-funds/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/richard-fitzralph-on-dominion-grace-and-the-mendicant-controversy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +188,25 @@
       "erros": []
     },
     {
-      "slug": "discourse-markers-in-podcast-interviews-with-retired-lighthouse-engineers",
-      "title": "Discourse markers in podcast interviews with retired lighthouse engineers",
+      "slug": "rhizopus-stolonifer-black-bread-mould-sporangia",
+      "title": "Rhizopus stolonifer growth, sporangia and food spoilage",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/rhizopus-stolonifer-black-bread-mould-sporangia/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dangling-participles-in-harbour-notices-that-warn-walkers-about-slippery-steps",
+      "title": "Dangling participles in harbour notices that warn walkers about slippery steps",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/discourse-markers-in-podcast-interviews-with-retired-lighthouse-engineers/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dangling-participles-in-harbour-notices-that-warn-walkers-about-slippery-steps/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint",
-      "title": "Why a Strong Chlorine Smell Means Chloramines: Combined Chlorine and Breakpoint in Indoor Pools",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/strong-chlorine-smell-indoor-pool-chloramines-combined-chlorine-breakpoint/",
+      "slug": "cranford-and-a-lace-collar-guarded-like-capital-by-widows-in-gaskell",
+      "title": "Cranford and a lace collar guarded like capital by widows in Gaskell",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/cranford-and-a-lace-collar-guarded-like-capital-by-widows-in-gaskell/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "boron-rejection-by-polyamide-membranes-across-ph-and-temperature-ranges",
-      "title": "Boron rejection by polyamide membranes across pH and temperature ranges",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/boron-rejection-by-polyamide-membranes-across-ph-and-temperature-ranges/",
+      "slug": "na-moral-and-the-slang-oath-that-claims-honesty",
+      "title": "Na moral and the slang oath that claims honesty",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/na-moral-and-the-slang-oath-that-claims-honesty/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,55 +248,145 @@
       "erros": []
     },
     {
-      "slug": "spinning-top-staying-upright-precession-angular-momentum-torque-friction",
-      "title": "Why a Spinning Top Stays Upright and Precesses: Angular Momentum, Gravitational Torque, Nutation, Friction and the Final Fall",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/spinning-top-staying-upright-precession-angular-momentum-torque-friction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sampling-intentions-optional-stopping-and-the-evidential-irrelevance-claim",
-      "title": "Sampling Intentions, Optional Stopping, and the Evidential Irrelevance Claim",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sampling-intentions-optional-stopping-and-the-evidential-irrelevance-claim/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sigier-brabant-double-truth-condemnation-1277",
-      "title": "Sigier of Brabant and the condemnation of 1277: philosophy under censure",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/sigier-brabant-double-truth-condemnation-1277/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "hedging-adverbs-in-weather-forecasts-read-before-a-regatta-on-a-tidal-river",
-      "title": "Hedging adverbs in weather forecasts read before a regatta on a tidal river",
+      "slug": "mandative-subjunctive-in-grant-panel-minutes-that-record-conditions-for-funding",
+      "title": "Mandative subjunctive in grant panel minutes that record conditions for funding",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/hedging-adverbs-in-weather-forecasts-read-before-a-regatta-on-a-tidal-river/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/mandative-subjunctive-in-grant-panel-minutes-that-record-conditions-for-funding/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "account-recovery-codes-english-storage-loss-warnings-support",
+      "title": "Explaining Account Recovery Codes in English: Safe Storage, Loss Warnings and Support",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/account-recovery-codes-english-storage-loss-warnings-support/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "acl-return-to-sport-english-physiotherapists-hop-tests-confidence",
+      "title": "ACL return to sport in English: physiotherapists, hop tests and confidence",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/acl-return-to-sport-english-physiotherapists-hop-tests-confidence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "api-rate-limit-warnings-english-developer-dashboards-quota-resets",
+      "title": "Warning Developers About API Rate Limits in English: Quotas, Resets and Retry Guidance",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/api-rate-limit-warnings-english-developer-dashboards-quota-resets/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aqua-fitness-instructors-english-buoyancy-cues-older-adults",
+      "title": "Aqua fitness instructors in English: buoyancy cues for older adults",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/aqua-fitness-instructors-english-buoyancy-cues-older-adults/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "basketball-table-officials-english-shot-clock-scorebook-announcements",
+      "title": "Basketball table officials in English: shot clock, scorebook and announcements",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/basketball-table-officials-english-shot-clock-scorebook-announcements/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bat-detector-walk-leaders-english-heterodyne-tuning-roost-distance",
+      "title": "Bat Detector Walk Leaders in English: Heterodyne Tuning, Roost Distance and Quiet Listening",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/bat-detector-walk-leaders-english-heterodyne-tuning-roost-distance/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "boxing-corner-coaches-english-between-rounds-instructions-cuts",
+      "title": "Boxing corner coaches in English: between-rounds instructions and cuts",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/boxing-corner-coaches-english-between-rounds-instructions-cuts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diffusion-tube-volunteers-english-nitrogen-dioxide-sites-exposure-dates",
+      "title": "Diffusion Tube Volunteers in English: Nitrogen Dioxide Sites, Exposure Dates and Blank Controls",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/diffusion-tube-volunteers-english-nitrogen-dioxide-sites-exposure-dates/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dune-fencing-teams-english-chestnut-paling-sand-trapping",
+      "title": "Dune Fencing Teams in English: Chestnut Paling, Sand Trapping and Marram Protection",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dune-fencing-teams-english-chestnut-paling-sand-trapping/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

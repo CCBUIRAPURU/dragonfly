@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 23:31:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 23:36:58 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23720
+- catalogo_total: 23739
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 23:31:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19634
+- restantes: 19649
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19634
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19649
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 23:31:26 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS heat-pump-thermostat-guidance-english-tenants-flow-temperature-setback
-- titulo: Heat Pump Thermostat Guidance in English: Tenants, Flow Temperature and Night Setback
+### PASS carer-support-groups-english-respite-guilt-practical-planning
+- titulo: English for Carer Support Groups: Respite, Guilt and Practical Planning Conversations
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/heat-pump-thermostat-guidance-english-tenants-flow-temperature-setback/
+- url: https://andradepsa.github.io/dragonfly-english/articles/carer-support-groups-english-respite-guilt-practical-planning/
 - erro: nenhum
 
-### PASS suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions
-- titulo: Suzuki coupling protodeboronation in arylboronic acid aqueous base reactions
+### PASS ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles
+- titulo: Ice cream lactose sandiness crystal growth during heat shock cycles
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles/
 - erro: nenhum
 
-### PASS festa-da-uva-caxias-do-sul-italian-grape-festival-1931-2000
-- titulo: Festa da Uva in Caxias do Sul: Italian Immigration, Wine and Civic Pride, 1931-2000
+### PASS danish-tranquebar-east-india-trade-1620-1800
+- titulo: Danish Tranquebar and Small-State East India Trade, 1620-1800
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/festa-da-uva-caxias-do-sul-italian-grape-festival-1931-2000/
+- url: https://andradepsa.github.io/dragonfly-history/articles/danish-tranquebar-east-india-trade-1620-1800/
 - erro: nenhum
 
-### PASS adequar-and-the-verb-whose-stress-learners-must-place-with-care
-- titulo: Adequar and the verb whose stress learners must place with care
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/adequar-and-the-verb-whose-stress-learners-must-place-with-care/
+### PASS dutch-west-india-company-recife-sugar-1624-1654
+- titulo: The Dutch West India Company, Recife and Brazilian Sugar, 1624-1654
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dutch-west-india-company-recife-sugar-1624-1654/
 - erro: nenhum

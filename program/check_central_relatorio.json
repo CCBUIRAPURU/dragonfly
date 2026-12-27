@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-26 23:31:26 -03",
+  "gerado_em": "2026-12-26 23:36:58 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 23720,
+    "catalogo_total": 23739,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,10 +14,10 @@
     "conferidas": 25,
     "passaram": 4,
     "falharam": 21,
-    "restantes": 19634
+    "restantes": 19649
   },
   "prova": {
-    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19634",
+    "resultado": "RESULT: 4/25 passed, 21 failed, remaining needing check: 19649",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -401,10 +401,10 @@
       ]
     },
     {
-      "slug": "heat-pump-thermostat-guidance-english-tenants-flow-temperature-setback",
-      "title": "Heat Pump Thermostat Guidance in English: Tenants, Flow Temperature and Night Setback",
+      "slug": "carer-support-groups-english-respite-guilt-practical-planning",
+      "title": "English for Carer Support Groups: Respite, Guilt and Practical Planning Conversations",
       "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/heat-pump-thermostat-guidance-english-tenants-flow-temperature-setback/",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/carer-support-groups-english-respite-guilt-practical-planning/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -416,10 +416,10 @@
       "erros": []
     },
     {
-      "slug": "suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions",
-      "title": "Suzuki coupling protodeboronation in arylboronic acid aqueous base reactions",
+      "slug": "ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles",
+      "title": "Ice cream lactose sandiness crystal growth during heat shock cycles",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/suzuki-coupling-protodeboronation-in-arylboronic-acid-aqueous-base-reactions/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ice-cream-lactose-sandiness-crystal-growth-during-heat-shock-cycles/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -431,10 +431,10 @@
       "erros": []
     },
     {
-      "slug": "festa-da-uva-caxias-do-sul-italian-grape-festival-1931-2000",
-      "title": "Festa da Uva in Caxias do Sul: Italian Immigration, Wine and Civic Pride, 1931-2000",
+      "slug": "danish-tranquebar-east-india-trade-1620-1800",
+      "title": "Danish Tranquebar and Small-State East India Trade, 1620-1800",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/festa-da-uva-caxias-do-sul-italian-grape-festival-1931-2000/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/danish-tranquebar-east-india-trade-1620-1800/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -446,10 +446,10 @@
       "erros": []
     },
     {
-      "slug": "adequar-and-the-verb-whose-stress-learners-must-place-with-care",
-      "title": "Adequar and the verb whose stress learners must place with care",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/adequar-and-the-verb-whose-stress-learners-must-place-with-care/",
+      "slug": "dutch-west-india-company-recife-sugar-1624-1654",
+      "title": "The Dutch West India Company, Recife and Brazilian Sugar, 1624-1654",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/dutch-west-india-company-recife-sugar-1624-1654/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

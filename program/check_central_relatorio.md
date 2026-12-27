@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 06:09:15 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 06:20:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23957
+- catalogo_total: 23961
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 06:09:15 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 19422
+- restantes: 19401
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19422
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 19401
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS storage-effect-fluctuating-environments-and-species-coexistence-mechanisms
-- titulo: Storage effect fluctuating environments and species coexistence mechanisms
+### PASS agouti-seed-caching-planting-brazil-nut-trees-by-forgetting
+- titulo: Agouti seed caching planting Brazil nut trees by forgetting
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/storage-effect-fluctuating-environments-and-species-coexistence-mechanisms/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/agouti-seed-caching-planting-brazil-nut-trees-by-forgetting/
 - erro: nenhum
 
-### PASS orchid-bee-fragrance-collection-and-perfume-based-mate-attraction
-- titulo: Orchid bee fragrance collection and perfume based mate attraction
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/orchid-bee-fragrance-collection-and-perfume-based-mate-attraction/
-- erro: nenhum
-
-### PASS alias-and-the-correction-marker-that-upgrades-a-previous-claim
-- titulo: Alias and the correction marker that upgrades a previous claim
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/alias-and-the-correction-marker-that-upgrades-a-previous-claim/
-- erro: nenhum
-
-### PASS coccolithophore-calcite-plates-ballasting-aggregates-sinking-from-sunlit-waters
-- titulo: Coccolithophore calcite plates ballasting aggregates sinking from sunlit waters
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/coccolithophore-calcite-plates-ballasting-aggregates-sinking-from-sunlit-waters/
-- erro: nenhum
-
-### PASS sicydiine-goby-amphidromous-migration-waterfall-climbing
-- titulo: Sicydiine gobies, amphidromous migration and waterfall climbing
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sicydiine-goby-amphidromous-migration-waterfall-climbing/
-- erro: nenhum
-
-### PASS pistol-shrimp-cavitation-bubbles-stunning-prey-with-collapsing-jets
-- titulo: Pistol shrimp cavitation bubbles stunning prey with collapsing jets
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pistol-shrimp-cavitation-bubbles-stunning-prey-with-collapsing-jets/
-- erro: nenhum
-
-### PASS gas-vesicles-regulating-buoyancy-in-planktonic-cyanobacteria-colonies
-- titulo: Gas vesicles regulating buoyancy in planktonic cyanobacteria colonies
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/gas-vesicles-regulating-buoyancy-in-planktonic-cyanobacteria-colonies/
-- erro: nenhum
-
-### PASS nvme-zoned-namespaces-forcing-sequential-writes-inside-open-zones
-- titulo: NVMe zoned namespaces forcing sequential writes inside open zones
+### PASS self-consistency-voting-across-sampled-reasoning-paths-for-arithmetic-answers
+- titulo: Self consistency voting across sampled reasoning paths for arithmetic answers
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/nvme-zoned-namespaces-forcing-sequential-writes-inside-open-zones/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/self-consistency-voting-across-sampled-reasoning-paths-for-arithmetic-answers/
 - erro: nenhum
 
-### PASS por-sinal-and-the-aside-that-adds-a-telling-detail
-- titulo: Por sinal and the aside that adds a telling detail
+### PASS spotted-garden-eel-retreating-tail-first-into-burrows-when-approached-sand-and-rubble-plains-ne
+- titulo: Spotted garden eel: a slender spotted body swaying from a burrow and life in sand and rubble plains near coral reefs
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spotted-garden-eel-retreating-tail-first-into-burrows-when-approached-sand-and-rubble-plains-ne/
+- erro: nenhum
+
+### PASS no-fundo-and-the-discourse-phrase-that-reaches-for-the-real-motive
+- titulo: No fundo and the discourse phrase that reaches for the real motive
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/por-sinal-and-the-aside-that-adds-a-telling-detail/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/no-fundo-and-the-discourse-phrase-that-reaches-for-the-real-motive/
 - erro: nenhum
 
-### PASS archer-fish-jets-knocking-insects-from-overhanging-vegetation
-- titulo: Archer fish jets knocking insects from overhanging vegetation
+### PASS beaver-dam-ponds-retaining-nitrogen-in-headwater-streams
+- titulo: Beaver dam ponds retaining nitrogen in headwater streams
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/archer-fish-jets-knocking-insects-from-overhanging-vegetation/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/beaver-dam-ponds-retaining-nitrogen-in-headwater-streams/
 - erro: nenhum
 
-### PASS cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance
-- titulo: Cast-Iron Skillet Seasoning as Oxidative Polymerisation: Unsaturated Fatty Acids, Thin Films, Temperature and Maintenance
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cast-iron-skillet-seasoning-polymerised-oil-oxidation-maintenance/
+### PASS statistical-explanation-and-probabilistic-relevance-in-salmon-models
+- titulo: Statistical explanation and probabilistic relevance in Salmon models
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/statistical-explanation-and-probabilistic-relevance-in-salmon-models/
 - erro: nenhum
 
-### PASS ice-skate-glide-premelting-layer-friction-pressure-melting-limits
-- titulo: Why Skates Glide on Ice: The Premelting Layer, Friction, and the Limits of Pressure Melting
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ice-skate-glide-premelting-layer-friction-pressure-melting-limits/
-- erro: nenhum
-
-### PASS double-fertilisation-creating-triploid-endosperm-to-nourish-embryos
-- titulo: Double fertilisation creating triploid endosperm to nourish embryos
+### PASS mangrove-pneumatophores-oxygenating-roots-buried-in-anoxic-mud
+- titulo: Mangrove pneumatophores oxygenating roots buried in anoxic mud
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/double-fertilisation-creating-triploid-endosperm-to-nourish-embryos/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mangrove-pneumatophores-oxygenating-roots-buried-in-anoxic-mud/
 - erro: nenhum
 
-### PASS dpdk-poll-mode-drivers-trading-processor-cores-for-packet-throughput
-- titulo: DPDK poll mode drivers trading processor cores for packet throughput
+### PASS sundew-mucilage-tentacles-curling-around-trapped-insects-on-leaves
+- titulo: Sundew mucilage tentacles curling around trapped insects on leaves
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sundew-mucilage-tentacles-curling-around-trapped-insects-on-leaves/
+- erro: nenhum
+
+### PASS direct-preference-optimisation-shifting-policy-margins-without-a-reward-model
+- titulo: Direct preference optimisation shifting policy margins without a reward model
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/dpdk-poll-mode-drivers-trading-processor-cores-for-packet-throughput/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/direct-preference-optimisation-shifting-policy-margins-without-a-reward-model/
 - erro: nenhum
 
-### PASS nullarbor-limestone-plain-and-blowhole-caves-near-the-eucla-coast
-- titulo: Nullarbor limestone plain and blowhole caves near the Eucla coast
+### PASS peatland-methane-release-by-methanogen-archaea-in-waterlogged-soils
+- titulo: Peatland methane release by methanogen archaea in waterlogged soils
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/peatland-methane-release-by-methanogen-archaea-in-waterlogged-soils/
+- erro: nenhum
+
+### PASS sirex-woodwasp-fungal-symbiosis-pine-mortality
+- titulo: Sirex woodwasp invasion, fungal symbiosis and pine mortality
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sirex-woodwasp-fungal-symbiosis-pine-mortality/
+- erro: nenhum
+
+### PASS spot-fin-porcupinefish-inflating-with-water-when-threatened-by-predators-coral-reefs-lagoons-an
+- titulo: Spot-fin porcupinefish feeding on sea urchins, molluscs and crustaceans and facing reef degradation and collection for curios
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/spot-fin-porcupinefish-inflating-with-water-when-threatened-by-predators-coral-reefs-lagoons-an/
+- erro: nenhum
+
+### PASS em-tese-beside-na-pratica-and-the-gap-between-rule-and-routine
+- titulo: Em tese beside na pratica and the gap between rule and routine
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/em-tese-beside-na-pratica-and-the-gap-between-rule-and-routine/
+- erro: nenhum
+
+### PASS machair-shell-sand-grassland-and-crofting-strips-on-uist-shores
+- titulo: Machair shell sand grassland and crofting strips on Uist shores
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/nullarbor-limestone-plain-and-blowhole-caves-near-the-eucla-coast/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/machair-shell-sand-grassland-and-crofting-strips-on-uist-shores/
 - erro: nenhum
 
-### PASS rooibos-wild-populations-and-fire-stimulated-seed-recruitment-in-fynbos
-- titulo: Rooibos Wild Populations and Fire Stimulated Seed Recruitment in Fynbos
+### PASS curli-amyloid-fibres-building-escherichia-coli-biofilm-matrix
+- titulo: Curli amyloid fibres building Escherichia coli biofilm matrix
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/rooibos-wild-populations-and-fire-stimulated-seed-recruitment-in-fynbos/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/curli-amyloid-fibres-building-escherichia-coli-biofilm-matrix/
 - erro: nenhum
 
-### PASS senecio-cambrensis-allopolyploid-origin-and-railway-habitat-colonisation
-- titulo: Senecio Cambrensis Allopolyploid Origin and Railway Habitat Colonisation
+### PASS velamen-dead-cells-sponging-rain-on-epiphytic-orchid-roots
+- titulo: Velamen dead cells sponging rain on epiphytic orchid roots
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/senecio-cambrensis-allopolyploid-origin-and-railway-habitat-colonisation/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/velamen-dead-cells-sponging-rain-on-epiphytic-orchid-roots/
 - erro: nenhum
 
-### PASS shark-bay-stromatolite-accretion-in-hypersaline-hamelin-pool-shallows
-- titulo: Shark Bay Stromatolite Accretion in Hypersaline Hamelin Pool Shallows
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/shark-bay-stromatolite-accretion-in-hypersaline-hamelin-pool-shallows/
-- erro: nenhum
-
-### PASS south-georgia-tussac-grasslands-under-fur-seal-trampling-and-nutrient-loading
-- titulo: South Georgia Tussac Grasslands under Fur Seal Trampling and Nutrient Loading
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/south-georgia-tussac-grasslands-under-fur-seal-trampling-and-nutrient-loading/
-- erro: nenhum
-
-### PASS choanoflagellate-rosette-colonies-and-cadherin-mediated-cell-adhesion
-- titulo: Choanoflagellate rosette colonies and cadherin mediated cell adhesion
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/choanoflagellate-rosette-colonies-and-cadherin-mediated-cell-adhesion/
-- erro: nenhum
-
-### PASS rigid-generic-dependence-ontological-priority
-- titulo: Rigid and generic dependence in ontological priority
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rigid-generic-dependence-ontological-priority/
-- erro: nenhum
-
-### PASS io-uring-submission-queues-batching-asynchronous-reads-for-a-log-indexer
-- titulo: io uring submission queues batching asynchronous reads for a log indexer
+### PASS gptq-layerwise-quantisation-using-inverse-hessian-information-for-weights
+- titulo: GPTQ layerwise quantisation using inverse Hessian information for weights
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/io-uring-submission-queues-batching-asynchronous-reads-for-a-log-indexer/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gptq-layerwise-quantisation-using-inverse-hessian-information-for-weights/
 - erro: nenhum
 
-### PASS smoke-stimulated-germination-karrikins-and-fire-prone-flora-recruitment
-- titulo: Smoke stimulated germination karrikins and fire prone flora recruitment
+### PASS phage-predation-shaping-vibrio-cholerae-surface-variation
+- titulo: Phage predation shaping Vibrio cholerae surface variation
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/smoke-stimulated-germination-karrikins-and-fire-prone-flora-recruitment/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/phage-predation-shaping-vibrio-cholerae-surface-variation/
 - erro: nenhum
 
-### PASS hydrothermal-vent-tubeworms-nourished-by-sulphide-oxidising-symbionts
-- titulo: Hydrothermal vent tubeworms nourished by sulphide oxidising symbionts
+### PASS tardigrade-cryptobiosis-protected-by-intrinsically-disordered-proteins
+- titulo: Tardigrade cryptobiosis protected by intrinsically disordered proteins
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hydrothermal-vent-tubeworms-nourished-by-sulphide-oxidising-symbionts/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/tardigrade-cryptobiosis-protected-by-intrinsically-disordered-proteins/
 - erro: nenhum
 
-### PASS rural-hospital-closures-travel-distance-and-distributive-justice
-- titulo: Rural hospital closures, travel distance, and distributive justice
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/rural-hospital-closures-travel-distance-and-distributive-justice/
+### PASS stomatal-crypts-sheltering-guard-cells-in-oleander-leaves
+- titulo: Stomatal crypts sheltering guard cells in oleander leaves
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/stomatal-crypts-sheltering-guard-cells-in-oleander-leaves/
+- erro: nenhum
+
+### PASS continuous-batching-schedulers-admitting-requests-between-decoding-steps
+- titulo: Continuous batching schedulers admitting requests between decoding steps
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/continuous-batching-schedulers-admitting-requests-between-decoding-steps/
+- erro: nenhum
+
+### PASS bowhead-whale-longevity-and-enhanced-dna-repair-capacity
+- titulo: Bowhead whale longevity and enhanced DNA repair capacity
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bowhead-whale-longevity-and-enhanced-dna-repair-capacity/
+- erro: nenhum
+
+### PASS naked-mole-rat-cancer-resistance-and-high-molecular-weight-hyaluronan
+- titulo: Naked mole rat cancer resistance and high molecular weight hyaluronan
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/naked-mole-rat-cancer-resistance-and-high-molecular-weight-hyaluronan/
+- erro: nenhum
+
+### PASS paged-attention-block-tables-managing-transformer-key-value-cache-memory
+- titulo: Paged attention block tables managing transformer key value cache memory
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/paged-attention-block-tables-managing-transformer-key-value-cache-memory/
+- erro: nenhum
+
+### PASS selfing-syndrome-floral-reduction-and-genetic-load-purging
+- titulo: Selfing syndrome floral reduction and genetic load purging
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/selfing-syndrome-floral-reduction-and-genetic-load-purging/
 - erro: nenhum

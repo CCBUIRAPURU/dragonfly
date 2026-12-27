@@ -1,4 +1,33 @@
 #!/usr/bin/env python3
+# =====================================================================
+# INDICE DO PROGRAMA PARA IAS (Paulo, 2026-12-27 09:31 America/Sao_Paulo)
+# Programa: program/verify_code.py | TOP 4, 16 e 23 codigo | Auditor confere pelo TOP
+# Resumo: verifica codigo identificador resolvendo.
+# Partes e funcoes, linha exata:
+#   bare linha 0063
+#   _load linha 0066
+#   _write linha 0069
+#   entries_from_report linha 0072
+#   _rows linha 0083
+#   cross_entries linha 0084
+#   entries_all linha 0141
+#   register linha 0143
+#   check_offline linha 0169
+#   _get linha 0189
+#   _same_paper linha 0193
+#   check_live_one linha 0195
+#   check_github_map linha 0209
+#   check_live linha 0236
+#   main linha 0248
+# Entrada: codigo e mapa.
+# Saida: resolve certo ou erro.
+# Quem chama: publish-articles.yml.
+# Erro que pega ou evita: ver resumo e Auditor do TOP, erro volta com prova, nunca em silencio.
+# Teste: compilar, teste do programa quando houver e rodada real do Auditor do TOP.
+# Dependencia: GitHub e arquivo pronto; sem prova vira quarentena no Auditor.
+# Cloudflare: proibido chamar vazio, de teste ou codigo por codigo, cota de 100 mil intacta.
+# Volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar.
+# =====================================================================
 """Dragonfly code checker (Paulo 2026-12-21): the little program in the
 production line that registers and verifies every paper's Dragonfly code.
 

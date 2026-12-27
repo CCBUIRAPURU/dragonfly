@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24139,
+  "catalog_total": 24141,
   "checked_total": 23983,
-  "failed": 23309,
-  "passed": 674,
-  "remaining_never_checked": 156,
-  "updated_at": "2026-12-27T17:50:05Z"
+  "failed": 23284,
+  "passed": 699,
+  "remaining_never_checked": 158,
+  "updated_at": "2026-12-27T18:05:26Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -7035,15 +7035,12 @@
   },
   "actuated-traffic-light-gap-out-dilemma-zone-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/actuated-traffic-light-gap-out-dilemma-zone-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/actuated-traffic-light-gap-out-dilemma-zone-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/actuated-traffic-light-gap-out-dilemma-zone-audit-game/"
-   ],
+   "errors": [],
    "fingerprint": "61fa70ae1a0e74cb",
    "published_at": "2026-12-26T18:32:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Green Ends on a Gap: Gap Out, Max Out and the Dilemma Zone in an Actuated Traffic Light Audit Game"
   },
   "ad-hominem-comment-sections-portuguese": {
@@ -67677,15 +67674,12 @@
   },
   "cod-wars-iceland-britain-net-cutting-keflavik-1958-1976": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/cod-wars-iceland-britain-net-cutting-keflavik-1958-1976/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/cod-wars-iceland-britain-net-cutting-keflavik-1958-1976/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/cod-wars-iceland-britain-net-cutting-keflavik-1958-1976/"
-   ],
+   "errors": [],
    "fingerprint": "06bd2a557491a607",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Cod Wars: Iceland, Britain, Net-Cutting and Keflavik Leverage, 1958-1976"
   },
   "coda-acquisition-order-portuguese-children": {
@@ -71695,15 +71689,12 @@
   },
   "community-radio-closure-seizure-inventory-programme-log-appeal-audit-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/community-radio-closure-seizure-inventory-programme-log-appeal-audit-history/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/community-radio-closure-seizure-inventory-programme-log-appeal-audit-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/community-radio-closure-seizure-inventory-programme-log-appeal-audit-history/"
-   ],
+   "errors": [],
    "fingerprint": "a10fde4a92a3e9e8",
    "published_at": "2026-12-26T18:39:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Sealed Transmitter: A Seizure-Inventory, Programme-Log and Appeal Audit of a Closed Community Radio Station"
   },
   "community-radio-emergency-broadcasts-and-the-batteries-that-keep-receivers-alive": {
@@ -104669,15 +104660,12 @@
   },
   "english-metro-platform-screen-scrolling-text-dwell-time-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-metro-platform-screen-scrolling-text-dwell-time-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-metro-platform-screen-scrolling-text-dwell-time-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-metro-platform-screen-scrolling-text-dwell-time-audit/"
-   ],
+   "errors": [],
    "fingerprint": "624c63724c8ff6be",
    "published_at": "2026-12-26T18:32:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Platform 4, Still on Screen: Auditing English Metro Messages, Scrolling Text and Dwell Time"
   },
   "english-minimal-pairs-ship-sheep-live-leave-brazilian-learners": {
@@ -105310,15 +105298,12 @@
   },
   "english-sports-volunteer-fan-directions-gate-seat-bag-check-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-sports-volunteer-fan-directions-gate-seat-bag-check-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-sports-volunteer-fan-directions-gate-seat-bag-check-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-sports-volunteer-fan-directions-gate-seat-bag-check-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ecb02c3434384bea",
    "published_at": "2026-12-26T18:21:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gate B, Blue Stairs, Bag Check First: Auditing English Directions by Sports Volunteers"
   },
   "english-street-hotel-names-tourist-city-brazil-review": {
@@ -114204,15 +114189,12 @@
   },
   "feminicide-registry-relationship-field-missing-classification-delay-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/feminicide-registry-relationship-field-missing-classification-delay-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/feminicide-registry-relationship-field-missing-classification-delay-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/feminicide-registry-relationship-field-missing-classification-delay-audit/"
-   ],
+   "errors": [],
    "fingerprint": "5d55a70615ec2a94",
    "published_at": "2026-12-26T18:32:28Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Blank Relationship Field: Missing Data and Classification Delay in a Feminicide Registry Audit"
   },
   "feminist-empiricism-social-knowledge": {
@@ -120799,15 +120781,12 @@
   },
   "forgiveness-truthful-release-resentment-repair-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/forgiveness-truthful-release-resentment-repair-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/forgiveness-truthful-release-resentment-repair-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/forgiveness-truthful-release-resentment-repair-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "fcffb74a678144d9",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forgiveness as Truthful Release: Resentment, Standing, and the Difference from Reconciliation"
   },
   "forgiving-a-brother-who-sold-the-orchard-behind-the-family-house": {
@@ -145548,15 +145527,12 @@
   },
   "household-radon-testing-mitigation-retesting-homeowners": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-radon-testing-mitigation-retesting-homeowners/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-radon-testing-mitigation-retesting-homeowners/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/household-radon-testing-mitigation-retesting-homeowners/"
-   ],
+   "errors": [],
    "fingerprint": "9ce633ee98fa23e9",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The invisible tenant: household radon testing, mitigation and retesting in ordinary homes"
   },
   "household-recycling-bin-contamination-audits-and-rejected-round-counts": {
@@ -154672,15 +154648,12 @@
   },
   "island-submarine-cable-ferranti-voltage-rise-light-load-compensation-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/island-submarine-cable-ferranti-voltage-rise-light-load-compensation-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/island-submarine-cable-ferranti-voltage-rise-light-load-compensation-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/island-submarine-cable-ferranti-voltage-rise-light-load-compensation-audit/"
-   ],
+   "errors": [],
    "fingerprint": "d5d1f7e301426270",
    "published_at": "2026-12-26T18:40:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Quiet Hours Rise: Ferranti Voltage and Shunt Compensation on an Island Submarine Cable"
   },
   "iso-container-standardisation-intermodal-freight-1956-1972": {
@@ -161533,15 +161506,12 @@
   },
   "labels-against-forgetting-insomnia-plague-macondo-garcia-marquez": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/labels-against-forgetting-insomnia-plague-macondo-garcia-marquez/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/labels-against-forgetting-insomnia-plague-macondo-garcia-marquez/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/labels-against-forgetting-insomnia-plague-macondo-garcia-marquez/"
-   ],
+   "errors": [],
    "fingerprint": "6cc493951048169b",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Labels Against Forgetting: The Insomnia Plague and Memory in Macondo"
   },
   "labor-strikes-solidarity-bargaining-theater": {
@@ -164447,15 +164417,12 @@
   },
   "lead-apron-fold-crack-area-fraction-transmission-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/lead-apron-fold-crack-area-fraction-transmission-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/lead-apron-fold-crack-area-fraction-transmission-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/lead-apron-fold-crack-area-fraction-transmission-audit/"
-   ],
+   "errors": [],
    "fingerprint": "839334ae170148f7",
    "published_at": "2026-12-26T18:32:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Folded on the Hook: Crack Area Fraction and the Transmission of a Lead Apron"
   },
   "lead-corrosion-scale-release-from-old-plumbing-under-orthophosphate-corrosion-control-dosing": {
@@ -166216,15 +166183,12 @@
   },
   "lesson-video-auto-captions-technical-terms-speaker-labels-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-auto-captions-technical-terms-speaker-labels-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-auto-captions-technical-terms-speaker-labels-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/lesson-video-auto-captions-technical-terms-speaker-labels-audit/"
-   ],
+   "errors": [],
    "fingerprint": "bf5eafc6e20335c4",
    "published_at": "2026-12-26T18:23:32Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Captions That Almost Teach: Technical Terms, Speaker Labels and Timing in a Lesson Video Audit"
   },
   "lesson-video-caption-reading-speed-resegmentation-dwell-audit": {
@@ -168945,15 +168909,12 @@
   },
   "listening-through-cottage-wall-creature-language-frankenstein-shelley": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/listening-through-cottage-wall-creature-language-frankenstein-shelley/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/listening-through-cottage-wall-creature-language-frankenstein-shelley/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/listening-through-cottage-wall-creature-language-frankenstein-shelley/"
-   ],
+   "errors": [],
    "fingerprint": "94cb79fd4526647b",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Listening Through the Cottage Wall: How the Creature Learns Language in Frankenstein"
   },
   "listening-to-a-boring-story-from-a-lonely-neighbour-without-escaping": {
@@ -170191,15 +170152,12 @@
   },
   "location-trail-revocation-receipt-consent-ledger-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/location-trail-revocation-receipt-consent-ledger-audit-philosophy/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/location-trail-revocation-receipt-consent-ledger-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/location-trail-revocation-receipt-consent-ledger-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "b8596d0ec8bf5612",
    "published_at": "2026-12-26T18:23:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saying Stop Is Not Enough: Location Trails, Revocation Receipts and the Consent Ledger"
   },
   "locative-inversion-presentational-verb-class-english-word-order": {
@@ -173186,15 +173144,12 @@
   },
   "magnesium-loaded-biochar-phosphate-recovery-mg-p-inventory-ph-window-regeneration": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-loaded-biochar-phosphate-recovery-mg-p-inventory-ph-window-regeneration/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-loaded-biochar-phosphate-recovery-mg-p-inventory-ph-window-regeneration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/magnesium-loaded-biochar-phosphate-recovery-mg-p-inventory-ph-window-regeneration/"
-   ],
+   "errors": [],
    "fingerprint": "5ba39bacc0aaa86a",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnesium-loaded biochar for phosphate recovery: magnesium inventory, pH window and regeneration limits"
   },
   "magnesium-oxide-smoke-escaping-from-a-crucible-during-strong-heating": {
@@ -200425,15 +200380,12 @@
   },
   "open-source-patch-queue-maintainer-review-capacity-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/open-source-patch-queue-maintainer-review-capacity-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/open-source-patch-queue-maintainer-review-capacity-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/open-source-patch-queue-maintainer-review-capacity-audit-game/"
-   ],
+   "errors": [],
    "fingerprint": "a15f08a124de435b",
    "published_at": "2026-12-26T18:17:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "More Contributors, Longer Queue: Maintainer Review Capacity and an Open Source Patch Audit Game"
   },
   "open-source-project-global-programmers-collaboration-review": {
@@ -210779,15 +210731,12 @@
   },
   "pet-microchip-registration-scanning-shelter-reunification": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/pet-microchip-registration-scanning-shelter-reunification/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pet-microchip-registration-scanning-shelter-reunification/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/pet-microchip-registration-scanning-shelter-reunification/"
-   ],
+   "errors": [],
    "fingerprint": "b81c2803e638c610",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The number under the skin: pet microchip registration, scanning and shelter reunification"
   },
   "petase-enzymes-plastic-depolymerisation-recycling": {
@@ -255910,15 +255859,12 @@
   },
   "shared-fair-spreadsheet-formula-overwritten-typed-price-total-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-formula-overwritten-typed-price-total-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-formula-overwritten-typed-price-total-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/shared-fair-spreadsheet-formula-overwritten-typed-price-total-audit/"
-   ],
+   "errors": [],
    "fingerprint": "d3289b636e15c951",
    "published_at": "2026-12-26T18:40:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Total That Stopped Moving: Typed Values Over Formulas in a Shared Fair Spreadsheet Audit"
   },
   "shared-fair-spreadsheet-price-overwrite-conflict-version-audit": {
@@ -259416,15 +259362,12 @@
   },
   "singular-they-antecedent-specificity-agreement-english-pronoun-change": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/singular-they-antecedent-specificity-agreement-english-pronoun-change/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/singular-they-antecedent-specificity-agreement-english-pronoun-change/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/singular-they-antecedent-specificity-agreement-english-pronoun-change/"
-   ],
+   "errors": [],
    "fingerprint": "94f003f6c940511f",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One person, they are: singular they, antecedent specificity and agreement in English"
   },
   "singular-value-truncation-and-eckart-young-optimality-for-matrix-approximation": {
@@ -267174,15 +267117,12 @@
   },
   "splay-tree-access-locality-working-set-scan-cost-balanced-baseline": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/splay-tree-access-locality-working-set-scan-cost-balanced-baseline/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/splay-tree-access-locality-working-set-scan-cost-balanced-baseline/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/splay-tree-access-locality-working-set-scan-cost-balanced-baseline/"
-   ],
+   "errors": [],
    "fingerprint": "afdd445fad3ea969",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Splay tree access locality: working-set and scan costs against a balanced baseline"
   },
   "splay-trees-adapting-to-locality-in-a-dictionary-lookup-service": {
@@ -274603,15 +274543,12 @@
   },
   "sunday-league-football-referee-dissent-changing-room-authority-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sunday-league-football-referee-dissent-changing-room-authority-sociology/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sunday-league-football-referee-dissent-changing-room-authority-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sunday-league-football-referee-dissent-changing-room-authority-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "96c5732fb6a59d43",
    "published_at": "2026-12-26T18:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Whistle Nobody Thanks: Dissent, Changing Rooms and Authority in Sunday League Football"
   },
   "sunday-lunches-recipe-inheritance-authority-women-cooks": {
@@ -279647,15 +279584,12 @@
   },
   "telemedicine-village-specialist-screen-travel-followup-queue-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/telemedicine-village-specialist-screen-travel-followup-queue-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/telemedicine-village-specialist-screen-travel-followup-queue-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/telemedicine-village-specialist-screen-travel-followup-queue-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ef0cc81d2accb9b0",
    "published_at": "2026-12-26T18:23:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Specialist on the Screen: Telemedicine Travel, Queue and Follow-Up in a Village Audit"
   },
   "telenovela-fashion-sold-out-popular-shops-sociology-review": {
@@ -279917,15 +279851,12 @@
   },
   "tempered-glass-shower-panel-edge-chip-fragment-size-safety-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/tempered-glass-shower-panel-edge-chip-fragment-size-safety-audit-chemistry/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/tempered-glass-shower-panel-edge-chip-fragment-size-safety-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/tempered-glass-shower-panel-edge-chip-fragment-size-safety-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "6b3b95ac49fd25ec",
    "published_at": "2026-12-26T18:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Small Fragments, Stored Energy: Edge Chips and the Tempered Shower Panel Safety Claim"
   },
   "tempered-glass-shower-screen-small-blunt-fragments-game": {
@@ -290968,15 +290899,12 @@
   },
   "truncated-bar-chart-baseline-disclosure-reader-repair-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/truncated-bar-chart-baseline-disclosure-reader-repair-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/truncated-bar-chart-baseline-disclosure-reader-repair-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/truncated-bar-chart-baseline-disclosure-reader-repair-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1caea813ee81f2b4",
    "published_at": "2026-12-26T18:30:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Leap in the Bars: Baseline Disclosure and Reader Repair in Truncated News Charts"
   },
   "trust-region-radii-and-dogleg-steps-in-nonlinear-least-squares": {
@@ -292340,15 +292268,12 @@
   },
   "two-player-number-guessing-race-shared-hints-parity-rule-audit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/two-player-number-guessing-race-shared-hints-parity-rule-audit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-27T18:05:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/two-player-number-guessing-race-shared-hints-parity-rule-audit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/two-player-number-guessing-race-shared-hints-parity-rule-audit-game/"
-   ],
+   "errors": [],
    "fingerprint": "8a8003bc50362556",
    "published_at": "2026-12-26T18:22:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Middle Is a Gift to Your Rival: Parity Rules in a Two Player Number Guessing Race Audit Game"
   },
   "two-plus-four-treaty-1990-german-reunification-sovereignty": {

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 22:45:22 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 22:52:31 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23630
+- catalogo_total: 23638
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 22:45:22 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19576
+- restantes: 19580
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19576
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19580
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 22:45:22 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS herschel-telescopes-slough-nebulae-surveys-1774-1840
-- titulo: The Herschel Telescopes at Slough: Nebulae, Surveys and Instrument Making, 1774-1840
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/herschel-telescopes-slough-nebulae-surveys-1774-1840/
+### PASS rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin
+- titulo: Rodrigues flying fox (Pteropus rodricensis): a fox-like face large eyes and wings of skin and conservation in native forest remnants
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin/
 - erro: nenhum
 
-### PASS liquid-chromatography-silica-column-dissolution-under-alkaline-mobile-phases
-- titulo: Liquid chromatography silica column dissolution under alkaline mobile phases
+### PASS gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery
+- titulo: Gas chromatography inlet liner active site adsorption and pesticide recovery
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/liquid-chromatography-silica-column-dissolution-under-alkaline-mobile-phases/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery/
 - erro: nenhum
 
-### PASS boerhaave-leiden-clinical-teaching-hospital-wards-1709-1738
-- titulo: Boerhaave at Leiden: Clinical Teaching and the Hospital Ward, 1709-1738
+### PASS fahrenheit-celsius-thermometers-temperature-scales-1714-1742
+- titulo: Fahrenheit, Celsius and the Standardization of Thermometer Scales, 1714-1742
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/boerhaave-leiden-clinical-teaching-hospital-wards-1709-1738/
+- url: https://andradepsa.github.io/dragonfly-history/articles/fahrenheit-celsius-thermometers-temperature-scales-1714-1742/
 - erro: nenhum
 
-### PASS tonle-sap-reverse-flow-and-flooded-forest-fish-refuges
-- titulo: Tonle Sap reverse current and inundated forest aquatic refuges
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tonle-sap-reverse-flow-and-flooded-forest-fish-refuges/
+### PASS nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation
+- titulo: Nitration aromatic regioselectivity under mixed acid water content variation
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/
 - erro: nenhum

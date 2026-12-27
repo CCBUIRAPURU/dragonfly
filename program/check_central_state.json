@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23630,
+  "catalog_total": 23638,
   "checked_total": 18621,
-  "failed": 14576,
-  "passed": 4045,
-  "remaining_never_checked": 5009,
-  "updated_at": "2026-12-27T01:45:22Z"
+  "failed": 14572,
+  "passed": 4049,
+  "remaining_never_checked": 5017,
+  "updated_at": "2026-12-27T01:52:31Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -53285,7 +53285,7 @@
   },
   "construction-method-statements-in-english-sequence-plant-and-hold-points": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/construction-method-statements-in-english-sequence-plant-and-hold-points/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.5539/e",
@@ -56994,7 +56994,7 @@
   },
   "crispr-cas9-genome-editing-discovery-2012-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -67687,7 +67687,7 @@
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.1194/j",
@@ -78421,15 +78421,13 @@
    "title": "Faecal Transplantation Restores Colonisation Resistance Curing Recurrent Infection"
   },
   "fahrenheit-celsius-thermometers-temperature-scales-1714-1742": {
-   "central_url": "https://d-fly.pages.dev/articles/fahrenheit-celsius-thermometers-temperature-scales-1714-1742/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fahrenheit-celsius-thermometers-temperature-scales-1714-1742/",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/fahrenheit-celsius-thermometers-temperature-scales-1714-1742/"
-   ],
+   "errors": [],
    "fingerprint": "bb623004aecf2b22",
    "published_at": "2026-12-22T22:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fahrenheit, Celsius and the Standardization of Thermometer Scales, 1714-1742"
   },
   "faience-ceramics-porto-ferreira-kilns-highway-shops-1921-2000": {
@@ -80974,7 +80972,7 @@
   },
   "fibre-optic-cable-light-bending-total-internal-reflection-critical-angle": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/fibre-optic-cable-light-bending-total-internal-reflection-critical-angle/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Physics",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -81813,7 +81811,7 @@
   },
   "firework-makers-june-festival-nights-brazilian-towns-1880-1970": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/firework-makers-june-festival-nights-brazilian-towns-1880-1970/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -87735,15 +87733,13 @@
    "title": "Gas chromatography column bleed during high temperature programmes"
   },
   "gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery": {
-   "central_url": "https://d-fly.pages.dev/articles/gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery/",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/gas-chromatography-inlet-liner-active-site-adsorption-and-pesticide-recovery/"
-   ],
+   "errors": [],
    "fingerprint": "5820fa48aa414531",
    "published_at": "2026-12-22T22:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gas chromatography inlet liner active site adsorption and pesticide recovery"
   },
   "gas-chromatography-pesticide-residue-market-strawberries-chemistry-review": {
@@ -91092,7 +91088,7 @@
   },
   "golden-law-1888-abolition-compensation-landowners-brazil": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/golden-law-1888-abolition-compensation-landowners-brazil/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1017/c",
@@ -91341,7 +91337,7 @@
   },
   "good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/good-friday-agreement-1998-northern-ireland-power-sharing-decommissioning/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1353/s",
@@ -94812,7 +94808,7 @@
   },
   "gutta-percha-collectors-singapore-submarine-cables-1843-1900": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gutta-percha-collectors-singapore-submarine-cables-1843-1900/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.7312/m",
@@ -98155,7 +98151,7 @@
   },
   "henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/henna-lawsone-keratin-binding-naphthoquinone-stain-colour-development/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Chemistry",
    "errors": [
     "malformed DOI: 10.3390/p",
@@ -130349,7 +130345,7 @@
   },
   "mohenjo-daro-drainage-wells-indus-city-life": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mohenjo-daro-drainage-wells-indus-city-life/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1524/o",
@@ -136136,7 +136132,7 @@
   },
   "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -137006,15 +137002,13 @@
    "title": "Nitrate in well water near a cattle pen: nitrogen chemistry and risk to babies"
   },
   "nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation": {
-   "central_url": "https://d-fly.pages.dev/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/"
-   ],
+   "errors": [],
    "fingerprint": "5ab569f43e6b3027",
    "published_at": "2026-12-22T22:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nitration aromatic regioselectivity under mixed acid water content variation"
   },
   "nitration-of-methyl-benzoate-with-mixed-acid-and-meta-directing-ester-control": {
@@ -161258,7 +161252,7 @@
   },
   "radon-testing-english-home-kits-ventilation-action-levels": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/radon-testing-english-home-kits-ventilation-action-levels/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -169910,15 +169904,13 @@
    "title": "Rod phototransduction, rhodopsin activation and transducin cascade amplification"
   },
   "rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin": {
-   "central_url": "https://d-fly.pages.dev/articles/rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin/",
-   "checked_at": "2026-12-25T11:04:04Z",
+   "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin/",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "central page HTTP 404  at https://d-fly.pages.dev/articles/rodrigues-flying-fox-a-fox-like-face-large-eyes-and-wings-of-skin/"
-   ],
+   "errors": [],
    "fingerprint": "436f03211e73c055",
    "published_at": "2026-12-22T22:54:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rodrigues flying fox (Pteropus rodricensis): a fox-like face large eyes and wings of skin and conservation in native forest remnants"
   },
   "role-playing-character-builds-and-optimisation-attributes-feats-and-multiclassing": {
@@ -173779,7 +173771,7 @@
   },
   "sao-francisco-river-irrigation-settlements-1948-1988": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sao-francisco-river-irrigation-settlements-1948-1988/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -177886,7 +177878,7 @@
   },
   "secondhand-bookshops-sebistas-books-moving-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/secondhand-bookshops-sebistas-books-moving-brazil-1900-1980/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -179661,7 +179653,7 @@
   },
   "sertao-drought-migration-retirantes-roads-1877-1932": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sertao-drought-migration-retirantes-roads-1877-1932/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.3390/a",
@@ -181342,7 +181334,7 @@
   },
   "shmt2-mitochondrial-serine-catabolism-glycine-production": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/shmt2-mitochondrial-serine-catabolism-glycine-production/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Biology",
    "errors": [
     "malformed DOI: 10.7554/e",
@@ -183099,7 +183091,7 @@
   },
   "sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/sisal-rope-makers-twisted-fibre-bahia-brazil-1900-1980/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.4000/e",
@@ -203074,7 +203066,7 @@
   },
   "transcribing-breath-punctuation-pause-and-the-remaking-of-oral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/transcribing-breath-punctuation-pause-and-the-remaking-of-oral/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly Literature",
    "errors": [
     "malformed DOI: 10.1525/j",
@@ -207627,7 +207619,7 @@
   },
   "vault-end-world-svalbard-global-seed-vault-2008-2020": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/vault-end-world-svalbard-global-seed-vault-2008-2020/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly History",
    "errors": [
     "malformed DOI: 10.1049/e",
@@ -208226,7 +208218,7 @@
   },
   "vessel-traffic-service-operators-english-berthing-movements-tidal-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vessel-traffic-service-operators-english-berthing-movements-tidal-windows/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1049/i",
@@ -209039,7 +209031,7 @@
   },
   "vocabulary-size-testing-receptive-productive-gap-english-learners": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/vocabulary-size-testing-receptive-productive-gap-english-learners/",
-   "checked_at": "2026-12-27T01:45:22Z",
+   "checked_at": "2026-12-27T01:52:31Z",
    "discipline": "Dragonfly English",
    "errors": [
     "malformed DOI: 10.1075/i",

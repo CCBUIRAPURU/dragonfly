@@ -1,3 +1,13 @@
+## Correcao central: so correcoes importantes 2026-12-27 America/Sao_Paulo, andradepsageral3@gmail.com
+
+Regra registrada: primeiro funcionar: so correcoes importantes de maquina e projeto ficam na fila ativa; arquivados esquecidos sem apagar, sem repetir e sem reabrir sem prova nova ou ordem nova. Nada apagado.
+Levantamento aberto atualizado, so importantes:
+- schema_version: falta prova ao vivo no primeiro paper novo publicado com "schema_version": 1 no inicio do article.json. Dono: workflow publicador, conferir proximo publicado; nada fechado sem prova ao vivo.
+- Programinha links principal: pagina teste attunement provada 14/14; aguardando aprovacao de Paulo para espalhar nas 14 disciplinas. Nao espalhar sem aprovacao direta.
+- Home travessoes: matematico10.com.br 200 com 7 ocorrencias de travessao; entrar formacao funciona. Dono: conta dona do repo MATEMATICO10, aguardando ordem.
+- llms Lattes: llms.txt matematico10.com.br e fly 200 ja provados no levantamento abaixo; fly ainda tem 1 mencao Lattes. Dono: conta dona do repo fly, corrigir na origem.
+Resto do levantamento anterior: arquivado e esquecido neste README sem apagar; fechado com prova nao repetir, aberto nao importante nao entra na fila ativa.
+
 ## Levantamento fechado/aberto 2026-12-27 14:59 America/Sao_Paulo, andradepsageral3@gmail.com
 
 Sem repetir detalhe ja registrado acima. Fechado com prova ao vivo: sw.js dragonfly-v2 200; BibTeX/RIS attunement 200; queue_guard duplicado 0; mapas publicados 35.076 = 35.076 faltam 0; links amostra 14/14; pagina teste attunement registrada; llms.txt matematico10.com.br 200 e fly 200 (fly ainda 1 mencao Lattes, dono repo fly).

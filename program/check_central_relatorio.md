@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-26 21:39:33 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-26 21:44:13 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 23508
+- catalogo_total: 23531
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-26 21:39:33 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 4
 - falharam: 21
-- restantes: 19486
+- restantes: 19505
 
 ## Prova
-- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19486
+- resultado: RESULT: 4/25 passed, 21 failed, remaining needing check: 19505
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
@@ -169,26 +169,26 @@ Data/hora: 2026-12-26 21:39:33 -03 (America/Sao_Paulo)
 - erro: malformed DOI: 10.7554/e
 - erro: malformed DOI: 10.7554/e
 
-### PASS slc7a11-xct-cystine-import-glutathione-ferroptosis
-- titulo: xCT cystine import sustaining glutathione and ferroptosis resistance
+### PASS sandhill-crane-bugling-calls-wetland-dances-and-continental-migration
+- titulo: Sandhill crane bugling calls, wetland dances and continental migration
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/slc7a11-xct-cystine-import-glutathione-ferroptosis/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/sandhill-crane-bugling-calls-wetland-dances-and-continental-migration/
 - erro: nenhum
 
-### PASS sesn2-leucine-sensing-oxidative-stress-mtorc1
-- titulo: SESN2 leucine sensing and oxidative stress adaptation
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/sesn2-leucine-sensing-oxidative-stress-mtorc1/
+### PASS chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief
+- titulo: Why chilli peppers burn: capsaicin, the TRPV1 heat channel, Scoville units and why milk beats water
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chili-pepper-burn-capsaicin-trpv1-scoville-milk-casein-relief/
 - erro: nenhum
 
-### PASS samtor-s-adenosylmethionine-sensing-mtorc1
-- titulo: SAMTOR methionine metabolite sensing upstream of mTORC1
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/samtor-s-adenosylmethionine-sensing-mtorc1/
+### PASS guiana-shield-tepuis-and-blackwater-rivers-of-the-gran-sabana
+- titulo: Guiana shield tepuis and blackwater rivers of the Gran Sabana
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/guiana-shield-tepuis-and-blackwater-rivers-of-the-gran-sabana/
 - erro: nenhum
 
-### PASS blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity
-- titulo: Why blowing across a bottle mouth sings: the jet and the Helmholtz cavity in feedback
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/blowing-across-bottle-mouth-helmholtz-resonance-jet-cavity/
+### PASS regent-honeyeater-flocking-collapses-below-social-information-thresholds
+- titulo: Regent honeyeater flocking collapses below social information thresholds
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/regent-honeyeater-flocking-collapses-below-social-information-thresholds/
 - erro: nenhum

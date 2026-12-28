@@ -1,23 +1,23 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-27 21:14:00 -03",
+  "gerado_em": "2026-12-27 21:15:00 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
-    "lote_conferido": 2,
-    "catalogo_total": 24270,
+    "lote_conferido": 25,
+    "catalogo_total": 24272,
     "recent": 25,
-    "slugs": "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in,multiplication-table-loop-printing-rows-badge-audit",
+    "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
   },
   "saida_resumo": {
-    "conferidas": 2,
-    "passaram": 2,
+    "conferidas": 25,
+    "passaram": 25,
     "falharam": 0,
-    "restantes": 0
+    "restantes": 22785
   },
   "prova": {
-    "resultado": "RESULT: 2/2 passed, 0 failed, remaining needing check: 0",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22785",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
@@ -42,6 +42,351 @@
       "title": "The Loop That Printed the Whole Multiplication Table: Auditing Rows, Bounds, and Products Behind a Classroom Badge",
       "discipline": "Dragonfly Computer Science",
       "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beekeeping-hive-inspection-program-varroa-mite-counts",
+      "title": "A beekeeping hive inspection program that tracks varroa mite counts",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/beekeeping-hive-inspection-program-varroa-mite-counts/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "harbour-crane-maintenance-program-cable-inspections",
+      "title": "A harbour crane maintenance program that sequences cable inspections",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/harbour-crane-maintenance-program-cable-inspections/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beekeepers-move-hive-frames-in-a-cooperative-orchard-pollination-game",
+      "title": "Beekeepers move hive frames in a cooperative orchard pollination game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/beekeepers-move-hive-frames-in-a-cooperative-orchard-pollination-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "night-ferry-timetable-game-carries-island-nurses-across-winter-channels",
+      "title": "Night ferry timetable game carries island nurses across winter channels",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/night-ferry-timetable-game-carries-island-nurses-across-winter-channels/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rooftop-rain-barrel-game-shares-storm-water-among-apartment-gardens",
+      "title": "Rooftop rain barrel game shares storm water among apartment gardens",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rooftop-rain-barrel-game-shares-storm-water-among-apartment-gardens/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "village-well-pump-repair-game-restores-water-before-harvest-festival",
+      "title": "Village well pump repair game restores water before harvest festival",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/village-well-pump-repair-game-restores-water-before-harvest-festival/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "umbrella-mender-station-chronicle-reading",
+      "title": "The Umbrella Mender: Reading a Station Chronicle by Rib, Runner, Ferrule, and Canopy",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/umbrella-mender-station-chronicle-reading/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pressure-cooker-repairer-market-chronicle-reading",
+      "title": "The Pressure-Cooker Repairer: Reading a Market Chronicle by Lid, Valve, Gasket, and Whistle",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/pressure-cooker-repairer-market-chronicle-reading/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glucose-yeast-ethanol-fermentation-complete-badge-audit",
+      "title": "Glucose, Yeast and Ethanol: Auditing Residual Sugar, Yield and Viability Before Software Says Fermentation Complete",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/glucose-yeast-ethanol-fermentation-complete-badge-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "white-painted-classroom-roof-cool-badge-audit",
+      "title": "White Paint on a Classroom Roof: Auditing Albedo, Ceiling Heat and Afternoon Comfort Before Software Calls a Room Cool",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/white-painted-classroom-roof-cool-badge-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "elegant-theory-empty-trench-predicted-trace-sixty-two-tokens-game",
+      "title": "Sixty-Two Tokens Hold: A Cooperative Game Auditing an Elegant Theory After an Empty Trench",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/elegant-theory-empty-trench-predicted-trace-sixty-two-tokens-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "european-retirees-northeastern-coast-exchange-climate-relocation-badge-audit",
+      "title": "European Retirees on the Northeastern Coast: Auditing Residence, Exchange Cost and Health Care Before Software Says Retirement Ready",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/european-retirees-northeastern-coast-exchange-climate-relocation-badge-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "treated-sewage-map-municipalities-coverage-concentrated-southeast-south-audit",
+      "title": "Treated Sewage Maps by Municipality: Auditing Collection, Treatment Capacity and Household Connection Before Software Says Covered",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/treated-sewage-map-municipalities-coverage-concentrated-southeast-south-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "student-accessibility-map-wheelchair-places-school-surroundings-audit",
+      "title": "Students Mapping Wheelchair Accessible Places Around the School: Auditing Routes, Entrances and Toilets Before Software Says Accessible",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/student-accessibility-map-wheelchair-places-school-surroundings-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "campsite-notice-shake-sand-shower-mats",
+      "title": "Campsite notice asks campers to shake sand from shower mats",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/campsite-notice-shake-sand-shower-mats/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bookshop-staff-pick-card-novel-lighthouse-twins",
+      "title": "Bookshop staff pick card praises a novel about lighthouse twins",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bookshop-staff-pick-card-novel-lighthouse-twins/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neighbourhood-raffle-poster-hamper-drawn-saturday",
+      "title": "Neighbourhood raffle poster promises a hamper drawn on Saturday",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/neighbourhood-raffle-poster-hamper-drawn-saturday/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "school-choir-programme-thanks-pianist-footnote",
+      "title": "School choir programme thanks the pianist in a footnote",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/school-choir-programme-thanks-pianist-footnote/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chocolate-blooming-grey-on-a-bar-stored-in-a-warm-cupboard",
+      "title": "Chocolate blooming grey on a bar stored in a warm cupboard",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chocolate-blooming-grey-on-a-bar-stored-in-a-warm-cupboard/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "gelatine-jelly-kept-liquid-by-fresh-pineapple-juice-in-a-dessert-bowl",
+      "title": "Gelatine jelly kept liquid by fresh pineapple juice in a dessert bowl",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gelatine-jelly-kept-liquid-by-fresh-pineapple-juice-in-a-dessert-bowl/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "plaster-of-paris-hardening-around-a-broken-arm-cast-in-a-clinic",
+      "title": "Plaster of Paris hardening around a broken arm cast in a clinic",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/plaster-of-paris-hardening-around-a-broken-arm-cast-in-a-clinic/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "aspirin-tablet-crumbling-in-a-humid-bathroom-cabinet-over-months",
+      "title": "Aspirin tablet crumbling in a humid bathroom cabinet over months",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-tablet-crumbling-in-a-humid-bathroom-cabinet-over-months/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "foundling-hospital-tokens-left-by-mothers-with-abandoned-babies",
+      "title": "Foundling hospital tokens left by mothers with abandoned babies",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/foundling-hospital-tokens-left-by-mothers-with-abandoned-babies/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

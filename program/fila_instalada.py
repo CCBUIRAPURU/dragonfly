@@ -17,6 +17,7 @@
 #   relay_post linha 0258
 #   send_window linha 0295
 #   daemon linha 0364
+#   horario_quebrado_postador parte P17
 #   load_items linha 0387
 # Entrada: papers aprovados na maquina.
 # Saida: envio ao servidor dedicado.
@@ -137,6 +138,12 @@ def disciplina_prioritaria(publicados, waiting):
 #   teste: test_fila_instalada.py caso sem waiting e caso todas com waiting
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, producao sem parar
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P17-horario-quebrado-postador | parte horario_quebrado_postador e proximo_horario_quebrado
+#   entrada: identidade da IA e relogio unico | saida: fase quebrada dentro da janela de 5 minutos
+#   quem chama: daemon do postador | erro que pega: todas as IAs postando no minuto redondo e lotando o GitHub
+#   teste: test_fila_instalada.py offsets das contas espalhados, espera e espacamento exato de 300 segundos
+#   dependencia: relogio unico pasta central | proibicao: nao mudar 40 no total a cada 5 minutos nem chamar Cloudflare vazio
+#   volta atras: versao anterior no Git, sem apagar fila, producao sem parar
 # INDICE-MARCAS-FIM
 """Dragonfly fila instalada na maquina da IA (producao, 2026-12-24).
 
@@ -485,28 +492,74 @@ def send_window(home, write=False, relay_url=None, opener=None, now=None, window
             "github_calls": out.get("github_calls"),
             "relay_http": code, "status": status(home)}
 
+# INDICE-MARCA dragonfly/program/fila_instalada.py#P17-horario-quebrado-postador
+def horario_quebrado_postador(identity, interval_seconds=WINDOW_SECONDS):
+    """Fase fixa e quebrada de cada IA dentro da janela, em segundos.
+
+    Paulo 2026-12-27: horario quebrado em tudo que precisa, postador
+    espalhado por IA mantendo o ritmo. A identidade decide a fase, sem
+    sorteio a cada reinicio: a mesma IA volta sempre ao mesmo segundo
+    quebrado, IAs diferentes caem em segundos diferentes e nenhuma
+    janela muda de tamanho: continua 40 no total a cada 300 segundos.
+    """
+    interval = int(interval_seconds)
+    if interval <= 1:
+        return 0
+    offset = int(hashlib.md5(str(identity).encode("utf-8")).hexdigest(), 16) % interval
+    return offset or (37 % interval)
+
+
+def proximo_horario_quebrado(now, identity, interval_seconds=WINDOW_SECONDS):
+    """Proximo instante da fase quebrada desta IA, sempre no futuro."""
+    interval = float(interval_seconds)
+    offset = horario_quebrado_postador(identity, interval)
+    base = int(now // interval) * interval + offset
+    return base if base > now else base + interval
+
+
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P13-daemon
 def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
-           max_runs=None, opener=None, sleep=time.sleep, log=print):
+           max_runs=None, opener=None, sleep=time.sleep, log=print,
+           now_fn=None):
     """Roda sozinho sem IA/creditos: a cada 5 min libera 40 em 1 chamada.
-    Falha numa rodada nao mata o programa; tenta de novo na proxima.
-    Computador ligado e servico ativo sao o limite fisico."""
+
+    Horario quebrado: a primeira rodada espera a fase fixa desta IA e
+    as seguintes miram fase + 300, + 600, ... sem deriva pelo tempo de
+    execucao. Rodada atrasada nao vira rajada: janela perdida e pulada,
+    nunca duas liberacoes juntas. Falha numa rodada nao mata o
+    programa; tenta de novo na proxima fase. Computador ligado e
+    servico ativo sao o limite fisico."""
+    now_fn = now_fn or relogio.agora_ts
+    identity = submitter_id(home)
+    offset = horario_quebrado_postador(identity, interval_seconds)
+    target = proximo_horario_quebrado(now_fn(), identity, interval_seconds)
     runs = 0
     while max_runs is None or runs < max_runs:
+        wait = target - now_fn()
+        if wait > 0:
+            sleep(wait)
         runs += 1
         try:
             out = send_window(home, write=True, relay_url=relay_url,
-                              opener=opener,
+                              opener=opener, now=target,
                               window_seconds=interval_seconds)
-            log(json.dumps({"daemon_run": runs, **out}, ensure_ascii=False),
-                flush=True)
+            log(json.dumps({"daemon_run": runs,
+                            "horario_quebrado_offset_s": offset,
+                            "scheduled_at": target, **out},
+                           ensure_ascii=False), flush=True)
         except Exception as ex:
-            log(json.dumps({"daemon_run": runs, "error": str(ex)[:500]},
+            log(json.dumps({"daemon_run": runs,
+                            "horario_quebrado_offset_s": offset,
+                            "scheduled_at": target,
+                            "error": str(ex)[:500]},
                            ensure_ascii=False), flush=True)
         if max_runs is not None and runs >= max_runs:
             break
-        sleep(interval_seconds)
-    return {"daemon_runs": runs}
+        target += interval_seconds
+        now = now_fn()
+        while target <= now:
+            target += interval_seconds
+    return {"daemon_runs": runs, "horario_quebrado_offset_s": offset}
 
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P14-load-items
@@ -525,6 +578,7 @@ if __name__ == "__main__":
     ap.add_argument("--home", default=str(Path.home() / ".dragonfly-fila"))
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")
+    sub.add_parser("horario-quebrado")
     e = sub.add_parser("enqueue-file"); e.add_argument("file")
     v = sub.add_parser("validate-file"); v.add_argument("file")
     s = sub.add_parser("send-window"); s.add_argument("--write", action="store_true")
@@ -535,6 +589,13 @@ if __name__ == "__main__":
     a = ap.parse_args()
     try:
         if a.cmd == "status": print(json.dumps(status(a.home)))
+        elif a.cmd == "horario-quebrado":
+            ident = submitter_id(a.home); agora = relogio.agora_ts()
+            print(json.dumps({"submitter": ident,
+                "horario_quebrado_offset_s": horario_quebrado_postador(ident),
+                "proxima_janela_epoch": proximo_horario_quebrado(agora, ident),
+                "limit_per_window": LIMIT_PER_WINDOW,
+                "window_seconds": WINDOW_SECONDS}))
         elif a.cmd == "enqueue-file": print(json.dumps(enqueue(a.home, load_items(a.file))))
         elif a.cmd == "validate-file":
             out = [{"slug": normalize_article(i).get("slug"),

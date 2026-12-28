@@ -1,13 +1,31 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35346,
-  "papers": 24410
+  "codigos": 35349,
+  "papers": 24413
  },
- "erros": {},
- "impressao": "970c45ee478648e3fb619dc169511f4f9e8c4288fcfb24017fcd648d81ca9ce5",
- "impressao_anterior": "55c3dc783c4dd7ab147b500fc876040f524eb170ac1029166893e6c23f73d057",
- "quarentena": {},
+ "erros": {
+  "85ceb98cbec27f3b": {
+   "primeiro": "2026-12-27",
+   "regra": "indice-completo",
+   "top": 35,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "ff9270a6ab486b68": {
+   "primeiro": "2026-12-27",
+   "regra": "repo-abaixo-1gb",
+   "top": 30,
+   "ultimo_relatorio": "2026-12-27"
+  }
+ },
+ "impressao": "236682735bbd01be0fb85cb35a63aae63967246bacd2211281563113c30e618a",
+ "impressao_anterior": "970c45ee478648e3fb619dc169511f4f9e8c4288fcfb24017fcd648d81ca9ce5",
+ "quarentena": {
+  "194aefc610d7467d": {
+   "regra": "bom-passa",
+   "top": 17
+  }
+ },
  "resumo": {
   "1": [
    true,
@@ -52,7 +70,7 @@
   "17": [
    true,
    true,
-   true
+   null
   ],
   "18": [
    true,
@@ -126,7 +144,7 @@
   ],
   "30": [
    true,
-   true,
+   false,
    true
   ],
   "31": [
@@ -152,7 +170,7 @@
   "35": [
    true,
    true,
-   true
+   false
   ],
   "4": [
    true,

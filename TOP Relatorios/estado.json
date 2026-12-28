@@ -2,36 +2,30 @@
  "3": "88246407742ecaf9",
  "contadores": {
   "codigos": 35296,
-  "papers": 24360
+  "papers": 24383
  },
  "erros": {
-  "18c9b8f463637b19": {
-   "primeiro": "2026-12-27",
-   "regra": "latex-completo",
-   "top": 13,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "36df3099802e3de0": {
-   "primeiro": "2026-12-27",
-   "regra": "pdf-abre",
-   "top": 13,
-   "ultimo_relatorio": "2026-12-27"
-  },
   "b0e7ad0871c45c49": {
    "primeiro": "2026-12-27",
    "regra": "nenhum-mudo",
    "top": 20,
    "ultimo_relatorio": "2026-12-27"
   },
-  "b9d7185bf711036a": {
+  "b87e00b5cd1ae46c": {
    "primeiro": "2026-12-27",
-   "regra": "pdf-latex-diretos",
-   "top": 2,
+   "regra": "paper-completo",
+   "top": 12,
+   "ultimo_relatorio": "2026-12-27"
+  },
+  "cc10a8cc80d7c297": {
+   "primeiro": "2026-12-27",
+   "regra": "compilou-juntos",
+   "top": 13,
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "a8dbe1e6c32c3ef512b1c18a8ef88490cd47b314303714b2b18638bb8f920788",
- "impressao_anterior": "f1167188b30b0dcb546bdc66a3f199c2a8d2835fa058789d9f6c3e0d7066a5e2",
+ "impressao": "ff1d7f45e340444de47d51b307bebc2e44cc0ae0081e738eac72f6882c693a6a",
+ "impressao_anterior": "a8dbe1e6c32c3ef512b1c18a8ef88490cd47b314303714b2b18638bb8f920788",
  "quarentena": {
   "09ab55e007f2f7c1": {
    "regra": "pages-fecha",
@@ -41,37 +35,37 @@
    "regra": "nucleos-conteudo",
    "top": 21
   },
-  "19a9f05d64702a92": {
-   "regra": "sem-reserva-dependente",
-   "top": 10
+  "291317d4ac7098ae": {
+   "regra": "impressao-digital",
+   "top": 8
   },
-  "2e26d09f6a7344af": {
-   "regra": "paper-completo",
-   "top": 12
+  "2e9da659ce458f6a": {
+   "regra": "headers-cache-curto",
+   "top": 26
   },
   "3b033d1f8a3461f9": {
    "regra": "auditor-mudo",
    "top": 19
   },
-  "467eec63cd110748": {
-   "regra": "amostra-sem-erro-velho",
-   "top": 18
+  "3c8e49d19f841614": {
+   "regra": "codigo-conhecido-resolve",
+   "top": 4
   },
   "510b6cb43b5f6d1c": {
    "regra": "auditor-mudo",
    "top": 21
   },
-  "5e8a88b90cfaeedd": {
-   "regra": "origem-pagina-bate",
-   "top": 3
-  },
-  "6b23bd6cebab4f14": {
-   "regra": "amostra-padrao-unico",
-   "top": 34
+  "68e55d52e67d1927": {
+   "regra": "total-codigos-andando",
+   "top": 4
   },
   "6c33bad5fc664db4": {
    "regra": "codigo-propria-pagina",
    "top": 19
+  },
+  "7c1d6d21c33544c0": {
+   "regra": "codigo-errado-nao-acha",
+   "top": 16
   },
   "827c3a9f225f4b0b": {
    "regra": "pages-fecha-build",
@@ -89,29 +83,17 @@
    "regra": "nucleos-padrao",
    "top": 21
   },
-  "9159e675429133b8": {
-   "regra": "cota-dependente",
-   "top": 11
+  "8eec87ff59df05e8": {
+   "regra": "formato-paper-novo",
+   "top": 1
   },
-  "9ca119ebeeb15ed7": {
-   "regra": "pagina-gerada-inteira",
-   "top": 2
+  "b8804720a11f6676": {
+   "regra": "codigo-certo-acha",
+   "top": 16
   },
-  "b5c96f8f5ea62648": {
-   "regra": "chave-nome-data",
-   "top": 29
-  },
-  "c475b4594335629d": {
-   "regra": "velho-para-decisao",
-   "top": 31
-  },
-  "c8a96d4c83c9d039": {
-   "regra": "doi-completo",
-   "top": 2
-  },
-  "cc3736706a7208ed": {
-   "regra": "generica-barra",
-   "top": 17
+  "cf48635ef9f39b2d": {
+   "regra": "copia-mapa-bate",
+   "top": 8
   },
   "d7b25c9bdba2e391": {
    "regra": "pasta-json-pdf",
@@ -121,36 +103,36 @@
    "regra": "pasta-tex-index",
    "top": 19
   },
-  "f42c55decb2ad568": {
-   "regra": "compilou-juntos",
-   "top": 13
+  "ec0cbe1452e1a673": {
+   "regra": "backup-bate",
+   "top": 23
   }
  },
  "resumo": {
   "1": [
    true,
    true,
-   true
+   null
   ],
   "10": [
    true,
    true,
-   null
+   true
   ],
   "11": [
    true,
    true,
-   null
+   true
   ],
   "12": [
    true,
    null,
-   null
+   false
   ],
   "13": [
-   false,
-   false,
-   null
+   true,
+   true,
+   false
   ],
   "14": [
    true,
@@ -163,18 +145,18 @@
    true
   ],
   "16": [
-   true,
-   true,
+   null,
+   null,
    true
   ],
   "17": [
    true,
-   null,
+   true,
    true
   ],
   "18": [
    true,
-   null,
+   true,
    true
   ],
   "19": [
@@ -183,9 +165,9 @@
    null
   ],
   "2": [
-   null,
-   false,
-   null
+   true,
+   true,
+   true
   ],
   "20": [
    true,
@@ -205,7 +187,7 @@
   "23": [
    true,
    true,
-   true
+   null
   ],
   "24": [
    true,
@@ -218,7 +200,7 @@
    true
   ],
   "26": [
-   true,
+   null,
    true,
    true
   ],
@@ -233,13 +215,13 @@
    true
   ],
   "29": [
-   null,
+   true,
    true,
    true
   ],
   "3": [
    true,
-   null,
+   true,
    null
   ],
   "30": [
@@ -249,7 +231,7 @@
   ],
   "31": [
    true,
-   null,
+   true,
    true
   ],
   "32": [
@@ -265,7 +247,7 @@
   "34": [
    true,
    true,
-   null
+   true
   ],
   "35": [
    true,
@@ -273,9 +255,9 @@
    true
   ],
   "4": [
+   null,
    true,
-   true,
-   true
+   null
   ],
   "5": [
    true,
@@ -294,8 +276,8 @@
   ],
   "8": [
    true,
-   true,
-   true
+   null,
+   null
   ],
   "9": [
    true,

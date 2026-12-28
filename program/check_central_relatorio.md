@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 10:07:20 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 10:09:01 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24491
+- catalogo_total: 24492
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 10:07:20 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23094
+- restantes: 23070
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23094
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23070
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography
-- titulo: Sold Out but Dark: Occupancy Nights and Empty Towers in a Housing Audit
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography/
+### PASS coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events
+- titulo: Coral polyps expelling algae during marine heatwave bleaching events
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/coral-polyps-expelling-algae-during-marine-heatwave-bleaching-events/
 - erro: nenhum
 
-### PASS incarceration-statistics-young-black-schooling-denominator-audit
-- titulo: Counting the Majority Inside: Incarceration, Youth, Race and Schooling Denominators
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/incarceration-statistics-young-black-schooling-denominator-audit/
+### PASS firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators
+- titulo: Firefly larvae glowing in leaf litter to warn hungry predators
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/firefly-larvae-glowing-in-leaf-litter-to-warn-hungry-predators/
 - erro: nenhum
 
-### PASS venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit
-- titulo: How Long Does Venus Stay After Sunset? Setting Lag, Ecliptic Angle, and the Twilight Visibility Window
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit/
+### PASS hibernating-marmots-dropping-body-temperature-near-freezing-point
+- titulo: Hibernating marmots dropping body temperature near freezing point
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hibernating-marmots-dropping-body-temperature-near-freezing-point/
 - erro: nenhum
 
-### PASS foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit
-- titulo: Measure in Centimetres: Reading a Foreign Shoe Size Chart in English Before Checkout
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit/
+### PASS yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas
+- titulo: Yeast cells fermenting dough and inflating gluten bubbles with gas
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/yeast-cells-fermenting-dough-and-inflating-gluten-bubbles-with-gas/
 - erro: nenhum
 
-### PASS flint-knapper-strikes-flakes-from-a-prepared-stone-core
-- titulo: Flint knapper strikes flakes from a prepared stone core
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/flint-knapper-strikes-flakes-from-a-prepared-stone-core/
-- erro: nenhum
-
-### PASS globe-maker-pastes-printed-gores-onto-a-hollow-sphere
-- titulo: Globe maker pastes printed gores onto a hollow sphere
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/globe-maker-pastes-printed-gores-onto-a-hollow-sphere/
-- erro: nenhum
-
-### PASS delivery-motorcycle-repair-early-settlement-present-value-mathematics
-- titulo: Paying Early Without Overpaying: Present Value and the Delivery Motorcycle Repair Loan
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/delivery-motorcycle-repair-early-settlement-present-value-mathematics/
-- erro: nenhum
-
-### PASS archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field
-- titulo: Archery coach calls English scoring terms across a windy tournament field
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field/
-- erro: nenhum
-
-### PASS search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers
-- titulo: Search autocomplete suggestions steer unfinished questions toward popular answers
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers/
-- erro: nenhum
-
-### PASS duplicate-photograph-detectors-free-storage-without-deleting-family-memories
-- titulo: Duplicate photograph detectors free storage without deleting family memories
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-photograph-detectors-free-storage-without-deleting-family-memories/
-- erro: nenhum
-
-### PASS calendar-reminder-snoozing-postpones-meetings-until-people-forget-them
-- titulo: Calendar reminder snoozing postpones meetings until people forget them
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/calendar-reminder-snoozing-postpones-meetings-until-people-forget-them/
-- erro: nenhum
-
-### PASS canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages
-- titulo: Canal lock game saving reservoir water with side ponds between narrowboat passages
+### PASS lighthouse-keeper-game-sweeping-rotating-beams-through-fog-banks-for-fishing-boats
+- titulo: Lighthouse keeper game sweeping rotating beams through fog banks for fishing boats
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages/
+- url: https://andradepsa.github.io/dragonfly-game/articles/lighthouse-keeper-game-sweeping-rotating-beams-through-fog-banks-for-fishing-boats/
 - erro: nenhum
 
-### PASS organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides
-- titulo: Organ tuner names English pipe ranks while apprentices hold tuning slides
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides/
+### PASS sheepdog-trial-game-whistling-collies-around-gates-and-pens
+- titulo: Sheepdog trial game whistling collies around gates and pens
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/sheepdog-trial-game-whistling-collies-around-gates-and-pens/
 - erro: nenhum
 
-### PASS dental-receptionist-explains-english-appointment-reminders-to-nervous-patients
-- titulo: Dental receptionist explains English appointment reminders to nervous patients
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/dental-receptionist-explains-english-appointment-reminders-to-nervous-patients/
+### PASS submarine-sonar-game-listening-for-wrecks-in-a-dark-trench
+- titulo: Submarine sonar game listening for wrecks in a dark trench
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/submarine-sonar-game-listening-for-wrecks-in-a-dark-trench/
 - erro: nenhum
 
-### PASS weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin
-- titulo: Weather observer dictates English cloud descriptions for a school radio bulletin
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin/
+### PASS night-market-haggling-game-balancing-stall-prices-against-closing-time
+- titulo: Night market haggling game balancing stall prices against closing time
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/night-market-haggling-game-balancing-stall-prices-against-closing-time/
 - erro: nenhum
 
-### PASS tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud
-- titulo: Tailor measures wedding suits while explaining English fabric terms aloud
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud/
-- erro: nenhum
-
-### PASS glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat
-- titulo: Glacier forefield plants colonising bare moraine after ice retreat
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat/
-- erro: nenhum
-
-### PASS night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland
-- titulo: Night train corridors linking shrinking industrial towns across a borderland
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland/
-- erro: nenhum
-
-### PASS chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica
-- titulo: Chlorine radicals from CFC gases destroy ozone molecules above Antarctica
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica/
-- erro: nenhum
-
-### PASS glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids
-- titulo: Glyphosate blocks the shikimate pathway that plants need for amino acids
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids/
-- erro: nenhum
-
-### PASS graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity
-- titulo: Graphene flakes peeled from graphite with sticky tape conduct electricity
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity/
-- erro: nenhum
-
-### PASS thalidomide-mirror-image-molecules-interconvert-inside-the-human-body
-- titulo: Thalidomide mirror image molecules interconvert inside the human body
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/thalidomide-mirror-image-molecules-interconvert-inside-the-human-body/
-- erro: nenhum
-
-### PASS apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores
-- titulo: Apollo guidance computer memory was woven by hand into rope cores
+### PASS gagarin-orbited-earth-aboard-vostok-in-1961-and-returned-by-parachute
+- titulo: Gagarin orbited Earth aboard Vostok in 1961 and returned by parachute
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores/
+- url: https://andradepsa.github.io/dragonfly-history/articles/gagarin-orbited-earth-aboard-vostok-in-1961-and-returned-by-parachute/
 - erro: nenhum
 
-### PASS counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle
-- titulo: Counting handshakes and diagonals through combinations in a classroom circle
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/
+### PASS variable-star-observer-game-timing-eclipse-minima-through-passing-cloud-gaps
+- titulo: Variable star observer game timing eclipse minima through passing cloud gaps
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/variable-star-observer-game-timing-eclipse-minima-through-passing-cloud-gaps/
 - erro: nenhum
 
-### PASS oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay
-- titulo: Oyster reef restoration rebuilding shorelines in a subsiding delta bay
+### PASS bayeux-tapestry-stitched-the-norman-conquest-of-england-in-coloured-wool
+- titulo: Bayeux Tapestry stitched the Norman conquest of England in coloured wool
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/bayeux-tapestry-stitched-the-norman-conquest-of-england-in-coloured-wool/
+- erro: nenhum
+
+### PASS floating-wetland-coverage-ratio-nutrient-removal-urban-reservoir-geography
+- titulo: How much lake should float: coverage ratio and nutrient removal in an urban reservoir
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/floating-wetland-coverage-ratio-nutrient-removal-urban-reservoir-geography/
+- erro: nenhum
+
+### PASS doppler-cooling-limit-optical-molasses-detuning-capture-velocity-rubidium
+- titulo: A linewidth budget for cold atoms: Doppler cooling limit, capture velocity and scattering rate in optical molasses
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/doppler-cooling-limit-optical-molasses-detuning-capture-velocity-rubidium/
+- erro: nenhum
+
+### PASS ride-application-drivers-build-rest-points-with-toilets-and-sockets
+- titulo: Ride application drivers build rest points with toilets and sockets
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/ride-application-drivers-build-rest-points-with-toilets-and-sockets/
+- erro: nenhum
+
+### PASS neighbours-lend-ladders-and-drills-through-a-building-noticeboard
+- titulo: Neighbours lend ladders and drills through a building noticeboard
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/neighbours-lend-ladders-and-drills-through-a-building-noticeboard/
+- erro: nenhum
+
+### PASS apprentice-barbers-sweep-floors-before-cutting-paying-customers-hair
+- titulo: Apprentice barbers sweep floors before cutting paying customers hair
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/apprentice-barbers-sweep-floors-before-cutting-paying-customers-hair/
+- erro: nenhum
+
+### PASS elevator-inspection-maintenance-doors-entrapment-modernisation-safety
+- titulo: Trust in a small steel room: elevator inspection, door safety, maintenance and modernisation
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/elevator-inspection-maintenance-doors-entrapment-modernisation-safety/
+- erro: nenhum
+
+### PASS flight-recorders-data-voice-survivability-readout-safety-learning
+- titulo: The orange box is a chain: flight data and voice recorders, survivability, readout and safety learning
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/flight-recorders-data-voice-survivability-readout-safety-learning/
+- erro: nenhum
+
+### PASS flashlight-application-requests-location-access-it-does-not-need
+- titulo: A flashlight application requests location access it does not need
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/flashlight-application-requests-location-access-it-does-not-need/
+- erro: nenhum
+
+### PASS recommendation-software-keeps-showing-videos-about-the-same-subject
+- titulo: Recommendation software keeps showing videos about the same subject
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/recommendation-software-keeps-showing-videos-about-the-same-subject/
+- erro: nenhum
+
+### PASS file-names-with-dates-sort-photographs-into-chronological-order
+- titulo: File names with dates sort photographs into chronological order
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/file-names-with-dates-sort-photographs-into-chronological-order/
+- erro: nenhum
+
+### PASS keyboard-shortcuts-speed-up-spreadsheet-work-for-frequent-users
+- titulo: Keyboard shortcuts speed up spreadsheet work for frequent users
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/keyboard-shortcuts-speed-up-spreadsheet-work-for-frequent-users/
+- erro: nenhum
+
+### PASS voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese
+- titulo: Você viu quem? Wh-in-situ, shared ground, and echo questions in Brazilian Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/voce-viu-quem-wh-in-situ-question-word-placement-brazilian-portuguese/
+- erro: nenhum
+
+### PASS antikythera-mechanism-bronze-gears-calendars-planets-cosmos
+- titulo: A portable cosmos in bronze: the Antikythera Mechanism, calendars, eclipses and planets
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-bronze-gears-calendars-planets-cosmos/
+- erro: nenhum
+
+### PASS boston-molasses-flood-tank-rivets-rheology-north-end-1919
+- titulo: A brown-painted warning: the Boston molasses flood, tank failure and cold rheology, 1919
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/boston-molasses-flood-tank-rivets-rheology-north-end-1919/
 - erro: nenhum

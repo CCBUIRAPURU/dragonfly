@@ -1,8 +1,8 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35377,
-  "papers": 24441
+  "codigos": 35379,
+  "papers": 24443
  },
  "erros": {
   "85ceb98cbec27f3b": {
@@ -11,6 +11,12 @@
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
   },
+  "e3bb7cbc260caf4b": {
+   "primeiro": "2026-12-28",
+   "regra": "volumes-estrutura",
+   "top": 9,
+   "ultimo_relatorio": "2026-12-28"
+  },
   "ff9270a6ab486b68": {
    "primeiro": "2026-12-28",
    "regra": "repo-abaixo-1gb",
@@ -18,14 +24,9 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "56c2a964c125210e8b33cf7e5dc58ac731a8c1e551990f6f8bbdae52974c9228",
- "impressao_anterior": "7afeb85422fb88bb65693f78b9d5ef3539abe6fd48e8a4d79a3bf3804937431f",
- "quarentena": {
-  "194aefc610d7467d": {
-   "regra": "bom-passa",
-   "top": 17
-  }
- },
+ "impressao": "1c8d03280c2041b78f2c54e39ba53738c48167b9ed30b100c14ddc5d6957a5bc",
+ "impressao_anterior": "56c2a964c125210e8b33cf7e5dc58ac731a8c1e551990f6f8bbdae52974c9228",
+ "quarentena": {},
  "resumo": {
   "1": [
    true,
@@ -70,7 +71,7 @@
   "17": [
    true,
    true,
-   null
+   true
   ],
   "18": [
    true,
@@ -199,7 +200,7 @@
   ],
   "9": [
    true,
-   true,
+   false,
    true
   ]
  },

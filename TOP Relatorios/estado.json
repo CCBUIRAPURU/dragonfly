@@ -24,16 +24,12 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "6846438fec85db0824c29aee29297fdae2a358db5dd61aef7e2e30a0f5d0368d",
- "impressao_anterior": "32505dd53aa7bee5bc06ae99aeb9333d73c87ff57e88023cd9bdc052291a4d7b",
+ "impressao": "ec35004f7be9b9a008dd3afd8a544d2078610ef5b399ca5ee88674dfb4152e7d",
+ "impressao_anterior": "6846438fec85db0824c29aee29297fdae2a358db5dd61aef7e2e30a0f5d0368d",
  "quarentena": {
-  "09ab55e007f2f7c1": {
-   "regra": "pages-fecha",
-   "top": 12
-  },
-  "827c3a9f225f4b0b": {
-   "regra": "pages-fecha-build",
-   "top": 30
+  "194aefc610d7467d": {
+   "regra": "bom-passa",
+   "top": 17
   }
  },
  "resumo": {
@@ -54,7 +50,7 @@
   ],
   "12": [
    true,
-   null,
+   true,
    true
   ],
   "13": [
@@ -80,7 +76,7 @@
   "17": [
    true,
    true,
-   true
+   null
   ],
   "18": [
    true,
@@ -155,7 +151,7 @@
   "30": [
    true,
    false,
-   null
+   true
   ],
   "31": [
    true,

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24519,
+  "catalog_total": 24520,
   "checked_total": 24472,
-  "failed": 22488,
-  "passed": 1984,
-  "remaining_never_checked": 47,
-  "updated_at": "2026-12-28T17:22:35Z"
+  "failed": 22463,
+  "passed": 2009,
+  "remaining_never_checked": 48,
+  "updated_at": "2026-12-28T17:27:38Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -466,15 +466,12 @@
   },
   "a-carnival-samba-school-rehearsal-turns-a-neighbourhood-chronicle-into-song": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-carnival-samba-school-rehearsal-turns-a-neighbourhood-chronicle-into-song/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-carnival-samba-school-rehearsal-turns-a-neighbourhood-chronicle-into-song/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-carnival-samba-school-rehearsal-turns-a-neighbourhood-chronicle-into-song/"
-   ],
+   "errors": [],
    "fingerprint": "feed8ef93e501a3c",
    "published_at": "2026-12-26T02:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A carnival samba school rehearsal turns a neighbourhood chronicle into song"
   },
   "a-cartographer-leaving-a-blank-where-a-village-refused-mapping": {
@@ -812,15 +809,12 @@
   },
   "a-comic-book-redraws-a-river-legend-with-panels-flooding-the-page-margins": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-comic-book-redraws-a-river-legend-with-panels-flooding-the-page-margins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-comic-book-redraws-a-river-legend-with-panels-flooding-the-page-margins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-comic-book-redraws-a-river-legend-with-panels-flooding-the-page-margins/"
-   ],
+   "errors": [],
    "fingerprint": "20114b2843a18b89",
    "published_at": "2026-12-26T02:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A comic book redraws a river legend with panels flooding the page margins"
   },
   "a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year": {
@@ -1180,15 +1174,12 @@
   },
   "a-ferryman-collects-unfinished-letters-that-passengers-read-aloud-mid-crossing": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-ferryman-collects-unfinished-letters-that-passengers-read-aloud-mid-crossing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-ferryman-collects-unfinished-letters-that-passengers-read-aloud-mid-crossing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-ferryman-collects-unfinished-letters-that-passengers-read-aloud-mid-crossing/"
-   ],
+   "errors": [],
    "fingerprint": "9e81f49b14613784",
    "published_at": "2026-12-26T02:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A ferryman collects unfinished letters that passengers read aloud mid crossing"
   },
   "a-ferryman-refusing-a-fare-from-a-widow-crossing-to-a-funeral": {
@@ -2767,15 +2758,12 @@
   },
   "a-post-office-counter-bell-rings-differently-when-the-queue-reaches-the-door": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-post-office-counter-bell-rings-differently-when-the-queue-reaches-the-door/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-post-office-counter-bell-rings-differently-when-the-queue-reaches-the-door/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-post-office-counter-bell-rings-differently-when-the-queue-reaches-the-door/"
-   ],
+   "errors": [],
    "fingerprint": "6dee71d124735d94",
    "published_at": "2026-12-26T02:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A post office counter bell rings differently when the queue reaches the door"
   },
   "a-potter-smashing-a-flawed-bowl-a-child-already-loves": {
@@ -2793,15 +2781,12 @@
   },
   "a-print-shop-type-case-keeps-spare-sorts-in-a-tobacco-tin": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-print-shop-type-case-keeps-spare-sorts-in-a-tobacco-tin/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-print-shop-type-case-keeps-spare-sorts-in-a-tobacco-tin/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-print-shop-type-case-keeps-spare-sorts-in-a-tobacco-tin/"
-   ],
+   "errors": [],
    "fingerprint": "1c4a1471b005fa02",
    "published_at": "2026-12-26T02:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A print shop type case keeps spare sorts in a tobacco tin"
   },
   "a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate": {
@@ -3777,15 +3762,12 @@
   },
   "a-thatcher-combs-each-reed-course-straight-with-a-grooved-wooden-leggat": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-thatcher-combs-each-reed-course-straight-with-a-grooved-wooden-leggat/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-thatcher-combs-each-reed-course-straight-with-a-grooved-wooden-leggat/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-thatcher-combs-each-reed-course-straight-with-a-grooved-wooden-leggat/"
-   ],
+   "errors": [],
    "fingerprint": "b135b6841228bef3",
    "published_at": "2026-12-26T02:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A thatcher combs each reed course straight with a grooved wooden leggat"
   },
   "a-theatre-director-casting-her-own-daughter-over-a-stronger-audition": {
@@ -14782,15 +14764,12 @@
   },
   "an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered/"
-   ],
+   "errors": [],
    "fingerprint": "01f1a90850e14db1",
    "published_at": "2026-12-26T02:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An algorithm denies a loan and nobody can explain which fact mattered"
   },
   "an-ancient-burial-ground-beneath-a-new-road-and-duties-to-the-dead": {
@@ -36585,15 +36564,12 @@
   },
   "bimetallic-strip-curling-inside-a-room-thermostat-as-temperature-rises": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-strip-curling-inside-a-room-thermostat-as-temperature-rises/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-strip-curling-inside-a-room-thermostat-as-temperature-rises/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-strip-curling-inside-a-room-thermostat-as-temperature-rises/"
-   ],
+   "errors": [],
    "fingerprint": "e9db1e4730d85ad1",
    "published_at": "2026-12-26T02:33:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bimetallic strip curling inside a room thermostat as temperature rises"
   },
   "bimetallic-thermostat-strip-curvature-switching": {
@@ -56662,15 +56638,12 @@
   },
   "census-households-headed-black-women-lowest-mean-income-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/census-households-headed-black-women-lowest-mean-income-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/census-households-headed-black-women-lowest-mean-income-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/census-households-headed-black-women-lowest-mean-income-audit/"
-   ],
+   "errors": [],
    "fingerprint": "393322a4c3e9fae0",
    "published_at": "2026-12-26T02:42:07Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Lowest Mean Income in the Census: Auditing Households Headed by Black Women Without Reducing Them to a Ranking"
   },
   "census-taking-history-general-knowledge": {
@@ -72531,15 +72504,12 @@
   },
   "compost-heat-tokens-warm-greenhouse-beds-through-frosty-nights": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/compost-heat-tokens-warm-greenhouse-beds-through-frosty-nights/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/compost-heat-tokens-warm-greenhouse-beds-through-frosty-nights/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/compost-heat-tokens-warm-greenhouse-beds-through-frosty-nights/"
-   ],
+   "errors": [],
    "fingerprint": "5e504ff1585aae89",
    "published_at": "2026-12-26T02:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Compost heat tokens warm greenhouse beds through frosty nights"
   },
   "compost-tea-brewing-aeration-and-the-microbes-sprayed-on-leaves": {
@@ -96348,15 +96318,12 @@
   },
   "drummers-stretch-goatskin-drumheads-before-a-brotherhood-festival-procession": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/drummers-stretch-goatskin-drumheads-before-a-brotherhood-festival-procession/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/drummers-stretch-goatskin-drumheads-before-a-brotherhood-festival-procession/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/drummers-stretch-goatskin-drumheads-before-a-brotherhood-festival-procession/"
-   ],
+   "errors": [],
    "fingerprint": "38938ee6de002d63",
    "published_at": "2026-12-26T02:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drummers stretch goatskin drumheads before a brotherhood festival procession"
   },
   "drummond-boitempo-memory-itabira-father": {
@@ -100792,15 +100759,12 @@
   },
   "electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek/"
-   ],
+   "errors": [],
    "fingerprint": "22f1d9b94125943a",
    "published_at": "2026-12-26T02:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Electric eel discharges stun fish in a muddy Amazon creek"
   },
   "electric-eel-high-voltage-hunting-remote-control-and-air-breathing": {
@@ -117579,15 +117543,12 @@
   },
   "firebreak-cards-stop-savanna-flames-before-nesting-ground-burns": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/firebreak-cards-stop-savanna-flames-before-nesting-ground-burns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/firebreak-cards-stop-savanna-flames-before-nesting-ground-burns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/firebreak-cards-stop-savanna-flames-before-nesting-ground-burns/"
-   ],
+   "errors": [],
    "fingerprint": "9ca47c5a258d7ac0",
    "published_at": "2026-12-26T02:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Firebreak cards stop savanna flames before nesting ground burns"
   },
   "firefighting-simulation-design-water-pressure-backdraft-risk-crew-safety": {
@@ -124155,15 +124116,12 @@
   },
   "frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf/"
-   ],
+   "errors": [],
    "fingerprint": "70c841cf893e411c",
    "published_at": "2026-12-26T02:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frog skin peptides kill bacteria on a damp rainforest leaf"
   },
   "frogfish-lure-prey-with-a-living-fishing-rod-above-a-camouflaged-mouth": {
@@ -136117,15 +136075,12 @@
   },
   "groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station/"
-   ],
+   "errors": [],
    "fingerprint": "28cae2824972e1a5",
    "published_at": "2026-12-26T02:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Groundnut sorters winnow kernels on woven trays at a buying station"
   },
   "groundwater-aquifer-recharge-decades-pumping-review": {
@@ -149571,15 +149526,12 @@
   },
   "ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink/"
-   ],
+   "errors": [],
    "fingerprint": "44551aff5adeacc5",
    "published_at": "2026-12-26T02:37:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ice cubes cracking loudly when dropped into a warm fizzy drink"
   },
   "ice-cubes-cracking-warm-drink-thermal-shock-expansion-gradient": {
@@ -178642,15 +178594,12 @@
   },
   "market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows/"
-   ],
+   "errors": [],
    "fingerprint": "b737724d5afa2338",
    "published_at": "2026-12-26T02:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Market stallholders lend folding stools to elderly shoppers resting between rows"
   },
   "market-stallholders-weather-forecasts-daily-gambles-fresh-stock": {
@@ -191607,15 +191556,12 @@
   },
   "mussel-raft-tokens-filter-harbour-water-while-harvest-boats-wait": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/mussel-raft-tokens-filter-harbour-water-while-harvest-boats-wait/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/mussel-raft-tokens-filter-harbour-water-while-harvest-boats-wait/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/mussel-raft-tokens-filter-harbour-water-while-harvest-boats-wait/"
-   ],
+   "errors": [],
    "fingerprint": "4617b6436fa4db00",
    "published_at": "2026-12-26T02:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mussel raft tokens filter harbour water while harvest boats wait"
   },
   "must-have-left-already-in-deduction-notes-kept-by-a-station-detective": {
@@ -194097,15 +194043,12 @@
   },
   "neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools/"
-   ],
+   "errors": [],
    "fingerprint": "9b1bb711e792a14c",
    "published_at": "2026-12-26T02:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Neighbours forgive a thief who repairs the fence he broke stealing tools"
   },
   "neighbours-lend-ladders-and-drills-through-a-building-noticeboard": {
@@ -195215,15 +195158,12 @@
   },
   "newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window/"
-   ],
+   "errors": [],
    "fingerprint": "644a5ac7b40652d5",
    "published_at": "2026-12-26T02:34:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Newspaper yellowing at the edges of a stack kept by a sunny window"
   },
   "newsstand-vendors-kiosks-newspapers-magazines-brazil-1900-1980": {
@@ -250499,15 +250439,12 @@
   },
   "school-inspectors-count-wooden-abacuses-during-a-visit-to-a-one-room-school": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/school-inspectors-count-wooden-abacuses-during-a-visit-to-a-one-room-school/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/school-inspectors-count-wooden-abacuses-during-a-visit-to-a-one-room-school/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/school-inspectors-count-wooden-abacuses-during-a-visit-to-a-one-room-school/"
-   ],
+   "errors": [],
    "fingerprint": "004ef9d4ac884e47",
    "published_at": "2026-12-26T02:41:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "School inspectors count wooden abacuses during a visit to a one room school"
   },
   "school-inspectors-logbooks-and-the-judgement-of-rural-teachers": {
@@ -258185,15 +258122,12 @@
   },
   "shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees/"
-   ],
+   "errors": [],
    "fingerprint": "fe988aa99444c22e",
    "published_at": "2026-12-26T02:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shea butter processors knead paste in clay bowls under mango trees"
   },
   "shear-thinning-blood-flow-rheology": {
@@ -271143,15 +271077,12 @@
   },
   "static-cling-making-synthetic-shirts-stick-together-after-tumble-drying": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/static-cling-making-synthetic-shirts-stick-together-after-tumble-drying/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/static-cling-making-synthetic-shirts-stick-together-after-tumble-drying/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/static-cling-making-synthetic-shirts-stick-together-after-tumble-drying/"
-   ],
+   "errors": [],
    "fingerprint": "500ca1dda0869b86",
    "published_at": "2026-12-26T02:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Static cling making synthetic shirts stick together after tumble drying"
   },
   "static-taint-tracking-from-web-inputs-to-database-queries": {
@@ -281112,15 +281043,12 @@
   },
   "teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds/"
-   ],
+   "errors": [],
    "fingerprint": "1c4b7083e5181706",
    "published_at": "2026-12-26T02:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Teenagers at a skate park keep a tin for single lost earbuds"
   },
   "teenagers-rehearsing-dance-videos-on-a-metro-platform-edge": {
@@ -308263,15 +308191,12 @@
   },
   "wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:27:38Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air/"
-   ],
+   "errors": [],
    "fingerprint": "a4db31bd87d2380a",
    "published_at": "2026-12-26T02:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wine bottle cork crumbling after years stored upright in dry air"
   },
   "wine-cooperatives-smallholder-bargaining-serra-gaucha-1911-1950": {

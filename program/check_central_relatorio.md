@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 14:22:35 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 14:27:38 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24519
+- catalogo_total: 24520
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 14:22:35 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22547
+- restantes: 22523
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22547
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22523
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS olive-oil-clouding-in-a-cold-kitchen-and-clearing-as-it-warms
-- titulo: Olive oil clouding in a cold kitchen and clearing as it warms
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/olive-oil-clouding-in-a-cold-kitchen-and-clearing-as-it-warms/
-- erro: nenhum
-
-### PASS marina-berth-allocation-program-length-draft-shore-power
-- titulo: A marina berth allocation program that matches length, draft and shore power
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/marina-berth-allocation-program-length-draft-shore-power/
-- erro: nenhum
-
-### PASS concert-hall-reverberation-volume-absorption-seat-count
-- titulo: Concert hall reverberation time, room volume, absorption and seat count
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/concert-hall-reverberation-volume-absorption-seat-count/
-- erro: nenhum
-
-### PASS exam-room-seating-program-spacing-access-needs-invigilators
-- titulo: An exam room seating program that spaces candidates and plans access needs and invigilators
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/exam-room-seating-program-spacing-access-needs-invigilators/
-- erro: nenhum
-
-### PASS cheese-wheel-wedge-cutting-angles-rind-and-yield
-- titulo: Cheese wheel wedge cutting angles, rind share and saleable yield at a market counter
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/cheese-wheel-wedge-cutting-angles-rind-and-yield/
-- erro: nenhum
-
-### PASS pottery-kiln-firing-program-shelf-packing-cone-watch
-- titulo: A pottery kiln firing program that packs shelves and watches witness cones
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/pottery-kiln-firing-program-shelf-packing-cone-watch/
-- erro: nenhum
-
-### PASS sand-pile-angle-of-repose-cone-volume-grain-store
-- titulo: A sand pile angle of repose, cone volume and safe storage beside a grain store
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/sand-pile-angle-of-repose-cone-volume-grain-store/
-- erro: nenhum
-
-### PASS thank-you-notes-community-fridge-night-shift-nurses
-- titulo: Thank you notes pinned inside a community fridge by night shift nurses
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/thank-you-notes-community-fridge-night-shift-nurses/
-- erro: nenhum
-
-### PASS english-chant-lyrics-exchange-students-rowing-regatta
-- titulo: English chant lyrics taught to exchange students before a rowing regatta
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-chant-lyrics-exchange-students-rowing-regatta/
-- erro: nenhum
-
-### PASS supporters-banner-slogans-painted-derby-bus-ride
-- titulo: Supporters banner slogans painted before a derby bus ride
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/supporters-banner-slogans-painted-derby-bus-ride/
-- erro: nenhum
-
-### PASS english-interview-questions-retiring-clockmaker-tower-workshop
-- titulo: English interview questions for a retiring clockmaker in a tower workshop
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-interview-questions-retiring-clockmaker-tower-workshop/
-- erro: nenhum
-
-### PASS radio-phone-in-callers-renaming-village-football-pitch
-- titulo: Radio phone in callers debating the renaming of a village football pitch
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/radio-phone-in-callers-renaming-village-football-pitch/
-- erro: nenhum
-
-### PASS english-warning-labels-fireworks-crates-harbour-volunteers
-- titulo: English warning labels on fireworks crates handled by harbour volunteers
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-warning-labels-fireworks-crates-harbour-volunteers/
-- erro: nenhum
-
-### PASS street-vendor-cries-roasted-chestnuts-winter-theatre
-- titulo: Street vendor cries announcing roasted chestnuts outside a winter theatre
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/street-vendor-cries-roasted-chestnuts-winter-theatre/
-- erro: nenhum
-
-### PASS english-packing-list-geology-field-trip-salt-flat
-- titulo: English packing list for a geology field trip to a salt flat
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-packing-list-geology-field-trip-salt-flat/
-- erro: nenhum
-
-### PASS newspaper-sellers-shout-election-results-outside-a-telegraph-office-at-midnight
-- titulo: Newspaper sellers shout election results outside a telegraph office at midnight
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/newspaper-sellers-shout-election-results-outside-a-telegraph-office-at-midnight/
-- erro: nenhum
-
-### PASS honeyguide-birds-lead-people-toward-wild-bee-nests-in-woodland
-- titulo: Honeyguide birds lead people toward wild bee nests in woodland
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/honeyguide-birds-lead-people-toward-wild-bee-nests-in-woodland/
-- erro: nenhum
-
-### PASS two-witnesses-remember-the-same-accident-and-both-pass-a-sincerity-test
-- titulo: Two witnesses remember the same accident and both pass a sincerity test
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/two-witnesses-remember-the-same-accident-and-both-pass-a-sincerity-test/
-- erro: nenhum
-
-### PASS boundary-surveyors-repaint-border-stones-where-cattle-paths-cross-dry-scrubland
-- titulo: Boundary surveyors repaint border stones where cattle paths cross dry scrubland
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/boundary-surveyors-repaint-border-stones-where-cattle-paths-cross-dry-scrubland/
-- erro: nenhum
-
-### PASS a-drought-chronicle-counts-empty-water-jars-instead-of-naming-the-dry-season
-- titulo: A drought chronicle counts empty water jars instead of naming the dry season
+### PASS a-carnival-samba-school-rehearsal-turns-a-neighbourhood-chronicle-into-song
+- titulo: A carnival samba school rehearsal turns a neighbourhood chronicle into song
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-drought-chronicle-counts-empty-water-jars-instead-of-naming-the-dry-season/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-carnival-samba-school-rehearsal-turns-a-neighbourhood-chronicle-into-song/
 - erro: nenhum
 
-### PASS glacier-melt-tokens-fill-irrigation-channels-before-summer-planting-game
-- titulo: Glacier melt tokens fill irrigation channels before summer planting game
+### PASS compost-heat-tokens-warm-greenhouse-beds-through-frosty-nights
+- titulo: Compost heat tokens warm greenhouse beds through frosty nights
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/glacier-melt-tokens-fill-irrigation-channels-before-summer-planting-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/compost-heat-tokens-warm-greenhouse-beds-through-frosty-nights/
 - erro: nenhum
 
-### PASS widows-petition-a-town-council-for-firewood-after-the-communal-forest-enclosure
-- titulo: Widows petition a town council for firewood after the communal forest enclosure
+### PASS drummers-stretch-goatskin-drumheads-before-a-brotherhood-festival-procession
+- titulo: Drummers stretch goatskin drumheads before a brotherhood festival procession
 - disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/widows-petition-a-town-council-for-firewood-after-the-communal-forest-enclosure/
+- url: https://andradepsa.github.io/dragonfly-history/articles/drummers-stretch-goatskin-drumheads-before-a-brotherhood-festival-procession/
 - erro: nenhum
 
-### PASS cicada-wings-pierce-bacteria-with-nanoscale-pillars
-- titulo: Cicada wings pierce bacteria with nanoscale pillars
+### PASS frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf
+- titulo: Frog skin peptides kill bacteria on a damp rainforest leaf
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/cicada-wings-pierce-bacteria-with-nanoscale-pillars/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/frog-skin-peptides-kill-bacteria-on-a-damp-rainforest-leaf/
 - erro: nenhum
 
-### PASS a-village-assembly-votes-on-sharing-well-water-during-the-driest-month
-- titulo: A village assembly votes on sharing well water during the driest month
+### PASS an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered
+- titulo: An algorithm denies a loan and nobody can explain which fact mattered
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-village-assembly-votes-on-sharing-well-water-during-the-driest-month/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/an-algorithm-denies-a-loan-and-nobody-can-explain-which-fact-mattered/
 - erro: nenhum
 
-### PASS vanilla-growers-hand-pollinate-orchid-flowers-under-shade-cloth-at-dawn
-- titulo: Vanilla growers hand pollinate orchid flowers under shade cloth at dawn
+### PASS census-households-headed-black-women-lowest-mean-income-audit
+- titulo: The Lowest Mean Income in the Census: Auditing Households Headed by Black Women Without Reducing Them to a Ranking
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/census-households-headed-black-women-lowest-mean-income-audit/
+- erro: nenhum
+
+### PASS groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station
+- titulo: Groundnut sorters winnow kernels on woven trays at a buying station
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/vanilla-growers-hand-pollinate-orchid-flowers-under-shade-cloth-at-dawn/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/groundnut-sorters-winnow-kernels-on-woven-trays-at-a-buying-station/
+- erro: nenhum
+
+### PASS a-comic-book-redraws-a-river-legend-with-panels-flooding-the-page-margins
+- titulo: A comic book redraws a river legend with panels flooding the page margins
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-comic-book-redraws-a-river-legend-with-panels-flooding-the-page-margins/
+- erro: nenhum
+
+### PASS firebreak-cards-stop-savanna-flames-before-nesting-ground-burns
+- titulo: Firebreak cards stop savanna flames before nesting ground burns
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/firebreak-cards-stop-savanna-flames-before-nesting-ground-burns/
+- erro: nenhum
+
+### PASS school-inspectors-count-wooden-abacuses-during-a-visit-to-a-one-room-school
+- titulo: School inspectors count wooden abacuses during a visit to a one room school
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/school-inspectors-count-wooden-abacuses-during-a-visit-to-a-one-room-school/
+- erro: nenhum
+
+### PASS electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek
+- titulo: Electric eel discharges stun fish in a muddy Amazon creek
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/electric-eel-discharges-stun-fish-in-a-muddy-amazon-creek/
+- erro: nenhum
+
+### PASS neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools
+- titulo: Neighbours forgive a thief who repairs the fence he broke stealing tools
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/neighbours-forgive-a-thief-who-repairs-the-fence-he-broke-stealing-tools/
+- erro: nenhum
+
+### PASS shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees
+- titulo: Shea butter processors knead paste in clay bowls under mango trees
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-processors-knead-paste-in-clay-bowls-under-mango-trees/
+- erro: nenhum
+
+### PASS a-ferryman-collects-unfinished-letters-that-passengers-read-aloud-mid-crossing
+- titulo: A ferryman collects unfinished letters that passengers read aloud mid crossing
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-ferryman-collects-unfinished-letters-that-passengers-read-aloud-mid-crossing/
+- erro: nenhum
+
+### PASS mussel-raft-tokens-filter-harbour-water-while-harvest-boats-wait
+- titulo: Mussel raft tokens filter harbour water while harvest boats wait
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/mussel-raft-tokens-filter-harbour-water-while-harvest-boats-wait/
+- erro: nenhum
+
+### PASS ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink
+- titulo: Ice cubes cracking loudly when dropped into a warm fizzy drink
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink/
+- erro: nenhum
+
+### PASS a-post-office-counter-bell-rings-differently-when-the-queue-reaches-the-door
+- titulo: A post office counter bell rings differently when the queue reaches the door
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-post-office-counter-bell-rings-differently-when-the-queue-reaches-the-door/
+- erro: nenhum
+
+### PASS wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air
+- titulo: Wine bottle cork crumbling after years stored upright in dry air
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air/
+- erro: nenhum
+
+### PASS teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds
+- titulo: Teenagers at a skate park keep a tin for single lost earbuds
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds/
+- erro: nenhum
+
+### PASS static-cling-making-synthetic-shirts-stick-together-after-tumble-drying
+- titulo: Static cling making synthetic shirts stick together after tumble drying
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/static-cling-making-synthetic-shirts-stick-together-after-tumble-drying/
+- erro: nenhum
+
+### PASS a-print-shop-type-case-keeps-spare-sorts-in-a-tobacco-tin
+- titulo: A print shop type case keeps spare sorts in a tobacco tin
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-print-shop-type-case-keeps-spare-sorts-in-a-tobacco-tin/
+- erro: nenhum
+
+### PASS newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window
+- titulo: Newspaper yellowing at the edges of a stack kept by a sunny window
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window/
+- erro: nenhum
+
+### PASS market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows
+- titulo: Market stallholders lend folding stools to elderly shoppers resting between rows
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows/
+- erro: nenhum
+
+### PASS bimetallic-strip-curling-inside-a-room-thermostat-as-temperature-rises
+- titulo: Bimetallic strip curling inside a room thermostat as temperature rises
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bimetallic-strip-curling-inside-a-room-thermostat-as-temperature-rises/
+- erro: nenhum
+
+### PASS a-thatcher-combs-each-reed-course-straight-with-a-grooved-wooden-leggat
+- titulo: A thatcher combs each reed course straight with a grooved wooden leggat
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-thatcher-combs-each-reed-course-straight-with-a-grooved-wooden-leggat/
 - erro: nenhum

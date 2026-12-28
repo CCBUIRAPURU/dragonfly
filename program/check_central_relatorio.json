@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 15:02:57 -03",
+  "gerado_em": "2026-12-28 15:07:04 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 22405
+    "restantes": 22380
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22405",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22380",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue",
-      "title": "A mural repaints a famous shipwreck with delivery riders crossing a flooded avenue",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue/",
+      "slug": "village-elders-witness-thumbprints-on-land-titles-at-a-travelling-notary-table",
+      "title": "Village elders witness thumbprints on land titles at a travelling notary table",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/village-elders-witness-thumbprints-on-land-titles-at-a-travelling-notary-table/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin",
-      "title": "Grandchildren narrate a dictatorship through photographs hidden inside a biscuit tin",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin/",
+      "slug": "fishing-families-paint-boat-names-and-mooring-numbers-on-a-tidal-creek-wall",
+      "title": "Fishing families paint boat names and mooring numbers on a tidal creek wall",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fishing-families-paint-boat-names-and-mooring-numbers-on-a-tidal-creek-wall/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "school-cooks-turn-stained-recipe-cards-into-a-cookbook-of-migration-stories",
-      "title": "School cooks turn stained recipe cards into a cookbook of migration stories",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/school-cooks-turn-stained-recipe-cards-into-a-cookbook-of-migration-stories/",
+      "slug": "english-landlord-email-boiler-repair-appointment-access",
+      "title": "English emails to a landlord arranging boiler repair access",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-landlord-email-boiler-repair-appointment-access/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "ancient-seeds-kept-centuries-germinate-water-keep-sleep-wake-tell",
-      "title": "Water After Centuries: Reading Ancient Seeds That Germinate by Keep, Sleep, Wake, and Tell",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ancient-seeds-kept-centuries-germinate-water-keep-sleep-wake-tell/",
+      "slug": "diaper-granules-swelling-into-gel-after-absorbing-spilled-water",
+      "title": "Diaper granules swelling into gel after absorbing spilled water",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/diaper-granules-swelling-into-gel-after-absorbing-spilled-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "tool-library-program-tracks-drill-batteries-weekend-loans",
-      "title": "A tool library program that tracks drill batteries across weekend loans",
+      "slug": "tide-pool-survey-program-flags-unsafe-rock-sampling-times",
+      "title": "A tide pool survey program that flags unsafe rock sampling times",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tool-library-program-tracks-drill-batteries-weekend-loans/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tide-pool-survey-program-flags-unsafe-rock-sampling-times/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +98,10 @@
       "erros": []
     },
     {
-      "slug": "square-mesh-panels-let-young-fish-escape-a-trawling-net-game",
-      "title": "Square mesh panels let young fish escape a trawling net game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/square-mesh-panels-let-young-fish-escape-a-trawling-net-game/",
+      "slug": "bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal",
+      "title": "Bus conductors redraw informal route maps on cardboard when roadworks move the terminal",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,25 +113,10 @@
       "erros": []
     },
     {
-      "slug": "aeroplane-propeller-blades-bending-in-a-phone-photograph",
-      "title": "Aeroplane propeller blades bending in a phone photograph",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/aeroplane-propeller-blades-bending-in-a-phone-photograph/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-faded-mural-photograph-helps-residents-date-a-demolished-neighbourhood-cinema",
-      "title": "A faded mural photograph helps residents date a demolished neighbourhood cinema",
+      "slug": "neighbours-test-whether-new-streetlights-reduced-thefts-or-only-changed-reporting",
+      "title": "Neighbours test whether new streetlights reduced thefts or only changed reporting",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-faded-mural-photograph-helps-residents-date-a-demolished-neighbourhood-cinema/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/neighbours-test-whether-new-streetlights-reduced-thefts-or-only-changed-reporting/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,55 +128,10 @@
       "erros": []
     },
     {
-      "slug": "mint-sweets-dropped-into-cola-sending-a-foam-fountain-skyward",
-      "title": "Mint sweets dropped into cola sending a foam fountain skyward",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mint-sweets-dropped-into-cola-sending-a-foam-fountain-skyward/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bus-depot-program-sequences-charging-electric-buses-overnight",
-      "title": "A bus depot program that sequences overnight charging for electric buses",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bus-depot-program-sequences-charging-electric-buses-overnight/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-fishing-boat-name-painted-stern-blessing",
-      "title": "Portuguese fishing boat names painted on the stern with blessings",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-fishing-boat-name-painted-stern-blessing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paraguayan-market-traders-friendship-bridge-dawn-foz-cross-carry-price-return",
-      "title": "Before Dawn on the Friendship Bridge: Reading Paraguayan Market Traders in Foz do Iguaçu by Cross, Carry, Price, and Return",
+      "slug": "syrian-families-mediterranean-german-town-cross-arrive-translate-answer",
+      "title": "Across the Sea, Into the Lesson: Reading Syrian Families in a German Town by Cross, Arrive, Translate, and Answer",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/paraguayan-market-traders-friendship-bridge-dawn-foz-cross-carry-price-return/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/syrian-families-mediterranean-german-town-cross-arrive-translate-answer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "village-hall-stage-curtain-pleat-allowances-track-lengths",
-      "title": "Village hall stage curtain pleat allowances and track lengths",
+      "slug": "greenhouse-tomato-string-spacing-ventilation-gap-rows",
+      "title": "Greenhouse tomato string spacing and ventilation gaps between rows",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/village-hall-stage-curtain-pleat-allowances-track-lengths/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/greenhouse-tomato-string-spacing-ventilation-gap-rows/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "marshmallow-swelling-inside-a-vacuum-jar-as-air-is-pumped-out",
-      "title": "Marshmallow swelling inside a vacuum jar as air is pumped out",
+      "slug": "sparkler-trails-drawing-bright-ribbons-across-a-dark-garden",
+      "title": "Sparkler trails drawing bright ribbons across a dark garden",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/marshmallow-swelling-inside-a-vacuum-jar-as-air-is-pumped-out/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sparkler-trails-drawing-bright-ribbons-across-a-dark-garden/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,40 +173,10 @@
       "erros": []
     },
     {
-      "slug": "bell-ringers-teach-teenagers-rope-patterns-for-feast-days-from-handwritten-notebooks",
-      "title": "Bell ringers teach teenagers rope patterns for feast days from handwritten notebooks",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/bell-ringers-teach-teenagers-rope-patterns-for-feast-days-from-handwritten-notebooks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cashew-pickers-sort-fallen-fruit-under-trees-while-buyers-weigh-nuts-in-tin-measures",
-      "title": "Cashew pickers sort fallen fruit under trees while buyers weigh nuts in tin measures",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/cashew-pickers-sort-fallen-fruit-under-trees-while-buyers-weigh-nuts-in-tin-measures/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "blue-liquid-fading-clear-in-a-shaken-bottle-then-turning-blue-again",
-      "title": "Blue liquid fading clear in a shaken bottle then turning blue again",
+      "slug": "safety-match-flaring-into-flame-when-struck-on-a-rough-strip",
+      "title": "Safety match flaring into flame when struck on a rough strip",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/blue-liquid-fading-clear-in-a-shaken-bottle-then-turning-blue-again/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/safety-match-flaring-into-flame-when-struck-on-a-rough-strip/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "radio-hosts-read-listeners-letters-praising-the-governor-and-skip-complaints-about-clinic-queues",
-      "title": "Radio hosts read listeners letters praising the governor and skip complaints about clinic queues",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/radio-hosts-read-listeners-letters-praising-the-governor-and-skip-complaints-about-clinic-queues/",
+      "slug": "transamazonica-propaganda-1970-empty-jungle-cut-pave-proclaim-answer",
+      "title": "Civilisation over the Empty Jungle: Reading 1970 Transamazonica Propaganda by Cut, Pave, Proclaim, and Answer",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/transamazonica-propaganda-1970-empty-jungle-cut-pave-proclaim-answer/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "school-enrolment-forms-reveal-grandparents-as-emergency-contacts-in-peripheral-districts",
-      "title": "School enrolment forms reveal grandparents as emergency contacts in peripheral districts",
+      "slug": "street-vendors-share-a-water-tap-rota-with-shopkeepers-during-a-heat-wave",
+      "title": "Street vendors share a water tap rota with shopkeepers during a heat wave",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-enrolment-forms-reveal-grandparents-as-emergency-contacts-in-peripheral-districts/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/street-vendors-share-a-water-tap-rota-with-shopkeepers-during-a-heat-wave/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "library-reservation-program-allocates-study-rooms-exam-weeks",
-      "title": "A library reservation program that allocates study rooms in exam weeks",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/library-reservation-program-allocates-study-rooms-exam-weeks/",
+      "slug": "portuguese-tailor-fitting-notes-sleeve-hem-adjustments",
+      "title": "Portuguese tailor fitting notes for sleeve and hem adjustments",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-tailor-fitting-notes-sleeve-hem-adjustments/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,40 +233,10 @@
       "erros": []
     },
     {
-      "slug": "monkey-tokens-cross-a-rope-canopy-bridge-above-a-forest-road",
-      "title": "Monkey tokens cross a rope canopy bridge above a forest road",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/monkey-tokens-cross-a-rope-canopy-bridge-above-a-forest-road/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "truck-drivers-sleep-in-hammocks-under-trailers-at-a-dry-port-waiting-for-customs-seals",
-      "title": "Truck drivers sleep in hammocks under trailers at a dry port waiting for customs seals",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/truck-drivers-sleep-in-hammocks-under-trailers-at-a-dry-port-waiting-for-customs-seals/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "port-railway-warehouses-village-city-twenty-years-berth-load-store-narrate",
-      "title": "Where the Quay Meets the Siding: Reading a Port, a Railway, and Warehouses by Berth, Load, Store, and Narrate",
+      "slug": "sahara-nomad-pastoralists-gps-mobile-bank-wander-signal-save-narrate",
+      "title": "Nomads with GPS in the Sahara: Reading Pastoralists by Wander, Signal, Save, and Narrate",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/port-railway-warehouses-village-city-twenty-years-berth-load-store-narrate/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sahara-nomad-pastoralists-gps-mobile-bank-wander-signal-save-narrate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "orchard-beehive-placement-pollination-distance-apple-rows",
-      "title": "Orchard beehive placement and pollination distance across apple rows",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/orchard-beehive-placement-pollination-distance-apple-rows/",
+      "slug": "a-headline-promises-a-miracle-diet-while-the-article-reports-a-small-pilot-study",
+      "title": "A headline promises a miracle diet while the article reports a small pilot study",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-headline-promises-a-miracle-diet-while-the-article-reports-a-small-pilot-study/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +263,130 @@
       "erros": []
     },
     {
-      "slug": "sand-trickling-through-an-hourglass-neck-at-a-steady-rate",
-      "title": "Sand trickling through an hourglass neck at a steady rate",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/sand-trickling-through-an-hourglass-neck-at-a-steady-rate/",
+      "slug": "posidonia-seagrass-clones-spread-for-millennia-under-mediterranean-waves",
+      "title": "Posidonia seagrass clones spread for millennia under Mediterranean waves",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/posidonia-seagrass-clones-spread-for-millennia-under-mediterranean-waves/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "singapore-city-state-1965-separation-part-berth-enroll-narrate",
+      "title": "A City-State Parts in 1965: Reading Singapore by Part, Berth, Enroll, and Narrate",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/singapore-city-state-1965-separation-part-berth-enroll-narrate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "colugo-tokens-glide-between-rainforest-trees-on-membrane-wings-at-dusk",
+      "title": "Colugo tokens glide between rainforest trees on membrane wings at dusk",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/colugo-tokens-glide-between-rainforest-trees-on-membrane-wings-at-dusk/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-pharmacy-label-eye-drops-twice-daily-warning",
+      "title": "English pharmacy labels for eye drops used twice daily with warnings",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-pharmacy-label-eye-drops-twice-daily-warning/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wax-moth-larvae-chew-plastic-film-and-break-polyethylene-chains",
+      "title": "Wax moth larvae chew plastic film and break polyethylene chains",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wax-moth-larvae-chew-plastic-film-and-break-polyethylene-chains/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bolivia-plurinational-thirty-six-languages-name-list-translate-answer",
+      "title": "Thirty-Six Official Languages: Reading Plurinational Bolivia by Name, List, Translate, and Answer",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/bolivia-plurinational-thirty-six-languages-name-list-translate-answer/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-market-inspector-fines-stalls-blocking-ramps-yet-exempts-delivery-motorcycles",
+      "title": "A market inspector fines stalls blocking ramps yet exempts delivery motorcycles",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-market-inspector-fines-stalls-blocking-ramps-yet-exempts-delivery-motorcycles/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "twins-born-aboard-a-night-ferry-challenge-a-school-form-demanding-birthplace-papers",
+      "title": "Twins born aboard a night ferry challenge a school form demanding birthplace papers",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/twins-born-aboard-a-night-ferry-challenge-a-school-form-demanding-birthplace-papers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "parents-dispute-a-fertility-clinic-ranking-embryos-by-predicted-height",
+      "title": "Parents dispute a fertility clinic ranking embryos by predicted height",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/parents-dispute-a-fertility-clinic-ranking-embryos-by-predicted-height/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

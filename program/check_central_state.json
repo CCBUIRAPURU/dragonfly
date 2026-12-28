@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24438,
+  "catalog_total": 24439,
   "checked_total": 23983,
-  "failed": 21484,
-  "passed": 2499,
-  "remaining_never_checked": 455,
-  "updated_at": "2026-12-28T07:08:21Z"
+  "failed": 21459,
+  "passed": 2524,
+  "remaining_never_checked": 456,
+  "updated_at": "2026-12-28T07:23:46Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -26030,15 +26030,12 @@
   },
   "automatic-gate-motor-obstacle-stop-reverse-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/automatic-gate-motor-obstacle-stop-reverse-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/automatic-gate-motor-obstacle-stop-reverse-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/automatic-gate-motor-obstacle-stop-reverse-game/"
-   ],
+   "errors": [],
    "fingerprint": "ab06d02359b2cfea",
    "published_at": "2026-12-25T20:38:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Gate That Must Let Go: An Automatic Gate Motor Game of Obstacle Current, Trip Thresholds, and Safe Reversal"
   },
   "automatic-gate-motor-stops-obstacle-physics-review": {
@@ -33146,15 +33143,12 @@
   },
   "beer-foam-proteins-bubbles-glass-head": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/beer-foam-proteins-bubbles-glass-head/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/beer-foam-proteins-bubbles-glass-head/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/beer-foam-proteins-bubbles-glass-head/"
-   ],
+   "errors": [],
    "fingerprint": "d926325a02f75e3b",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beer foam held up by proteins in the head on a poured glass"
   },
   "beer-haze-formation-from-polyphenol-protein-complexes-during-storage": {
@@ -39473,15 +39467,12 @@
   },
   "board-game-timer-runs-while-explaining-rules": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/board-game-timer-runs-while-explaining-rules/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/board-game-timer-runs-while-explaining-rules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/board-game-timer-runs-while-explaining-rules/"
-   ],
+   "errors": [],
    "fingerprint": "aae526732fe1aa28",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Board Game Timer Runs Only While Someone Is Explaining the Rules"
   },
   "board-game-turn-order-skipping-eliminated-players-circle": {
@@ -50194,15 +50185,12 @@
   },
   "cancelled-night-rides-city-edge-geography-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/cancelled-night-rides-city-edge-geography-refusal/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/cancelled-night-rides-city-edge-geography-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/cancelled-night-rides-city-edge-geography-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "e253355d667f2bac",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cancelled night rides at the city edge and the geography of refusal"
   },
   "cancer-immune-evasion-checkpoint-ligand-expression": {
@@ -63707,15 +63695,12 @@
   },
   "classroom-wall-map-replacement-greenland-africa-area-comparison": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/classroom-wall-map-replacement-greenland-africa-area-comparison/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/classroom-wall-map-replacement-greenland-africa-area-comparison/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/classroom-wall-map-replacement-greenland-africa-area-comparison/"
-   ],
+   "errors": [],
    "fingerprint": "86d1430a5d6ef28d",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Replacing a classroom wall map through a Greenland and Africa area comparison"
   },
   "classroom-wiki-collaborative-editing-version-history-review": {
@@ -69071,15 +69056,12 @@
   },
   "comic-parodies-sea-voyage-epic": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/comic-parodies-sea-voyage-epic/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/comic-parodies-sea-voyage-epic/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/comic-parodies-sea-voyage-epic/"
-   ],
+   "errors": [],
    "fingerprint": "27ac4ba2901a9ed9",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Comic Strip Parodies an Epic of Sea Voyages for New Readers"
   },
   "comic-parody-sea-voyage-epic-helm-sail-reef-harbour": {
@@ -96851,15 +96833,12 @@
   },
   "eating-well-groceries-claim-third-monthly-income": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/eating-well-groceries-claim-third-monthly-income/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/eating-well-groceries-claim-third-monthly-income/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/eating-well-groceries-claim-third-monthly-income/"
-   ],
+   "errors": [],
    "fingerprint": "203540d0da3c55fe",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eating well when groceries claim a third of monthly income"
   },
   "ebook-annotations-english-highlight-sharing-margin-notes-reading-circles": {
@@ -107207,15 +107186,12 @@
   },
   "euphemistic-phrasing-clinic-appointment-slips-dread-diagnosis": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/euphemistic-phrasing-clinic-appointment-slips-dread-diagnosis/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/euphemistic-phrasing-clinic-appointment-slips-dread-diagnosis/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/euphemistic-phrasing-clinic-appointment-slips-dread-diagnosis/"
-   ],
+   "errors": [],
    "fingerprint": "d7d34adc18280def",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Euphemistic phrasing on clinic appointment slips and dread before diagnosis"
   },
   "euprymna-bobtail-squid-light-organ-symbiosis": {
@@ -114378,15 +114354,12 @@
   },
   "film-review-thesis-examples-conclusion-without-retelling-plot": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/film-review-thesis-examples-conclusion-without-retelling-plot/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/film-review-thesis-examples-conclusion-without-retelling-plot/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/film-review-thesis-examples-conclusion-without-retelling-plot/"
-   ],
+   "errors": [],
    "fingerprint": "c4df61924e4e8529",
    "published_at": "2026-12-25T20:38:41Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Do Not Retell the Plot: Thesis, Examples and Conclusion in a Film Review"
   },
   "filmer-patriarcha-fatherly-power-kings": {
@@ -132034,15 +132007,12 @@
   },
   "green-potato-skin-solanine-light-exposure": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/green-potato-skin-solanine-light-exposure/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/green-potato-skin-solanine-light-exposure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/green-potato-skin-solanine-light-exposure/"
-   ],
+   "errors": [],
    "fingerprint": "2c302bf311b23170",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Green potato skin warning of solanine after exposure to light"
   },
   "green-rim-at-sunset-and-atmospheric-dispersion-near-horizon": {
@@ -138044,15 +138014,12 @@
   },
   "hedged-rain-verbs-forecasts-harvest-timing-small-farms": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/hedged-rain-verbs-forecasts-harvest-timing-small-farms/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/hedged-rain-verbs-forecasts-harvest-timing-small-farms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/hedged-rain-verbs-forecasts-harvest-timing-small-farms/"
-   ],
+   "errors": [],
    "fingerprint": "ef2042396bc8b4ef",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hedged rain verbs in forecasts and harvest timing on small farms"
   },
   "hedged-requests-against-a-slow-satellite-image-tile-store-at-dawn": {
@@ -194417,15 +194384,12 @@
   },
   "obligation-markers-reading-room-notices-negotiation-quiet": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/obligation-markers-reading-room-notices-negotiation-quiet/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/obligation-markers-reading-room-notices-negotiation-quiet/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/obligation-markers-reading-room-notices-negotiation-quiet/"
-   ],
+   "errors": [],
    "fingerprint": "e20e4a027f8f7da6",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Obligation markers on reading room notices and the negotiation of quiet"
   },
   "obligatory-control-verbs-in-recipe-steps-telling-cooks-to-rest-dough": {
@@ -196439,15 +196403,12 @@
   },
   "onion-tears-propanethial-oxide-cutting-boards": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/onion-tears-propanethial-oxide-cutting-boards/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/onion-tears-propanethial-oxide-cutting-boards/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/onion-tears-propanethial-oxide-cutting-boards/"
-   ],
+   "errors": [],
    "fingerprint": "3d40fa8d622c6ca6",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Onion tears from propanethial oxide rising over the cutting board"
   },
   "online-banking-safety-history-general-knowledge": {
@@ -203601,15 +203562,12 @@
   },
   "password-sharing-grandchildren-banking-applications-older-relatives": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/password-sharing-grandchildren-banking-applications-older-relatives/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/password-sharing-grandchildren-banking-applications-older-relatives/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/password-sharing-grandchildren-banking-applications-older-relatives/"
-   ],
+   "errors": [],
    "fingerprint": "c97b676acb8a1b0c",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Password sharing when grandchildren set up banking applications for older relatives"
   },
   "password-strength-checker-conditionals-length-character-classes": {
@@ -205390,15 +205348,12 @@
   },
   "pendulum-period-timing-reaction-delay-systematic-spread": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/pendulum-period-timing-reaction-delay-systematic-spread/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/pendulum-period-timing-reaction-delay-systematic-spread/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/pendulum-period-timing-reaction-delay-systematic-spread/"
-   ],
+   "errors": [],
    "fingerprint": "12bb0099712f48a1",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pendulum period timing, reaction delay and the systematic spread of repeated trials"
   },
   "penelope-loom-trick-in-the-odyssey-and-weaving-as-delay-and-proof": {
@@ -229296,15 +229251,12 @@
   },
   "reference-price-theatre-november-sales-education-distrust": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/reference-price-theatre-november-sales-education-distrust/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/reference-price-theatre-november-sales-education-distrust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/reference-price-theatre-november-sales-education-distrust/"
-   ],
+   "errors": [],
    "fingerprint": "f1d09a177993fa59",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reference price theatre in November sales and the education of distrust"
   },
   "referendum-turnout-quorums-organised-abstention": {
@@ -247634,15 +247586,12 @@
   },
   "second-person-imperatives-guiding-hands-puncture-repair": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/second-person-imperatives-guiding-hands-puncture-repair/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/second-person-imperatives-guiding-hands-puncture-repair/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/second-person-imperatives-guiding-hands-puncture-repair/"
-   ],
+   "errors": [],
    "fingerprint": "c59e62f953f39c14",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Second person imperatives guiding hands through a puncture repair sequence"
   },
   "second-sound-wave-propagation-in-liquid-helium-below-the-lambda-point": {
@@ -261765,15 +261714,12 @@
   },
   "speedrun-ghosts-race-beside-beginners-controls": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/speedrun-ghosts-race-beside-beginners-controls/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/speedrun-ghosts-race-beside-beginners-controls/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/speedrun-ghosts-race-beside-beginners-controls/"
-   ],
+   "errors": [],
    "fingerprint": "6555974e2668b442",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Speedrun Ghosts Race Beside Beginners Without Touching Their Controls"
   },
   "speedrun-route-randomiser-races-seeded-item-placement-raced-live-by-multiple-runners": {
@@ -271595,15 +271541,12 @@
   },
   "swollen-phone-battery-telemetry-health-estimation-stop-use-decision": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/swollen-phone-battery-telemetry-health-estimation-stop-use-decision/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/swollen-phone-battery-telemetry-health-estimation-stop-use-decision/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/swollen-phone-battery-telemetry-health-estimation-stop-use-decision/"
-   ],
+   "errors": [],
    "fingerprint": "2b17f3b70bf883d6",
    "published_at": "2026-12-25T20:37:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Swollen Phone Battery: Telemetry, Health Estimation and the Decision to Stop Using the Device"
   },
   "swollen-smartphone-battery-safety-and-continued-use-risks": {
@@ -280223,15 +280166,12 @@
   },
   "tidally-locked-habitable-zone-red-dwarf-planet-climate": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/tidally-locked-habitable-zone-red-dwarf-planet-climate/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/tidally-locked-habitable-zone-red-dwarf-planet-climate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/tidally-locked-habitable-zone-red-dwarf-planet-climate/"
-   ],
+   "errors": [],
    "fingerprint": "1579e1f01d78d6ed",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Climate of a tidally locked habitable zone planet around a red dwarf"
   },
   "tide-flushed-drainage-canals-separate-sewers-santos-1905-1927": {
@@ -284098,15 +284038,12 @@
   },
   "translator-footnote-argues-poem-serve": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/translator-footnote-argues-poem-serve/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/translator-footnote-argues-poem-serve/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/translator-footnote-argues-poem-serve/"
-   ],
+   "errors": [],
    "fingerprint": "fbeae3590cb256cd",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Translator Footnote Argues with the Poem It Was Meant to Serve"
   },
   "translucent-bus-shelter-roof-diffuse-daylight-shade-and-passenger-visibility": {
@@ -287127,15 +287064,12 @@
   },
   "two-endings-side-side-readers-choose-grief": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/two-endings-side-side-readers-choose-grief/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/two-endings-side-side-readers-choose-grief/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/two-endings-side-side-readers-choose-grief/"
-   ],
+   "errors": [],
    "fingerprint": "cbfb3be33ae3f541",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Endings Printed Side by Side Make Readers Choose Their Grief"
   },
   "two-factor-codes-sent-to-a-shared-family-phone-authentication-access-and-household-trust": {
@@ -288519,15 +288453,12 @@
   },
   "undo-button-costs-coin-players-argue-regret": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/undo-button-costs-coin-players-argue-regret/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/undo-button-costs-coin-players-argue-regret/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/undo-button-costs-coin-players-argue-regret/"
-   ],
+   "errors": [],
    "fingerprint": "f7a90da7386e68d2",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Undo Button Costs a Coin and Players Argue About Regret"
   },
   "undo-button-stack-text-editor-history-review": {
@@ -293056,15 +292987,12 @@
   },
   "villain-monologue-heckled-school-theatre-audience": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/villain-monologue-heckled-school-theatre-audience/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/villain-monologue-heckled-school-theatre-audience/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/villain-monologue-heckled-school-theatre-audience/"
-   ],
+   "errors": [],
    "fingerprint": "a4be9ca7bdf52420",
    "published_at": "2026-12-25T20:36:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Villain Monologue Gets Heckled by a School Theatre Audience"
   },
   "villain-monologues-and-playable-antagonists-perspective-shifts-and-sympathetic-enemies": {
@@ -299341,15 +299269,12 @@
   },
   "whiteboard-marker-ghosting-solvent-polymer-film": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/whiteboard-marker-ghosting-solvent-polymer-film/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T07:23:46Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/whiteboard-marker-ghosting-solvent-polymer-film/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/whiteboard-marker-ghosting-solvent-polymer-film/"
-   ],
+   "errors": [],
    "fingerprint": "def53592bb05d760",
    "published_at": "2026-12-25T20:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whiteboard marker ghosting left by solvent and polymer film"
   },
   "whitehead-and-process-beside-a-river-engineer-watching-eddies-around-bridge-piers": {

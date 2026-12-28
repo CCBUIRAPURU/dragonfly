@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 11:02:48 -03",
+  "gerado_em": "2026-12-28 11:10:39 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24498,
+    "catalogo_total": 24502,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,319 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 22926
+    "restantes": 22905
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22926",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22905",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "a-gente-versus-nos-first-person-plural-variation-brazilian-portuguese",
-      "title": "Who counts as we: a gente, nos and first-person plural variation in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/a-gente-versus-nos-first-person-plural-variation-brazilian-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "potassium-permanganate-activated-carbon-ethylene-sachet-produce-storage",
-      "title": "The purple sachet in the fruit box: permanganate, activated carbon and ethylene control",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-permanganate-activated-carbon-ethylene-sachet-produce-storage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "calcium-alginate-coating-strawberries-egg-box-respiration-shelf-life",
-      "title": "A seaweed gel on a strawberry: calcium alginate egg-box coating, respiration and shelf life",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/calcium-alginate-coating-strawberries-egg-box-respiration-shelf-life/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dripping-faucet-drop-mass-interval-nozzle-diameter-water-loss",
-      "title": "Counting a leak by its rhythm: drop mass, interval and nozzle diameter at a dripping faucet",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/dripping-faucet-drop-mass-interval-nozzle-diameter-water-loss/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fire-alarm-telegraph-street-boxes-coded-location-false-alarms",
-      "title": "Pulling the box: fire-alarm telegraph street boxes, coded location and false alarms in American cities",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/fire-alarm-telegraph-street-boxes-coded-location-false-alarms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lamplighters-gas-street-lighting-london-night-work-1807-1914",
-      "title": "Lighting the city by hand: lamplighters, gas street lighting and night work in London, 1807-1914",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/lamplighters-gas-street-lighting-london-night-work-1807-1914/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "schoolyard-depaving-rain-gardens-stormwater-retention-urban-geography",
-      "title": "Lifting the asphalt where children play: schoolyard depaving, rain gardens and stormwater retention",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/schoolyard-depaving-rain-gardens-stormwater-retention-urban-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "urban-cemeteries-canopy-cooling-biodiversity-green-infrastructure-geography",
-      "title": "Quiet ground that cools the city: urban cemeteries, canopy cooling and biodiversity",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/urban-cemeteries-canopy-cooling-biodiversity-green-infrastructure-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nepenthes-hemsleyana-bat-roost-nitrogen-urease-pitcher-mutualism-borneo",
-      "title": "A pitcher that rents a room: bat roosting, nitrogen capture and urease in Nepenthes hemsleyana of Borneo",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nepenthes-hemsleyana-bat-roost-nitrogen-urease-pitcher-mutualism-borneo/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mangrove-killifish-emersion-gill-remodeling-cutaneous-ammonia-kryptolebias",
-      "title": "Breathing through skin on land: emersion, gill remodeling and cutaneous ammonia release in the mangrove killifish",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mangrove-killifish-emersion-gill-remodeling-cutaneous-ammonia-kryptolebias/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "nicrophorus-vespilloides-carcass-preservation-lysozyme-microbiome-parental-care",
-      "title": "Preserving a carcass for the nursery: lysozyme, microbiota and parental care in Nicrophorus vespilloides",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/nicrophorus-vespilloides-carcass-preservation-lysozyme-microbiome-parental-care/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "algorithmic-credit-denial-contestability-epistemic-injustice-philosophy",
-      "title": "Denied by a score: algorithmic credit, epistemic injustice and the right to contest",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/algorithmic-credit-denial-contestability-epistemic-injustice-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "clinician-ai-diagnostic-disagreement-epistemic-duty-automation-bias-philosophy",
-      "title": "When the diagnostic model disagrees: clinician epistemic duty between automation bias and algorithm aversion",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/clinician-ai-diagnostic-disagreement-epistemic-duty-automation-bias-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lost-and-found-office-custody-classification-trust-transit-sociology",
-      "title": "Credible custody: classification, verification and trust in the transit lost-and-found office",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/lost-and-found-office-custody-classification-trust-transit-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "repair-cafe-triage-desk-queue-fairness-skill-matching-sociology",
-      "title": "The triage desk: queue fairness, skill matching and care in the repair café",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/repair-cafe-triage-desk-queue-fairness-skill-matching-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "allotment-waiting-lists-plot-inspections-deservingness-governance-sociology",
-      "title": "Waiting lists and inspections: deservingness and governance in allotment gardens",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/allotment-waiting-lists-plot-inspections-deservingness-governance-sociology/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "villanelle-refrain-accumulation-rage-dylan-thomas-good-night",
-      "title": "Rage, repeated: refrain accumulation in the villanelle of Dylan Thomas",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/villanelle-refrain-accumulation-rage-dylan-thomas-good-night/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "footnote-narration-rival-authorship-commentary-steals-poem-pale-fire",
-      "title": "The commentary that steals the poem: footnote narration and rival authorship in Pale Fire",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/footnote-narration-rival-authorship-commentary-steals-poem-pale-fire/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voluntary-blood-donation-screening-testing-inventory-trust",
-      "title": "From a rolled-up sleeve to a stranger: voluntary blood donation, screening, testing and trust",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/voluntary-blood-donation-screening-testing-inventory-trust/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weights-measures-inspection-scales-fuel-pumps-consumer-trust",
-      "title": "Why a kilogram can be trusted: weights and measures inspection of scales and fuel pumps",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/weights-measures-inspection-scales-fuel-pumps-consumer-trust/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sieve-lazy-promotion-quick-demotion-cache-eviction-scan-loop-workloads",
-      "title": "Lazy promotion, quick demotion: SIEVE cache eviction under scan, loop and shifting-hot-set workloads",
+      "slug": "egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit",
+      "title": "The Egg Incubator That Never Cooks or Chills: Auditing Temperature Sensors, Hysteresis, and Heater Control Claims",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/sieve-lazy-promotion-quick-demotion-cache-eviction-scan-loop-workloads/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "pipe-organ-bellows-wind-pressure-reservoir-tuning-temperature-registration-game-design",
-      "title": "The organ must breathe: bellows reservoir, wind pressure and tuning drift in a pipe organ game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/pipe-organ-bellows-wind-pressure-reservoir-tuning-temperature-registration-game-design/",
+      "slug": "chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit",
+      "title": "The Chicken Coop Door That Opens at Dawn: Auditing Light Sensors, Hysteresis, and the Hen Never Trapped Claim",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "sea-turtle-nest-relocation-sand-temperature-sex-ratio-hatchling-light-conservation-game-design",
-      "title": "The nest decides before the sprint: sea turtle relocation, sand temperature and hatchling light in a conservation game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/sea-turtle-nest-relocation-sand-temperature-sex-ratio-hatchling-light-conservation-game-design/",
+      "slug": "multiplication-table-loop-printing-rows-badge-audit",
+      "title": "The Loop That Printed the Whole Multiplication Table: Auditing Rows, Bounds, and Products Behind a Classroom Badge",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,25 +68,325 @@
       "erros": []
     },
     {
-      "slug": "snowplow-gritting-residual-salt-refreeze-pavement-temperature-winter-road-game-design",
-      "title": "Salt that remembers the road: snowplow gritting, residual salt and refreeze in a winter road game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/snowplow-gritting-residual-salt-refreeze-pavement-temperature-winter-road-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral",
-      "title": "The Firefly Nightwatch: Glow, Rest, and Shared Light in a Contemporary Fable",
+      "slug": "baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release",
+      "title": "The Empty Pulpit: Baroque Antithesis in a Contemporary Sermon-Poem of Address, Accusation, Consolation, and Release",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/firefly-nightwatch-fable-glow-rest-darkness-shared-light-moral/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "contributor-badge-counted-bots-open-source-maintenance-claim-audit",
+      "title": "The Contributor Badge That Counted Bots: Auditing Maintenance Claims in an Open Source Project",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/contributor-badge-counted-bots-open-source-maintenance-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "anonymous-sticky-note-shared-class-whiteboard-attribution-audit",
+      "title": "The Sticky Note That Moved Itself: Auditing Anonymous Edits on a Shared Class Whiteboard",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anonymous-sticky-note-shared-class-whiteboard-attribution-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply",
+      "title": "The Cork Noticeboard: Reading Colonial Satire and the City Hall Meme by Pin, Caption, Laugh, and Reply",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "saved-badge-cloud-document-editor-offline-claim-audit",
+      "title": "The Green Saved Badge That Had Not Reached the Server: Auditing Autosave in a School Cloud Document",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/saved-badge-cloud-document-editor-offline-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "drought-novel-rain-gauge-notebook-millimetre-mark-message-ration",
+      "title": "The Rain Gauge Notebook: Reading the Drought Novel by Millimetre, Mark, Message, and Ration",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/drought-novel-rain-gauge-notebook-millimetre-mark-message-ration/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "private-window-untracked-badge-shared-school-computer-claim-audit",
+      "title": "The Private Window That Still Leaves Witnesses: Auditing an Untracked Badge on a Shared School Computer",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/private-window-untracked-badge-shared-school-computer-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "exothermic-peak-between-two-samples-thermometer-claim-audit",
+      "title": "The Peak Between Two Samples: Auditing Thermometer Software Before It Certifies an Exothermic Reaction as Never Hot",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/exothermic-peak-between-two-samples-thermometer-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "chemical-equation-drawing-fifty-two-tokens-younger-pupils-game",
+      "title": "Fifty-Two Tokens Survive the Drawing: A Cooperative Game Auditing a Chemical Equation Picture for Younger Pupils",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/chemical-equation-drawing-fifty-two-tokens-younger-pupils-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "river-myth-prompt-book-cue-margin-voice-return",
+      "title": "The River Myth Prompt Book: Reading Adaptation by Cue, Margin, Voice, and Return",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/river-myth-prompt-book-cue-margin-voice-return/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "terrace-chant-classic-verse-banner-drum-voice-reply",
+      "title": "The Terrace Chant and the Classic Verse: Reading Quotation by Banner, Drum, Voice, and Reply",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/terrace-chant-classic-verse-banner-drum-voice-reply/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "green-circle-centre-pivot-river-safe-claim-audit",
+      "title": "A Green Circle Is Not a River Kept Whole: Auditing Irrigation Software Before It Certifies a Centre-Pivot as River-Safe",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/green-circle-centre-pivot-river-safe-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phone-in-bed-school-night-forty-eight-tokens-game",
+      "title": "Forty-Eight Tokens Remain: A Cooperative Game Auditing the Claim That a Phone in Bed Costs a Teenager No School-Night Sleep",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/phone-in-bed-school-night-forty-eight-tokens-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "irradiated-strawberries-preserved-taste-claim-audit",
+      "title": "Irradiated Strawberries Are Not Taste Preserved Proven: Auditing Food Software Before It Labels a Batch Fresh",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/irradiated-strawberries-preserved-taste-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "recommendation-algorithm-same-topic-videos-fifty-one-tokens-game",
+      "title": "Fifty-One Tokens Hold: A Cooperative Game Auditing the Claim That a Recommendation Algorithm Only Shows Same-Topic Videos",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/recommendation-algorithm-same-topic-videos-fifty-one-tokens-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "embroidery-sampler-stitch-motif-border-signature",
+      "title": "The Embroidery Sampler: Reading Derivative Creation by Stitch, Motif, Border, and Signature",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/embroidery-sampler-stitch-motif-border-signature/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "herbarium-sheet-label-pressing-locality-reply",
+      "title": "The Herbarium Sheet: Reading Intertextual Dialogue by Label, Pressing, Locality, and Reply",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/herbarium-sheet-label-pressing-locality-reply/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "class-wiki-edit-count-collaboration-proven-badge-audit",
+      "title": "A Class Wiki Full of Edits Is Not Collaboration Proven: Auditing School Software Before It Awards a Collaborative Learning Badge",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/class-wiki-edit-count-collaboration-proven-badge-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "library-due-date-slip-stamp-interval-trace-handover",
+      "title": "The Library Due-Date Slip: Reading Shared Meanings by Stamp, Interval, Trace, and Handover",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/library-due-date-slip-stamp-interval-trace-handover/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pawnshop-pledge-ticket-object-sum-date-return",
+      "title": "The Pawnshop Pledge Ticket: Reading Micro-Narratives by Object, Sum, Date, and Return",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/pawnshop-pledge-ticket-object-sum-date-return/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "water-quality-report-community-poster-forty-nine-tokens-game",
+      "title": "Forty-Nine Tokens Hold: A Cooperative Game Auditing a Community Poster Summarising a Water Quality Report",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/water-quality-report-community-poster-forty-nine-tokens-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "obituary-notice-name-date-kin-silence",
+      "title": "The Small-Town Obituary Notice: Reading Micro-Biographies by Name, Date, Kin, and Silence",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/obituary-notice-name-date-kin-silence/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

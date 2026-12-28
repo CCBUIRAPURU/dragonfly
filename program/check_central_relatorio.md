@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 17:10:53 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 17:13:56 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 17:10:53 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22137
+- restantes: 22112
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22137
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22112
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS delivery-app-ratings-punishing-riders-kitchen-delays
-- titulo: Delivery app ratings punishing riders for delays inside the restaurant kitchen
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/delivery-app-ratings-punishing-riders-kitchen-delays/
+### PASS reindeer-corral-fences-move-lichen-pastures
+- titulo: Reindeer corral fences move across lichen pastures
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/reindeer-corral-fences-move-lichen-pastures/
 - erro: nenhum
 
-### PASS pharmacy-drone-rich-neighbourhood-periphery-waits-motoboy-fly-wait-pay-care
-- titulo: The Pharmacy Drone Overhead: A Rich Neighbourhood Flies While the Periphery Waits for the Motoboy
+### PASS shepherds-name-unnamed-ridges-hand-drawn-valley-map
+- titulo: Shepherds name unnamed ridges on a hand-drawn valley map
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/shepherds-name-unnamed-ridges-hand-drawn-valley-map/
+- erro: nenhum
+
+### PASS grandmother-asks-chatbot-whether-sell-family-house-medical-bills
+- titulo: A grandmother asks a chatbot whether to sell the family house to pay medical bills
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/grandmother-asks-chatbot-whether-sell-family-house-medical-bills/
+- erro: nenhum
+
+### PASS city-council-measures-neighbourhood-progress-shopping-mall-openings
+- titulo: A city council measures neighbourhood progress only by new shopping mall openings
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/city-council-measures-neighbourhood-progress-shopping-mall-openings/
+- erro: nenhum
+
+### PASS night-shelter-residents-draft-charter-right-sleep-police-sweeps
+- titulo: Night shelter residents draft a charter claiming a right to sleep without police sweeps
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/night-shelter-residents-draft-charter-right-sleep-police-sweeps/
+- erro: nenhum
+
+### PASS wheelchair-using-librarian-maps-staff-doors-blocking-own-workplace
+- titulo: A wheelchair using librarian maps staff only doors blocking her own workplace
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/wheelchair-using-librarian-maps-staff-doors-blocking-own-workplace/
+- erro: nenhum
+
+### PASS fan-made-subtitles-spread-a-foreign-series-before-any-official-translation-arrives
+- titulo: Fan made subtitles spread a foreign series before any official translation arrives
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/fan-made-subtitles-spread-a-foreign-series-before-any-official-translation-arrives/
+- erro: nenhum
+
+### PASS bus-drivers-compose-haiku-sequence-route-detours-depot-wall
+- titulo: Bus drivers compose a haiku sequence about route detours for a depot wall
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/pharmacy-drone-rich-neighbourhood-periphery-waits-motoboy-fly-wait-pay-care/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/bus-drivers-compose-haiku-sequence-route-detours-depot-wall/
 - erro: nenhum
 
-### PASS fence-wire-vegetable-plot-leaving-gap-for-gate
-- titulo: Fence wire around a vegetable plot leaving a gap for the gate
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fence-wire-vegetable-plot-leaving-gap-for-gate/
+### PASS dawn-market-vendors-swap-audiobook-chapters-arranging-vegetable-stalls
+- titulo: Dawn market vendors swap audiobook chapters while arranging vegetable stalls
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/dawn-market-vendors-swap-audiobook-chapters-arranging-vegetable-stalls/
 - erro: nenhum
 
-### PASS europa-ice-shell-flexing-tides-above-hidden-salty-ocean
-- titulo: Europa ice shell flexing with tides above a hidden salty ocean
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/europa-ice-shell-flexing-tides-above-hidden-salty-ocean/
+### PASS elevator-repair-crew-stages-one-act-play-stalled-lift-shaft
+- titulo: An elevator repair crew stages a one act play inside a stalled lift shaft
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/elevator-repair-crew-stages-one-act-play-stalled-lift-shaft/
 - erro: nenhum
 
-### PASS countdown-timer-classroom-presentations-colour-near-limit
-- titulo: Countdown timer for classroom presentations changing colour near the limit
+### PASS fishing-boat-cook-turns-epic-voyage-poem-recipe-verses-crew-meals
+- titulo: A fishing boat cook turns an epic voyage poem into recipe verses for crew meals
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/fishing-boat-cook-turns-epic-voyage-poem-recipe-verses-crew-meals/
+- erro: nenhum
+
+### PASS gym-satisfaction-survey-morning-users-coverage-weighting-refusal
+- titulo: A Gym Satisfaction Survey Answered Only by Morning Users: Coverage, Weighting and the Software Refusal of a Member-Wide Verdict
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/countdown-timer-classroom-presentations-colour-near-limit/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/gym-satisfaction-survey-morning-users-coverage-weighting-refusal/
 - erro: nenhum
 
-### PASS beach-kiosk-survey-swimmers-interviewed-only-midday-january
-- titulo: Beach kiosk survey of swimmers interviewed only at midday in January
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/beach-kiosk-survey-swimmers-interviewed-only-midday-january/
+### PASS teacher-recording-lessons-home-answering-students-midnight-record-reply-rest-bound
+- titulo: The Kitchen Table Classroom: A Teacher Recording Lessons at Home and Answering Students until Midnight
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/teacher-recording-lessons-home-answering-students-midnight-record-reply-rest-bound/
 - erro: nenhum
 
-### PASS english-course-advertisements-effortless-fluency-few-weeks
-- titulo: English course advertisements promising effortless fluency in a few weeks
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-course-advertisements-effortless-fluency-few-weeks/
-- erro: nenhum
-
-### PASS sundogs-flanking-low-winter-sun-through-hexagonal-ice-crystals
-- titulo: Sundogs flanking a low winter sun through hexagonal ice crystals
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/sundogs-flanking-low-winter-sun-through-hexagonal-ice-crystals/
-- erro: nenhum
-
-### PASS bicycle-workshop-defect-frequency-pareto-denominator-coding-refusal
-- titulo: The Most Frequent Bicycle Defects at a Neighbourhood Workshop: Pareto Counts, Denominators, Coding Rules and the Software Refusal of an Unsafe Ranking
+### PASS chat-group-polls-closing-early-night-shift-workers
+- titulo: Chat group polls closing early while night shift workers are asleep
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bicycle-workshop-defect-frequency-pareto-denominator-coding-refusal/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/chat-group-polls-closing-early-night-shift-workers/
 - erro: nenhum
 
-### PASS timed-stair-climbing-leg-power-estimate-game
-- titulo: How Powerful Are Those Legs? A Cooperative Game of Timed Stair Climbing, Mass and Height
+### PASS classroom-quiz-app-working-projector-network-drops
+- titulo: A classroom quiz app that keeps working when the projector network drops
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-quiz-app-working-projector-network-drops/
+- erro: nenhum
+
+### PASS pilgrims-three-hundred-kilometres-aparecida-inns-game
+- titulo: Three Hundred Kilometres on Foot: A Cooperative Pilgrimage Game of Route, Body and Village Inns
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/timed-stair-climbing-leg-power-estimate-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/pilgrims-three-hundred-kilometres-aparecida-inns-game/
 - erro: nenhum
 
-### PASS warehouse-robot-dictates-pace-order-pickers-wristband-scan-stride-pause-protest
-- titulo: The Wristband Clock: A Warehouse Robot Dictating the Pace of Order Pickers Monitored by a Band
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/warehouse-robot-dictates-pace-order-pickers-wristband-scan-stride-pause-protest/
+### PASS cyanotype-prints-turning-blue-sunlight-reduces-iron-salts-paper
+- titulo: Cyanotype prints turning blue where sunlight reduces iron salts on paper
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cyanotype-prints-turning-blue-sunlight-reduces-iron-salts-paper/
 - erro: nenhum
 
-### PASS mine-lamp-check-boards-count-men-underground-numbered-tokens
-- titulo: Mine lamp check boards count men underground by numbered tokens
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mine-lamp-check-boards-count-men-underground-numbered-tokens/
+### PASS toll-tokens-sort-bridge-traffic-into-local-through-journeys
+- titulo: Toll tokens sort bridge traffic into local and through journeys
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/toll-tokens-sort-bridge-traffic-into-local-through-journeys/
 - erro: nenhum
 
-### PASS board-game-turn-order-skipping-eliminated-players-circle
-- titulo: Board game turn order skipping eliminated players around the circle
+### PASS offline-maps-delivery-phone-refreshing-tiles-depot-wifi
+- titulo: Offline maps on a delivery phone refreshing tiles only on depot wifi
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/board-game-turn-order-skipping-eliminated-players-circle/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/offline-maps-delivery-phone-refreshing-tiles-depot-wifi/
 - erro: nenhum
 
-### PASS dough-rising-bakery-bowl-doubling-time-before-shaping-loaves
-- titulo: Dough rising in a bakery bowl and the doubling time before shaping loaves
+### PASS water-tank-float-marks-litres-weekend-laundry
+- titulo: Water tank float marks showing litres left for weekend laundry
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dough-rising-bakery-bowl-doubling-time-before-shaping-loaves/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/water-tank-float-marks-litres-weekend-laundry/
 - erro: nenhum
 
-### PASS appointment-book-nicknames-portuguese-barber-shop-busy-saturday
-- titulo: Appointment book nicknames in Portuguese at a barber shop on a busy Saturday
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/appointment-book-nicknames-portuguese-barber-shop-busy-saturday/
+### PASS rope-lengths-cut-tying-market-tarpaulins-offcuts
+- titulo: Rope lengths cut for tying market tarpaulins without wasting short offcuts
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/rope-lengths-cut-tying-market-tarpaulins-offcuts/
 - erro: nenhum
 
-### PASS price-calls-portuguese-open-air-market-rhymes-shoppers-remember
-- titulo: Price calls in Portuguese at an open air market where rhymes help shoppers remember
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/price-calls-portuguese-open-air-market-rhymes-shoppers-remember/
+### PASS road-salt-brine-melting-ice-frozen-pavement-before-dawn
+- titulo: Road salt brine melting ice on a frozen pavement before dawn
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/road-salt-brine-melting-ice-frozen-pavement-before-dawn/
 - erro: nenhum
 
-### PASS guestbook-entries-english-mountain-hut-storms-snoring-soup
-- titulo: Guestbook entries in English at a mountain hut recording storms snoring and soup
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/guestbook-entries-english-mountain-hut-storms-snoring-soup/
+### PASS gardener-tests-moon-sowing-claim-two-bean-beds
+- titulo: A gardener tests a moon sowing claim with two bean beds
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/gardener-tests-moon-sowing-claim-two-bean-beds/
 - erro: nenhum
 
-### PASS text-message-reminders-english-dentist-reception-morning-appointments
-- titulo: Text message reminders in English from a dentist reception desk before morning appointments
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/text-message-reminders-english-dentist-reception-morning-appointments/
+### PASS savings-jar-coins-counted-weekly-bicycle-repair
+- titulo: Savings jar coins counted weekly toward a bicycle repair before rainy season
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/savings-jar-coins-counted-weekly-bicycle-repair/
 - erro: nenhum
 
-### PASS shower-curtain-billowing-inward-against-legs-during-hot-shower
-- titulo: Shower curtain billowing inward against legs during a hot shower
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/shower-curtain-billowing-inward-against-legs-during-hot-shower/
-- erro: nenhum
-
-### PASS guild-charter-wax-seals-town-hall-chest
-- titulo: Guild charter wax seals kept in a town hall chest
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/guild-charter-wax-seals-town-hall-chest/
-- erro: nenhum
-
-### PASS mourning-brooches-woven-hair-glass-lockets
-- titulo: Mourning brooches of woven hair under glass lockets
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/mourning-brooches-woven-hair-glass-lockets/
-- erro: nenhum
-
-### PASS scribes-copy-tide-tables-monastery-margin
-- titulo: Scribes copy tide tables into a monastery margin
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/scribes-copy-tide-tables-monastery-margin/
-- erro: nenhum
-
-### PASS sewing-sampler-alphabet-dated-girlhood-lessons
-- titulo: A sewing sampler alphabet dated by girlhood lessons
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/sewing-sampler-alphabet-dated-girlhood-lessons/
-- erro: nenhum
-
-### PASS hay-barns-raised-stone-caps-mountain-meadows
-- titulo: Hay barns raised on stone caps in mountain meadows
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/hay-barns-raised-stone-caps-mountain-meadows/
-- erro: nenhum
-
-### PASS pollarded-willows-mark-floodplain-ditch-boundaries
-- titulo: Pollarded willows mark floodplain ditch boundaries
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/pollarded-willows-mark-floodplain-ditch-boundaries/
+### PASS solar-oven-rice-foil-box-game
+- titulo: Lunch From a Cardboard Box: A Cooperative Solar-Oven Game of Sun, Insulation and Rice
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/solar-oven-rice-foil-box-game/
 - erro: nenhum

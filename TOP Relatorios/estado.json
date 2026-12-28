@@ -11,12 +11,6 @@
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
   },
-  "d73e8cb41ddbb26f": {
-   "primeiro": "2026-12-28",
-   "regra": "nenhum-mudo",
-   "top": 20,
-   "ultimo_relatorio": "2026-12-28"
-  },
   "e3bb7cbc260caf4b": {
    "primeiro": "2026-12-28",
    "regra": "volumes-estrutura",
@@ -30,115 +24,19 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "30d7373041b9cfb1f33faa1863c8b01927793a8501781f0429f4f815540a34fa",
- "impressao_anterior": "a353250b161c4c92770b035fd3037f2396f0c913b856adff1f06f81ea6af3751",
+ "impressao": "87bb774d3f3d2809fb5f7bc2b4ef6c7e017e9a052618b58bc5745e6310154da2",
+ "impressao_anterior": "30d7373041b9cfb1f33faa1863c8b01927793a8501781f0429f4f815540a34fa",
  "quarentena": {
-  "09c6d2a12f9e343e": {
-   "regra": "nucleos-conteudo",
-   "top": 21
-  },
   "194aefc610d7467d": {
    "regra": "bom-passa",
    "top": 17
-  },
-  "1bd2db277d8767ca": {
-   "regra": "auditor-mudo",
-   "top": 13
-  },
-  "2e26d09f6a7344af": {
-   "regra": "paper-completo",
-   "top": 12
-  },
-  "3b033d1f8a3461f9": {
-   "regra": "auditor-mudo",
-   "top": 19
-  },
-  "3c8e49d19f841614": {
-   "regra": "codigo-conhecido-resolve",
-   "top": 4
-  },
-  "467eec63cd110748": {
-   "regra": "amostra-sem-erro-velho",
-   "top": 18
-  },
-  "510b6cb43b5f6d1c": {
-   "regra": "auditor-mudo",
-   "top": 21
-  },
-  "5e8a88b90cfaeedd": {
-   "regra": "origem-pagina-bate",
-   "top": 3
-  },
-  "6b23bd6cebab4f14": {
-   "regra": "amostra-padrao-unico",
-   "top": 34
-  },
-  "6c33bad5fc664db4": {
-   "regra": "codigo-propria-pagina",
-   "top": 19
-  },
-  "77b3157e071b7d0b": {
-   "regra": "latex-completo",
-   "top": 13
-  },
-  "79a94252fe641a48": {
-   "regra": "auditor-mudo",
-   "top": 2
-  },
-  "7c2946ccb4b3132e": {
-   "regra": "pdf-abre",
-   "top": 13
-  },
-  "861981a03a16915a": {
-   "regra": "paginas-abrem",
-   "top": 21
-  },
-  "879afbef82a27bf7": {
-   "regra": "doi-caminho-separado",
-   "top": 3
-  },
-  "8e38d53bf6ab8fd3": {
-   "regra": "nucleos-padrao",
-   "top": 21
-  },
-  "8eec87ff59df05e8": {
-   "regra": "formato-paper-novo",
-   "top": 1
-  },
-  "b8804720a11f6676": {
-   "regra": "codigo-certo-acha",
-   "top": 16
-  },
-  "c8a96d4c83c9d039": {
-   "regra": "doi-completo",
-   "top": 2
-  },
-  "ccecc5a874286848": {
-   "regra": "pagina-gerada-inteira",
-   "top": 2
-  },
-  "d7b25c9bdba2e391": {
-   "regra": "pasta-json-pdf",
-   "top": 19
-  },
-  "e291b45b45a78171": {
-   "regra": "compilou-juntos",
-   "top": 13
-  },
-  "e4371b6e86a38dba": {
-   "regra": "pdf-latex-diretos",
-   "top": 2
-  },
-  "eb16a26b8e3ea04c": {
-   "regra": "pasta-tex-index",
-   "top": 19
   }
  },
  "resumo": {
   "1": [
    true,
    true,
-   null
+   true
   ],
   "10": [
    true,
@@ -153,12 +51,12 @@
   "12": [
    true,
    true,
-   null
+   true
   ],
   "13": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "14": [
    true,
@@ -171,7 +69,7 @@
    true
   ],
   "16": [
-   null,
+   true,
    true,
    true
   ],
@@ -182,28 +80,28 @@
   ],
   "18": [
    true,
-   null,
+   true,
    true
   ],
   "19": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "2": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "20": [
    true,
-   false,
+   true,
    true
   ],
   "21": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "22": [
    true,
@@ -247,8 +145,8 @@
   ],
   "3": [
    true,
-   null,
-   null
+   true,
+   true
   ],
   "30": [
    true,
@@ -273,7 +171,7 @@
   "34": [
    true,
    true,
-   null
+   true
   ],
   "35": [
    true,
@@ -281,7 +179,7 @@
    false
   ],
   "4": [
-   null,
+   true,
    true,
    true
   ],

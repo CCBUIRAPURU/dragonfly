@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 15:07:04 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 15:14:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24527
+- catalogo_total: 24528
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 15:07:04 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22380
+- restantes: 22356
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22380
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22356
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS village-elders-witness-thumbprints-on-land-titles-at-a-travelling-notary-table
-- titulo: Village elders witness thumbprints on land titles at a travelling notary table
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/village-elders-witness-thumbprints-on-land-titles-at-a-travelling-notary-table/
+### PASS a-locksmith-refuses-to-copy-a-key-for-a-tenant-locked-out-by-a-landlord
+- titulo: A locksmith refuses to copy a key for a tenant locked out by a landlord
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-locksmith-refuses-to-copy-a-key-for-a-tenant-locked-out-by-a-landlord/
 - erro: nenhum
 
-### PASS fishing-families-paint-boat-names-and-mooring-numbers-on-a-tidal-creek-wall
-- titulo: Fishing families paint boat names and mooring numbers on a tidal creek wall
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fishing-families-paint-boat-names-and-mooring-numbers-on-a-tidal-creek-wall/
-- erro: nenhum
-
-### PASS english-landlord-email-boiler-repair-appointment-access
-- titulo: English emails to a landlord arranging boiler repair access
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-landlord-email-boiler-repair-appointment-access/
-- erro: nenhum
-
-### PASS diaper-granules-swelling-into-gel-after-absorbing-spilled-water
-- titulo: Diaper granules swelling into gel after absorbing spilled water
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/diaper-granules-swelling-into-gel-after-absorbing-spilled-water/
-- erro: nenhum
-
-### PASS tide-pool-survey-program-flags-unsafe-rock-sampling-times
-- titulo: A tide pool survey program that flags unsafe rock sampling times
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tide-pool-survey-program-flags-unsafe-rock-sampling-times/
-- erro: nenhum
-
-### PASS bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal
-- titulo: Bus conductors redraw informal route maps on cardboard when roadworks move the terminal
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/bus-conductors-redraw-informal-route-maps-on-cardboard-when-roadworks-move-the-terminal/
-- erro: nenhum
-
-### PASS neighbours-test-whether-new-streetlights-reduced-thefts-or-only-changed-reporting
-- titulo: Neighbours test whether new streetlights reduced thefts or only changed reporting
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/neighbours-test-whether-new-streetlights-reduced-thefts-or-only-changed-reporting/
-- erro: nenhum
-
-### PASS syrian-families-mediterranean-german-town-cross-arrive-translate-answer
-- titulo: Across the Sea, Into the Lesson: Reading Syrian Families in a German Town by Cross, Arrive, Translate, and Answer
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/syrian-families-mediterranean-german-town-cross-arrive-translate-answer/
-- erro: nenhum
-
-### PASS greenhouse-tomato-string-spacing-ventilation-gap-rows
-- titulo: Greenhouse tomato string spacing and ventilation gaps between rows
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/greenhouse-tomato-string-spacing-ventilation-gap-rows/
-- erro: nenhum
-
-### PASS sparkler-trails-drawing-bright-ribbons-across-a-dark-garden
-- titulo: Sparkler trails drawing bright ribbons across a dark garden
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/sparkler-trails-drawing-bright-ribbons-across-a-dark-garden/
-- erro: nenhum
-
-### PASS safety-match-flaring-into-flame-when-struck-on-a-rough-strip
-- titulo: Safety match flaring into flame when struck on a rough strip
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/safety-match-flaring-into-flame-when-struck-on-a-rough-strip/
-- erro: nenhum
-
-### PASS transamazonica-propaganda-1970-empty-jungle-cut-pave-proclaim-answer
-- titulo: Civilisation over the Empty Jungle: Reading 1970 Transamazonica Propaganda by Cut, Pave, Proclaim, and Answer
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/transamazonica-propaganda-1970-empty-jungle-cut-pave-proclaim-answer/
-- erro: nenhum
-
-### PASS street-vendors-share-a-water-tap-rota-with-shopkeepers-during-a-heat-wave
-- titulo: Street vendors share a water tap rota with shopkeepers during a heat wave
+### PASS domestic-workers-negotiate-day-off-swaps-through-a-church-hall-noticeboard
+- titulo: Domestic workers negotiate day off swaps through a church hall noticeboard
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-vendors-share-a-water-tap-rota-with-shopkeepers-during-a-heat-wave/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/domestic-workers-negotiate-day-off-swaps-through-a-church-hall-noticeboard/
 - erro: nenhum
 
-### PASS portuguese-tailor-fitting-notes-sleeve-hem-adjustments
-- titulo: Portuguese tailor fitting notes for sleeve and hem adjustments
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-tailor-fitting-notes-sleeve-hem-adjustments/
-- erro: nenhum
-
-### PASS sahara-nomad-pastoralists-gps-mobile-bank-wander-signal-save-narrate
-- titulo: Nomads with GPS in the Sahara: Reading Pastoralists by Wander, Signal, Save, and Narrate
+### PASS a-quilombo-school-anthology-answers-plantation-inventories-with-student-harvest-poems
+- titulo: A quilombo school anthology answers plantation inventories with student harvest poems
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sahara-nomad-pastoralists-gps-mobile-bank-wander-signal-save-narrate/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-quilombo-school-anthology-answers-plantation-inventories-with-student-harvest-poems/
 - erro: nenhum
 
-### PASS a-headline-promises-a-miracle-diet-while-the-article-reports-a-small-pilot-study
-- titulo: A headline promises a miracle diet while the article reports a small pilot study
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-headline-promises-a-miracle-diet-while-the-article-reports-a-small-pilot-study/
-- erro: nenhum
-
-### PASS posidonia-seagrass-clones-spread-for-millennia-under-mediterranean-waves
-- titulo: Posidonia seagrass clones spread for millennia under Mediterranean waves
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/posidonia-seagrass-clones-spread-for-millennia-under-mediterranean-waves/
-- erro: nenhum
-
-### PASS singapore-city-state-1965-separation-part-berth-enroll-narrate
-- titulo: A City-State Parts in 1965: Reading Singapore by Part, Berth, Enroll, and Narrate
+### PASS ferry-captains-retell-a-river-flood-epic-while-passengers-correct-place-names
+- titulo: Ferry captains retell a river flood epic while passengers correct place names
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/singapore-city-state-1965-separation-part-berth-enroll-narrate/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/ferry-captains-retell-a-river-flood-epic-while-passengers-correct-place-names/
 - erro: nenhum
 
-### PASS colugo-tokens-glide-between-rainforest-trees-on-membrane-wings-at-dusk
-- titulo: Colugo tokens glide between rainforest trees on membrane wings at dusk
+### PASS night-shift-nurses-lend-one-poetry-pamphlet-and-argue-over-favourite-lines
+- titulo: Night shift nurses lend one poetry pamphlet and argue over favourite lines
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/night-shift-nurses-lend-one-poetry-pamphlet-and-argue-over-favourite-lines/
+- erro: nenhum
+
+### PASS tram-drivers-record-a-serial-audio-novella-between-depot-announcements-and-rain
+- titulo: Tram drivers record a serial audio novella between depot announcements and rain
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/tram-drivers-record-a-serial-audio-novella-between-depot-announcements-and-rain/
+- erro: nenhum
+
+### PASS damselfish-tokens-farm-algae-lawns-and-chase-grazers-from-reef-tiles
+- titulo: Damselfish tokens farm algae lawns and chase grazers from reef tiles
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/colugo-tokens-glide-between-rainforest-trees-on-membrane-wings-at-dusk/
+- url: https://andradepsa.github.io/dragonfly-game/articles/damselfish-tokens-farm-algae-lawns-and-chase-grazers-from-reef-tiles/
 - erro: nenhum
 
-### PASS english-pharmacy-label-eye-drops-twice-daily-warning
-- titulo: English pharmacy labels for eye drops used twice daily with warnings
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-pharmacy-label-eye-drops-twice-daily-warning/
-- erro: nenhum
-
-### PASS wax-moth-larvae-chew-plastic-film-and-break-polyethylene-chains
-- titulo: Wax moth larvae chew plastic film and break polyethylene chains
+### PASS azolla-ferns-host-nitrogen-fixing-cyanobacteria-inside-floating-leaf-cavities
+- titulo: Azolla ferns host nitrogen fixing cyanobacteria inside floating leaf cavities
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/wax-moth-larvae-chew-plastic-film-and-break-polyethylene-chains/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/azolla-ferns-host-nitrogen-fixing-cyanobacteria-inside-floating-leaf-cavities/
 - erro: nenhum
 
-### PASS bolivia-plurinational-thirty-six-languages-name-list-translate-answer
-- titulo: Thirty-Six Official Languages: Reading Plurinational Bolivia by Name, List, Translate, and Answer
+### PASS guarani-kaiowa-land-retomada-name-confine-return-plant
+- titulo: Returning to the Tekoha: Reading a Guarani Kaiowa Land Retomada by Name, Confine, Return, and Plant
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bolivia-plurinational-thirty-six-languages-name-list-translate-answer/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/guarani-kaiowa-land-retomada-name-confine-return-plant/
 - erro: nenhum
 
-### PASS a-market-inspector-fines-stalls-blocking-ramps-yet-exempts-delivery-motorcycles
-- titulo: A market inspector fines stalls blocking ramps yet exempts delivery motorcycles
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-market-inspector-fines-stalls-blocking-ramps-yet-exempts-delivery-motorcycles/
+### PASS a-school-secretary-prints-vaccination-cards-for-parents-without-home-internet-access
+- titulo: A school secretary prints vaccination cards for parents without home internet access
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-school-secretary-prints-vaccination-cards-for-parents-without-home-internet-access/
 - erro: nenhum
 
-### PASS twins-born-aboard-a-night-ferry-challenge-a-school-form-demanding-birthplace-papers
-- titulo: Twins born aboard a night ferry challenge a school form demanding birthplace papers
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/twins-born-aboard-a-night-ferry-challenge-a-school-form-demanding-birthplace-papers/
+### PASS click-beetle-tokens-snap-their-thorax-to-flip-away-from-predator-tiles
+- titulo: Click beetle tokens snap their thorax to flip away from predator tiles
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/click-beetle-tokens-snap-their-thorax-to-flip-away-from-predator-tiles/
 - erro: nenhum
 
-### PASS parents-dispute-a-fertility-clinic-ranking-embryos-by-predicted-height
-- titulo: Parents dispute a fertility clinic ranking embryos by predicted height
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/parents-dispute-a-fertility-clinic-ranking-embryos-by-predicted-height/
+### PASS hammer-orchids-trick-male-wasps-into-pollinating-with-a-false-female-flower
+- titulo: Hammer orchids trick male wasps into pollinating with a false female flower
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hammer-orchids-trick-male-wasps-into-pollinating-with-a-false-female-flower/
+- erro: nenhum
+
+### PASS bark-beetle-tokens-overwhelm-pine-defences-with-pheromone-guided-mass-attacks
+- titulo: Bark beetle tokens overwhelm pine defences with pheromone guided mass attacks
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/bark-beetle-tokens-overwhelm-pine-defences-with-pheromone-guided-mass-attacks/
+- erro: nenhum
+
+### PASS tonic-water-glowing-blue-under-ultraviolet-torch-light
+- titulo: Tonic water glowing blue under ultraviolet torch light
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/tonic-water-glowing-blue-under-ultraviolet-torch-light/
+- erro: nenhum
+
+### PASS lemon-juice-writing-turning-brown-when-paper-is-warmed
+- titulo: Lemon juice writing turning brown when paper is warmed
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/lemon-juice-writing-turning-brown-when-paper-is-warmed/
+- erro: nenhum
+
+### PASS phosphorescent-ceiling-stars-glowing-after-bedroom-lights-go-out
+- titulo: Phosphorescent ceiling stars glowing after bedroom lights go out
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/phosphorescent-ceiling-stars-glowing-after-bedroom-lights-go-out/
+- erro: nenhum
+
+### PASS heat-sensitive-mug-picture-appearing-as-hot-tea-is-poured
+- titulo: Heat sensitive mug picture appearing as hot tea is poured
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/heat-sensitive-mug-picture-appearing-as-hot-tea-is-poured/
+- erro: nenhum
+
+### PASS wine-glass-singing-under-a-wet-fingertip-circling-its-rim
+- titulo: Wine glass singing under a wet fingertip circling its rim
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/wine-glass-singing-under-a-wet-fingertip-circling-its-rim/
+- erro: nenhum
+
+### PASS bridge-expansion-joint-gap-narrowing-on-a-hot-afternoon
+- titulo: Bridge expansion joint gap narrowing on a hot afternoon
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/bridge-expansion-joint-gap-narrowing-on-a-hot-afternoon/
+- erro: nenhum
+
+### PASS contrails-lingering-behind-a-jet-on-a-cold-clear-morning
+- titulo: Contrails lingering behind a jet on a cold clear morning
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/contrails-lingering-behind-a-jet-on-a-cold-clear-morning/
+- erro: nenhum
+
+### PASS frost-ferns-spreading-across-a-cold-window-pane-overnight
+- titulo: Frost ferns spreading across a cold window pane overnight
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/frost-ferns-spreading-across-a-cold-window-pane-overnight/
+- erro: nenhum
+
+### PASS grandparents-forward-voice-notes-about-pension-dates-through-a-family-messaging-group
+- titulo: Grandparents forward voice notes about pension dates through a family messaging group
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/grandparents-forward-voice-notes-about-pension-dates-through-a-family-messaging-group/
+- erro: nenhum
+
+### PASS ice-cream-sales-drowning-summer-correlation-confounding-refusal
+- titulo: Ice Cream Does Not Drown Anyone: Refusing the Causal Alert Behind a Summer Correlation
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ice-cream-sales-drowning-summer-correlation-confounding-refusal/
+- erro: nenhum
+
+### PASS octopus-blue-blood-copper-three-hearts-sixty-seven-tokens-claim-game
+- titulo: Thirteen Tokens Short: A Cooperative Game of the Octopus Heart and Blue Blood
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/octopus-blue-blood-copper-three-hearts-sixty-seven-tokens-claim-game/
+- erro: nenhum
+
+### PASS mayor-photo-stamped-food-box-flood-relief-stamp-carry-thank-answer
+- titulo: The Mayor on the Food Box: Reading Flood Relief Stamped with a Photograph by Stamp, Carry, Thank, and Answer
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/mayor-photo-stamped-food-box-flood-relief-stamp-carry-thank-answer/
 - erro: nenhum

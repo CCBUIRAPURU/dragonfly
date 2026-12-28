@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24445,
   "checked_total": 23983,
-  "failed": 21159,
-  "passed": 2824,
+  "failed": 21134,
+  "passed": 2849,
   "remaining_never_checked": 462,
-  "updated_at": "2026-12-28T09:45:17Z"
+  "updated_at": "2026-12-28T10:08:41Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -11895,15 +11895,12 @@
   },
   "allergen-warnings-english-food-truck-menu-reading-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/allergen-warnings-english-food-truck-menu-reading-order/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/allergen-warnings-english-food-truck-menu-reading-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/allergen-warnings-english-food-truck-menu-reading-order/"
-   ],
+   "errors": [],
    "fingerprint": "1aacba97eb2a2e9e",
    "published_at": "2026-12-25T17:19:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Allergen warnings on an English food truck menu and the order customers read them"
   },
   "allergen-warnings-english-school-canteen-menus-contains-cross-contact": {
@@ -28566,15 +28563,12 @@
   },
   "bakery-queue-tickets-called-by-number-polite-address-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "ef099d5c60e2b59b",
    "published_at": "2026-12-25T17:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bakery queue tickets called by number and polite address in Portuguese"
   },
   "bakery-queue-tickets-teach-english-ordinal-numbers-morning-customers": {
@@ -28990,15 +28984,12 @@
   },
   "ballots-sealed-seven-days-delayed-second-readings-literary-judgement": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/ballots-sealed-seven-days-delayed-second-readings-literary-judgement/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/ballots-sealed-seven-days-delayed-second-readings-literary-judgement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/ballots-sealed-seven-days-delayed-second-readings-literary-judgement/"
-   ],
+   "errors": [],
    "fingerprint": "cd14de93f34be731",
    "published_at": "2026-12-25T17:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ballots Sealed for Seven Days: How Delayed Second Readings Change Literary Judgement"
   },
   "balmer-line-strength-two-temperatures-stellar-spectrum-degeneracy-audit-physics": {
@@ -32179,15 +32170,12 @@
   },
   "beach-erosion-nourishment-beach-resort-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/beach-erosion-nourishment-beach-resort-management-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/beach-erosion-nourishment-beach-resort-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/beach-erosion-nourishment-beach-resort-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7ef6261b936be3cd",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sand is a budget: beach erosion, nourishment cycles and storm risk in beach resort management game design"
   },
   "beach-kiosk-survey-swimmers-interviewed-only-midday-january": {
@@ -36110,15 +36098,12 @@
   },
   "binary-search-ordered-shelf-library-book-hunt-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/binary-search-ordered-shelf-library-book-hunt-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/binary-search-ordered-shelf-library-book-hunt-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/binary-search-ordered-shelf-library-book-hunt-game/"
-   ],
+   "errors": [],
    "fingerprint": "cf52fc6771acac84",
    "published_at": "2026-12-25T17:11:29Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Middle Book Wins: Binary Search as a Library Shelf Hunt Game"
   },
   "binary-search-sorted-library-shelf-review": {
@@ -50592,15 +50577,12 @@
   },
   "canteen-queue-flowchart-first-served-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/canteen-queue-flowchart-first-served-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/canteen-queue-flowchart-first-served-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/canteen-queue-flowchart-first-served-game/"
-   ],
+   "errors": [],
    "fingerprint": "9bc931d40d28ff86",
    "published_at": "2026-12-25T17:15:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who Is Served First? A Canteen Queue Flowchart Game About Fair Waiting"
   },
   "canteen-queue-flowchart-priority-fairness-review": {
@@ -53443,15 +53425,12 @@
   },
   "cash-machine-balance-password-withdrawal-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cash-machine-balance-password-withdrawal-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cash-machine-balance-password-withdrawal-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cash-machine-balance-password-withdrawal-game/"
-   ],
+   "errors": [],
    "fingerprint": "7bf53668c26b208d",
    "published_at": "2026-12-25T17:19:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "No Cash Before the Checks: An ATM Game About Passwords, Balances, and Release Decisions"
   },
   "cash-machine-balance-pin-check-flowchart-review": {
@@ -63586,15 +63565,12 @@
   },
   "classroom-wiki-edit-history-every-change-remembered": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-wiki-edit-history-every-change-remembered/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-wiki-edit-history-every-change-remembered/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-wiki-edit-history-every-change-remembered/"
-   ],
+   "errors": [],
    "fingerprint": "725145c6f6a6f57b",
    "published_at": "2026-12-25T17:11:38Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Every Change Remembered: The Edit History as the Memory of a Class Wiki"
   },
   "classroom-word-banks-and-the-vocabulary-pupils-add-to-the-wall": {
@@ -79187,15 +79163,12 @@
   },
   "crevasse-route-safety-glacier-station-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crevasse-route-safety-glacier-station-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/crevasse-route-safety-glacier-station-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/crevasse-route-safety-glacier-station-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "214f0d9d9de44a16",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flags over hidden ice: crevasse route safety in glacier research station management game design"
   },
   "crevice-corrosion-bolted-flanges-damp-yards-review": {
@@ -137116,15 +137089,12 @@
   },
   "heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty/"
-   ],
+   "errors": [],
    "fingerprint": "a8b55ab53372a889",
    "published_at": "2026-12-25T17:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A heart doctor on a television panel judging vaccine evidence outside his specialty"
   },
   "heart-of-darkness-marlow-kurtz-ivory-empire-conrad": {
@@ -146094,15 +146064,12 @@
   },
   "illegal-logging-patrol-allocation-ranger-forest-conservation-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/illegal-logging-patrol-allocation-ranger-forest-conservation-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/illegal-logging-patrol-allocation-ranger-forest-conservation-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/illegal-logging-patrol-allocation-ranger-forest-conservation-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "f6be9af5ca7d5a99",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Patrolling the blind spots: illegal logging patrol allocation in a ranger forest conservation game"
   },
   "illegal-logging-roads-and-forest-fragmentation-in-madre-de-dios": {
@@ -179724,15 +179691,12 @@
   },
   "migrant-night-market-vendors-shared-prayer-room-rota": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/migrant-night-market-vendors-shared-prayer-room-rota/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/migrant-night-market-vendors-shared-prayer-room-rota/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/migrant-night-market-vendors-shared-prayer-room-rota/"
-   ],
+   "errors": [],
    "fingerprint": "afc08df58ac761e8",
    "published_at": "2026-12-25T17:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Migrant night market vendors and the shared prayer room rota"
   },
   "migrant-remittances-left-behind-children-sociology-review": {
@@ -185920,15 +185884,12 @@
   },
   "museum-labels-english-clay-pot-visitors-skip": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/museum-labels-english-clay-pot-visitors-skip/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/museum-labels-english-clay-pot-visitors-skip/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/museum-labels-english-clay-pot-visitors-skip/"
-   ],
+   "errors": [],
    "fingerprint": "94ffabd381ffae69",
    "published_at": "2026-12-25T17:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Museum labels in English for a clay pot and what visitors skip"
   },
   "museum-late-openings-and-cultural-capital-after-dark": {
@@ -193699,15 +193660,12 @@
   },
   "oasis-market-price-dynamics-desert-caravan-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/oasis-market-price-dynamics-desert-caravan-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/oasis-market-price-dynamics-desert-caravan-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/oasis-market-price-dynamics-desert-caravan-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "cf69ea58efd0e862",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Water, salt and spread: oasis market price dynamics in desert caravan trading game design"
   },
   "oauth-token-rotation-for-a-charity-donor-portal-on-shared-computers": {
@@ -194886,15 +194844,12 @@
   },
   "oil-spill-boom-deployment-ocean-cleanup-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/oil-spill-boom-deployment-ocean-cleanup-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/oil-spill-boom-deployment-ocean-cleanup-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/oil-spill-boom-deployment-ocean-cleanup-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "444adeab387794d5",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Holding the line against the tide: oil spill boom deployment in ocean cleanup game design"
   },
   "oil-spills-coastal-wetlands-cleanup-recovery-trajectories": {
@@ -231523,15 +231478,12 @@
   },
   "rescue-readiness-drills-cave-exploration-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/rescue-readiness-drills-cave-exploration-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/rescue-readiness-drills-cave-exploration-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/rescue-readiness-drills-cave-exploration-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "1f51fcedef4b48f3",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rehearsing for the worst day: rescue readiness drills in cave exploration game design"
   },
   "rescue-that-endangers-the-rescuer-and-the-limits-of-duty": {
@@ -241360,15 +241312,12 @@
   },
   "sandstorm-navigation-risk-desert-caravan-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sandstorm-navigation-risk-desert-caravan-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sandstorm-navigation-risk-desert-caravan-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sandstorm-navigation-risk-desert-caravan-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "206c49c9d4f43fdc",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading the brown sky: sandstorm navigation risk in desert caravan trading game design"
   },
   "sandwich-board-men-placards-and-walking-advertisements-in-shopping-streets": {
@@ -244462,15 +244411,12 @@
   },
   "school-theatre-box-office-linear-equations-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/school-theatre-box-office-linear-equations-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/school-theatre-box-office-linear-equations-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/school-theatre-box-office-linear-equations-game/"
-   ],
+   "errors": [],
    "fingerprint": "0c6f3cff70bc4b87",
    "published_at": "2026-12-25T17:23:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Box Office Ledger: A School Theatre Game of Adult Tickets, Child Tickets, and Simultaneous Equations"
   },
   "school-timetable-abbreviations-and-the-confusion-of-new-teachers": {
@@ -245531,15 +245477,12 @@
   },
   "screenshot-rumour-outlives-correction-context-stripping": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/screenshot-rumour-outlives-correction-context-stripping/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/screenshot-rumour-outlives-correction-context-stripping/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/screenshot-rumour-outlives-correction-context-stripping/"
-   ],
+   "errors": [],
    "fingerprint": "6195696afb2a35c1",
    "published_at": "2026-12-25T17:07:56Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Screenshot That Outlives the Correction: Context Stripping in Family Groups"
   },
   "screw-conveyor-pitch-fill-factor-and-motor-torque-for-wet-sand": {
@@ -246529,15 +246472,12 @@
   },
   "seasonal-water-level-draft-limits-river-transport-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/seasonal-water-level-draft-limits-river-transport-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/seasonal-water-level-draft-limits-river-transport-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/seasonal-water-level-draft-limits-river-transport-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "45166b36c3a46915",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seasonal water level and draft limits in river transport and ferry management game design"
   },
   "seasonal-workers-harvest-camps-temporary-homes-built-caravans": {
@@ -261099,15 +261039,12 @@
   },
   "speleothem-protection-visitor-caps-cave-exploration-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/speleothem-protection-visitor-caps-cave-exploration-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/speleothem-protection-visitor-caps-cave-exploration-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/speleothem-protection-visitor-caps-cave-exploration-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "73c3286981657eb3",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Touch nothing, breathe slowly: speleothem protection and visitor caps in cave exploration game design"
   },
   "spellcrafting-design-rune-combinations-mana-costs-experimental-magic": {
@@ -269558,15 +269495,12 @@
   },
   "supermarket-loyalty-app-birthday-coupons-weekly-shopping": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-loyalty-app-birthday-coupons-weekly-shopping/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-loyalty-app-birthday-coupons-weekly-shopping/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-loyalty-app-birthday-coupons-weekly-shopping/"
-   ],
+   "errors": [],
    "fingerprint": "465d03e00b3cc122",
    "published_at": "2026-12-25T17:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Supermarket loyalty applications and birthday coupons in weekly shopping habits"
   },
   "supermarket-managers-food-waste-rules-staff-taking-expired-products": {
@@ -286357,15 +286291,12 @@
   },
   "two-point-three-point-baskets-simultaneous-equations-shot-choice": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/two-point-three-point-baskets-simultaneous-equations-shot-choice/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/two-point-three-point-baskets-simultaneous-equations-shot-choice/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/two-point-three-point-baskets-simultaneous-equations-shot-choice/"
-   ],
+   "errors": [],
    "fingerprint": "df8f4555b8e59e7b",
    "published_at": "2026-12-25T17:08:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two Points or Three: Simultaneous Equations Hidden Inside Every Basketball Shot Choice"
   },
   "two-primitive-root-artin-census-primes-hundred-thousand": {
@@ -297572,15 +297503,12 @@
   },
   "whale-shipping-lane-slowdowns-ocean-cleanup-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/whale-shipping-lane-slowdowns-ocean-cleanup-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/whale-shipping-lane-slowdowns-ocean-cleanup-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/whale-shipping-lane-slowdowns-ocean-cleanup-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "27a652dddb6fb75c",
    "published_at": "2026-12-25T17:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Slow water, living whales: shipping-lane slowdowns and prevention ledgers in ocean cleanup game design"
   },
   "whale-song-communication-culture": {
@@ -300792,15 +300720,12 @@
   },
   "worn-coin-portrait-nobody-recognises-market-stall-change": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/worn-coin-portrait-nobody-recognises-market-stall-change/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T10:08:41Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/worn-coin-portrait-nobody-recognises-market-stall-change/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/worn-coin-portrait-nobody-recognises-market-stall-change/"
-   ],
+   "errors": [],
    "fingerprint": "2e7ca6ae8ce8df9e",
    "published_at": "2026-12-25T17:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A worn coin whose portrait nobody recognises, passed as change at a market stall"
   },
   "would-rather-stay-late-in-bakery-roster-talks-about-dawn-shifts": {

@@ -582,7 +582,7 @@ def load_items(path):
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P15-main
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 20000 no disco, libera 40 a cada 5 minutos")
+    ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 1000000 no disco, libera 40 a cada 5 minutos")
     ap.add_argument("--home", default=str(Path.home() / ".dragonfly-fila"))
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")

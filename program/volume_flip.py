@@ -400,7 +400,9 @@ def test():
         v2, flips, _ = flip(vol, {e["active"]: LIMIT - 1})
         assert not flips and dict(entries(v2))[name]["active"] == e["active"], name
         cur, seen = vol, [e["active"]]
-        for expect_suffix in ("-2", "-3", "-4"):
+        start = vol_num(e["active"])
+        for step in (1, 2, 3):
+            expect_suffix = f"-{start + step}"
             active = dict(entries(cur))[name]["active"]
             cur, flips, missing = flip(cur, {active: LIMIT})
             got = dict(entries(cur))[name]
@@ -415,7 +417,7 @@ def test():
             assert cfg["repository"] == following and cfg["volume"] == vol_num(following), (name, cfg)
         print(f"TESTE OK {name}: cadeia {' -> '.join(seen)}, antigas chamadas, plano da seguinte pronto")
         ok += 1
-    print(f"TESTE FINAL: {ok}/15 cadeias 1->2->3->4 provadas (central + 14), abaixo de 1 GB nenhuma vira, criacao simulada sem repo lixo")
+    print(f"TESTE FINAL: {ok}/15 cadeias de 3 viradas provadas (central + 14), abaixo de 1 GB nenhuma vira, criacao simulada sem repo lixo")
     return 0
 
 

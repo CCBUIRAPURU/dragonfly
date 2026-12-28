@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24540,
+  "catalog_total": 24552,
   "checked_total": 24472,
-  "failed": 22213,
-  "passed": 2259,
-  "remaining_never_checked": 68,
-  "updated_at": "2026-12-28T18:40:39Z"
+  "failed": 22188,
+  "passed": 2284,
+  "remaining_never_checked": 80,
+  "updated_at": "2026-12-28T19:02:19Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13359,15 +13359,12 @@
   },
   "alvinella-pompejana-endures-steep-thermal-gradients-inside-its-tube": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/alvinella-pompejana-endures-steep-thermal-gradients-inside-its-tube/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/alvinella-pompejana-endures-steep-thermal-gradients-inside-its-tube/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/alvinella-pompejana-endures-steep-thermal-gradients-inside-its-tube/"
-   ],
+   "errors": [],
    "fingerprint": "d86f4348b944f66d",
    "published_at": "2026-12-25T23:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Alvinella pompejana endures steep thermal gradients inside its tube"
   },
   "amadeu-amaral-dialeto-caipira-language": {
@@ -21141,15 +21138,12 @@
   },
   "arctic-terns-chase-two-summers-between-polar-breeding-and-wintering-seas": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/arctic-terns-chase-two-summers-between-polar-breeding-and-wintering-seas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/arctic-terns-chase-two-summers-between-polar-breeding-and-wintering-seas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/arctic-terns-chase-two-summers-between-polar-breeding-and-wintering-seas/"
-   ],
+   "errors": [],
    "fingerprint": "e3314e6873a113b4",
    "published_at": "2026-12-25T23:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arctic terns chase two summers between polar breeding and wintering seas"
   },
   "are-you-there-god-blume-margaret-puberty": {
@@ -28893,15 +28887,12 @@
   },
   "bakery-queues-shorten-after-a-second-till-opens-only-on-pension-days": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queues-shorten-after-a-second-till-opens-only-on-pension-days/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queues-shorten-after-a-second-till-opens-only-on-pension-days/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queues-shorten-after-a-second-till-opens-only-on-pension-days/"
-   ],
+   "errors": [],
    "fingerprint": "438f84d72d812ae3",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bakery queues shorten after a second till opens only on pension days"
   },
   "bakery-slogan-inversion-bread-leaving-oven-syntax": {
@@ -54650,15 +54641,12 @@
   },
   "cataglyphis-bombycina-races-across-midday-sahara-sand-before-overheating": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cataglyphis-bombycina-races-across-midday-sahara-sand-before-overheating/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cataglyphis-bombycina-races-across-midday-sahara-sand-before-overheating/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cataglyphis-bombycina-races-across-midday-sahara-sand-before-overheating/"
-   ],
+   "errors": [],
    "fingerprint": "4ad8b18c16f44559",
    "published_at": "2026-12-25T23:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cataglyphis bombycina races across midday Sahara sand before overheating"
   },
   "catalan-nationalism-and-industrial-barcelona": {
@@ -58325,15 +58313,12 @@
   },
   "charcoal-filter-jug-removing-chlorine-taste-tap-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/charcoal-filter-jug-removing-chlorine-taste-tap-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/charcoal-filter-jug-removing-chlorine-taste-tap-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/charcoal-filter-jug-removing-chlorine-taste-tap-water/"
-   ],
+   "errors": [],
    "fingerprint": "3013097a602f7c1b",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Charcoal filter jug removing chlorine taste from freshly drawn tap water"
   },
   "charcoal-kiln-supply-chains-around-lusaka": {
@@ -58442,15 +58427,12 @@
   },
   "charity-advertisement-english-smiling-child-village-context-missing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/charity-advertisement-english-smiling-child-village-context-missing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/charity-advertisement-english-smiling-child-village-context-missing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/charity-advertisement-english-smiling-child-village-context-missing/"
-   ],
+   "errors": [],
    "fingerprint": "db602d333a24850c",
    "published_at": "2026-12-25T23:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A charity advertisement in English with a smiling child and missing village context"
   },
   "charity-advertising-child-gaze-appeal-brazilian": {
@@ -88259,15 +88241,12 @@
   },
   "dentist-note-portuguese-possible-sensitivity-after-treatment": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/dentist-note-portuguese-possible-sensitivity-after-treatment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/dentist-note-portuguese-possible-sensitivity-after-treatment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/dentist-note-portuguese-possible-sensitivity-after-treatment/"
-   ],
+   "errors": [],
    "fingerprint": "4fcd5624cb6316a5",
    "published_at": "2026-12-25T23:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A dentist note in Portuguese about possible sensitivity after treatment"
   },
   "dentist-reception-computer-left-logged-in-between-patients-and-session-timeouts": {
@@ -103757,15 +103736,12 @@
   },
   "english-apology-neighbour-balcony-water-drips-laundry-below": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-apology-neighbour-balcony-water-drips-laundry-below/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-apology-neighbour-balcony-water-drips-laundry-below/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-apology-neighbour-balcony-water-drips-laundry-below/"
-   ],
+   "errors": [],
    "fingerprint": "0e59aa8770d9b673",
    "published_at": "2026-12-25T23:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An English apology to a neighbour after balcony water drips on laundry below"
   },
   "english-apology-note-broken-vending-machine-dormitory": {
@@ -106870,15 +106846,12 @@
   },
   "epaulette-sharks-walk-between-reef-pools-and-endure-oxygen-poor-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/epaulette-sharks-walk-between-reef-pools-and-endure-oxygen-poor-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/epaulette-sharks-walk-between-reef-pools-and-endure-oxygen-poor-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/epaulette-sharks-walk-between-reef-pools-and-endure-oxygen-poor-water/"
-   ],
+   "errors": [],
    "fingerprint": "229057fe49980bea",
    "published_at": "2026-12-25T23:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Epaulette sharks walk between reef pools and endure oxygen poor water"
   },
   "epenthetic-vowel-clusters-esporte-pneu-review": {
@@ -110424,15 +110397,12 @@
   },
   "excess-fertiliser-pond-fish-kill-midday-oxygen-safe-verdict-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/excess-fertiliser-pond-fish-kill-midday-oxygen-safe-verdict-refusal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/excess-fertiliser-pond-fish-kill-midday-oxygen-safe-verdict-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/excess-fertiliser-pond-fish-kill-midday-oxygen-safe-verdict-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "7a4c57e18fa7a24b",
    "published_at": "2026-12-25T23:50:17Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Excess Fertiliser and a Pond Fish Kill: Midday Oxygen, Algal Bloom, Dawn Crash and the Refusal of a Safe-Pond Verdict"
   },
   "excess-solar-radiation-hat-farm-work": {
@@ -123814,15 +123784,12 @@
   },
   "frogfish-lure-prey-with-a-living-fishing-rod-above-a-camouflaged-mouth": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/frogfish-lure-prey-with-a-living-fishing-rod-above-a-camouflaged-mouth/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/frogfish-lure-prey-with-a-living-fishing-rod-above-a-camouflaged-mouth/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/frogfish-lure-prey-with-a-living-fishing-rod-above-a-camouflaged-mouth/"
-   ],
+   "errors": [],
    "fingerprint": "984f283304f3b43a",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Frogfish lure prey with a living fishing rod above a camouflaged mouth"
   },
   "frogspawn-jelly-coats-and-the-temperature-of-shallow-spring-ponds": {
@@ -141956,15 +141923,12 @@
   },
   "herbicide-spray-drift-neighbour-vegetables-safe-verdict-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/herbicide-spray-drift-neighbour-vegetables-safe-verdict-refusal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/herbicide-spray-drift-neighbour-vegetables-safe-verdict-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/herbicide-spray-drift-neighbour-vegetables-safe-verdict-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "1f1632a98fd787a4",
    "published_at": "2026-12-25T23:47:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Herbicide Drift to Neighbouring Vegetables: Forecast Wind, Fine Droplets, Temperature Inversion and the Refusal of a Safe-to-Spray Verdict"
   },
   "herbivore-induced-volatile-plant-communication": {
@@ -144227,15 +144191,12 @@
   },
   "home-carers-send-medicine-box-photographs-to-daughters-living-in-distant-cities": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/home-carers-send-medicine-box-photographs-to-daughters-living-in-distant-cities/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/home-carers-send-medicine-box-photographs-to-daughters-living-in-distant-cities/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/home-carers-send-medicine-box-photographs-to-daughters-living-in-distant-cities/"
-   ],
+   "errors": [],
    "fingerprint": "1393a40d359a0e35",
    "published_at": "2026-12-25T23:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Home carers send medicine box photographs to daughters living in distant cities"
   },
   "home-compost-bin-instructions-and-english-words-for-worms-layers-and-moisture": {
@@ -149150,15 +149111,12 @@
   },
   "ice-cube-floating-most-bulk-hidden-below-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ice-cube-floating-most-bulk-hidden-below-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ice-cube-floating-most-bulk-hidden-below-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ice-cube-floating-most-bulk-hidden-below-water/"
-   ],
+   "errors": [],
    "fingerprint": "4c058322d1088c50",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ice cube floating with most of its bulk hidden below the water"
   },
   "ice-cubes-cracking-loudly-when-dropped-into-a-warm-fizzy-drink": {
@@ -157740,15 +157698,12 @@
   },
   "juice-rising-through-drinking-straw-lips-sealed-around-it": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/juice-rising-through-drinking-straw-lips-sealed-around-it/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/juice-rising-through-drinking-straw-lips-sealed-around-it/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/juice-rising-through-drinking-straw-lips-sealed-around-it/"
-   ],
+   "errors": [],
    "fingerprint": "cb00ad37c4eac1e0",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Juice rising through a drinking straw when lips seal around it"
   },
   "julian-norwich-revelations-divine-motherhood": {
@@ -174598,15 +174553,12 @@
   },
   "magnifying-glass-focusing-sunlight-scorch-dry-paper": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/magnifying-glass-focusing-sunlight-scorch-dry-paper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/magnifying-glass-focusing-sunlight-scorch-dry-paper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/magnifying-glass-focusing-sunlight-scorch-dry-paper/"
-   ],
+   "errors": [],
    "fingerprint": "0e4288620918e8ac",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Magnifying glass focusing sunlight to scorch a spot on dry paper"
   },
   "magnon-condensation-thresholds-in-parametrically-pumped-yttrium-iron-garnet-films": {
@@ -177053,15 +177005,12 @@
   },
   "marajoara-clay-pot-geometric-pattern-trace-repeat-fire-read": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/marajoara-clay-pot-geometric-pattern-trace-repeat-fire-read/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/marajoara-clay-pot-geometric-pattern-trace-repeat-fire-read/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/marajoara-clay-pot-geometric-pattern-trace-repeat-fire-read/"
-   ],
+   "errors": [],
    "fingerprint": "51356850042637a4",
    "published_at": "2026-12-25T23:46:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Pot That Remembers the River: Reading Marajoara Clay Geometry by Trace, Repeat, Fire, and Read"
   },
   "marajoara-culture-and-amazonian-chiefdoms": {
@@ -204813,15 +204762,12 @@
   },
   "oyster-shell-tokens-bury-calcium-in-bay-mud-after-every-tide": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/oyster-shell-tokens-bury-calcium-in-bay-mud-after-every-tide/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/oyster-shell-tokens-bury-calcium-in-bay-mud-after-every-tide/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/oyster-shell-tokens-bury-calcium-in-bay-mud-after-every-tide/"
-   ],
+   "errors": [],
    "fingerprint": "64e7d5050aeafad2",
    "published_at": "2026-12-25T23:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oyster shell tokens bury calcium in bay mud after every tide"
   },
   "ozonation-of-textile-dye-wastewater-and-aromatic-ring-cleavage-product-formation": {
@@ -227679,15 +227625,12 @@
   },
   "pyrosome-colonies-drift-as-glowing-tubes-through-open-ocean-water": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/pyrosome-colonies-drift-as-glowing-tubes-through-open-ocean-water/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/pyrosome-colonies-drift-as-glowing-tubes-through-open-ocean-water/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/pyrosome-colonies-drift-as-glowing-tubes-through-open-ocean-water/"
-   ],
+   "errors": [],
    "fingerprint": "10b8a5f22e10fe55",
    "published_at": "2026-12-25T23:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pyrosome colonies drift as glowing tubes through open ocean water"
   },
   "pyrrhonian-scepticism-tranquillity-suspension": {
@@ -246913,15 +246856,12 @@
   },
   "sambaqui-polished-stone-axe-shell-mound-grind-carry-bury-read": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/sambaqui-polished-stone-axe-shell-mound-grind-carry-bury-read/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/sambaqui-polished-stone-axe-shell-mound-grind-carry-bury-read/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/sambaqui-polished-stone-axe-shell-mound-grind-carry-bury-read/"
-   ],
+   "errors": [],
    "fingerprint": "a1288d9adee50b80",
    "published_at": "2026-12-25T23:50:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Axe That Outlived the Feast: Reading a Polished Stone Axe from a Sambaqui Shell Mound by Grind, Carry, Bury, and Read"
   },
   "same-sex-parents-school-forms-everyday-explanations-family-diversity": {
@@ -248929,15 +248869,12 @@
   },
   "school-attendance-lists-mark-harvest-weeks-as-absence-in-farming-villages": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/school-attendance-lists-mark-harvest-weeks-as-absence-in-farming-villages/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/school-attendance-lists-mark-harvest-weeks-as-absence-in-farming-villages/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/school-attendance-lists-mark-harvest-weeks-as-absence-in-farming-villages/"
-   ],
+   "errors": [],
    "fingerprint": "52092c614deaed02",
    "published_at": "2026-12-25T23:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "School attendance lists mark harvest weeks as absence in farming villages"
   },
   "school-attendance-officers-english-family-meetings-barriers-return-plans": {
@@ -258105,15 +258042,12 @@
   },
   "shoal-tokens-vanish-from-the-coast-when-harvest-outruns-renewal": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/shoal-tokens-vanish-from-the-coast-when-harvest-outruns-renewal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/shoal-tokens-vanish-from-the-coast-when-harvest-outruns-renewal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/shoal-tokens-vanish-from-the-coast-when-harvest-outruns-renewal/"
-   ],
+   "errors": [],
    "fingerprint": "1c0c8d010a6b89d2",
    "published_at": "2026-12-25T23:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shoal tokens vanish from the coast when harvest outruns renewal"
   },
   "shock-wave-attenuation-in-porous-ceramic-foams-under-plate-impact": {
@@ -268618,15 +268552,12 @@
   },
   "spoon-appearing-broken-water-surface-drinking-glass": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/spoon-appearing-broken-water-surface-drinking-glass/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/spoon-appearing-broken-water-surface-drinking-glass/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/spoon-appearing-broken-water-surface-drinking-glass/"
-   ],
+   "errors": [],
    "fingerprint": "c642fcb3cccc6b56",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spoon appearing broken at the water surface inside a drinking glass"
   },
   "spoon-worm-sex-determination-triggered-by-contact-with-female-proboscis": {
@@ -269735,15 +269666,12 @@
   },
   "stainless-steel-sink-salt-bleach-shine-photo-rust-proof-verdict-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stainless-steel-sink-salt-bleach-shine-photo-rust-proof-verdict-refusal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/stainless-steel-sink-salt-bleach-shine-photo-rust-proof-verdict-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/stainless-steel-sink-salt-bleach-shine-photo-rust-proof-verdict-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "42ba75d9564099fa",
    "published_at": "2026-12-25T23:53:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Stainless Steel Sink, Salt and Bleach: Shine in a Photograph, Chloride Pitting and the Refusal of a Rust-Proof Verdict"
   },
   "stainless-steel-sink-salt-cleaner-passive-film-chemistry-review": {
@@ -292779,15 +292707,12 @@
   },
   "turmeric-stain-turning-reddish-brown-soap-suds-cotton-shirt": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stain-turning-reddish-brown-soap-suds-cotton-shirt/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:02:19Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stain-turning-reddish-brown-soap-suds-cotton-shirt/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/turmeric-stain-turning-reddish-brown-soap-suds-cotton-shirt/"
-   ],
+   "errors": [],
    "fingerprint": "1dde34a1f7ac7328",
    "published_at": "2026-12-25T23:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Turmeric stain turning reddish brown under soap suds on a cotton shirt"
   },
   "turmeric-staining-a-plastic-lunchbox-through-sorption-into-the-polymer": {

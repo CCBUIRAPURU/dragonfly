@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 07:42:59 -03",
+  "gerado_em": "2026-12-28 07:51:16 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21559
+    "restantes": 21534
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21559",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21534",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design",
-      "title": "Closing to see farther: instrument maintenance, mirror recoating and detector downtime in observatory management game design",
+      "slug": "solar-array-battery-eclipse-power-rationing-space-station-management-game-design",
+      "title": "Sixteen nights a day: solar arrays, batteries and eclipse power rationing in space station management game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/solar-array-battery-eclipse-power-rationing-space-station-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "vineyard-disease-mildew-spraying-canopy-winery-management-game-design",
-      "title": "Spray windows and open canopies: mildew pressure, resistance and sustainability in vineyard winery management game design",
+      "slug": "admissions-lottery-waitlist-sibling-priority-school-management-game-design",
+      "title": "One hundred and twenty seats: admissions lottery, sibling priority and waitlist offers in a school management game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/vineyard-disease-mildew-spraying-canopy-winery-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/admissions-lottery-waitlist-sibling-priority-school-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design",
-      "title": "Promises in bloom: wedding orders, lead time, deposits and substitution risk in flower-shop management game design",
+      "slug": "club-signup-capacity-oversubscription-rotation-school-management-game-design",
+      "title": "Who gets a seat in robotics? Club oversubscription, rotation and fair access in school management game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/club-signup-capacity-oversubscription-rotation-school-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "welding-inspection-rework-defect-escalation-shipyard-management-game-design",
-      "title": "Looking where it hurts: welding inspection, rework and defect escalation in shipyard management game design",
+      "slug": "docking-port-allocation-turnaround-servicing-fees-space-station-management-game-design",
+      "title": "Four rings and a queue: docking-port allocation, turnaround and servicing fees in space station management game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/welding-inspection-rework-defect-escalation-shipyard-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/docking-port-allocation-turnaround-servicing-fees-space-station-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "worker-safety-throughput-ergonomics-recycling-plant-management-game-design",
-      "title": "Safe hands, steady belt: worker safety, throughput and ergonomics in recycling plant management game design",
+      "slug": "rental-fleet-sizing-boot-ski-length-stock-policies-ski-resort-management-game-design",
+      "title": "The empty middle shelf: boot sizes, ski lengths, reservation holdbacks and substitution in ski resort rental fleet design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/worker-safety-throughput-ergonomics-recycling-plant-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rental-fleet-sizing-boot-ski-length-stock-policies-ski-resort-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,40 +98,10 @@
       "erros": []
     },
     {
-      "slug": "zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity",
-      "title": "Zeer clay pot evaporative cooling for off-grid storage without electricity",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "guarani-co-official-language-paraguay-1992-constitution-bilingual-state",
-      "title": "Guarani as co-official language in Paraguay after the 1992 constitution",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/guarani-co-official-language-paraguay-1992-constitution-bilingual-state/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design",
-      "title": "Steaming less, pouring better: pitcher size, split batches and alternative-milk waste in coffee-shop management game design",
+      "slug": "substitute-teacher-cover-pool-absence-forecast-school-management-game-design",
+      "title": "Saving Monday morning: substitute teacher cover pools, absence forecasting and uncovered lessons in school management game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/substitute-teacher-cover-pool-absence-forecast-school-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,145 +113,10 @@
       "erros": []
     },
     {
-      "slug": "fake-bank-message-shortened-link-password-phishing",
-      "title": "The Bank Message That Was Not From the Bank: Shortened Links, Urgency, and Phishing",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fake-bank-message-shortened-link-password-phishing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "silent-english-captions-left-handed-viewers-eyeliner-steps",
-      "title": "Silent English captions guiding left handed viewers through eyeliner steps",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/silent-english-captions-left-handed-viewers-eyeliner-steps/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "compostable-coffee-pod-shells-municipal-anaerobic-digestion",
-      "title": "Compostable coffee pod shells in municipal anaerobic digestion with digestate screening",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/compostable-coffee-pod-shells-municipal-anaerobic-digestion/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "a-frame-level-marking-contour-lines-hillside-planting-review",
-      "title": "Marking true contour lines with an A frame level before hillside planting",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/a-frame-level-marking-contour-lines-hillside-planting-review/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "viviparous-propagules-of-red-mangrove-seedlings-on-mudflats",
-      "title": "Viviparous propagules of red mangrove seedlings floating to new mudflats",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "football-commentator-stretching-the-goal-vowel-across-ten-seconds",
-      "title": "Football commentator stretching the goal vowel across ten seconds",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/football-commentator-stretching-the-goal-vowel-across-ten-seconds/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "voting-rights-of-convicted-prisoners-and-civic-membership",
-      "title": "Voting rights of convicted prisoners and the meaning of civic membership",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/voting-rights-of-convicted-prisoners-and-civic-membership/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tenants-mapping-eviction-notices-after-a-rent-freeze-ends",
-      "title": "Tenants mapping eviction notices after a rent freeze ends",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/tenants-mapping-eviction-notices-after-a-rent-freeze-ends/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quilombola-seed-keepers-digital-archive-ancestral-varieties",
-      "title": "Quilombola seed keepers govern a digital archive of ancestral varieties after broadband arrival",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/quilombola-seed-keepers-digital-archive-ancestral-varieties/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "electric-delivery-van-depot-charging-scheduling-battery-range-game-design",
-      "title": "Full by morning: depot charging schedules, battery range and charger queues in a parcel fleet management game",
+      "slug": "outbreak-surge-isolation-beds-cohorting-infection-control-hospital-game-design",
+      "title": "When the ward itself is contagious: outbreak surge, isolation beds and cohorting in a hospital infection-control game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/electric-delivery-van-depot-charging-scheduling-battery-range-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/outbreak-surge-isolation-beds-cohorting-infection-control-hospital-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "seating-dwell-time-laptop-policy-table-turnover-coffee-shop-management-game-design",
-      "title": "One latte, three hours: seating dwell time, laptop policy and table turnover in coffee-shop management game design",
+      "slug": "alibi-timeline-travel-time-window-clock-uncertainty-suspect-elimination-detective-game-design",
+      "title": "Could they have been there? Alibi timeline reconstruction, travel-time windows and clock uncertainty in detective game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/seating-dwell-time-laptop-policy-table-turnover-coffee-shop-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/alibi-timeline-travel-time-window-clock-uncertainty-suspect-elimination-detective-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "outdoor-weather-backup-tent-rental-rain-forecast-wedding-planner-management-game-design",
-      "title": "Promising a dry sky: rain forecasts, tent lead times and weather backup plans in wedding planner management game design",
+      "slug": "avalanche-transceiver-search-probe-shovelling-burial-survival-mountain-rescue-game-design",
+      "title": "Minutes under snow: transceiver search, probing and shovelling in mountain rescue game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/outdoor-weather-backup-tent-rental-rain-forecast-wedding-planner-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/avalanche-transceiver-search-probe-shovelling-burial-survival-mountain-rescue-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "peak-season-temporary-staffing-overtime-fatigue-parcel-depot-game-design",
-      "title": "Hiring before the surge: temporary staffing, overtime caps and fatigue in a parcel depot management game",
+      "slug": "ballast-trim-hydroplane-depth-keeping-low-speed-submarine-game-design",
+      "title": "Holding depth on a whisper of speed: trim, ballast and hydroplane depth-keeping in low-speed submarine game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/peak-season-temporary-staffing-overtime-fatigue-parcel-depot-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ballast-trim-hydroplane-depth-keeping-low-speed-submarine-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "piste-grooming-fleet-routing-corduroy-decay-weather-ski-resort-management-game-design",
-      "title": "Corduroy before dawn: piste grooming fleet routing, surface decay and weather in ski resort management game design",
+      "slug": "chain-of-custody-contamination-evidence-collection-lab-queue-detective-game-design",
+      "title": "Bag it before it rots: chain of custody, contamination, evidence collection and the laboratory queue in investigation games",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/piste-grooming-fleet-routing-corduroy-decay-weather-ski-resort-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/chain-of-custody-contamination-evidence-collection-lab-queue-detective-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "debris-conjunction-warning-threshold-manoeuvre-space-station-management-game-design",
-      "title": "Move or hold: debris conjunction warnings, thresholds and manoeuvre doctrine in space station management game design",
+      "slug": "duplicate-edition-merging-authority-control-subject-headings-cataloguing-library-game-design",
+      "title": "Merge, split, or see from: duplicate-edition merging, authority control and subject headings in a cataloguing library game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/debris-conjunction-warning-threshold-manoeuvre-space-station-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/duplicate-edition-merging-authority-control-subject-headings-cataloguing-library-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "isolation-ward-cohorting-cleaning-turnaround-veterinary-clinic-management-game-design",
-      "title": "Cohort or clean: isolation ward policy in veterinary clinic management game design",
+      "slug": "medical-team-roster-fatigue-handover-night-shift-hospital-game-design",
+      "title": "The roster is a boss fight: shift fatigue, skill mix and handover loss in a hospital team-management game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/isolation-ward-cohorting-cleaning-turnaround-veterinary-clinic-management-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/medical-team-roster-fatigue-handover-night-shift-hospital-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +218,175 @@
       "erros": []
     },
     {
-      "slug": "parcel-returns-grading-refurbishment-resale-reverse-logistics-game-design",
-      "title": "Grade it before you list it: parcel returns, refurbishment and resale in a reverse-logistics management game",
+      "slug": "passenger-transfer-minimum-connection-time-holding-train-station-management-game-design",
+      "title": "Holding the train or letting it go: passenger transfer, minimum connection time and platform walking distributions in a station management game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/parcel-returns-grading-refurbishment-resale-reverse-logistics-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/passenger-transfer-minimum-connection-time-holding-train-station-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "platform-allocation-length-dwell-reoccupation-crowding-late-change-station-game-design",
+      "title": "Which platform, for how long, and who pays: platform allocation, train length, dwell, reoccupation, crowding and late changes in a train-station management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/platform-allocation-length-dwell-reoccupation-crowding-late-change-station-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rare-book-exhibition-light-budget-lux-hours-case-microclimate-facsimile-library-game-design",
+      "title": "Spending light like money: rare book exhibition, light budget in lux-hours, case microclimate, rotation and facsimile substitution in library game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rare-book-exhibition-light-budget-lux-hours-case-microclimate-facsimile-library-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seed-depth-spacing-emergence-uniformity-planter-calibration-farming-game-design",
+      "title": "Four centimetres deep and evenly spaced: seed depth, spacing, emergence uniformity and planter calibration in farming game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/seed-depth-spacing-emergence-uniformity-planter-calibration-farming-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "sightline-audibility-lighting-witness-statement-verification-detective-game-design",
+      "title": "Could the witness really see that? Sightlines, lighting and audibility in detective games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/sightline-audibility-lighting-witness-statement-verification-detective-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design",
+      "title": "The pause that runs the railway: terminus turnaround, spare trainsets, step-back crews and overnight stabling in a train-station management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/terminus-turnaround-rolling-stock-crew-rostering-train-station-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design",
+      "title": "Hiding under the layer, betrayed by the ring: thermocline shadow zones, convergence paths and depth choice in submarine games",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/thermocline-layer-shadow-zone-convergence-path-depth-choice-submarine-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "track-maintenance-possessions-wear-inspection-speed-restrictions-railway-management-game-design",
+      "title": "Closing the line to save it: track maintenance possessions, wear, inspection and speed restrictions in a railway management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/track-maintenance-possessions-wear-inspection-speed-restrictions-railway-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "undercut-overcut-pit-window-out-lap-traffic-rejoin-racing-design",
+      "title": "Pit early or stay out: undercut and overcut timing, fresh-tyre out-laps, traffic rejoins and dirty air in racing game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/undercut-overcut-pit-window-out-lap-traffic-rejoin-racing-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "higher-or-lower-number-guessing-game-feedback-interval-uncertainty",
+      "title": "Higher or Lower: The Number-Guessing Game, Feedback, and the Pleasure of a Shrinking Interval",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/higher-or-lower-number-guessing-game-feedback-interval-uncertainty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "triage-acuity-score-waiting-deterioration-reassessment-hospital-game-design",
+      "title": "Sorting the waiting room: acuity scores, deterioration while waiting and reassessment timers in a hospital triage game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/triage-acuity-score-waiting-deterioration-reassessment-hospital-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design",
+      "title": "Borrowed genomes: ancient DNA degradation, contamination, coverage and gap-filling in dinosaur park game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ancient-dna-genome-sequencing-coverage-contamination-dinosaur-park-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

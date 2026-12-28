@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24320,
+  "catalog_total": 24321,
   "checked_total": 23983,
-  "failed": 22384,
-  "passed": 1599,
-  "remaining_never_checked": 337,
-  "updated_at": "2026-12-28T00:47:25Z"
+  "failed": 22359,
+  "passed": 1624,
+  "remaining_never_checked": 338,
+  "updated_at": "2026-12-28T00:51:07Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -33885,15 +33885,12 @@
   },
   "bell-founders-pour-molten-bronze-into-clay-moulds-in-a-cathedral-yard": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/bell-founders-pour-molten-bronze-into-clay-moulds-in-a-cathedral-yard/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/bell-founders-pour-molten-bronze-into-clay-moulds-in-a-cathedral-yard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/bell-founders-pour-molten-bronze-into-clay-moulds-in-a-cathedral-yard/"
-   ],
+   "errors": [],
    "fingerprint": "33205a428e61a972",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bell founders pour molten bronze into clay moulds in a cathedral yard"
   },
   "bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design": {
@@ -47204,15 +47201,12 @@
   },
   "bus-stop-poster-asking-passengers-to-keep-the-doorway-clear": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bus-stop-poster-asking-passengers-to-keep-the-doorway-clear/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/bus-stop-poster-asking-passengers-to-keep-the-doorway-clear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/bus-stop-poster-asking-passengers-to-keep-the-doorway-clear/"
-   ],
+   "errors": [],
    "fingerprint": "61cb9686b63f1964",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bus stop poster asking passengers to keep the doorway clear"
   },
   "bus-stop-shade-audits-and-heat-exposure-mapping-in-tucson": {
@@ -48570,15 +48564,12 @@
   },
   "cadastral-surveyors-chain-field-boundaries-between-terraced-olive-groves-at-noon": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cadastral-surveyors-chain-field-boundaries-between-terraced-olive-groves-at-noon/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cadastral-surveyors-chain-field-boundaries-between-terraced-olive-groves-at-noon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cadastral-surveyors-chain-field-boundaries-between-terraced-olive-groves-at-noon/"
-   ],
+   "errors": [],
    "fingerprint": "3104113a1995d107",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cadastral surveyors chain field boundaries between terraced olive groves at noon"
   },
   "caddisfly-larval-cases-built-from-sand-grains-and-silk": {
@@ -57422,15 +57413,12 @@
   },
   "chalkboard-outside-a-barber-shop-listing-waiting-names-in-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chalkboard-outside-a-barber-shop-listing-waiting-names-in-order/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/chalkboard-outside-a-barber-shop-listing-waiting-names-in-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/chalkboard-outside-a-barber-shop-listing-waiting-names-in-order/"
-   ],
+   "errors": [],
    "fingerprint": "71cbba76009341ec",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chalkboard outside a barber shop listing waiting names in order"
   },
   "chalking-a-cue-tip-and-racking-balls-on-a-worn-pool-table": {
@@ -57601,15 +57589,12 @@
   },
   "champagne-cork-popping-with-a-cold-fog-at-the-bottle-neck": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/champagne-cork-popping-with-a-cold-fog-at-the-bottle-neck/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/champagne-cork-popping-with-a-cold-fog-at-the-bottle-neck/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/champagne-cork-popping-with-a-cold-fog-at-the-bottle-neck/"
-   ],
+   "errors": [],
    "fingerprint": "481461d3dd5ba282",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Champagne cork popping with a cold fog at the bottle neck"
   },
   "champagne-fairs-cloth-bills-credit-medieval-europe-1150-1350": {
@@ -80053,15 +80038,12 @@
   },
   "creosote-deposits-building-inside-a-wood-stove-chimney-flue": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/creosote-deposits-building-inside-a-wood-stove-chimney-flue/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/creosote-deposits-building-inside-a-wood-stove-chimney-flue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/creosote-deposits-building-inside-a-wood-stove-chimney-flue/"
-   ],
+   "errors": [],
    "fingerprint": "8e7c612e1e42f8b7",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Creosote deposits building inside a wood stove chimney flue"
   },
   "crevasse-route-safety-glacier-station-game-design": {
@@ -82073,15 +82055,12 @@
   },
   "customs-brokers-stamp-transit-permits-beside-a-river-border-post-at-dawn": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/customs-brokers-stamp-transit-permits-beside-a-river-border-post-at-dawn/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/customs-brokers-stamp-transit-permits-beside-a-river-border-post-at-dawn/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/customs-brokers-stamp-transit-permits-beside-a-river-border-post-at-dawn/"
-   ],
+   "errors": [],
    "fingerprint": "3d767a81834c3299",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Customs brokers stamp transit permits beside a river border post at dawn"
   },
   "customs-inspection-contraband-smuggling-space-port-trading-design": {
@@ -102699,15 +102678,12 @@
   },
   "english-boarding-announcement-repeating-gate-changes-for-tired-travellers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-boarding-announcement-repeating-gate-changes-for-tired-travellers/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-boarding-announcement-repeating-gate-changes-for-tired-travellers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-boarding-announcement-repeating-gate-changes-for-tired-travellers/"
-   ],
+   "errors": [],
    "fingerprint": "6ac23209908b6403",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English boarding announcement repeating gate changes for tired travellers"
   },
   "english-border-interview-purpose-of-stay-documents-consistent-answers": {
@@ -102777,15 +102753,12 @@
   },
   "english-call-centre-greeting-softening-a-long-telephone-queue": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-call-centre-greeting-softening-a-long-telephone-queue/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-call-centre-greeting-softening-a-long-telephone-queue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-call-centre-greeting-softening-a-long-telephone-queue/"
-   ],
+   "errors": [],
    "fingerprint": "8a8311b31ba7db11",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English call centre greeting softening a long telephone queue"
   },
   "english-cardiac-physiologists-ecg-recording-monitoring-exercise-testing": {
@@ -104438,15 +104411,12 @@
   },
   "english-song-chorus-borrowed-by-football-supporters-on-a-night-bus": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-song-chorus-borrowed-by-football-supporters-on-a-night-bus/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-song-chorus-borrowed-by-football-supporters-on-a-night-bus/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-song-chorus-borrowed-by-football-supporters-on-a-night-bus/"
-   ],
+   "errors": [],
    "fingerprint": "5537b18af8e286b1",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English song chorus borrowed by football supporters on a night bus"
   },
   "english-speech-language-therapists-swallowing-voice-communication-goals": {
@@ -104624,15 +104594,12 @@
   },
   "english-trailhead-pictograms-warning-hikers-about-slippery-waterfall-rocks": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-trailhead-pictograms-warning-hikers-about-slippery-waterfall-rocks/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-trailhead-pictograms-warning-hikers-about-slippery-waterfall-rocks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-trailhead-pictograms-warning-hikers-about-slippery-waterfall-rocks/"
-   ],
+   "errors": [],
    "fingerprint": "60997869aac8b7a9",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English trailhead pictograms warning hikers about slippery waterfall rocks"
   },
   "english-train-station-information-assistants-connections-delays-platform-guidance": {
@@ -125793,15 +125760,12 @@
   },
   "gel-nail-polish-hardening-under-an-ultraviolet-lamp-in-seconds": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/gel-nail-polish-hardening-under-an-ultraviolet-lamp-in-seconds/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/gel-nail-polish-hardening-under-an-ultraviolet-lamp-in-seconds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/gel-nail-polish-hardening-under-an-ultraviolet-lamp-in-seconds/"
-   ],
+   "errors": [],
    "fingerprint": "72a03f87b6658d6a",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gel nail polish hardening under an ultraviolet lamp in seconds"
   },
   "gelada-highland-grass-grazing-chest-patch-multilevel-society": {
@@ -132272,15 +132236,12 @@
   },
   "gravediggers-carve-names-and-dates-into-limestone-headstones-behind-a-chapel": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/gravediggers-carve-names-and-dates-into-limestone-headstones-behind-a-chapel/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/gravediggers-carve-names-and-dates-into-limestone-headstones-behind-a-chapel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/gravediggers-carve-names-and-dates-into-limestone-headstones-behind-a-chapel/"
-   ],
+   "errors": [],
    "fingerprint": "6c31ffd6df42bc63",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Gravediggers carve names and dates into limestone headstones behind a chapel"
   },
   "gravediggers-exhumation-ossuaries-municipal-cemeteries-brazil-1850-1960": {
@@ -135996,15 +135957,12 @@
   },
   "hair-dye-darkening-as-oxidation-develops-colour-inside-the-shaft": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/hair-dye-darkening-as-oxidation-develops-colour-inside-the-shaft/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/hair-dye-darkening-as-oxidation-develops-colour-inside-the-shaft/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/hair-dye-darkening-as-oxidation-develops-colour-inside-the-shaft/"
-   ],
+   "errors": [],
    "fingerprint": "5ab1b952b26c8f5b",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hair dye darkening as oxidation develops colour inside the shaft"
   },
   "hair-hygrometer-strand-length-and-humidity-lag-indoors": {
@@ -137051,15 +137009,12 @@
   },
   "handwritten-rota-pinned-inside-a-bakery-delivery-van-cab": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/handwritten-rota-pinned-inside-a-bakery-delivery-van-cab/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/handwritten-rota-pinned-inside-a-bakery-delivery-van-cab/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/handwritten-rota-pinned-inside-a-bakery-delivery-van-cab/"
-   ],
+   "errors": [],
    "fingerprint": "a0d13e3b4dd9bdf1",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Handwritten rota pinned inside a bakery delivery van cab"
   },
   "handwritten-shopping-lists-in-supermarket-trolleys-and-the-reading-of-strangers": {
@@ -150443,15 +150398,12 @@
   },
   "insect-repellent-softening-the-plastic-strap-of-a-wristwatch": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/insect-repellent-softening-the-plastic-strap-of-a-wristwatch/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/insect-repellent-softening-the-plastic-strap-of-a-wristwatch/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/insect-repellent-softening-the-plastic-strap-of-a-wristwatch/"
-   ],
+   "errors": [],
    "fingerprint": "250a8dd61a8cf4ff",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Insect repellent softening the plastic strap of a wristwatch"
   },
   "insect-tracheal-system-diffusion-limitation-size": {
@@ -157554,15 +157506,12 @@
   },
   "ketchup-flowing-only-after-the-bottle-is-shaken-hard": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ketchup-flowing-only-after-the-bottle-is-shaken-hard/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ketchup-flowing-only-after-the-bottle-is-shaken-hard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ketchup-flowing-only-after-the-bottle-is-shaken-hard/"
-   ],
+   "errors": [],
    "fingerprint": "df2c8ce35b847330",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ketchup flowing only after the bottle is shaken hard"
   },
   "ketone-body-production-starvation-brain-fuel": {
@@ -158687,15 +158636,12 @@
   },
   "kite-string-length-flying-height-line-angle-wind": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/kite-string-length-flying-height-line-angle-wind/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/kite-string-length-flying-height-line-angle-wind/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/kite-string-length-flying-height-line-angle-wind/"
-   ],
+   "errors": [],
    "fingerprint": "24d1c1f24f92258c",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kite string length, flying height and line angle in steady wind"
   },
   "kitsch-sentimentality-aesthetic-autonomy-taste-philosophy": {
@@ -177215,15 +177161,12 @@
   },
   "mayors-hand-house-keys-to-flood-displaced-families-before-television-cameras": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/mayors-hand-house-keys-to-flood-displaced-families-before-television-cameras/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/mayors-hand-house-keys-to-flood-displaced-families-before-television-cameras/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/mayors-hand-house-keys-to-flood-displaced-families-before-television-cameras/"
-   ],
+   "errors": [],
    "fingerprint": "c9c9bf0fbd503f0c",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mayors hand house keys to flood displaced families before television cameras"
   },
   "mayors-ribbon-cutting-ceremonies-credit-claiming-public-projects": {
@@ -232004,15 +231947,12 @@
   },
   "registrars-issue-birth-certificates-to-elderly-residents-in-a-mountain-town-hall": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/registrars-issue-birth-certificates-to-elderly-residents-in-a-mountain-town-hall/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/registrars-issue-birth-certificates-to-elderly-residents-in-a-mountain-town-hall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/registrars-issue-birth-certificates-to-elderly-residents-in-a-mountain-town-hall/"
-   ],
+   "errors": [],
    "fingerprint": "abba4d6d3e19d06b",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Registrars issue birth certificates to elderly residents in a mountain town hall"
   },
   "regression-mean-rookie-season-scoring-average": {
@@ -256396,15 +256336,12 @@
   },
   "silly-putty-bouncing-when-thrown-and-flowing-when-left-alone": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/silly-putty-bouncing-when-thrown-and-flowing-when-left-alone/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/silly-putty-bouncing-when-thrown-and-flowing-when-left-alone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/silly-putty-bouncing-when-thrown-and-flowing-when-left-alone/"
-   ],
+   "errors": [],
    "fingerprint": "b12a35b772ef3fd3",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silly putty bouncing when thrown and flowing when left alone"
   },
   "silver-arowana-surface-leaping-mouthbrooding-and-flooded-forest": {
@@ -269347,15 +269284,12 @@
   },
   "street-market-banner-announcing-the-return-of-a-seasonal-fair": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/street-market-banner-announcing-the-return-of-a-seasonal-fair/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/street-market-banner-announcing-the-return-of-a-seasonal-fair/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/street-market-banner-announcing-the-return-of-a-seasonal-fair/"
-   ],
+   "errors": [],
    "fingerprint": "aac260ab2a526ab6",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Street market banner announcing the return of a seasonal fair"
   },
   "street-market-cry-poetry-vendor-voice-city": {
@@ -272258,15 +272192,12 @@
   },
   "sundial-gnomon-angle-shadow-direction-hour-lines-latitude": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sundial-gnomon-angle-shadow-direction-hour-lines-latitude/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sundial-gnomon-angle-shadow-direction-hour-lines-latitude/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sundial-gnomon-angle-shadow-direction-hour-lines-latitude/"
-   ],
+   "errors": [],
    "fingerprint": "ac42ec804643dc41",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sundial gnomon angle, shadow direction and hour lines by latitude"
   },
   "sundial-gnomon-shadow-latitude-schoolyard-physics-review": {
@@ -281109,15 +281040,12 @@
   },
   "theatre-seat-rake-sightlines-heads-row-spacing": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/theatre-seat-rake-sightlines-heads-row-spacing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/theatre-seat-rake-sightlines-heads-row-spacing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/theatre-seat-rake-sightlines-heads-row-spacing/"
-   ],
+   "errors": [],
    "fingerprint": "7e434f033b7842c9",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Theatre seat rake, sightlines over heads and row spacing"
   },
   "theatre-set-designers-english-models-budgets-technical-rehearsals": {
@@ -290575,15 +290503,12 @@
   },
   "ultrasound-gel-coupling-a-probe-to-skin-without-air-gaps": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/ultrasound-gel-coupling-a-probe-to-skin-without-air-gaps/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:51:07Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/ultrasound-gel-coupling-a-probe-to-skin-without-air-gaps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/ultrasound-gel-coupling-a-probe-to-skin-without-air-gaps/"
-   ],
+   "errors": [],
    "fingerprint": "76306076463957b1",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ultrasound gel coupling a probe to skin without air gaps"
   },
   "ultrasound-imaging-piezoelectric-transducers": {

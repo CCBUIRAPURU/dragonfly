@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24468,
+  "catalog_total": 24472,
   "checked_total": 24472,
-  "failed": 23213,
-  "passed": 1259,
+  "failed": 23188,
+  "passed": 1284,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-28T12:21:28Z"
+  "updated_at": "2026-12-28T12:27:11Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -257,15 +257,12 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/"
-   ],
+   "errors": [],
    "fingerprint": "811e87d754b1978f",
    "published_at": "2026-12-26T16:02:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A bicycle coasting farther downhill when the rider tucks both elbows in"
   },
   "a-blacksmith-making-a-lock-for-a-door-meant-to-keep-out-a-son": {
@@ -23039,15 +23036,12 @@
   },
   "asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "2fdd1b6dbbd22508",
    "published_at": "2026-12-26T16:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wet Is Not Safe and Broken Is Not a Dose: Auditing Asbestos Roof Sheet Break Area and Fibre Claims"
   },
   "asbestos-roof-tile-removal-registry-exposure-control-software-refusal": {
@@ -23966,15 +23960,12 @@
   },
   "assistir-ao-filme-versus-assistir-o-filme-verb-government-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/assistir-ao-filme-versus-assistir-o-filme-verb-government-portuguese/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/assistir-ao-filme-versus-assistir-o-filme-verb-government-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/assistir-ao-filme-versus-assistir-o-filme-verb-government-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "1615aeb7f3af2353",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Assistir ao filme or assistir o filme: verb government and sense in Brazilian Portuguese"
   },
   "assonance-in-song-choruses-and-vowels-that-carry-the-hook": {
@@ -30533,15 +30524,12 @@
   },
   "banking-vans-visiting-market-towns-after-high-street-branch-closures": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/banking-vans-visiting-market-towns-after-high-street-branch-closures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/banking-vans-visiting-market-towns-after-high-street-branch-closures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/banking-vans-visiting-market-towns-after-high-street-branch-closures/"
-   ],
+   "errors": [],
    "fingerprint": "ce6ccfacb1c8840d",
    "published_at": "2026-12-26T15:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Banking vans visiting market towns after high street branch closures"
   },
   "banknote-security-features-public-authentication-counterfeit-checks": {
@@ -47835,15 +47823,12 @@
   },
   "bus-shelters-shade-seating-information-waiting-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/bus-shelters-shade-seating-information-waiting-safety/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/bus-shelters-shade-seating-information-waiting-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/bus-shelters-shade-seating-information-waiting-safety/"
-   ],
+   "errors": [],
    "fingerprint": "1c781713b4146eb7",
    "published_at": "2026-12-26T16:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waiting under a roof: bus shelters, shade, seating, information and safety"
   },
   "bus-stop-announcement-ellipsis-subject-portuguese": {
@@ -91752,15 +91737,12 @@
   },
   "differential-privacy-epsilon-allocation-laplace-composition-weighted-error": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-allocation-laplace-composition-weighted-error/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-allocation-laplace-composition-weighted-error/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-allocation-laplace-composition-weighted-error/"
-   ],
+   "errors": [],
    "fingerprint": "5e59c044c3fb3c92",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spending epsilon where it matters: optimal budget allocation for Laplace queries"
   },
   "differential-privacy-epsilon-budgets-mechanisms-deployment": {
@@ -105453,15 +105435,12 @@
   },
   "english-follow-up-reminder-email-professor-unanswered-extension-request-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-follow-up-reminder-email-professor-unanswered-extension-request-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-follow-up-reminder-email-professor-unanswered-extension-request-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-follow-up-reminder-email-professor-unanswered-extension-request-audit/"
-   ],
+   "errors": [],
    "fingerprint": "fd08062f57e9447e",
    "published_at": "2026-12-26T16:00:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Following Up Without Pressing: Reminder Emails After an Unanswered Extension Request"
   },
   "english-food-truck-menu-allergen-price-spice-scale-audit": {
@@ -123969,15 +123948,12 @@
   },
   "frederic-tudor-natural-ice-trade-sawdust-icehouses-1806-1886": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/frederic-tudor-natural-ice-trade-sawdust-icehouses-1806-1886/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/frederic-tudor-natural-ice-trade-sawdust-icehouses-1806-1886/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/frederic-tudor-natural-ice-trade-sawdust-icehouses-1806-1886/"
-   ],
+   "errors": [],
    "fingerprint": "4f5d77b3a3cca064",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Selling winter to the tropics: Frederic Tudor, sawdust, icehouses and the global natural ice trade, 1806-1886"
   },
   "free-chlorine-decay-rooftop-storage-tank-chemistry-review": {
@@ -124587,15 +124563,12 @@
   },
   "fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907/"
-   ],
+   "errors": [],
    "fingerprint": "43365622b054529e",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Stepped glass against the dark: the Fresnel lighthouse lens and the making of a coastal signal, 1823-1907"
   },
   "fret-distance-measurements-biomolecules": {
@@ -159526,15 +159499,12 @@
   },
   "jury-assembly-room-waiting-civic-duty-legitimacy-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/jury-assembly-room-waiting-civic-duty-legitimacy-sociology/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/jury-assembly-room-waiting-civic-duty-legitimacy-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/jury-assembly-room-waiting-civic-duty-legitimacy-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "c0aa3260f3e327a4",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waiting to judge: civic duty, boredom and legitimacy in the jury assembly room"
   },
   "jury-members-deliberation-rooms-persuasion-strangers": {
@@ -161048,15 +161018,12 @@
   },
   "kelp-forest-urchin-barren-hysteresis-grazing-threshold-predator-return-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/kelp-forest-urchin-barren-hysteresis-grazing-threshold-predator-return-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/kelp-forest-urchin-barren-hysteresis-grazing-threshold-predator-return-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/kelp-forest-urchin-barren-hysteresis-grazing-threshold-predator-return-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "29a16e8b621fd098",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the forest refuses to return: kelp, urchin barrens, and hysteresis in game design"
   },
   "kelp-forest-urchin-barrens-otter-predation-biology-review": {
@@ -165967,15 +165934,12 @@
   },
   "last-swap-wins-adjacent-card-inversion-parity-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/last-swap-wins-adjacent-card-inversion-parity-game-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/last-swap-wins-adjacent-card-inversion-parity-game-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/last-swap-wins-adjacent-card-inversion-parity-game-audit/"
-   ],
+   "errors": [],
    "fingerprint": "51b9840b9e1dc86c",
    "published_at": "2026-12-26T16:00:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Last Swap Wins: Adjacent Card Swaps, Inversion Parity, and Predetermined Winners"
   },
   "lasting-powers-attorney-english-capacity-safeguards-duties": {
@@ -174833,15 +174797,12 @@
   },
   "lungfish-aestivation-urea-storage-ammonia-toxicity-rewetting-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/lungfish-aestivation-urea-storage-ammonia-toxicity-rewetting-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/lungfish-aestivation-urea-storage-ammonia-toxicity-rewetting-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/lungfish-aestivation-urea-storage-ammonia-toxicity-rewetting-audit/"
-   ],
+   "errors": [],
    "fingerprint": "a13e21d79cea3f59",
    "published_at": "2026-12-26T16:00:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Storing Poison as Urea: Auditing Ammonia Toxicity and Rewetting Release in Aestivating African Lungfish"
   },
   "lungfish-air-breathing-aestivation-fins-and-evolution": {
@@ -182013,15 +181974,12 @@
   },
   "median-of-three-killer-permutations-introsort-depth-cap-comparisons": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/median-of-three-killer-permutations-introsort-depth-cap-comparisons/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/median-of-three-killer-permutations-introsort-depth-cap-comparisons/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/median-of-three-killer-permutations-introsort-depth-cap-comparisons/"
-   ],
+   "errors": [],
    "fingerprint": "edfda1465bd2f2d1",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Killer permutations for median-of-three quicksort: depth caps versus random pivots"
   },
   "mediante-perante-formal-prepositions": {
@@ -221163,15 +221121,12 @@
   },
   "polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination/"
-   ],
+   "errors": [],
    "fingerprint": "32e3d8ab675c7485",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Polyamide reverse osmosis and chlorine: N-chlorination, Orton rearrangement and dechlorination"
   },
   "polybutylene-terephthalate-crystallisation-in-injection-moulds-and-dimensional-stability": {
@@ -224895,15 +224850,12 @@
   },
   "presence-not-participation-deaf-student-lip-reading-burden-audit-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/presence-not-participation-deaf-student-lip-reading-burden-audit-philosophy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/presence-not-participation-deaf-student-lip-reading-burden-audit-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/presence-not-participation-deaf-student-lip-reading-burden-audit-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "04e3c23aaf6ab39f",
    "published_at": "2026-12-26T16:00:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Presence Is Not Participation: Auditing the Lip-Reading Burden Borne by a Deaf Student"
   },
   "presence-sensor-corridor-light": {
@@ -229454,15 +229406,12 @@
   },
   "puppet-theatre-usher-lends-glove-puppets-for-children-to-retell-the-matinee-at-home": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/puppet-theatre-usher-lends-glove-puppets-for-children-to-retell-the-matinee-at-home/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/puppet-theatre-usher-lends-glove-puppets-for-children-to-retell-the-matinee-at-home/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/puppet-theatre-usher-lends-glove-puppets-for-children-to-retell-the-matinee-at-home/"
-   ],
+   "errors": [],
    "fingerprint": "196774e78758784d",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Puppet theatre usher lends glove puppets for children to retell the matinee at home"
   },
   "puppet-troupe-adapts-flood-myth-market-square-children-choose-ending": {
@@ -249105,15 +249054,12 @@
   },
   "saltmarsh-managed-realignment-breach-sediment-elevation-sea-level-rise-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/saltmarsh-managed-realignment-breach-sediment-elevation-sea-level-rise-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/saltmarsh-managed-realignment-breach-sediment-elevation-sea-level-rise-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/saltmarsh-managed-realignment-breach-sediment-elevation-sea-level-rise-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "8c06bb02b24bebb6",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buying height from the tide: saltmarsh realignment, sediment, and elevation capital in game design"
   },
   "saltmarsh-managed-realignment-coastal-flood-defence": {
@@ -249707,15 +249653,12 @@
   },
   "sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable/"
-   ],
+   "errors": [],
    "fingerprint": "2d21bb75b50083ad",
    "published_at": "2026-12-26T16:02:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sandpile chips toppling on a square grid until every pile is stable"
   },
   "sandpit-top-up-volume-border-board-height-and-toddler-step-entry": {
@@ -272405,15 +272348,12 @@
   },
   "stale-flood-pin-expiry-collaborative-map-report-lag-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/stale-flood-pin-expiry-collaborative-map-report-lag-audit-geography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/stale-flood-pin-expiry-collaborative-map-report-lag-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/stale-flood-pin-expiry-collaborative-map-report-lag-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "29960c3d7c193bda",
    "published_at": "2026-12-26T16:00:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the Water Leaves but the Pin Stays: Auditing Stale Flood Pins and Expiry Rules"
   },
   "stale-prices-fair-stalls-shared-price-board-game": {
@@ -287864,15 +287804,12 @@
   },
   "thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics/"
-   ],
+   "errors": [],
    "fingerprint": "b4c9f50e855f7d08",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thioglycolate permanent wave: keratin disulfide reduction, reshaping and neutralisation kinetics"
   },
   "thiomargarita-giant-bacterium-nitrate-vacuole-storage": {
@@ -301021,15 +300958,12 @@
   },
   "vendem-se-casas-synthetic-passive-agreement-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vendem-se-casas-synthetic-passive-agreement-brazilian-portuguese/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/vendem-se-casas-synthetic-passive-agreement-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/vendem-se-casas-synthetic-passive-agreement-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "d19cefd62c7bf91c",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vendem-se casas or vende-se casas: synthetic passive agreement in Brazilian Portuguese"
   },
   "vending-machine-change-program-coin-stock-greedy-choices": {
@@ -303854,15 +303788,12 @@
   },
   "voltmeter-input-impedance-loading-high-resistance-source-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/voltmeter-input-impedance-loading-high-resistance-source-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/voltmeter-input-impedance-loading-high-resistance-source-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/voltmeter-input-impedance-loading-high-resistance-source-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e2e8e49448b076f6",
    "published_at": "2026-12-26T16:00:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Meter Joins the Circuit: Input-Impedance Loading of a Voltmeter on High-Resistance Sources"
   },
   "volumetric-flask-calibration-temperature-and-the-meniscus-in-school-titrations": {
@@ -309185,15 +309116,12 @@
   },
   "white-spirit-brush-jar-bathroom-overnight-air-change-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/white-spirit-brush-jar-bathroom-overnight-air-change-audit-chemistry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/white-spirit-brush-jar-bathroom-overnight-air-change-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/white-spirit-brush-jar-bathroom-overnight-air-change-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "9a27d974db35b629",
    "published_at": "2026-12-26T16:00:12Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Open Brush Jar at Dawn: Auditing White Spirit Vapour by Bathroom Air Changes"
   },
   "white-stork-roof-nests-wetland-feeding-and-african-migration": {
@@ -313570,15 +313498,12 @@
   },
   "zeckendorf-representation-summand-count-census-hundred-thousand": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/zeckendorf-representation-summand-count-census-hundred-thousand/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:27:11Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/zeckendorf-representation-summand-count-census-hundred-thousand/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/zeckendorf-representation-summand-count-census-hundred-thousand/"
-   ],
+   "errors": [],
    "fingerprint": "c08560911ef341fb",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How many Fibonacci numbers does an integer need? Zeckendorf summand census to 100,000"
   },
   "zeckendorf-summands-gaps-census-two-million": {

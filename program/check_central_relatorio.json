@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 09:21:28 -03",
+  "gerado_em": "2026-12-28 09:27:11 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24468,
+    "catalogo_total": 24472,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,109 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23221
+    "restantes": 23200
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23221",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23200",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny",
-      "title": "Saccharin sweetening drinks without calories through decades of safety scrutiny",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip",
-      "title": "Ammonia cracking over ruthenium: hydrogen inhibition, heat duty and ammonia slip",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city",
-      "title": "Volunteer rain gauges on school roofs mapping street flooding in a coastal city",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "okapis-hiding-striped-legs-in-congo-rainforest-shade",
-      "title": "Okapis hiding striped legs in Congo rainforest shade",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/okapis-hiding-striped-legs-in-congo-rainforest-shade/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "paulinella-chromatophora-primary-endosymbiosis-chromatophore-genome-reduction",
-      "title": "A second capture of sunlight: Paulinella chromatophora, chromatophore genome reduction and primary endosymbiosis",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paulinella-chromatophora-primary-endosymbiosis-chromatophore-genome-reduction/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "polling-stations-accessibility-queues-ballot-secrecy-trust",
-      "title": "The door where democracy happens: polling stations, accessibility, queues, ballot secrecy and trust",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/polling-stations-accessibility-queues-ballot-secrecy-trust/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "morley-miracle-angle-trisectors-of-any-triangle-forming-an-equilateral-triangle",
-      "title": "Morley miracle angle trisectors of any triangle forming an equilateral triangle",
+      "slug": "zeckendorf-representation-summand-count-census-hundred-thousand",
+      "title": "How many Fibonacci numbers does an integer need? Zeckendorf summand census to 100,000",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/morley-miracle-angle-trisectors-of-any-triangle-forming-an-equilateral-triangle/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/zeckendorf-representation-summand-count-census-hundred-thousand/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +38,40 @@
       "erros": []
     },
     {
-      "slug": "eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose",
-      "title": "Eugenol from clove oil easing toothache while irritating skin at high dose",
+      "slug": "vendem-se-casas-synthetic-passive-agreement-brazilian-portuguese",
+      "title": "Vendem-se casas or vende-se casas: synthetic passive agreement in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/vendem-se-casas-synthetic-passive-agreement-brazilian-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "assistir-ao-filme-versus-assistir-o-filme-verb-government-portuguese",
+      "title": "Assistir ao filme or assistir o filme: verb government and sense in Brazilian Portuguese",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/assistir-ao-filme-versus-assistir-o-filme-verb-government-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination",
+      "title": "Polyamide reverse osmosis and chlorine: N-chlorination, Orton rearrangement and dechlorination",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "boron-doped-diamond-pfas-electrochemical-oxidation-defluorination-limiting-current",
-      "title": "Boron doped diamond PFAS oxidation: defluorination, limiting current and preconcentration",
+      "slug": "thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics",
+      "title": "Thioglycolate permanent wave: keratin disulfide reduction, reshaping and neutralisation kinetics",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/boron-doped-diamond-pfas-electrochemical-oxidation-defluorination-limiting-current/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,40 +98,10 @@
       "erros": []
     },
     {
-      "slug": "ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper",
-      "title": "Ninhydrin revealing latent fingerprints through purple amino acid reactions on paper",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "clinoptilolite-ammonium-ion-exchange-potassium-competition-regeneration-breakthrough",
-      "title": "Clinoptilolite ammonium ion exchange: potassium competition, breakthrough and regeneration cost",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/clinoptilolite-ammonium-ion-exchange-potassium-competition-regeneration-breakthrough/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "astrolabe-makers-in-toledo-translated-arabic-star-tables-for-latin-astronomers",
-      "title": "Astrolabe makers in Toledo translated Arabic star tables for Latin astronomers",
+      "slug": "frederic-tudor-natural-ice-trade-sawdust-icehouses-1806-1886",
+      "title": "Selling winter to the tropics: Frederic Tudor, sawdust, icehouses and the global natural ice trade, 1806-1886",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/astrolabe-makers-in-toledo-translated-arabic-star-tables-for-latin-astronomers/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/frederic-tudor-natural-ice-trade-sawdust-icehouses-1806-1886/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +113,10 @@
       "erros": []
     },
     {
-      "slug": "snow-leopards-patrolling-high-asian-mountain-pastures",
-      "title": "Snow leopards patrolling high Asian mountain pastures",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/snow-leopards-patrolling-high-asian-mountain-pastures/",
+      "slug": "fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907",
+      "title": "Stepped glass against the dark: the Fresnel lighthouse lens and the making of a coastal signal, 1823-1907",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/fresnel-lighthouse-lens-stepped-glass-coastal-signal-1823-1907/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +128,10 @@
       "erros": []
     },
     {
-      "slug": "silence-consent-complicity-speaking-up-moral-responsibility-philosophy",
-      "title": "When silence speaks: consent, complicity and the duty to speak up",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/silence-consent-complicity-speaking-up-moral-responsibility-philosophy/",
+      "slug": "jury-assembly-room-waiting-civic-duty-legitimacy-sociology",
+      "title": "Waiting to judge: civic duty, boredom and legitimacy in the jury assembly room",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/jury-assembly-room-waiting-civic-duty-legitimacy-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +143,25 @@
       "erros": []
     },
     {
-      "slug": "browser-autofill-reveals-old-home-addresses-on-shared-family-computers",
-      "title": "Browser autofill reveals old home addresses on shared family computers",
+      "slug": "puppet-theatre-usher-lends-glove-puppets-for-children-to-retell-the-matinee-at-home",
+      "title": "Puppet theatre usher lends glove puppets for children to retell the matinee at home",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/puppet-theatre-usher-lends-glove-puppets-for-children-to-retell-the-matinee-at-home/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "median-of-three-killer-permutations-introsort-depth-cap-comparisons",
+      "title": "Killer permutations for median-of-three quicksort: depth caps versus random pivots",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/browser-autofill-reveals-old-home-addresses-on-shared-family-computers/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/median-of-three-killer-permutations-introsort-depth-cap-comparisons/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "video-call-background-blur-erases-sign-language-hand-movements",
-      "title": "Video call background blur erases sign language hand movements",
+      "slug": "differential-privacy-epsilon-allocation-laplace-composition-weighted-error",
+      "title": "Spending epsilon where it matters: optimal budget allocation for Laplace queries",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/video-call-background-blur-erases-sign-language-hand-movements/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/differential-privacy-epsilon-allocation-laplace-composition-weighted-error/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,25 +188,10 @@
       "erros": []
     },
     {
-      "slug": "budgeting-apps-double-count-pending-card-payments-at-month-end",
-      "title": "Budgeting apps double count pending card payments at month end",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/budgeting-apps-double-count-pending-card-payments-at-month-end/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "streaming-bundle-cooperative-game-shapley-core-defection-audit",
-      "title": "Splitting the Streaming Bundle: A Cooperative Game Audit of Shapley Shares, the Core, and Defection",
+      "slug": "kelp-forest-urchin-barren-hysteresis-grazing-threshold-predator-return-game-design",
+      "title": "When the forest refuses to return: kelp, urchin barrens, and hysteresis in game design",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/streaming-bundle-cooperative-game-shapley-core-defection-audit/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/kelp-forest-urchin-barren-hysteresis-grazing-threshold-predator-return-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +203,25 @@
       "erros": []
     },
     {
-      "slug": "transmon-qubit-josephson-charging-energy-anharmonicity-flux-tuning",
-      "title": "A qubit balanced on two energies: Josephson and charging energy, anharmonicity and flux tuning in the transmon",
+      "slug": "saltmarsh-managed-realignment-breach-sediment-elevation-sea-level-rise-game-design",
+      "title": "Buying height from the tide: saltmarsh realignment, sediment, and elevation capital in game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/saltmarsh-managed-realignment-breach-sediment-elevation-sea-level-rise-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in",
+      "title": "A bicycle coasting farther downhill when the rider tucks both elbows in",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-josephson-charging-energy-anharmonicity-flux-tuning/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,85 +233,160 @@
       "erros": []
     },
     {
-      "slug": "forgiving-yourself-for-laughing-during-a-funeral-eulogy",
-      "title": "Forgiving yourself for laughing during a funeral eulogy",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/forgiving-yourself-for-laughing-during-a-funeral-eulogy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "falconer-teaches-english-hood-and-jess-words-during-a-dawn-training-flight-over-heathland",
-      "title": "Falconer teaches English hood and jess words during a dawn training flight over heathland",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/falconer-teaches-english-hood-and-jess-words-during-a-dawn-training-flight-over-heathland/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "archivist-reads-english-watermark-names-in-rag-paper-ledgers-under-raking-light",
-      "title": "Archivist reads English watermark names in rag paper ledgers under raking light",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/archivist-reads-english-watermark-names-in-rag-paper-ledgers-under-raking-light/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chaenocephalus-aceratus-white-blood-haemoglobin-loss-antarctic-icefish",
-      "title": "White blood in freezing seas: Chaenocephalus aceratus, haemoglobin loss and cardiovascular compensation",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/chaenocephalus-aceratus-white-blood-haemoglobin-loss-antarctic-icefish/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heterorhabditis-bacteriophora-photorhabdus-luminescens-symbiosis-insect-killing",
-      "title": "A weapon carried alive: Heterorhabditis bacteriophora, Photorhabdus luminescens and timed insect killing",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/heterorhabditis-bacteriophora-photorhabdus-luminescens-symbiosis-insect-killing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "josephus-survivor-position-recurrence-census-step-sizes",
-      "title": "Where to stand in the circle: exact Josephus survivor census across six counting steps",
+      "slug": "sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable",
+      "title": "Sandpile chips toppling on a square grid until every pile is stable",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/josephus-survivor-position-recurrence-census-step-sizes/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sandpile-chips-toppling-on-a-square-grid-until-every-pile-is-stable/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lungfish-aestivation-urea-storage-ammonia-toxicity-rewetting-audit",
+      "title": "Storing Poison as Urea: Auditing Ammonia Toxicity and Rewetting Release in Aestivating African Lungfish",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lungfish-aestivation-urea-storage-ammonia-toxicity-rewetting-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "last-swap-wins-adjacent-card-inversion-parity-game-audit",
+      "title": "Last Swap Wins: Adjacent Card Swaps, Inversion Parity, and Predetermined Winners",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/last-swap-wins-adjacent-card-inversion-parity-game-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "voltmeter-input-impedance-loading-high-resistance-source-audit",
+      "title": "The Meter Joins the Circuit: Input-Impedance Loading of a Voltmeter on High-Resistance Sources",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/voltmeter-input-impedance-loading-high-resistance-source-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "presence-not-participation-deaf-student-lip-reading-burden-audit-philosophy",
+      "title": "Presence Is Not Participation: Auditing the Lip-Reading Burden Borne by a Deaf Student",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/presence-not-participation-deaf-student-lip-reading-burden-audit-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-follow-up-reminder-email-professor-unanswered-extension-request-audit",
+      "title": "Following Up Without Pressing: Reminder Emails After an Unanswered Extension Request",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-follow-up-reminder-email-professor-unanswered-extension-request-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stale-flood-pin-expiry-collaborative-map-report-lag-audit-geography",
+      "title": "When the Water Leaves but the Pin Stays: Auditing Stale Flood Pins and Expiry Rules",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/stale-flood-pin-expiry-collaborative-map-report-lag-audit-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "white-spirit-brush-jar-bathroom-overnight-air-change-audit-chemistry",
+      "title": "The Open Brush Jar at Dawn: Auditing White Spirit Vapour by Bathroom Air Changes",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/white-spirit-brush-jar-bathroom-overnight-air-change-audit-chemistry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry",
+      "title": "Wet Is Not Safe and Broken Is Not a Dose: Auditing Asbestos Roof Sheet Break Area and Fibre Claims",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bus-shelters-shade-seating-information-waiting-safety",
+      "title": "Waiting under a roof: bus shelters, shade, seating, information and safety",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/bus-shelters-shade-seating-information-waiting-safety/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "banking-vans-visiting-market-towns-after-high-street-branch-closures",
+      "title": "Banking vans visiting market towns after high street branch closures",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/banking-vans-visiting-market-towns-after-high-street-branch-closures/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

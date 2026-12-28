@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 22:48:50 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 22:52:31 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24405
+- catalogo_total: 24406
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 22:48:50 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22568
+- restantes: 22544
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22568
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22544
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS sneaker-advertisement-young-athletes-success-lace-leap-mirror-pavement
-- titulo: Only Young Legs Win? Reading an International Sneaker Advertisement of Youthful Success by Lace, Leap, Mirror, and Pavement
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sneaker-advertisement-young-athletes-success-lace-leap-mirror-pavement/
-- erro: nenhum
-
-### PASS tourism-campaign-empty-beach-workers-postcard-broom-frame-shore
-- titulo: Empty Sand, Hidden Hands: Reading a Tourism Campaign Beach Without Its Workers by Postcard, Broom, Frame, and Shore
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/tourism-campaign-empty-beach-workers-postcard-broom-frame-shore/
-- erro: nenhum
-
-### PASS english-recipe-exchange-amateur-cooks-forum-ingredient-voice-thread-table
-- titulo: Swap, Taste, Reply, Remember: Reading an English Recipe Exchange Among Amateur Cooks by Ingredient, Voice, Thread, and Table
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/english-recipe-exchange-amateur-cooks-forum-ingredient-voice-thread-table/
-- erro: nenhum
-
-### PASS piaui-youth-apple-harvest-santa-catarina-sixty-two-worker-weeks-game
-- titulo: Sixty-Two Worker-Weeks Hold: A Cooperative Game of Piaui Youth, Apple Harvests and the Road South
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/piaui-youth-apple-harvest-santa-catarina-sixty-two-worker-weeks-game/
-- erro: nenhum
-
-### PASS english-flight-safety-instructions-takeoff-card-voice-gesture-exit
-- titulo: Fasten, Listen, Look, Leave: Reading English Flight Safety Instructions by Card, Voice, Gesture, and Exit
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/english-flight-safety-instructions-takeoff-card-voice-gesture-exit/
-- erro: nenhum
-
-### PASS derby-day-painted-walls-neighbourhood-bars-sixty-neighbour-evenings-game
-- titulo: Sixty Neighbour-Evenings Hold: A Cooperative Game of Derby Day, Painted Walls and Neighbourhood Bars
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/derby-day-painted-walls-neighbourhood-bars-sixty-neighbour-evenings-game/
-- erro: nenhum
-
-### PASS english-words-acai-tapioca-menu-name-gloss-price-answer
-- titulo: Berry Bowl, White Disc: Reading English Words on an Acai and Tapioca Menu by Name, Gloss, Price, and Answer
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/english-words-acai-tapioca-menu-name-gloss-price-answer/
-- erro: nenhum
-
-### PASS a-village-noticeboard-layers-lost-dog-posters-over-harvest-festival-announcements
-- titulo: A village noticeboard layers lost dog posters over harvest festival announcements
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-village-noticeboard-layers-lost-dog-posters-over-harvest-festival-announcements/
-- erro: nenhum
-
-### PASS korean-neighbourhood-signs-sign-taste-gather-answer
-- titulo: Signs Above the Restaurants: Reading a Korean Neighbourhood by Sign, Taste, Gather, and Answer
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/korean-neighbourhood-signs-sign-taste-gather-answer/
-- erro: nenhum
-
-### PASS bus-drivers-learn-regular-passengers-by-their-shopping-bags-and-clinic-days
-- titulo: Bus drivers learn regular passengers by their shopping bags and clinic days
+### PASS tenants-in-a-subdivided-house-share-one-washing-machine-through-a-chalk-rota
+- titulo: Tenants in a subdivided house share one washing machine through a chalk rota
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/bus-drivers-learn-regular-passengers-by-their-shopping-bags-and-clinic-days/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/tenants-in-a-subdivided-house-share-one-washing-machine-through-a-chalk-rota/
 - erro: nenhum
 
-### PASS sidewalk-vendors-crate-pitch-rotation-fifty-six-vendor-days-game
-- titulo: Fifty-Six Vendor-Days Hold: A Cooperative Game of Sidewalk Pitch Rotation
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/sidewalk-vendors-crate-pitch-rotation-fifty-six-vendor-days-game/
+### PASS english-choir-rehearsal-email-part-learning-tracks
+- titulo: English choir rehearsal emails sharing part learning tracks
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-choir-rehearsal-email-part-learning-tracks/
 - erro: nenhum
 
-### PASS skate-park-youth-own-rules-claim-queue-mend-teach
-- titulo: The Skate Park Rules Themselves: Reading Youth Territory by Claim, Queue, Mend, and Teach
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/skate-park-youth-own-rules-claim-queue-mend-teach/
-- erro: nenhum
-
-### PASS a-weather-vane-shaped-like-a-rooster-turns-above-a-village-school-roof
-- titulo: A weather vane shaped like a rooster turns above a village school roof
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-weather-vane-shaped-like-a-rooster-turns-above-a-village-school-roof/
-- erro: nenhum
-
-### PASS effortless-english-fluency-few-weeks-fifty-three-tokens-game
-- titulo: Fifty-Three Learners Speak: A Cooperative Game of Effortless English Fluency Promises
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/effortless-english-fluency-few-weeks-fifty-three-tokens-game/
-- erro: nenhum
-
-### PASS dam-progress-energy-drowned-riverside-cemetery-light-drown-name-return
-- titulo: Progress at the Dam: Reading Energy and a Drowned Riverside Cemetery by Light, Drown, Name, and Return
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/dam-progress-energy-drowned-riverside-cemetery-light-drown-name-return/
-- erro: nenhum
-
-### PASS street-market-stallholders-lend-tarpaulins-to-rivals-when-sudden-rain-arrives
-- titulo: Street market stallholders lend tarpaulins to rivals when sudden rain arrives
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/street-market-stallholders-lend-tarpaulins-to-rivals-when-sudden-rain-arrives/
-- erro: nenhum
-
-### PASS turtle-excluder-grids-release-sea-turtles-from-shrimp-trawl-nets
-- titulo: Turtle excluder grids release sea turtles from shrimp trawl nets
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/turtle-excluder-grids-release-sea-turtles-from-shrimp-trawl-nets/
-- erro: nenhum
-
-### PASS modernity-avenue-demolished-tenements-expelled-residents-celebrate-clear-remember-return
-- titulo: Modernity on the Avenue: Reading Demolished Tenements and Expelled Residents by Celebrate, Clear, Remember, and Return
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/modernity-avenue-demolished-tenements-expelled-residents-celebrate-clear-remember-return/
-- erro: nenhum
-
-### PASS frozen-tardigrade-revival-ninety-claim-fifty-nine-tokens-game
-- titulo: Fifty-Nine Water Bears Walk Again: A Cooperative Game of Frozen Tardigrades and Honest Revival Claims
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/frozen-tardigrade-revival-ninety-claim-fifty-nine-tokens-game/
-- erro: nenhum
-
-### PASS a-bakery-scale-with-brass-weights-still-settles-arguments-over-bread-loaves
-- titulo: A bakery scale with brass weights still settles arguments over bread loaves
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-bakery-scale-with-brass-weights-still-settles-arguments-over-bread-loaves/
-- erro: nenhum
-
-### PASS pit-membrane-tokens-block-air-seeding-inside-xylem-vessels
-- titulo: Pit membrane tokens block air seeding inside xylem vessels
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/pit-membrane-tokens-block-air-seeding-inside-xylem-vessels/
-- erro: nenhum
-
-### PASS dead-pet-cloning-apartment-price-fifty-four-tokens-claim-game
-- titulo: Fifty-Four Puppies, Not the Same Dog: A Cooperative Game of Pet Cloning and Grief
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/dead-pet-cloning-apartment-price-fifty-four-tokens-claim-game/
-- erro: nenhum
-
-### PASS old-textbook-savagery-barbarism-civilization-name-rank-question-rewrite
-- titulo: Savagery, Barbarism, Civilization: Reading an Old Textbook Ladder by Name, Rank, Question, and Rewrite
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/old-textbook-savagery-barbarism-civilization-name-rank-question-rewrite/
-- erro: nenhum
-
-### PASS portuguese-church-bell-pattern-wedding-funeral-signal
-- titulo: Portuguese church bell patterns signalling weddings and funerals
+### PASS portuguese-lottery-ticket-seller-promise-dream-numbers
+- titulo: Portuguese lottery ticket sellers promising luck from dream numbers
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-church-bell-pattern-wedding-funeral-signal/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-lottery-ticket-seller-promise-dream-numbers/
 - erro: nenhum
 
-### PASS grass-buffer-strips-trap-phosphorus-before-it-reaches-a-lake
-- titulo: Grass buffer strips trap phosphorus before it reaches a lake
+### PASS seed-coating-cards-carry-rhizobium-inoculant-to-bean-rows
+- titulo: Seed coating cards carry rhizobium inoculant to bean rows
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/seed-coating-cards-carry-rhizobium-inoculant-to-bean-rows/
+- erro: nenhum
+
+### PASS a-seed-packet-illustration-promises-tomatoes-larger-than-any-garden-harvest
+- titulo: A seed packet illustration promises tomatoes larger than any garden harvest
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-seed-packet-illustration-promises-tomatoes-larger-than-any-garden-harvest/
+- erro: nenhum
+
+### PASS old-coin-forgotten-ruler-face-mint-wear-forget-tell
+- titulo: The Face Nobody Remembers: Reading an Old Coin by Mint, Wear, Forget, and Tell
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/old-coin-forgotten-ruler-face-mint-wear-forget-tell/
+- erro: nenhum
+
+### PASS coral-symbiont-shuffling-after-bleaching-in-warming-reef-water
+- titulo: Coral symbiont shuffling after bleaching in warming reef water
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/grass-buffer-strips-trap-phosphorus-before-it-reaches-a-lake/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/coral-symbiont-shuffling-after-bleaching-in-warming-reef-water/
+- erro: nenhum
+
+### PASS english-post-office-parcel-label-fragile-this-way-up
+- titulo: English parcel labels at the post office marked fragile this way up
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-post-office-parcel-label-fragile-this-way-up/
+- erro: nenhum
+
+### PASS a-beekeeper-tests-whether-hive-losses-follow-pesticide-spraying-or-dry-flowering
+- titulo: A beekeeper tests whether hive losses follow pesticide spraying or dry flowering
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-beekeeper-tests-whether-hive-losses-follow-pesticide-spraying-or-dry-flowering/
+- erro: nenhum
+
+### PASS a-factory-chimney-is-photographed-as-progress-while-laundry-blackens-nearby
+- titulo: A factory chimney is photographed as progress while laundry blackens nearby
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-factory-chimney-is-photographed-as-progress-while-laundry-blackens-nearby/
+- erro: nenhum
+
+### PASS a-football-scout-overlooks-girls-training-on-the-same-muddy-pitch-as-boys
+- titulo: A football scout overlooks girls training on the same muddy pitch as boys
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-football-scout-overlooks-girls-training-on-the-same-muddy-pitch-as-boys/
+- erro: nenhum
+
+### PASS a-goalkeeper-admits-handling-the-ball-outside-the-area-before-the-referee-decides
+- titulo: A goalkeeper admits handling the ball outside the area before the referee decides
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-goalkeeper-admits-handling-the-ball-outside-the-area-before-the-referee-decides/
+- erro: nenhum
+
+### PASS a-deaf-football-league-negotiates-floodlit-pitch-time-through-written-fixture-cards
+- titulo: A deaf football league negotiates floodlit pitch time through written fixture cards
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/a-deaf-football-league-negotiates-floodlit-pitch-time-through-written-fixture-cards/
+- erro: nenhum
+
+### PASS a-lighthouse-keeper-writes-tide-tables-as-verses-for-a-daughter-inland
+- titulo: A lighthouse keeper writes tide tables as verses for a daughter inland
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-lighthouse-keeper-writes-tide-tables-as-verses-for-a-daughter-inland/
+- erro: nenhum
+
+### PASS a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue
+- titulo: A mural repaints a famous shipwreck with delivery riders crossing a flooded avenue
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue/
+- erro: nenhum
+
+### PASS grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin
+- titulo: Grandchildren narrate a dictatorship through photographs hidden inside a biscuit tin
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/grandchildren-narrate-a-dictatorship-through-photographs-hidden-inside-a-biscuit-tin/
+- erro: nenhum
+
+### PASS school-cooks-turn-stained-recipe-cards-into-a-cookbook-of-migration-stories
+- titulo: School cooks turn stained recipe cards into a cookbook of migration stories
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/school-cooks-turn-stained-recipe-cards-into-a-cookbook-of-migration-stories/
+- erro: nenhum
+
+### PASS ancient-seeds-kept-centuries-germinate-water-keep-sleep-wake-tell
+- titulo: Water After Centuries: Reading Ancient Seeds That Germinate by Keep, Sleep, Wake, and Tell
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/ancient-seeds-kept-centuries-germinate-water-keep-sleep-wake-tell/
+- erro: nenhum
+
+### PASS tool-library-program-tracks-drill-batteries-weekend-loans
+- titulo: A tool library program that tracks drill batteries across weekend loans
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/tool-library-program-tracks-drill-batteries-weekend-loans/
+- erro: nenhum
+
+### PASS square-mesh-panels-let-young-fish-escape-a-trawling-net-game
+- titulo: Square mesh panels let young fish escape a trawling net game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/square-mesh-panels-let-young-fish-escape-a-trawling-net-game/
+- erro: nenhum
+
+### PASS aeroplane-propeller-blades-bending-in-a-phone-photograph
+- titulo: Aeroplane propeller blades bending in a phone photograph
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/aeroplane-propeller-blades-bending-in-a-phone-photograph/
+- erro: nenhum
+
+### PASS a-faded-mural-photograph-helps-residents-date-a-demolished-neighbourhood-cinema
+- titulo: A faded mural photograph helps residents date a demolished neighbourhood cinema
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-faded-mural-photograph-helps-residents-date-a-demolished-neighbourhood-cinema/
+- erro: nenhum
+
+### PASS mint-sweets-dropped-into-cola-sending-a-foam-fountain-skyward
+- titulo: Mint sweets dropped into cola sending a foam fountain skyward
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mint-sweets-dropped-into-cola-sending-a-foam-fountain-skyward/
+- erro: nenhum
+
+### PASS bus-depot-program-sequences-charging-electric-buses-overnight
+- titulo: A bus depot program that sequences overnight charging for electric buses
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bus-depot-program-sequences-charging-electric-buses-overnight/
+- erro: nenhum
+
+### PASS portuguese-fishing-boat-name-painted-stern-blessing
+- titulo: Portuguese fishing boat names painted on the stern with blessings
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-fishing-boat-name-painted-stern-blessing/
 - erro: nenhum

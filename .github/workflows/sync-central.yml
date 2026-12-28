@@ -28,7 +28,6 @@ concurrency:
 jobs:
 # INDICE-MARCA dragonfly/.github/workflows/sync-central.yml#P01-job-sync
   sync:
-    if: github.repository == 'andradepsa/dragonfly'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -62,4 +61,4 @@ jobs:
         if: success()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run check-central.yml --ref main
+        run: gh workflow run check-central.yml --ref main || echo 'check-central ausente na ativa, sem erro'

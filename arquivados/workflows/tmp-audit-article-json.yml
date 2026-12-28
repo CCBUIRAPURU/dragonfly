@@ -1,0 +1,32 @@
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
+# AUX 32 | dragonfly/arquivados/workflows/tmp-audit-article-json.yml | TOP 19 apoio | estado: arquivado 2026-12-27 por Paulo corrigir quarentena, fora de producao, sem apagar
+# Resumo: auditoria temporaria de article.json
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/arquivados/workflows/tmp-audit-article-json.yml#P01-job-audit | parte job-audit | linha 0016
+#   entrada: article.json | saida: relatorio | quem chama: manual
+#   erro que pega: divergencia desta parte contra o esperado do TOP 19 apoio, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
+name: tmp-audit-article-json
+on: workflow_dispatch
+jobs:
+# INDICE-MARCA dragonfly/arquivados/workflows/tmp-audit-article-json.yml#P01-job-audit
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, os
+          repos = ['dragonfly-physics','dragonfly-history','dragonfly-geography','dragonfly-biology','dragonfly-philosophy','dragonfly-sociology','dragonfly-literature','dragonfly-general-knowledge','dragonfly-computer-science','dragonfly-game']
+          for r in repos:
+              req = urllib.request.Request(f'https://api.github.com/repos/andradepsa/{r}/git/trees/main?recursive=1', headers={'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json'})
+              d = json.load(urllib.request.urlopen(req))
+              paths = [x['path'] for x in d['tree']]
+              folders = sorted({p.split('/')[1] for p in paths if p.startswith('articles/') and len(p.split('/')) > 2})
+              have = {p.split('/')[1] for p in paths if p.startswith('articles/') and p.endswith('/article.json')}
+              print('RESULT', r, 'truncated', d.get('truncated'), 'folders', len(folders), 'missing', [f for f in folders if f not in have], flush=True)
+          PY

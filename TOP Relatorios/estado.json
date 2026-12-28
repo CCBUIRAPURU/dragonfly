@@ -12,14 +12,9 @@
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "e9d7b77a308ac92dfac71382c8a9690a49af356c824f43638979b1bc23576417",
- "impressao_anterior": "11fce2dc40f8c0755b9dc7b199005bb9938edd2024a4cf32329837b95631d99f",
- "quarentena": {
-  "194aefc610d7467d": {
-   "regra": "bom-passa",
-   "top": 17
-  }
- },
+ "impressao": "24b590552939b144e0f6e8bd545f0244a02e40031d1555fe04889d98aa036da9",
+ "impressao_anterior": "e9d7b77a308ac92dfac71382c8a9690a49af356c824f43638979b1bc23576417",
+ "quarentena": {},
  "resumo": {
   "1": [
    true,
@@ -64,7 +59,7 @@
   "17": [
    true,
    true,
-   null
+   true
   ],
   "18": [
    true,

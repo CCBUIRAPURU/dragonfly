@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24454,
+  "catalog_total": 22673,
   "checked_total": 23983,
-  "failed": 20984,
-  "passed": 2999,
-  "remaining_never_checked": 471,
-  "updated_at": "2026-12-28T11:45:54Z"
+  "failed": 20959,
+  "passed": 3024,
+  "remaining_never_checked": 0,
+  "updated_at": "2026-12-28T11:51:49Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -9878,15 +9878,12 @@
   },
   "air-traffic-control-sequencing-radio-workload-flight-simulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/air-traffic-control-sequencing-radio-workload-flight-simulation-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/air-traffic-control-sequencing-radio-workload-flight-simulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/air-traffic-control-sequencing-radio-workload-flight-simulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "1f7db958b71f6a58",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Air traffic control sequencing and radio workload in flight simulation design: planning the order without saturating the frequency"
   },
   "air-traffic-controllers-runway-crossing-clearances-english-readback": {
@@ -31606,15 +31603,12 @@
   },
   "battle-mode-arena-elimination-kart-racing-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/battle-mode-arena-elimination-kart-racing-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/battle-mode-arena-elimination-kart-racing-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/battle-mode-arena-elimination-kart-racing-design/"
-   ],
+   "errors": [],
    "fingerprint": "6588b9e41916e94e",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Battle mode arena elimination in kart racing: arena size, player density, elimination pace and the spectator wait"
   },
   "battle-of-adwa-in-1896-and-ethiopian-artillery-against-italian-invasion": {
@@ -33005,15 +32999,12 @@
   },
   "beekeeping-pollination-honey-yield-farming-simulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/beekeeping-pollination-honey-yield-farming-simulation-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/beekeeping-pollination-honey-yield-farming-simulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/beekeeping-pollination-honey-yield-farming-simulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "db91f09f5bee6fda",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beekeeping, pollination and honey yield in farming simulation design: radius, flowers and the value of placement"
   },
   "beekeeping-suits-with-a-torn-veil-zip-repaired-before-the-season": {
@@ -38414,15 +38405,12 @@
   },
   "block-retention-decay-defensive-timing-card-battler-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/block-retention-decay-defensive-timing-card-battler-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/block-retention-decay-defensive-timing-card-battler-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/block-retention-decay-defensive-timing-card-battler-design/"
-   ],
+   "errors": [],
    "fingerprint": "105ac7ff7e58a292",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Block retention, decay and defensive timing in card battler design: expiry, armour and the price of waiting"
   },
   "blockchain-consensus-smart-contracts-limits": {
@@ -51796,15 +51784,12 @@
   },
   "card-upgrade-branching-smith-choice-deckbuilder-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/card-upgrade-branching-smith-choice-deckbuilder-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/card-upgrade-branching-smith-choice-deckbuilder-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/card-upgrade-branching-smith-choice-deckbuilder-design/"
-   ],
+   "errors": [],
    "fingerprint": "9263059cc1dfed10",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Card upgrade branching and the smith choice in deckbuilder design: forging futures at the campfire"
   },
   "cardboard-bookmark-returned-library-book-chronicle-reading": {
@@ -76692,15 +76677,12 @@
   },
   "corpse-reanimation-crimson-head-survival-horror-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/corpse-reanimation-crimson-head-survival-horror-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/corpse-reanimation-crimson-head-survival-horror-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/corpse-reanimation-crimson-head-survival-horror-design/"
-   ],
+   "errors": [],
    "fingerprint": "87d0a22683e4918d",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Corpse reanimation timers and crimson heads in survival horror design: fuel scarcity, revisited rooms and the price of finished business"
   },
   "corpus-informed-collocation-teaching-english-academic-writing": {
@@ -79621,15 +79603,12 @@
   },
   "crosswind-landing-crab-decrab-flight-simulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/crosswind-landing-crab-decrab-flight-simulation-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/crosswind-landing-crab-decrab-flight-simulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/crosswind-landing-crab-decrab-flight-simulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "71e1a93221700317",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Crosswind landing crab-and-decrab technique in flight simulation design: geometry, timing and teachable control"
   },
   "crossword-setter-clue-lists-and-the-definition-halves-solvers-test-against-wordplay": {
@@ -105400,15 +105379,12 @@
   },
   "escape-room-puzzle-hint-economy-escalating-reveal-costs-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/escape-room-puzzle-hint-economy-escalating-reveal-costs-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/escape-room-puzzle-hint-economy-escalating-reveal-costs-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/escape-room-puzzle-hint-economy-escalating-reveal-costs-design/"
-   ],
+   "errors": [],
    "fingerprint": "204fc1b7bc7d75c5",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Escape-room puzzle hint economy: escalating reveal costs, hint currency, time saved, score penalties and abandonment"
   },
   "escape-rooms-in-classrooms-locks-codes-and-curriculum-puzzles": {
@@ -107904,15 +107880,12 @@
   },
   "exhaust-pile-reshuffle-timing-deckbuilder-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/exhaust-pile-reshuffle-timing-deckbuilder-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/exhaust-pile-reshuffle-timing-deckbuilder-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/exhaust-pile-reshuffle-timing-deckbuilder-design/"
-   ],
+   "errors": [],
    "fingerprint": "6faae9ca0c247b3e",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Exhaust pile and reshuffle timing in deckbuilder design: spending cards, distilling decks and the clock of return"
   },
   "exhibit-theme-synergy-adjacency-buzz-museum-tycoon-design": {
@@ -109719,15 +109692,12 @@
   },
   "falling-block-puzzle-gravity-speed-difficulty-curve-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/falling-block-puzzle-gravity-speed-difficulty-curve-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/falling-block-puzzle-gravity-speed-difficulty-curve-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/falling-block-puzzle-gravity-speed-difficulty-curve-design/"
-   ],
+   "errors": [],
    "fingerprint": "36c7bbe5a1f60775",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Falling-block puzzle gravity and speed: difficulty curve design through lock delay, movement timing and decision time per piece"
   },
   "falling-gini-figures-rising-rents-neighbourhood-budget-hearings": {
@@ -131626,15 +131596,12 @@
   },
   "greenhouse-climate-control-crop-quality-farming-simulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/greenhouse-climate-control-crop-quality-farming-simulation-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/greenhouse-climate-control-crop-quality-farming-simulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/greenhouse-climate-control-crop-quality-farming-simulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "3b78428158e0b015",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Greenhouse climate control and crop quality in farming simulation design: temperature, humidity, energy cost and the winter wager"
   },
   "greenhouse-effect-radiative-balance-earth": {
@@ -138472,15 +138439,12 @@
   },
   "heritage-district-preservation-tourism-pressure-city-builder-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/heritage-district-preservation-tourism-pressure-city-builder-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/heritage-district-preservation-tourism-pressure-city-builder-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/heritage-district-preservation-tourism-pressure-city-builder-design/"
-   ],
+   "errors": [],
    "fingerprint": "223cc3659d208cf0",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Heritage district preservation and tourism pressure in city-builder design: facades, carrying capacity and the cost of staying alive"
   },
   "heritage-portuguese-children-abroad": {
@@ -140211,15 +140175,12 @@
   },
   "hold-note-sustain-release-rhythm-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hold-note-sustain-release-rhythm-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hold-note-sustain-release-rhythm-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hold-note-sustain-release-rhythm-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "fa0750b47310b5e6",
    "published_at": "2026-12-25T13:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hold notes in rhythm games: sustain, release timing and the budget of an occupied finger"
   },
   "holden-caulfield-museum-visits-and-phoniness-in-the-catcher-in-the-rye": {
@@ -172026,15 +171987,12 @@
   },
   "map-callout-naming-communication-fps-shooter-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/map-callout-naming-communication-fps-shooter-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/map-callout-naming-communication-fps-shooter-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/map-callout-naming-communication-fps-shooter-design/"
-   ],
+   "errors": [],
    "fingerprint": "4cad294f21084d63",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Map callout naming and communication in FPS shooter design: brevity, phonetic uniqueness, set size and mislocation risk"
   },
   "map-chokepoint-design-hero-shooter-attack-defence": {
@@ -172052,15 +172010,12 @@
   },
   "map-completion-percentage-denominator-secret-rooms-metroidvania-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/map-completion-percentage-denominator-secret-rooms-metroidvania-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/map-completion-percentage-denominator-secret-rooms-metroidvania-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/map-completion-percentage-denominator-secret-rooms-metroidvania-design/"
-   ],
+   "errors": [],
    "fingerprint": "04a4e87b9bd22bdd",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The denominator of map completion percentage in metroidvania design: secret rooms, increments per room, rounding and the meaning of 100 percent"
   },
   "map-engravers-copper-plates-and-subscription-atlases": {
@@ -184160,15 +184115,12 @@
   },
   "moving-platform-synchronisation-platformer-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/moving-platform-synchronisation-platformer-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/moving-platform-synchronisation-platformer-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/moving-platform-synchronisation-platformer-design/"
-   ],
+   "errors": [],
    "fingerprint": "c1b34a8f7daa56af",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Moving platform synchronisation in platformer design: phase offsets, safe windows and the cost of waiting"
   },
   "moving-spotlight-objective-present-eternalism": {
@@ -195257,15 +195209,12 @@
   },
   "on-call-cover-absenteeism-reserve-pool-staffing-simulation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/on-call-cover-absenteeism-reserve-pool-staffing-simulation-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/on-call-cover-absenteeism-reserve-pool-staffing-simulation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/on-call-cover-absenteeism-reserve-pool-staffing-simulation-design/"
-   ],
+   "errors": [],
    "fingerprint": "15a1b40b194909ad",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "On-call cover and absenteeism in staffing simulation design: sizing the reserve pool against uncovered service"
   },
   "on-monday-in-june-and-at-dawn-in-diary-entries-by-a-lighthouse-keeper": {
@@ -211601,15 +211550,12 @@
   },
   "player-career-transfer-request-release-clause-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/player-career-transfer-request-release-clause-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/player-career-transfer-request-release-clause-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/player-career-transfer-request-release-clause-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "aa3d4c1df1d13e57",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Player career mode transfer requests and release clauses: loyalty, promised minutes and athlete agency in football games"
   },
   "player-contracts-and-transfer-windows-buyouts-free-agency-and-roster-locks": {
@@ -227133,15 +227079,12 @@
   },
   "recoil-pattern-spray-control-fps-shooter-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/recoil-pattern-spray-control-fps-shooter-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/recoil-pattern-spray-control-fps-shooter-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/recoil-pattern-spray-control-fps-shooter-design/"
-   ],
+   "errors": [],
    "fingerprint": "006c49c1df342dcb",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Recoil patterns and spray control in FPS design: deterministic patterns, random dispersion, burst discipline and the learning curve"
   },
   "recombinant-insulin-production-bioreactors": {
@@ -230479,15 +230422,12 @@
   },
   "repeat-sprint-fatigue-pace-decay-football-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/repeat-sprint-fatigue-pace-decay-football-game-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/repeat-sprint-fatigue-pace-decay-football-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/repeat-sprint-fatigue-pace-decay-football-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "253e7f4a5d793909",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Repeat-sprint fatigue and pace decay in football video games: pricing the next sprint"
   },
   "repeated-friction-experiment-different-court-floors-physics-review": {
@@ -235646,28 +235586,22 @@
   },
   "roguelike-secret-room-placement-wall-tell-discovery-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/roguelike-secret-room-placement-wall-tell-discovery-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/roguelike-secret-room-placement-wall-tell-discovery-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/roguelike-secret-room-placement-wall-tell-discovery-design/"
-   ],
+   "errors": [],
    "fingerprint": "c357f77b50335d29",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Secret room placement and wall tells in roguelike dungeons: candidate pools, checking costs and discoverable secrets"
   },
   "roguelike-seed-stream-splitting-subsystem-rng-independence-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/roguelike-seed-stream-splitting-subsystem-rng-independence-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/roguelike-seed-stream-splitting-subsystem-rng-independence-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/roguelike-seed-stream-splitting-subsystem-rng-independence-design/"
-   ],
+   "errors": [],
    "fingerprint": "c35b184f60e64ebb",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seed stream splitting in roguelike run generation: subsystem RNG independence, change isolation and reproducible runs"
   },
   "roguelite-deckbuilder-unlock-pacing-card-pool-dilution-design": {
@@ -235698,15 +235632,12 @@
   },
   "roguelite-meta-upgrade-refund-respec-experimentation-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/roguelite-meta-upgrade-refund-respec-experimentation-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/roguelite-meta-upgrade-refund-respec-experimentation-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/roguelite-meta-upgrade-refund-respec-experimentation-design/"
-   ],
+   "errors": [],
    "fingerprint": "0651ad586b2f651e",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Meta-upgrade refunds and respec in roguelite progression: experimentation cost, sunk-cost lock-in and arbitrage control"
   },
   "roguelite-run-length-session-fatigue-checkpoint-design": {
@@ -254789,15 +254720,12 @@
   },
   "sliding-block-puzzle-undo-stack-branching-recovery-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/sliding-block-puzzle-undo-stack-branching-recovery-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/sliding-block-puzzle-undo-stack-branching-recovery-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/sliding-block-puzzle-undo-stack-branching-recovery-design/"
-   ],
+   "errors": [],
    "fingerprint": "fa803daa2839e401",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sliding-block puzzle undo stack design: stack depth, state memory, deadlock recovery, restart cost and branching"
   },
   "sliding-charge-density-wave-noise-in-niobium-triselenide-whisker-crystals": {
@@ -293969,15 +293897,12 @@
   },
   "wall-jump-stamina-budget-platformer-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/wall-jump-stamina-budget-platformer-design/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T11:51:49Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/wall-jump-stamina-budget-platformer-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/wall-jump-stamina-budget-platformer-design/"
-   ],
+   "errors": [],
    "fingerprint": "a945dd51ee86f99f",
    "published_at": "2026-12-25T13:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wall-jump stamina budgets in 2D platformers: grip drain, jump cost and reachable shaft height"
   },
   "wall-slide-friction-cling-duration-platformer-descent-design": {

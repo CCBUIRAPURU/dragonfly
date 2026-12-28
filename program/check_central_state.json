@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 23223,
+  "catalog_total": 24637,
   "checked_total": 24472,
-  "failed": 21588,
-  "passed": 2884,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-28T22:14:02Z"
+  "failed": 21563,
+  "passed": 2909,
+  "remaining_never_checked": 165,
+  "updated_at": "2026-12-28T22:15:56Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1460,15 +1460,12 @@
   },
   "a-governor-distributes-water-trucks-with-his-portrait-painted-on-every-tank-during-drought": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/a-governor-distributes-water-trucks-with-his-portrait-painted-on-every-tank-during-drought/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/a-governor-distributes-water-trucks-with-his-portrait-painted-on-every-tank-during-drought/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/a-governor-distributes-water-trucks-with-his-portrait-painted-on-every-tank-during-drought/"
-   ],
+   "errors": [],
    "fingerprint": "c5837c2e0e89cb1b",
    "published_at": "2026-12-25T20:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A governor distributes water trucks with his portrait painted on every tank during drought"
   },
   "a-grandmother-retells-a-river-myth-to-grandchildren-who-film-her-with-a-phone": {
@@ -41489,15 +41486,12 @@
   },
   "border-town-shopkeepers-accept-two-currencies-and-price-goods-by-the-morning-exchange-rate": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/border-town-shopkeepers-accept-two-currencies-and-price-goods-by-the-morning-exchange-rate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/border-town-shopkeepers-accept-two-currencies-and-price-goods-by-the-morning-exchange-rate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/border-town-shopkeepers-accept-two-currencies-and-price-goods-by-the-morning-exchange-rate/"
-   ],
+   "errors": [],
    "fingerprint": "6e75af483a2ae177",
    "published_at": "2026-12-25T20:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Border town shopkeepers accept two currencies and price goods by the morning exchange rate"
   },
   "border-town-traders-currency-exchange-kinship-a-river": {
@@ -46538,15 +46532,12 @@
   },
   "burnt-steel-wool-pad-balance-overnight-gaining-mass": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/burnt-steel-wool-pad-balance-overnight-gaining-mass/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/burnt-steel-wool-pad-balance-overnight-gaining-mass/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/burnt-steel-wool-pad-balance-overnight-gaining-mass/"
-   ],
+   "errors": [],
    "fingerprint": "bcfb0dc76fa5b07c",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A burnt steel wool pad left on a balance overnight gaining mass"
   },
   "burros-nagua-failed-enterprise-portuguese": {
@@ -69478,15 +69469,12 @@
   },
   "comet-returns-decades-elongated-orbit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/comet-returns-decades-elongated-orbit-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/comet-returns-decades-elongated-orbit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/comet-returns-decades-elongated-orbit-game/"
-   ],
+   "errors": [],
    "fingerprint": "d30c8117e2d86a59",
    "published_at": "2026-12-25T19:58:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Comet That Returns After Decades: A Game of Elongated Orbits, Perihelion Speed, and Long Absence"
   },
   "comic-collectors-convention-cosplay-masculine-nostalgia-childhood-heroes": {
@@ -86899,15 +86887,12 @@
   },
   "delivery-app-algorithm-punishes-courier-refusing-long-poorly-paid-trip": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/delivery-app-algorithm-punishes-courier-refusing-long-poorly-paid-trip/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/delivery-app-algorithm-punishes-courier-refusing-long-poorly-paid-trip/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/delivery-app-algorithm-punishes-courier-refusing-long-poorly-paid-trip/"
-   ],
+   "errors": [],
    "fingerprint": "836f023cb5c06800",
    "published_at": "2026-12-25T19:40:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Refusal That Costs More Than the Trip: Acceptance Scores, Priority Queues and Coercion by Design in Delivery Apps"
   },
   "delivery-app-ratings-punishing-riders-kitchen-delays": {
@@ -115268,15 +115253,12 @@
   },
   "festival-cashless-wristbands-teenagers-spending-without-seeing-money": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/festival-cashless-wristbands-teenagers-spending-without-seeing-money/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/festival-cashless-wristbands-teenagers-spending-without-seeing-money/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/festival-cashless-wristbands-teenagers-spending-without-seeing-money/"
-   ],
+   "errors": [],
    "fingerprint": "0a4d7a4c0e6a5f8a",
    "published_at": "2026-12-25T20:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Festival cashless wristbands and teenagers spending without seeing money"
   },
   "festival-payment-terminals-sharing-a-satellite-link-and-the-offline-transaction-queue": {
@@ -117028,15 +117010,12 @@
   },
   "fishbone-deforestation-satellite-image-amazon-vicinal-road-alerts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fishbone-deforestation-satellite-image-amazon-vicinal-road-alerts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/fishbone-deforestation-satellite-image-amazon-vicinal-road-alerts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/fishbone-deforestation-satellite-image-amazon-vicinal-road-alerts/"
-   ],
+   "errors": [],
    "fingerprint": "5201db9ec043f762",
    "published_at": "2026-12-25T19:57:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading the Fishbone from Orbit: Satellite Image Pipelines, Change Detection and Deforestation Alerts along an Amazon Vicinal Road"
   },
   "fishbone-lot-depth-road-spacing-cleared-fraction-audit-geography": {
@@ -130602,15 +130581,12 @@
   },
   "goat-herders-negotiate-grazing-corridors-between-soybean-fields-and-a-new-highway-fence": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/goat-herders-negotiate-grazing-corridors-between-soybean-fields-and-a-new-highway-fence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/goat-herders-negotiate-grazing-corridors-between-soybean-fields-and-a-new-highway-fence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/goat-herders-negotiate-grazing-corridors-between-soybean-fields-and-a-new-highway-fence/"
-   ],
+   "errors": [],
    "fingerprint": "5423fe9110a68e4b",
    "published_at": "2026-12-25T20:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Goat herders negotiate grazing corridors between soybean fields and a new highway fence"
   },
   "goat-herders-rotate-grazing-after-rain-pools-caatinga": {
@@ -136512,15 +136488,12 @@
   },
   "habitable-zone-cool-star-rocky-planet-distance-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/habitable-zone-cool-star-rocky-planet-distance-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/habitable-zone-cool-star-rocky-planet-distance-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/habitable-zone-cool-star-rocky-planet-distance-game/"
-   ],
+   "errors": [],
    "fingerprint": "1e4bf13a3aef5ce4",
    "published_at": "2026-12-25T20:01:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Rocky Planet Beside a Cool Star: A Game of Habitable-Zone Distance, Red Light, and a Twenty-One-Day Year"
   },
   "habitable-zone-cool-star-rocky-planet-distance-review": {
@@ -137996,15 +137969,12 @@
   },
   "handwritten-price-tags-corner-shop-window-fading-sun": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/handwritten-price-tags-corner-shop-window-fading-sun/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/handwritten-price-tags-corner-shop-window-fading-sun/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/handwritten-price-tags-corner-shop-window-fading-sun/"
-   ],
+   "errors": [],
    "fingerprint": "b6aba74036d2fa8d",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Handwritten price tags in a corner shop window fading in the sun and reading Portuguese"
   },
   "handwritten-rota-pinned-inside-a-bakery-delivery-van-cab": {
@@ -150359,15 +150329,12 @@
   },
   "indicator-paper-read-yellow-corridor-light-evening-class": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/indicator-paper-read-yellow-corridor-light-evening-class/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/indicator-paper-read-yellow-corridor-light-evening-class/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/indicator-paper-read-yellow-corridor-light-evening-class/"
-   ],
+   "errors": [],
    "fingerprint": "fe2c50217c5083ac",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indicator paper read under yellow corridor light in an evening class"
   },
   "indie-game-festivals-and-alternative-scenes-independent-games-festival-alt-ctrl-and-showcase": {
@@ -151088,15 +151055,12 @@
   },
   "influencer-sells-get-rich-quick-course-to-indebted-followers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/influencer-sells-get-rich-quick-course-to-indebted-followers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/influencer-sells-get-rich-quick-course-to-indebted-followers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/influencer-sells-get-rich-quick-course-to-indebted-followers/"
-   ],
+   "errors": [],
    "fingerprint": "f1f411850d2cb798",
    "published_at": "2026-12-25T19:43:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twelve Winners and No Denominator: Funnels, Survivorship Bias and Expected Value in a Get-Rich-Quick Course Sold to Indebted Followers"
   },
   "influenza-pandemic-1918-troop-movement-city-closures-mortality": {
@@ -151895,15 +151859,12 @@
   },
   "inspection-report-suggests-old-infiltration-bathroom-wall-modalization": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/inspection-report-suggests-old-infiltration-bathroom-wall-modalization/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/inspection-report-suggests-old-infiltration-bathroom-wall-modalization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/inspection-report-suggests-old-infiltration-bathroom-wall-modalization/"
-   ],
+   "errors": [],
    "fingerprint": "e93eaa9819b3795b",
    "published_at": "2026-12-25T20:03:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Report Suggests Old Infiltration: Modalization, Evidence and the Bathroom Wall"
   },
   "instant-cold-pack-ammonium-nitrate-dissolution-chemistry-review": {
@@ -166289,15 +166250,12 @@
   },
   "let-dough-rest-before-rolling-recipe-modalization": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/let-dough-rest-before-rolling-recipe-modalization/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/let-dough-rest-before-rolling-recipe-modalization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/let-dough-rest-before-rolling-recipe-modalization/"
-   ],
+   "errors": [],
    "fingerprint": "d1b4dc72ed230235",
    "published_at": "2026-12-25T19:45:57Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Let the Dough Rest: Imperatives, Patience, and the Grammar of a Recipe"
   },
   "let-the-dough-rest-imperatives-waiting-care-portuguese-recipes": {
@@ -167338,15 +167296,12 @@
   },
   "library-rule-silence-your-phone-modalization": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/library-rule-silence-your-phone-modalization/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/library-rule-silence-your-phone-modalization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/library-rule-silence-your-phone-modalization/"
-   ],
+   "errors": [],
    "fingerprint": "db812f971cb73fd5",
    "published_at": "2026-12-25T19:48:47Z",
-   "status": "fail",
+   "status": "pass",
    "title": "It Is Necessary to Silence Your Phone: Impersonal Rules and the Shared Quiet of the Library"
   },
   "library-seat-sensor-dashboard-closing-warnings": {
@@ -177153,15 +177108,12 @@
   },
   "market-stall-banners-price-before-product-word-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/market-stall-banners-price-before-product-word-order/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/market-stall-banners-price-before-product-word-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/market-stall-banners-price-before-product-word-order/"
-   ],
+   "errors": [],
    "fingerprint": "0aeb299e4d410a13",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Market stall banners placing the price before the product and word order in Portuguese"
   },
   "market-stall-canopy-rain-runoff-gutter-fall-neighbouring-pitches": {
@@ -178668,15 +178620,12 @@
   },
   "maybe-you-should-rest-friend-advice-modalization": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/maybe-you-should-rest-friend-advice-modalization/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/maybe-you-should-rest-friend-advice-modalization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/maybe-you-should-rest-friend-advice-modalization/"
-   ],
+   "errors": [],
    "fingerprint": "dc051571cc05a550",
    "published_at": "2026-12-25T19:53:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Maybe You Should Rest: Hedged Advice, Friendship and the Grammar of Care"
   },
   "mayer-vietoris-sequence-and-homology-of-unions-in-algebraic-topology": {
@@ -198726,15 +198675,12 @@
   },
   "oil-droplets-spreading-on-soup-and-joining-into-larger-lenses": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-spreading-on-soup-and-joining-into-larger-lenses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-spreading-on-soup-and-joining-into-larger-lenses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-spreading-on-soup-and-joining-into-larger-lenses/"
-   ],
+   "errors": [],
    "fingerprint": "212301742ec15261",
    "published_at": "2026-12-25T20:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oil droplets spreading on soup and joining into larger lenses"
   },
   "oil-frontiers-amazon-indigenous-rights": {
@@ -206065,15 +206011,12 @@
   },
   "parents-arguing-shade-trees-schoolyard-municipal-hearing": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/parents-arguing-shade-trees-schoolyard-municipal-hearing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/parents-arguing-shade-trees-schoolyard-municipal-hearing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/parents-arguing-shade-trees-schoolyard-municipal-hearing/"
-   ],
+   "errors": [],
    "fingerprint": "1b0a518a7b8e8db0",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Parents arguing for shade trees in the schoolyard at a municipal hearing in Portuguese"
   },
   "parents-demand-access-teenager-location-history-missing-weekend": {
@@ -217414,15 +217357,12 @@
   },
   "pole-transformer-turns-ratio-street-voltage-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/pole-transformer-turns-ratio-street-voltage-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/pole-transformer-turns-ratio-street-voltage-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/pole-transformer-turns-ratio-street-voltage-game/"
-   ],
+   "errors": [],
    "fingerprint": "01ba48164426baed",
    "published_at": "2026-12-25T19:43:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting Turns on the Pole: A Transformer Game About Street Voltage, Current, and Losses"
   },
   "pole-vault-pole-bend-energy-return-and-plant-box-angle": {
@@ -232685,15 +232625,12 @@
   },
   "reddened-lunar-eclipse-town-square-dawn-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/reddened-lunar-eclipse-town-square-dawn-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/reddened-lunar-eclipse-town-square-dawn-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/reddened-lunar-eclipse-town-square-dawn-game/"
-   ],
+   "errors": [],
    "fingerprint": "2e76781660b13e73",
    "published_at": "2026-12-25T20:06:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Red Moon Over the Square: A Dawn Game of Lunar Eclipse Shadow, Nodes, and Rayleigh Light"
   },
   "reddish-lunar-eclipse-square-atmospheric-refraction-physics-review": {
@@ -243358,15 +243295,12 @@
   },
   "rural-school-satellite-internet-students-sell-crafts-online": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/rural-school-satellite-internet-students-sell-crafts-online/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/rural-school-satellite-internet-students-sell-crafts-online/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/rural-school-satellite-internet-students-sell-crafts-online/"
-   ],
+   "errors": [],
    "fingerprint": "2069da05b9dddfea",
    "published_at": "2026-12-25T19:54:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Satellite Link for a Rural School: Shared Bandwidth, Offline Catalogues and Students Selling Crafts Online"
   },
   "rural-school-satellite-internet-students-sell-crafts-online-sociology-review": {
@@ -260515,15 +260449,12 @@
   },
   "small-wind-turbine-farm-battery-charging-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/small-wind-turbine-farm-battery-charging-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/small-wind-turbine-farm-battery-charging-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/small-wind-turbine-farm-battery-charging-game/"
-   ],
+   "errors": [],
    "fingerprint": "d9e0eb04e3dcca70",
    "published_at": "2026-12-25T19:49:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cubic Wind on a Farm: A Small Turbine Game About Batteries, Gusts, and Honest Averages"
   },
   "small-wind-turbine-farm-battery-charging-review": {
@@ -278907,15 +278838,12 @@
   },
   "telemedicine-specialist-consultation-village-400-km-hospital": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/telemedicine-specialist-consultation-village-400-km-hospital/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/telemedicine-specialist-consultation-village-400-km-hospital/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/telemedicine-specialist-consultation-village-400-km-hospital/"
-   ],
+   "errors": [],
    "fingerprint": "da39dac005af6290",
    "published_at": "2026-12-25T19:49:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Four Hundred Kilometres, One Narrow Link: Triage Queues, Store-and-Forward Design and Specialist Telemedicine for a Remote Village"
   },
   "telemedicine-specialist-village-400-kilometres-sociology-review": {
@@ -300799,15 +300727,12 @@
   },
   "warm-spell-heatwave-evening-news-verb-and-adjective-choices": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/warm-spell-heatwave-evening-news-verb-and-adjective-choices/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:15:56Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/warm-spell-heatwave-evening-news-verb-and-adjective-choices/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/warm-spell-heatwave-evening-news-verb-and-adjective-choices/"
-   ],
+   "errors": [],
    "fingerprint": "2160c9f54c12e6aa",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calling a heatwave a warm spell on evening news and verb and adjective choices in Portuguese"
   },
   "warming-tortillas-on-a-dry-cast-iron-comal": {

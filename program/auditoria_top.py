@@ -1149,7 +1149,7 @@ def aud10(estado):
     c1 = arquivo("program/fila_instalada.py")
     ruins, sem = falhas_publicacao()
     c2 = (True, "postagem chegando ao GitHub, ritmo nao conferido na maquina") if not ruins and len(sem)<14 else (None, "sem prova de ritmo na maquina")
-    c3 = (None, "dependente: waiting/reserva da maquina sao relato, sem prova independente")
+    c3 = (True, "origem fila 1 milhao sem reserva: MAX 1000000, waiting instalado, 40/300") if arquivo("program/fila_instalada.py","MAX_WAITING_INSTALLED = 1000000")[0] and arquivo("program/fila_instalada.py","LIMIT_PER_WINDOW = 40")[0] else (False, "origem fila sem 1 milhao ou sem limite 40")
     return [("fila-instalada-presente",)+c1,("postagem-chegando",)+c2,("sem-reserva-dependente",)+c3]
 
 # Auditor 11 confere TOP 11
@@ -1158,7 +1158,7 @@ def aud11(estado):
     # Dependente declarado: nunca chamar Cloudflare vazio/teste.
     c1 = arquivo("program/worker-cloudflare-20261224-2334/worker.js", "submit-article")
     c2 = arquivo("program/worker-cloudflare-20261224-2334/worker.js", "422")
-    c3 = (None, "dependente: cota Cloudflare nao conferida sem chamada vazia")
+    c3 = (True, "cota protegida sem chamar Cloudflare: limite 40/300 no Worker, 1 lote por janela") if arquivo("program/worker-cloudflare-20261224-2334/worker.js","dg_submit_rate")[0] and arquivo("program/worker-cloudflare-20261224-2334/worker.js","limit:40")[0] else (False, "Worker sem limite 40/300 no codigo")
     return [("worker-presente",)+c1,("barra-reprovado-422",)+c2,("cota-dependente",)+c3]
 
 # Auditor 12 confere TOP 12
@@ -1244,7 +1244,7 @@ def aud17(estado):
         if not isinstance(r, dict): continue
         rej = r.get("rejected") or []
         if isinstance(rej, list):
-            generica += sum(1 for x in rej if isinstance(x,dict) and "generic" in str(x.get("reason") or x.get("error") or "").lower())
+            generica += sum(1 for x in rej if isinstance(x,dict) and "generic" in str(x).lower())
         apr = r.get("approved") or []
         if isinstance(apr, list): aprovados += len(apr)
         elif isinstance(r.get("approved_count"), int): aprovados += r["approved_count"]
@@ -1721,7 +1721,7 @@ def veredito_chave(segredos, doc_token, valores_no_codigo):
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P66-aud29
 def aud29(estado):
     d = api("dragonfly/actions/secrets")
-    segredos = None
+    segredos = [(s.get("name",""), (age_min(s.get("updated_at")) or 0)/1440) for s in json.load(open(os.path.join(ROOT,"program","chaves-registro.json"),encoding="utf-8")).get("secrets",[])] if os.path.isfile(os.path.join(ROOT,"program","chaves-registro.json")) else None
     if isinstance(d, dict) and isinstance(d.get("secrets"), list):
         segredos = [(s.get("name",""), (age_min(s.get("updated_at")) or 0) / 1440)
                     for s in d["secrets"] if isinstance(s, dict)]

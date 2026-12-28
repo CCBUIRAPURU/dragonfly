@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24468,
   "checked_total": 24472,
-  "failed": 23238,
-  "passed": 1234,
+  "failed": 23213,
+  "passed": 1259,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-28T12:14:18Z"
+  "updated_at": "2026-12-28T12:21:28Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -14567,15 +14567,12 @@
   },
   "ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip/"
-   ],
+   "errors": [],
    "fingerprint": "2137f02b8f15e70c",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ammonia cracking over ruthenium: hydrogen inhibition, heat duty and ammonia slip"
   },
   "ammonia-refrigeration-urban-cold-storage-warehouses-1876-1930": {
@@ -21387,15 +21384,12 @@
   },
   "archivist-reads-english-watermark-names-in-rag-paper-ledgers-under-raking-light": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/archivist-reads-english-watermark-names-in-rag-paper-ledgers-under-raking-light/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/archivist-reads-english-watermark-names-in-rag-paper-ledgers-under-raking-light/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/archivist-reads-english-watermark-names-in-rag-paper-ledgers-under-raking-light/"
-   ],
+   "errors": [],
    "fingerprint": "cd7be03bd7703dbb",
    "published_at": "2026-12-26T16:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Archivist reads English watermark names in rag paper ledgers under raking light"
   },
   "archivists-appraisal-decisions-future-histories-shaped-keeping-paper": {
@@ -24219,15 +24213,12 @@
   },
   "astrolabe-makers-in-toledo-translated-arabic-star-tables-for-latin-astronomers": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/astrolabe-makers-in-toledo-translated-arabic-star-tables-for-latin-astronomers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/astrolabe-makers-in-toledo-translated-arabic-star-tables-for-latin-astronomers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/astrolabe-makers-in-toledo-translated-arabic-star-tables-for-latin-astronomers/"
-   ],
+   "errors": [],
    "fingerprint": "79fd378eecb524d8",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Astrolabe makers in Toledo translated Arabic star tables for Latin astronomers"
   },
   "astrolabe-rete-plate-latitude-mismatch-almucantar-time-error-game-design": {
@@ -42535,15 +42526,12 @@
   },
   "boron-doped-diamond-pfas-electrochemical-oxidation-defluorination-limiting-current": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/boron-doped-diamond-pfas-electrochemical-oxidation-defluorination-limiting-current/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/boron-doped-diamond-pfas-electrochemical-oxidation-defluorination-limiting-current/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/boron-doped-diamond-pfas-electrochemical-oxidation-defluorination-limiting-current/"
-   ],
+   "errors": [],
    "fingerprint": "91676693abc0410c",
    "published_at": "2026-12-26T16:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Boron doped diamond PFAS oxidation: defluorination, limiting current and preconcentration"
   },
   "boron-rejection-by-polyamide-membranes-across-ph-and-temperature-ranges": {
@@ -45970,15 +45958,12 @@
   },
   "browser-autofill-reveals-old-home-addresses-on-shared-family-computers": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/browser-autofill-reveals-old-home-addresses-on-shared-family-computers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/browser-autofill-reveals-old-home-addresses-on-shared-family-computers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/browser-autofill-reveals-old-home-addresses-on-shared-family-computers/"
-   ],
+   "errors": [],
    "fingerprint": "d281a52ed44d61e9",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Browser autofill reveals old home addresses on shared family computers"
   },
   "browser-flash-games-internet-play-preservation": {
@@ -46464,15 +46449,12 @@
   },
   "budgeting-apps-double-count-pending-card-payments-at-month-end": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/budgeting-apps-double-count-pending-card-payments-at-month-end/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/budgeting-apps-double-count-pending-card-payments-at-month-end/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/budgeting-apps-double-count-pending-card-payments-at-month-end/"
-   ],
+   "errors": [],
    "fingerprint": "45a4ab5c2d41ba0f",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Budgeting apps double count pending card payments at month end"
   },
   "budgeting-for-a-month-when-income-arrives-in-irregular-amounts": {
@@ -57990,15 +57972,12 @@
   },
   "chaenocephalus-aceratus-white-blood-haemoglobin-loss-antarctic-icefish": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/chaenocephalus-aceratus-white-blood-haemoglobin-loss-antarctic-icefish/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/chaenocephalus-aceratus-white-blood-haemoglobin-loss-antarctic-icefish/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/chaenocephalus-aceratus-white-blood-haemoglobin-loss-antarctic-icefish/"
-   ],
+   "errors": [],
    "fingerprint": "4074bf1ffad346df",
    "published_at": "2026-12-26T16:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "White blood in freezing seas: Chaenocephalus aceratus, haemoglobin loss and cardiovascular compensation"
   },
   "chaetoceros-debilis-diatom-chains-setae-cold-seas": {
@@ -66604,15 +66583,12 @@
   },
   "clinoptilolite-ammonium-ion-exchange-potassium-competition-regeneration-breakthrough": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/clinoptilolite-ammonium-ion-exchange-potassium-competition-regeneration-breakthrough/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/clinoptilolite-ammonium-ion-exchange-potassium-competition-regeneration-breakthrough/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/clinoptilolite-ammonium-ion-exchange-potassium-competition-regeneration-breakthrough/"
-   ],
+   "errors": [],
    "fingerprint": "8ff1dee5ab0c4bc9",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clinoptilolite ammonium ion exchange: potassium competition, breakthrough and regeneration cost"
   },
   "clione-sea-angel-pteropod-predation-arctic": {
@@ -110446,15 +110422,12 @@
   },
   "eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose/"
-   ],
+   "errors": [],
    "fingerprint": "03fb9ac406eb324e",
    "published_at": "2026-12-26T16:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eugenol from clove oil easing toothache while irritating skin at high dose"
   },
   "euglena-gracilis-eyespot-paramylon-mixotrophy": {
@@ -113461,15 +113434,12 @@
   },
   "falconer-teaches-english-hood-and-jess-words-during-a-dawn-training-flight-over-heathland": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/falconer-teaches-english-hood-and-jess-words-during-a-dawn-training-flight-over-heathland/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/falconer-teaches-english-hood-and-jess-words-during-a-dawn-training-flight-over-heathland/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/falconer-teaches-english-hood-and-jess-words-during-a-dawn-training-flight-over-heathland/"
-   ],
+   "errors": [],
    "fingerprint": "961e026b3bb96e04",
    "published_at": "2026-12-26T16:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Falconer teaches English hood and jess words during a dawn training flight over heathland"
   },
   "falconers-flying-hawks-over-stubble-fields-at-dusk": {
@@ -122456,15 +122426,12 @@
   },
   "forgiving-yourself-for-laughing-during-a-funeral-eulogy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/forgiving-yourself-for-laughing-during-a-funeral-eulogy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/forgiving-yourself-for-laughing-during-a-funeral-eulogy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/forgiving-yourself-for-laughing-during-a-funeral-eulogy/"
-   ],
+   "errors": [],
    "fingerprint": "2675d3c9892a655b",
    "published_at": "2026-12-26T16:08:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Forgiving yourself for laughing during a funeral eulogy"
   },
   "forgotten-novels-metadata-world-of-fiction": {
@@ -143850,15 +143817,12 @@
   },
   "heterorhabditis-bacteriophora-photorhabdus-luminescens-symbiosis-insect-killing": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/heterorhabditis-bacteriophora-photorhabdus-luminescens-symbiosis-insect-killing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/heterorhabditis-bacteriophora-photorhabdus-luminescens-symbiosis-insect-killing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/heterorhabditis-bacteriophora-photorhabdus-luminescens-symbiosis-insect-killing/"
-   ],
+   "errors": [],
    "fingerprint": "7ddd7a602589ad76",
    "published_at": "2026-12-26T16:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A weapon carried alive: Heterorhabditis bacteriophora, Photorhabdus luminescens and timed insect killing"
   },
   "heterotopia-other-spaces-foucault-literary-setting": {
@@ -159073,15 +159037,12 @@
   },
   "josephus-survivor-position-recurrence-census-step-sizes": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/josephus-survivor-position-recurrence-census-step-sizes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/josephus-survivor-position-recurrence-census-step-sizes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/josephus-survivor-position-recurrence-census-step-sizes/"
-   ],
+   "errors": [],
    "fingerprint": "074f2546f09e5c81",
    "published_at": "2026-12-26T16:03:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Where to stand in the circle: exact Josephus survivor census across six counting steps"
   },
   "journal-commit-spacing-for-dashcam-storage-on-urban-buses": {
@@ -189847,15 +189808,12 @@
   },
   "morley-miracle-angle-trisectors-of-any-triangle-forming-an-equilateral-triangle": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/morley-miracle-angle-trisectors-of-any-triangle-forming-an-equilateral-triangle/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/morley-miracle-angle-trisectors-of-any-triangle-forming-an-equilateral-triangle/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/morley-miracle-angle-trisectors-of-any-triangle-forming-an-equilateral-triangle/"
-   ],
+   "errors": [],
    "fingerprint": "9d26301bc611808c",
    "published_at": "2026-12-26T16:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Morley miracle angle trisectors of any triangle forming an equilateral triangle"
   },
   "morning-daylight-circadian-sleep-timing-review": {
@@ -197909,15 +197867,12 @@
   },
   "ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper/"
-   ],
+   "errors": [],
    "fingerprint": "95d917f66701b906",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ninhydrin revealing latent fingerprints through purple amino acid reactions on paper"
   },
   "niobium-triselenide-collective-mode-threshold-memory-after-voltage-pulse-trains": {
@@ -201947,15 +201902,12 @@
   },
   "okapis-hiding-striped-legs-in-congo-rainforest-shade": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/okapis-hiding-striped-legs-in-congo-rainforest-shade/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/okapis-hiding-striped-legs-in-congo-rainforest-shade/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/okapis-hiding-striped-legs-in-congo-rainforest-shade/"
-   ],
+   "errors": [],
    "fingerprint": "270cdbc99a7b5c97",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Okapis hiding striped legs in Congo rainforest shade"
   },
   "okavango-channel-avulsion-and-reed-island-growth-near-mohembo": {
@@ -210788,15 +210740,12 @@
   },
   "paulinella-chromatophora-primary-endosymbiosis-chromatophore-genome-reduction": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/paulinella-chromatophora-primary-endosymbiosis-chromatophore-genome-reduction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/paulinella-chromatophora-primary-endosymbiosis-chromatophore-genome-reduction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/paulinella-chromatophora-primary-endosymbiosis-chromatophore-genome-reduction/"
-   ],
+   "errors": [],
    "fingerprint": "087adc115c11a71e",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A second capture of sunlight: Paulinella chromatophora, chromatophore genome reduction and primary endosymbiosis"
   },
   "paulista-railway-eucalyptus-sleeper-forestry-brazil-1904-1940": {
@@ -221178,15 +221127,12 @@
   },
   "polling-stations-accessibility-queues-ballot-secrecy-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/polling-stations-accessibility-queues-ballot-secrecy-trust/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/polling-stations-accessibility-queues-ballot-secrecy-trust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/polling-stations-accessibility-queues-ballot-secrecy-trust/"
-   ],
+   "errors": [],
    "fingerprint": "71bd14b312840eca",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The door where democracy happens: polling stations, accessibility, queues, ballot secrecy and trust"
   },
   "pollutant-concentration-chart-public-hearing-green-index-safe-air-verdict-refusal": {
@@ -247653,15 +247599,12 @@
   },
   "saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny/"
-   ],
+   "errors": [],
    "fingerprint": "ede86e152567e62b",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saccharin sweetening drinks without calories through decades of safety scrutiny"
   },
   "saccharomyces-cerevisiae-budding-yeast-crabtree-fermentation": {
@@ -261827,15 +261770,12 @@
   },
   "silence-consent-complicity-speaking-up-moral-responsibility-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/silence-consent-complicity-speaking-up-moral-responsibility-philosophy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/silence-consent-complicity-speaking-up-moral-responsibility-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/silence-consent-complicity-speaking-up-moral-responsibility-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "649624d8b37c7435",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When silence speaks: consent, complicity and the duty to speak up"
   },
   "silence-in-music-cage-listening-ambient-sound": {
@@ -265383,15 +265323,12 @@
   },
   "snow-leopards-patrolling-high-asian-mountain-pastures": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/snow-leopards-patrolling-high-asian-mountain-pastures/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/snow-leopards-patrolling-high-asian-mountain-pastures/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/snow-leopards-patrolling-high-asian-mountain-pastures/"
-   ],
+   "errors": [],
    "fingerprint": "cfeb93b6329acc28",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Snow leopards patrolling high Asian mountain pastures"
   },
   "snow-melting-pavements-weak-sun": {
@@ -275149,15 +275086,12 @@
   },
   "streaming-bundle-cooperative-game-shapley-core-defection-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/streaming-bundle-cooperative-game-shapley-core-defection-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/streaming-bundle-cooperative-game-shapley-core-defection-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/streaming-bundle-cooperative-game-shapley-core-defection-audit/"
-   ],
+   "errors": [],
    "fingerprint": "c03c0fbc4c4adb3c",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Splitting the Streaming Bundle: A Cooperative Game Audit of Shapley Shares, the Core, and Defection"
   },
   "streaming-playlists-repeat-one-chorus-until-children-sing-it-at-bus-stops": {
@@ -292967,15 +292901,12 @@
   },
   "transmon-qubit-josephson-charging-energy-anharmonicity-flux-tuning": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-josephson-charging-energy-anharmonicity-flux-tuning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-josephson-charging-energy-anharmonicity-flux-tuning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/transmon-qubit-josephson-charging-energy-anharmonicity-flux-tuning/"
-   ],
+   "errors": [],
    "fingerprint": "728a9bc3499d19f0",
    "published_at": "2026-12-26T16:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A qubit balanced on two energies: Josephson and charging energy, anharmonicity and flux tuning in the transmon"
   },
   "transmon-qubit-parity-switching-from-quasiparticle-tunnelling-in-aluminium-junctions": {
@@ -301997,15 +301928,12 @@
   },
   "video-call-background-blur-erases-sign-language-hand-movements": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/video-call-background-blur-erases-sign-language-hand-movements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/video-call-background-blur-erases-sign-language-hand-movements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/video-call-background-blur-erases-sign-language-hand-movements/"
-   ],
+   "errors": [],
    "fingerprint": "f1a644e197e1268d",
    "published_at": "2026-12-26T16:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Video call background blur erases sign language hand movements"
   },
   "video-calls-grandparents-intimacy-distance": {
@@ -304076,15 +304004,12 @@
   },
   "volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:21:28Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/volunteer-rain-gauges-on-school-roofs-mapping-street-flooding-in-a-coastal-city/"
-   ],
+   "errors": [],
    "fingerprint": "ecc2ab6380caf3c4",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volunteer rain gauges on school roofs mapping street flooding in a coastal city"
   },
   "volunteer-reading-mentors-english-paired-reading-praise-safeguarding": {

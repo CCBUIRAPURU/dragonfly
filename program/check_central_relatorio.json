@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 09:53:13 -03",
+  "gerado_em": "2026-12-28 10:05:35 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24489,
+    "catalogo_total": 24491,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23117
+    "restantes": 23094
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23117",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23094",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing",
-      "title": "Bajau free divers carrying enlarged spleens for breath hold fishing",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing/",
+      "slug": "sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography",
+      "title": "Sold Out but Dark: Occupancy Nights and Empty Towers in a Housing Audit",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/sold-out-but-dark-occupancy-nights-empty-towers-housing-audit-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water",
-      "title": "Greenland sharks reaching maturity after more than a century in Arctic water",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water/",
+      "slug": "incarceration-statistics-young-black-schooling-denominator-audit",
+      "title": "Counting the Majority Inside: Incarceration, Youth, Race and Schooling Denominators",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/incarceration-statistics-young-black-schooling-denominator-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,145 @@
       "erros": []
     },
     {
-      "slug": "faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields",
-      "title": "Faraday cage keeper game shielding sensitive instruments from stray electric fields",
+      "slug": "venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit",
+      "title": "How Long Does Venus Stay After Sunset? Setting Lag, Ecliptic Angle, and the Twilight Visibility Window",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/venus-evening-setting-lag-ecliptic-angle-twilight-visibility-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit",
+      "title": "Measure in Centimetres: Reading a Foreign Shoe Size Chart in English Before Checkout",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/foreign-size-chart-shoe-centimetres-english-checkout-measurement-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "flint-knapper-strikes-flakes-from-a-prepared-stone-core",
+      "title": "Flint knapper strikes flakes from a prepared stone core",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/flint-knapper-strikes-flakes-from-a-prepared-stone-core/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "globe-maker-pastes-printed-gores-onto-a-hollow-sphere",
+      "title": "Globe maker pastes printed gores onto a hollow sphere",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/globe-maker-pastes-printed-gores-onto-a-hollow-sphere/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "delivery-motorcycle-repair-early-settlement-present-value-mathematics",
+      "title": "Paying Early Without Overpaying: Present Value and the Delivery Motorcycle Repair Loan",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/delivery-motorcycle-repair-early-settlement-present-value-mathematics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field",
+      "title": "Archery coach calls English scoring terms across a windy tournament field",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/archery-coach-calls-english-scoring-terms-across-a-windy-tournament-field/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers",
+      "title": "Search autocomplete suggestions steer unfinished questions toward popular answers",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/search-autocomplete-suggestions-steer-unfinished-questions-toward-popular-answers/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "duplicate-photograph-detectors-free-storage-without-deleting-family-memories",
+      "title": "Duplicate photograph detectors free storage without deleting family memories",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-photograph-detectors-free-storage-without-deleting-family-memories/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "calendar-reminder-snoozing-postpones-meetings-until-people-forget-them",
+      "title": "Calendar reminder snoozing postpones meetings until people forget them",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/calendar-reminder-snoozing-postpones-meetings-until-people-forget-them/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages",
+      "title": "Canal lock game saving reservoir water with side ponds between narrowboat passages",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/canal-lock-game-saving-reservoir-water-with-side-ponds-between-narrowboat-passages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs",
-      "title": "Whiptail lizard lineages reproducing without males through cloned eggs",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs/",
+      "slug": "organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides",
+      "title": "Organ tuner names English pipe ranks while apprentices hold tuning slides",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/organ-tuner-names-english-pipe-ranks-while-apprentices-hold-tuning-slides/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit",
-      "title": "Lanmodulin and the Earbud Magnet: Auditing Biological Neodymium Recovery",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/",
+      "slug": "dental-receptionist-explains-english-appointment-reminders-to-nervous-patients",
+      "title": "Dental receptionist explains English appointment reminders to nervous patients",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/dental-receptionist-explains-english-appointment-reminders-to-nervous-patients/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage",
-      "title": "Ancient date palm seed germinating after two millennia in Masada storage",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage/",
+      "slug": "weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin",
+      "title": "Weather observer dictates English cloud descriptions for a school radio bulletin",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/weather-observer-dictates-english-cloud-descriptions-for-a-school-radio-bulletin/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit",
-      "title": "Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/",
+      "slug": "tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud",
+      "title": "Tailor measures wedding suits while explaining English fabric terms aloud",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/tailor-measures-wedding-suits-while-explaining-english-fabric-terms-aloud/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,70 +263,10 @@
       "erros": []
     },
     {
-      "slug": "cloned-dog-not-same-dog-children-grief-identity-philosophy",
-      "title": "The Cloned Puppy Is Not the Same Dog: Children, Grief and Honest Naming",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-birth-announcement-card-names-newborn-weight-visiting-hours",
-      "title": "Portuguese birth announcement card names newborn weight and visiting hours",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-birth-announcement-card-names-newborn-weight-visiting-hours/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "portuguese-reading-log-records-nightly-pages-parent-signature",
-      "title": "Portuguese reading log records nightly pages and parent signature",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-reading-log-records-nightly-pages-parent-signature/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese",
-      "title": "Cozy, but How Wide? A Tape-Measure Audit of a Portuguese House Listing",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams",
-      "title": "Resident drawn bus maps recording informal stops missing from official network diagrams",
+      "slug": "glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat",
+      "title": "Glacier forefield plants colonising bare moraine after ice retreat",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/glacier-forefield-plants-colonising-bare-moraine-after-ice-retreat/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,25 +278,10 @@
       "erros": []
     },
     {
-      "slug": "voting-for-a-candidate-whose-policies-one-expects-to-fail",
-      "title": "Voting for a candidate whose policies one expects to fail",
-      "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/voting-for-a-candidate-whose-policies-one-expects-to-fail/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "allotment-gardeners-defending-shared-plots-against-a-new-ring-road",
-      "title": "Allotment gardeners defending shared plots against a new ring road",
+      "slug": "night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland",
+      "title": "Night train corridors linking shrinking industrial towns across a borderland",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/allotment-gardeners-defending-shared-plots-against-a-new-ring-road/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/night-train-corridors-linking-shrinking-industrial-towns-across-a-borderland/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,160 +293,100 @@
       "erros": []
     },
     {
-      "slug": "white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit",
-      "title": "How Fast Does a White Classroom Roof Stop Being White? Soiling, Albedo Decay, and the Repaint Interval",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shop-window-rotation-cost-per-wear-garment-life-audit",
-      "title": "The Window Moved, the Shirt Did Not: Weekly Display Rotation and Cost per Wear",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-rotation-cost-per-wear-garment-life-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices",
-      "title": "Shea butter cooperatives bargaining with cosmetic buyers over harvest prices",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography",
-      "title": "One Low Breach Drains the Hillside: Contour Bund Continuity, Storm Runoff and Soil Loss",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine",
-      "title": "Pilgrim hostels stringing overnight stops along a long walking route to a shrine",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums",
-      "title": "Football supporters collect spare tickets for unemployed fans outside stadiums",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves",
-      "title": "Tenants organise checking rotas for elderly neighbours during heatwaves",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese",
-      "title": "Each or for the Pair? Agreement, Unit Price and Checkout Dispute in a Portuguese T-Shirt Poster",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "string-art-curves-emerging-from-straight-chords-pinned-around-a-circle",
-      "title": "String art curves emerging from straight chords pinned around a circle",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/string-art-curves-emerging-from-straight-chords-pinned-around-a-circle/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map",
-      "title": "Seven bridges of Konigsberg traced as a graph on a museum map",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry",
-      "title": "Brown Rings on a Stainless Sink: Auditing a Wet Pan, a Bleach Soak and the Difference Between Deposit and Pitting",
+      "slug": "chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica",
+      "title": "Chlorine radicals from CFC gases destroy ozone molecules above Antarctica",
       "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry/",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/chlorine-radicals-from-cfc-gases-destroy-ozone-molecules-above-antarctica/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids",
+      "title": "Glyphosate blocks the shikimate pathway that plants need for amino acids",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/glyphosate-blocks-the-shikimate-pathway-that-plants-need-for-amino-acids/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity",
+      "title": "Graphene flakes peeled from graphite with sticky tape conduct electricity",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/graphene-flakes-peeled-from-graphite-with-sticky-tape-conduct-electricity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thalidomide-mirror-image-molecules-interconvert-inside-the-human-body",
+      "title": "Thalidomide mirror image molecules interconvert inside the human body",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/thalidomide-mirror-image-molecules-interconvert-inside-the-human-body/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores",
+      "title": "Apollo guidance computer memory was woven by hand into rope cores",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/apollo-guidance-computer-memory-was-woven-by-hand-into-rope-cores/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle",
+      "title": "Counting handshakes and diagonals through combinations in a classroom circle",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/counting-handshakes-and-diagonals-through-combinations-in-a-classroom-circle/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay",
+      "title": "Oyster reef restoration rebuilding shorelines in a subsiding delta bay",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oyster-reef-restoration-rebuilding-shorelines-in-a-subsiding-delta-bay/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

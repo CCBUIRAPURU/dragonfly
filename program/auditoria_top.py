@@ -901,8 +901,8 @@ def indice():
 
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P14-amostra
 def amostra():
-    lat = indice().get("latest") or []
-    return lat[0] if lat and isinstance(lat[0], dict) else {}
+    lat = [x for x in (raw("dragonfly", "articles-index/0001.json") or []) if isinstance(x, dict) and (age_min(x.get("indexed_at") or x.get("published_at")) or 0) >= 10]
+    return lat[0] if lat else {}
 
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P15-slug-repo
 def slug_repo():
@@ -1314,7 +1314,7 @@ def _norm(txt):
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P44-aud19
 def aud19(estado):
     # TOP 19 arquivos do paper (Paulo, 2026-12-27 08:59): pasta completa e integra.
-    lat = [x for x in (indice().get("latest") or []) if isinstance(x, dict)][:10]
+    lat = [x for x in (raw("dragonfly", "articles-index/0001.json") or []) if isinstance(x, dict) and (age_min(x.get("indexed_at") or x.get("published_at")) or 0) >= 10][:10]
     mapa = mapa_codigos()
     slugs = [x.get("slug") for x in lat]; codigos = [str(x.get("code") or "") for x in lat]
     pastas = []
@@ -1465,7 +1465,7 @@ def nucleos_pagina(html, slug, codigo, repo):
 
 # INDICE-MARCA dragonfly/program/auditoria_top.py#P50-aud21
 def aud21(estado):
-    lat = [x for x in (indice().get("latest") or []) if isinstance(x, dict)][:5]
+    lat = [x for x in (raw("dragonfly", "articles-index/0001.json") or []) if isinstance(x, dict) and (age_min(x.get("indexed_at") or x.get("published_at")) or 0) >= 10][:5]
     falhas, lidas = [], 0
     for a in lat:
         m = dict(DISC).get(a.get("discipline")); slug = a.get("slug")

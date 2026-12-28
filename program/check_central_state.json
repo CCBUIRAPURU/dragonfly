@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24327,
+  "catalog_total": 24334,
   "checked_total": 23983,
-  "failed": 22334,
-  "passed": 1649,
-  "remaining_never_checked": 344,
-  "updated_at": "2026-12-28T01:00:26Z"
+  "failed": 22309,
+  "passed": 1674,
+  "remaining_never_checked": 351,
+  "updated_at": "2026-12-28T01:03:16Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -714,15 +714,12 @@
   },
   "a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon/"
-   ],
+   "errors": [],
    "fingerprint": "dddb3df330c4d494",
    "published_at": "2026-12-26T03:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A city counts trees planted but not shade where bus passengers wait at noon"
   },
   "a-city-going-blind-ward-by-ward-behind-quarantine-walls": {
@@ -815,15 +812,12 @@
   },
   "a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year/"
-   ],
+   "errors": [],
    "fingerprint": "2aa05c07628a6561",
    "published_at": "2026-12-26T03:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A contractor refuses a bribe and loses the largest tender of the year"
   },
   "a-cook-tasting-soup-intended-for-guests-observing-a-fast": {
@@ -1759,15 +1753,12 @@
   },
   "a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names/"
-   ],
+   "errors": [],
    "fingerprint": "c9dd285a23db4422",
    "published_at": "2026-12-26T03:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A journalist investigating a militia receives death threats and keeps publishing names"
   },
   "a-judge-pronouncing-a-sentence-she-believes-the-law-got-wrong": {
@@ -2310,15 +2301,12 @@
   },
   "a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish/"
-   ],
+   "errors": [],
    "fingerprint": "4c6b90b4514bb777",
    "published_at": "2026-12-26T03:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A mural painter hides verses from three poets inside the scales of a river fish"
   },
   "a-mural-repaints-a-famous-shipwreck-with-delivery-riders-crossing-a-flooded-avenue": {
@@ -3124,15 +3112,12 @@
   },
   "a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest/"
-   ],
+   "errors": [],
    "fingerprint": "12d97fbc2a0cf47f",
    "published_at": "2026-12-26T03:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A school garden trial separates watering shade and luck in the tomato harvest"
   },
   "a-school-janitor-returning-a-diary-found-behind-a-radiator": {
@@ -3759,15 +3744,12 @@
   },
   "a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation/"
-   ],
+   "errors": [],
    "fingerprint": "f62380f6f37e26d5",
    "published_at": "2026-12-26T03:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A telenovela villain quotes a romantic novel hero before burning the wedding invitation"
   },
   "a-tenant-deposit-receipt-and-the-deductions-a-landlord-must-itemise": {
@@ -4157,15 +4139,12 @@
   },
   "a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain/"
-   ],
+   "errors": [],
    "fingerprint": "858c12654dbed8f7",
    "published_at": "2026-12-26T03:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A weather forecast written as a haiku sequence misleads nobody about the coming rain"
   },
   "a-weather-presenter-shows-rainfall-totals-without-naming-the-period-they-cover": {
@@ -20139,15 +20118,12 @@
   },
   "aquarium-feeding-program-portions-fish-count": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/aquarium-feeding-program-portions-fish-count/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/aquarium-feeding-program-portions-fish-count/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/aquarium-feeding-program-portions-fish-count/"
-   ],
+   "errors": [],
    "fingerprint": "eb2cb14930f93b39",
    "published_at": "2026-12-26T06:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An aquarium feeding program that scales portions by fish count"
   },
   "aquarium-glass-pressure-water-depth-panel-thickness": {
@@ -38374,15 +38350,12 @@
   },
   "blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing/"
-   ],
+   "errors": [],
    "fingerprint": "477511040b2f5254",
    "published_at": "2026-12-26T03:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Blacksmiths repair iron ploughshares beside a village forge before spring sowing"
   },
   "blacksmiths-shoeing-mule-trains-that-carried-coffee-down-mountain-trails": {
@@ -100049,15 +100022,12 @@
   },
   "elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game/"
-   ],
+   "errors": [],
    "fingerprint": "fcd96330cb4e1a62",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elephant corridor tokens guide herds between dry season waterholes game"
   },
   "elephant-infrasound-communication-through-ground-borne-vibrations": {
@@ -115718,15 +115688,12 @@
   },
   "fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game/"
-   ],
+   "errors": [],
    "fingerprint": "6b83cca99bf5f084",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fire lookout tokens spot smoke before the wind shifts game"
   },
   "fire-on-high-emoni-kitchen-future": {
@@ -116217,15 +116184,12 @@
   },
   "fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews/"
-   ],
+   "errors": [],
    "fingerprint": "87d6d7d1e81cd507",
    "published_at": "2026-12-26T03:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fisherfolk mend seine nets along a harbour wall claimed by rival boat crews"
   },
   "fisheries-closed-seasons-and-octopus-refuges-in-madagascar": {
@@ -136022,15 +135986,12 @@
   },
   "hairdressing-apprentices-sweeping-tips-hierarchy-salon": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/hairdressing-apprentices-sweeping-tips-hierarchy-salon/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/hairdressing-apprentices-sweeping-tips-hierarchy-salon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/hairdressing-apprentices-sweeping-tips-hierarchy-salon/"
-   ],
+   "errors": [],
    "fingerprint": "a8176973a69aec52",
    "published_at": "2026-12-26T06:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hairdressing apprentices sweeping floors and learning salon hierarchy"
   },
   "hairy-frog-bone-claws-hair-like-filaments-and-rocky-stream-guarding": {
@@ -148179,15 +148140,12 @@
   },
   "imported-cereal-box-english-label-allergen-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/imported-cereal-box-english-label-allergen-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/imported-cereal-box-english-label-allergen-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/imported-cereal-box-english-label-allergen-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1ccfcc98dbdc526e",
    "published_at": "2026-12-26T05:40:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Imported Cereal Box with English Instructions and Seals: Auditing Breakfast Claims Before Software Calls It Safe"
   },
   "imported-cereal-packaging-english-labels-seals-claims-review": {
@@ -149198,15 +149156,12 @@
   },
   "indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall/"
-   ],
+   "errors": [],
    "fingerprint": "dc88c73229d901d5",
    "published_at": "2026-12-26T03:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indigenous weavers dye wool skeins with cochineal beside a highland market stall"
   },
   "indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth": {
@@ -186128,15 +186083,12 @@
   },
   "mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients/"
-   ],
+   "errors": [],
    "fingerprint": "58cd4e39a43ec6e3",
    "published_at": "2026-12-26T03:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mountain guides mark avalanche slopes on laminated cards for winter clients"
   },
   "mountain-hut-english-bunk-booking-meals-weather-checks": {
@@ -205398,15 +205350,12 @@
   },
   "pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe/"
-   ],
+   "errors": [],
    "fingerprint": "04030d02b0de1e7c",
    "published_at": "2026-12-26T03:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pastoralist families pitch felt tents beside winter wells on a frozen steppe"
   },
   "patagonian-mara-bounding-escape-pair-bonds-and-communal-creches": {
@@ -212187,15 +212136,12 @@
   },
   "pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys/"
-   ],
+   "errors": [],
    "fingerprint": "a89a6e4cfb275469",
    "published_at": "2026-12-26T03:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pilgrims leave painted votive tablets at a roadside shrine after safe journeys"
   },
   "pilgrims-three-hundred-kilometres-aparecida-inns-game": {
@@ -236685,15 +236631,12 @@
   },
   "rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse/"
-   ],
+   "errors": [],
    "fingerprint": "ce868fdbc0c5f0fd",
    "published_at": "2026-12-26T03:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rice millers sort broken grains on bamboo sieves beside a canal warehouse"
   },
   "richard-fitzralph-on-dominion-grace-and-the-mendicant-controversy": {
@@ -245729,15 +245672,12 @@
   },
   "school-canteen-preorder-program-allergy-flags": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/school-canteen-preorder-program-allergy-flags/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/school-canteen-preorder-program-allergy-flags/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/school-canteen-preorder-program-allergy-flags/"
-   ],
+   "errors": [],
    "fingerprint": "e06e2dff145ca7c1",
    "published_at": "2026-12-26T06:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A school canteen preorder program that flags allergy risks early"
   },
   "school-canteen-soup-ladle-volumes-and-fair-portions-for-late-classes": {
@@ -249289,15 +249229,12 @@
   },
   "seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise/"
-   ],
+   "errors": [],
    "fingerprint": "e68dea5db1a5797f",
    "published_at": "2026-12-26T03:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seasonal orchard workers queue for buses outside a rural hiring hall at sunrise"
   },
   "seasonal-reservoir-levels-exposed-shorelines-and-drowned-settlement-memory": {
@@ -270515,15 +270452,12 @@
   },
   "students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper/"
-   ],
+   "errors": [],
    "fingerprint": "4f030721e8f309a6",
    "published_at": "2026-12-26T03:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Students bind a chapbook of poems printed on recycled examination paper"
   },
   "students-board-game-adventure-novel-map-token-card-rule": {
@@ -282609,15 +282543,12 @@
   },
   "tide-mill-tokens-grind-grain-as-the-estuary-empties-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tide-mill-tokens-grind-grain-as-the-estuary-empties-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tide-mill-tokens-grind-grain-as-the-estuary-empties-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tide-mill-tokens-grind-grain-as-the-estuary-empties-game/"
-   ],
+   "errors": [],
    "fingerprint": "23b6ad8a349df0b5",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tide mill tokens grind grain as the estuary empties game"
   },
   "tide-millers-open-sluice-gates-estuary-ebb": {
@@ -282847,15 +282778,12 @@
   },
   "tilapia-released-lagoon-native-fish-invasion-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tilapia-released-lagoon-native-fish-invasion-claim-audit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tilapia-released-lagoon-native-fish-invasion-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tilapia-released-lagoon-native-fish-invasion-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3cc37a5b092c8add",
    "published_at": "2026-12-26T03:25:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tilapia Released into a Lagoon and Eating Native Fish: Auditing Invasion Labels Before Software Calls It Invaded"
   },
   "tile-laying-adjacency-scoring-edges-regions-and-completion-bonuses": {
@@ -296605,15 +296533,12 @@
   },
   "volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T01:03:16Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game/"
-   ],
+   "errors": [],
    "fingerprint": "ec9b57b7ca807614",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volcano observatory tokens evacuate villages before ash clouds arrive game"
   },
   "volga-river-flow-regulation-sturgeon-decline-caspian-inflow": {

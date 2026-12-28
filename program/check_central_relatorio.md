@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 10:11:51 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 10:23:51 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 10:11:51 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23049
+- restantes: 23024
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23049
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23024
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS hydnora-africana-holoparasite-brood-site-mimicry-beetle-imprisonment-euphorbia
-- titulo: A flower that smells of carrion and jails its pollinators: Hydnora africana, holoparasitism and brood-site mimicry in the Karoo
+### PASS typewritten-archive-chronology-makes-vampire-visible-dracula-stoker
+- titulo: The typewritten archive: how chronology makes the vampire visible in Dracula
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/typewritten-archive-chronology-makes-vampire-visible-dracula-stoker/
+- erro: nenhum
+
+### PASS cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment
+- titulo: Living wires in mud: centimetre-scale electron conduction by cable bacteria
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hydnora-africana-holoparasite-brood-site-mimicry-beetle-imprisonment-euphorbia/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/cable-bacteria-electrothrix-electronema-nickel-fibre-electron-conduction-sediment/
 - erro: nenhum
 
-### PASS octopus-bimaculoides-ada-rna-editing-cold-recoding-kinesin-synaptotagmin
-- titulo: Rewriting proteins without rewriting DNA: temperature-dependent A-to-I RNA editing in the octopus nervous system
+### PASS hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency
+- titulo: Hiding red blood in a mirrored liver: reversible transparency in Hyalinobatrachium fleischmanni
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/octopus-bimaculoides-ada-rna-editing-cold-recoding-kinesin-synaptotagmin/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/hyalinobatrachium-fleischmanni-glassfrog-liver-red-cell-sequestration-transparency/
 - erro: nenhum
 
-### PASS ruins-impermanence-aesthetic-value-preservation-curated-decay-philosophy
-- titulo: Beautiful because broken? Ruins, impermanence and the ethics of preservation
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ruins-impermanence-aesthetic-value-preservation-curated-decay-philosophy/
-- erro: nenhum
-
-### PASS rosetta-stone-champollion-young-cartouche-coptic-1822
-- titulo: Reading the writing of the gods: the Rosetta Stone, cartouches, Coptic and decipherment, 1799-1822
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rosetta-stone-champollion-young-cartouche-coptic-1822/
-- erro: nenhum
-
-### PASS tay-bridge-disaster-high-girders-cast-iron-wind-1879
-- titulo: Thirteen spans in the storm: the Tay Bridge disaster, cast iron columns and wind loading, 1879
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/tay-bridge-disaster-high-girders-cast-iron-wind-1879/
-- erro: nenhum
-
-### PASS civil-disobedience-law-conscience-democratic-contestation-philosophy
-- titulo: Civil disobedience and democratic repair: conscience, communication and the limits of legality
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/civil-disobedience-law-conscience-democratic-contestation-philosophy/
-- erro: nenhum
-
-### PASS berlin-airlift-templehof-coal-corridors-blockade-1948-1949
-- titulo: Coal by air through the corridors: the Berlin Airlift, Tempelhof and the blockade, 1948-1949
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/berlin-airlift-templehof-coal-corridors-blockade-1948-1949/
-- erro: nenhum
-
-### PASS halifax-explosion-mont-blanc-imo-collision-narrows-1917
-- titulo: Twenty minutes beside a floating magazine: the Halifax Explosion, Mont-Blanc, Imo and the Narrows in 1917
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/halifax-explosion-mont-blanc-imo-collision-narrows-1917/
-- erro: nenhum
-
-### PASS kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940
-- titulo: Children alone across the sea: the Kindertransport, unaccompanied refugee rescue and Britain, 1938-1940
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/kindertransport-unaccompanied-children-refugee-rescue-britain-1938-1940/
-- erro: nenhum
-
-### PASS benign-envy-admiration-leveling-up-achievement-philosophy
-- titulo: The sting of comparison: benign envy, admiration and levelling up
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/benign-envy-admiration-leveling-up-achievement-philosophy/
-- erro: nenhum
-
-### PASS moral-saints-supererogation-demandingness-ordinary-life-philosophy
-- titulo: How much can morality demand? Moral saints, supererogation and ordinary life
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/moral-saints-supererogation-demandingness-ordinary-life-philosophy/
-- erro: nenhum
-
-### PASS queue-fairness-waiting-time-priority-line-jumping-philosophy
-- titulo: Wait your turn: queue fairness, waiting time and the ethics of priority
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/queue-fairness-waiting-time-priority-line-jumping-philosophy/
-- erro: nenhum
-
-### PASS artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design
-- titulo: Budgeting darkness: artificial light, moth pollination and the designed night
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/artificial-light-night-moth-pollination-shielding-spectrum-curfew-dark-corridor-game-design/
-- erro: nenhum
-
-### PASS garden-path-reduced-relative-verb-bias-prosody-english-reanalysis
-- titulo: The horse that was raced: verb bias, prosodic boundaries and lingering misinterpretation in English garden-path sentences
+### PASS caption-fading-schedule-video-listening-english-word-segmentation
+- titulo: Turning the subtitles down slowly: caption fading schedules, video listening and English word segmentation
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/garden-path-reduced-relative-verb-bias-prosody-english-reanalysis/
+- url: https://andradepsa.github.io/dragonfly-english/articles/caption-fading-schedule-video-listening-english-word-segmentation/
 - erro: nenhum
 
-### PASS mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech
-- titulo: Hearing da from ba and ga: McGurk fusion, visual capture and channel reliability in English audiovisual speech
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/mcgurk-fusion-visual-capture-noise-blur-english-audiovisual-speech/
+### PASS cell-broadcast-emergency-alerts-warning-message-comprehension-action
+- titulo: The siren in the pocket: cell broadcast alerts, warning words and public action
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/cell-broadcast-emergency-alerts-warning-message-comprehension-action/
 - erro: nenhum
 
-### PASS phonemic-restoration-cough-masker-lexical-predictability-english-listening
-- titulo: The cough that completes the word: phonemic restoration, masker plausibility and lexical predictability in English listening
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/phonemic-restoration-cough-masker-lexical-predictability-english-listening/
+### PASS lost-property-offices-transit-recovery-identification-retention
+- titulo: The umbrella in the depot: lost property, identification and reunion on public transport
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/lost-property-offices-transit-recovery-identification-retention/
 - erro: nenhum
 
-### PASS triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants
-- titulo: No triangles, seven colours: exact invariants and verification cost of Mycielski iterates
+### PASS young-street-trees-watering-survival-inventory-stewardship
+- titulo: A tree planted is not a tree grown: watering, inventory and survival of young street trees
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/young-street-trees-watering-survival-inventory-stewardship/
+- erro: nenhum
+
+### PASS b-tree-fanout-height-page-size-update-cost-scale
+- titulo: Fanout matched to the transfer unit: B-tree height, page size and update cost across scale
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/b-tree-fanout-height-page-size-update-cost-scale/
+- erro: nenhum
+
+### PASS schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration
+- titulo: Material, address and timing: Schmidtea mediterranea neoblast pluripotency and muscle positional information in regeneration
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/schmidtea-mediterranea-neoblast-pluripotency-muscle-positional-information-regeneration/
+- erro: nenhum
+
+### PASS wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement
+- titulo: A selfish drive against dengue: Wolbachia cytoplasmic incompatibility, cifA cifB and Aedes aegypti replacement
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/wolbachia-cytoplasmic-incompatibility-cifa-cifb-aedes-aegypti-replacement/
+- erro: nenhum
+
+### PASS attention-as-moral-perception-weil-murdoch-distraction-philosophy
+- titulo: Attention as generosity and capture: Weil, Murdoch and the ethics of seeing
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/attention-as-moral-perception-weil-murdoch-distraction-philosophy/
+- erro: nenhum
+
+### PASS nostalgia-collective-memory-historical-truth-home-philosophy
+- titulo: The grammar of home: nostalgia, collective memory and historical truth
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/nostalgia-collective-memory-historical-truth-home-philosophy/
+- erro: nenhum
+
+### PASS ulysses-contracts-future-self-autonomy-binding-philosophy
+- titulo: The rope that knows when to let go: Ulysses contracts, future selves and autonomy across time
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ulysses-contracts-future-self-autonomy-binding-philosophy/
+- erro: nenhum
+
+### PASS offensive-humor-jokes-moral-responsibility-teller-listener-philosophy
+- titulo: Just a joke? Offensive humor, moral responsibility and the ethics of laughing
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/offensive-humor-jokes-moral-responsibility-teller-listener-philosophy/
+- erro: nenhum
+
+### PASS kv-cache-block-size-internal-fragmentation-prefix-sharing
+- titulo: Block size is a capacity decision: KV-cache internal fragmentation, prefix sharing and block-table cost in large language model serving
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kv-cache-block-size-internal-fragmentation-prefix-sharing/
+- erro: nenhum
+
+### PASS records-random-permutations-left-to-right-maxima-stirling-distribution
+- titulo: Records arrive logarithmically: exact distribution of left-to-right maxima in random permutations
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/triangle-free-graphs-many-colours-mycielski-iterates-exact-invariants/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/records-random-permutations-left-to-right-maxima-stirling-distribution/
 - erro: nenhum
 
-### PASS asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing
-- titulo: Seeing below, hearing behind: eyes, net and auditory ambush in Asianopis subrufa
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/asianopis-subrufa-net-casting-spider-posterior-median-eyes-hearing/
+### PASS town-criers-bellmen-oyez-public-information-england-1540-1914
+- titulo: Oyez in the market place: town criers, bellmen and public information in England, 1540-1914
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/town-criers-bellmen-oyez-public-information-england-1540-1914/
 - erro: nenhum
 
-### PASS beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design
-- titulo: Work with the engineer: beaver dams, pond succession and catchment stewardship play
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/beaver-dam-complex-pond-succession-food-cache-flow-device-catchment-game-design/
+### PASS loading-bay-number-occupancy-kerb-allocation-urban-freight-geography
+- titulo: How many bays are enough? Loading-bay occupancy, walking distance and kerb allocation
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/loading-bay-number-occupancy-kerb-allocation-urban-freight-geography/
 - erro: nenhum
 
-### PASS boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing
-- titulo: Eating the mother, carefully: maternal dermatophagy and skin nursing in Boulengerula taitana
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/boulengerula-taitana-maternal-dermatophagy-skin-feeding-caecilian-nursing/
+### PASS snow-fence-height-porosity-setback-road-drift-control-geography
+- titulo: Where the drift should stop: snow-fence height, porosity and setback for rural roads
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/snow-fence-height-porosity-setback-road-drift-control-geography/
 - erro: nenhum
 
-### PASS sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry
-- titulo: A timed relay in the wash: sodium percarbonate, TAED perhydrolysis and peracetic acid bleaching
+### PASS sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard
+- titulo: The sound of dispossession: broken string, axes and sale in The Cherry Orchard
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/sound-of-dispossession-broken-string-axes-chekhov-cherry-orchard/
+- erro: nenhum
+
+### PASS iodine-clock-production-scavenging-starch-reporting-kinetics
+- titulo: The iodine clock as production, scavenging and starch reporting: kinetics of a delayed blue flash
 - disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/sodium-percarbonate-taed-perhydrolysis-peracetic-acid-laundry/
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/iodine-clock-production-scavenging-starch-reporting-kinetics/
 - erro: nenhum
 
-### PASS green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design
-- titulo: The roof remembers rain: green roof substrate, moisture memory and stormwater play
+### PASS community-noticeboard-pinning-expiry-custodianship-trust-sociology
+- titulo: Pinning, expiry and custodianship: trust on the community noticeboard
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/community-noticeboard-pinning-expiry-custodianship-trust-sociology/
+- erro: nenhum
+
+### PASS pressure-cooker-regulator-weight-vent-pressure-saturation-temperature
+- titulo: The dancing weight: pressure cooker regulator mass, vent area and boiling temperature
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/pressure-cooker-regulator-weight-vent-pressure-saturation-temperature/
+- erro: nenhum
+
+### PASS erasure-coding-stripe-shape-overhead-repair-loss-probability
+- titulo: Stripe shape before overhead: erasure coding repair fan-in, tolerance and data-loss probability
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/erasure-coding-stripe-shape-overhead-repair-loss-probability/
+- erro: nenhum
+
+### PASS bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design
+- titulo: Casting the note: bell founding, mould drying, bronze tin ratio and partial tuning in a game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/green-roof-substrate-depth-antecedent-moisture-drainage-restrictor-stormwater-game-design/
-- erro: nenhum
-
-### PASS fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography
-- titulo: Water from a passing cloud: fog mesh area, orientation and household supply on an arid coastal ridge
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fog-mesh-area-orientation-household-water-supply-coastal-ridge-geography/
-- erro: nenhum
-
-### PASS mangrove-planting-elevation-tidal-inundation-survival-restoration-geography
-- titulo: Planting at the height of the tide: mangrove elevation, inundation hours and seedling survival
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mangrove-planting-elevation-tidal-inundation-survival-restoration-geography/
-- erro: nenhum
-
-### PASS shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography
-- titulo: A wall that lets the wind through: shelterbelt porosity, height, spacing and crop water saving
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/shelterbelt-porosity-height-spacing-crop-water-wind-erosion-geography/
+- url: https://andradepsa.github.io/dragonfly-game/articles/bell-founding-mould-drying-bronze-tin-ratio-cooling-partial-tuning-game-design/
 - erro: nenhum

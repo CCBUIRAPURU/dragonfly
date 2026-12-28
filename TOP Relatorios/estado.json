@@ -1,27 +1,15 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35467,
-  "papers": 24531
+  "codigos": 35470,
+  "papers": 24534
  },
  "erros": {
-  "81dfefc7fe12c887": {
-   "primeiro": "2026-12-28",
-   "regra": "nucleos-padrao",
-   "top": 21,
-   "ultimo_relatorio": "2026-12-28"
-  },
   "85ceb98cbec27f3b": {
    "primeiro": "2026-12-27",
    "regra": "indice-completo",
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
-  },
-  "8e12260d7640ce4e": {
-   "primeiro": "2026-12-28",
-   "regra": "paginas-abrem",
-   "top": 21,
-   "ultimo_relatorio": "2026-12-28"
   },
   "e3bb7cbc260caf4b": {
    "primeiro": "2026-12-28",
@@ -36,14 +24,9 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "42fa70176428856791f0add236fbb1a1cdda5d0f6de8a0771abc81a9682e671e",
- "impressao_anterior": "e6453eddd713f89c18d94ab8e1a599457c2ec2e1a37f37f7dd5e3129ec706bf9",
- "quarentena": {
-  "194aefc610d7467d": {
-   "regra": "bom-passa",
-   "top": 17
-  }
- },
+ "impressao": "998e6d295933a17817f96b7774543f44196470bcb9d90cf53aa3f5f68890832a",
+ "impressao_anterior": "42fa70176428856791f0add236fbb1a1cdda5d0f6de8a0771abc81a9682e671e",
+ "quarentena": {},
  "resumo": {
   "1": [
    true,
@@ -88,7 +71,7 @@
   "17": [
    true,
    true,
-   null
+   true
   ],
   "18": [
    true,
@@ -111,9 +94,9 @@
    true
   ],
   "21": [
-   false,
    true,
-   false
+   true,
+   true
   ],
   "22": [
    true,

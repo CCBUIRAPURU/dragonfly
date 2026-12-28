@@ -1,47 +1,16 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35256,
-  "papers": 24320
+  "codigos": 35264,
+  "papers": 24322
  },
- "erros": {
-  "b0e7ad0871c45c49": {
-   "primeiro": "2026-12-27",
-   "regra": "nenhum-mudo",
-   "top": 20,
-   "ultimo_relatorio": "2026-12-27"
-  }
- },
- "impressao": "904e3a21fc4fd15ab3bb36c49a1e51a4a72a813d2d9bda2b67af64bbcfcc7ae6",
- "impressao_anterior": "be0227b4d02edb601f5b90e22f6798e7f81df12566629e7fdfb1f9de68e440f1",
+ "erros": {},
+ "impressao": "f1167188b30b0dcb546bdc66a3f199c2a8d2835fa058789d9f6c3e0d7066a5e2",
+ "impressao_anterior": "904e3a21fc4fd15ab3bb36c49a1e51a4a72a813d2d9bda2b67af64bbcfcc7ae6",
  "quarentena": {
-  "09c6d2a12f9e343e": {
-   "regra": "nucleos-conteudo",
-   "top": 21
-  },
   "19a9f05d64702a92": {
    "regra": "sem-reserva-dependente",
    "top": 10
-  },
-  "3b033d1f8a3461f9": {
-   "regra": "auditor-mudo",
-   "top": 19
-  },
-  "510b6cb43b5f6d1c": {
-   "regra": "auditor-mudo",
-   "top": 21
-  },
-  "6c33bad5fc664db4": {
-   "regra": "codigo-propria-pagina",
-   "top": 19
-  },
-  "861981a03a16915a": {
-   "regra": "paginas-abrem",
-   "top": 21
-  },
-  "8e38d53bf6ab8fd3": {
-   "regra": "nucleos-padrao",
-   "top": 21
   },
   "9159e675429133b8": {
    "regra": "cota-dependente",
@@ -58,14 +27,6 @@
   "cc3736706a7208ed": {
    "regra": "generica-barra",
    "top": 17
-  },
-  "d7b25c9bdba2e391": {
-   "regra": "pasta-json-pdf",
-   "top": 19
-  },
-  "eb16a26b8e3ea04c": {
-   "regra": "pasta-tex-index",
-   "top": 19
   }
  },
  "resumo": {
@@ -120,9 +81,9 @@
    true
   ],
   "19": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "2": [
    true,
@@ -131,13 +92,13 @@
   ],
   "20": [
    true,
-   false,
+   true,
    true
   ],
   "21": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "22": [
    true,

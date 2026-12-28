@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24472,
+  "catalog_total": 24476,
   "checked_total": 24472,
-  "failed": 23188,
-  "passed": 1284,
-  "remaining_never_checked": 0,
-  "updated_at": "2026-12-28T12:27:11Z"
+  "failed": 23163,
+  "passed": 1309,
+  "remaining_never_checked": 4,
+  "updated_at": "2026-12-28T12:32:56Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -9798,15 +9798,12 @@
   },
   "ai-companions-friendship-loneliness-attachment-asymmetry-philosophy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ai-companions-friendship-loneliness-attachment-asymmetry-philosophy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ai-companions-friendship-loneliness-attachment-asymmetry-philosophy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ai-companions-friendship-loneliness-attachment-asymmetry-philosophy/"
-   ],
+   "errors": [],
    "fingerprint": "83b3c4b8410139c7",
    "published_at": "2026-12-26T15:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Can an AI companion be a friend? Loneliness, attachment and asymmetrical care"
   },
   "ai-creativity-generative-models-artistic-authorship": {
@@ -18142,15 +18139,12 @@
   },
   "antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/antikythera-mechanism-modelled-planetary-motions-with-bronze-gears-in-ancient-greece/"
-   ],
+   "errors": [],
    "fingerprint": "b173910ffcb639a8",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Antikythera mechanism modelled planetary motions with bronze gears in ancient Greece"
   },
   "antimatter-positron-dirac": {
@@ -48893,15 +48887,12 @@
   },
   "cabinetmaker-labels-english-drawer-runner-parts-for-a-student-fitting-oak-drawers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/cabinetmaker-labels-english-drawer-runner-parts-for-a-student-fitting-oak-drawers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/cabinetmaker-labels-english-drawer-runner-parts-for-a-student-fitting-oak-drawers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/cabinetmaker-labels-english-drawer-runner-parts-for-a-student-fitting-oak-drawers/"
-   ],
+   "errors": [],
    "fingerprint": "a0b134808cd90b3d",
    "published_at": "2026-12-26T15:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cabinetmaker labels English drawer runner parts for a student fitting oak drawers"
   },
   "cabinetmakers-veneering-drawer-fronts-with-walnut-in-a-shared-workshop": {
@@ -90426,15 +90417,12 @@
   },
   "devils-hole-pupfish-persisting-in-a-single-warm-cavern-pool": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/devils-hole-pupfish-persisting-in-a-single-warm-cavern-pool/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/devils-hole-pupfish-persisting-in-a-single-warm-cavern-pool/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/devils-hole-pupfish-persisting-in-a-single-warm-cavern-pool/"
-   ],
+   "errors": [],
    "fingerprint": "831041a3b7af89d1",
    "published_at": "2026-12-26T15:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Devils Hole pupfish persisting in a single warm cavern pool"
   },
   "devotional-sonnets-beside-satire-gregorio-review": {
@@ -96685,15 +96673,12 @@
   },
   "drop-lowest-grade-mean-inflation-ranking-reversal-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/drop-lowest-grade-mean-inflation-ranking-reversal-game-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/drop-lowest-grade-mean-inflation-ranking-reversal-game-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/drop-lowest-grade-mean-inflation-ranking-reversal-game-audit/"
-   ],
+   "errors": [],
    "fingerprint": "127e188f3a0d5208",
    "published_at": "2026-12-26T15:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Drop the Lowest Grade: Mean Inflation, Ranking Reversals, and Volatile Hands in a Classroom Game"
   },
   "droplet-coalescence-bridge-growth-between-approaching-viscous-spheres": {
@@ -144678,15 +144663,12 @@
   },
   "hispaniolan-solenodons-delivering-venom-through-grooved-lower-incisors": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hispaniolan-solenodons-delivering-venom-through-grooved-lower-incisors/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hispaniolan-solenodons-delivering-venom-through-grooved-lower-incisors/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hispaniolan-solenodons-delivering-venom-through-grooved-lower-incisors/"
-   ],
+   "errors": [],
    "fingerprint": "b43ce77f6f001920",
    "published_at": "2026-12-26T15:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hispaniolan solenodons delivering venom through grooved lower incisors"
   },
   "histamine-accumulation-in-tuna-muscle-during-warm-deck-storage": {
@@ -152805,15 +152787,12 @@
   },
   "indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/indigenous-language-teachers-record-elders-telling-river-stories-for-a-community-archive/"
-   ],
+   "errors": [],
    "fingerprint": "56a56ecee01bf873",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indigenous language teachers record elders telling river stories for a community archive"
   },
   "indigenous-peoples-brazil-demarcation": {
@@ -202078,15 +202057,12 @@
   },
   "old-radio-panacea-home-dose-spoon-duration-warning-memory-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/old-radio-panacea-home-dose-spoon-duration-warning-memory-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/old-radio-panacea-home-dose-spoon-duration-warning-memory-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/old-radio-panacea-home-dose-spoon-duration-warning-memory-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e2a2affa7e54394e",
    "published_at": "2026-12-26T15:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Spoonful Morning and Night: Dose, Duration and Warning Memory in an Old Radio Panacea Advertisement"
   },
   "old-textbook-savagery-barbarism-civilization-name-rank-question-rewrite": {
@@ -202599,15 +202575,12 @@
   },
   "one-lie-higher-lower-host-searching-game-interval-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/one-lie-higher-lower-host-searching-game-interval-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/one-lie-higher-lower-host-searching-game-interval-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/one-lie-higher-lower-host-searching-game-interval-audit/"
-   ],
+   "errors": [],
    "fingerprint": "e2957a5c97ffbeec",
    "published_at": "2026-12-26T15:54:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Lie in the Higher-or-Lower Game: Counting Patterns and Tracking Candidates"
   },
   "one-lobby-many-machines-crossplay-platform-walls-friendship-consoles": {
@@ -206296,15 +206269,12 @@
   },
   "overnight-software-updates-reboot-exam-computers-during-morning-tests": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/overnight-software-updates-reboot-exam-computers-during-morning-tests/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/overnight-software-updates-reboot-exam-computers-during-morning-tests/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/overnight-software-updates-reboot-exam-computers-during-morning-tests/"
-   ],
+   "errors": [],
    "fingerprint": "976db17f8b668e09",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Overnight software updates reboot exam computers during morning tests"
   },
   "overshot-waterwheel-bucket-filling-torque-and-sluice-gate-flow-control": {
@@ -213266,15 +213236,12 @@
   },
   "peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/peroxyoxalate-glow-sticks-releasing-light-when-hydrogen-peroxide-meets-oxalate-esters/"
-   ],
+   "errors": [],
    "fingerprint": "a9296126d605456f",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peroxyoxalate glow sticks releasing light when hydrogen peroxide meets oxalate esters"
   },
   "perrin-pseudoprimes-census-one-million-two-exceptions": {
@@ -217891,15 +217858,12 @@
   },
   "pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/pla-compostable-bag-backyard-bin-degree-hours-disintegration-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "447a3bcf9f33451a",
    "published_at": "2026-12-26T15:53:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Leaf Logo Meets a Cool Bin: Auditing a PLA Compostable Bag by Degree Hours"
   },
   "placebo-deception-clinical-trials-authorised-concealment-and-trust": {
@@ -228667,15 +228631,12 @@
   },
   "public-clocks-synchronisation-maintenance-trust-civic-time": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-clocks-synchronisation-maintenance-trust-civic-time/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-clocks-synchronisation-maintenance-trust-civic-time/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-clocks-synchronisation-maintenance-trust-civic-time/"
-   ],
+   "errors": [],
    "fingerprint": "d5372b32eeacfaee",
    "published_at": "2026-12-26T15:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The clock on the tower: public clocks, synchronisation, maintenance and civic trust"
   },
   "public-consultation-surveys-english-leading-questions-voice": {
@@ -230103,15 +230064,12 @@
   },
   "qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/qr-code-menus-exclude-diners-without-smartphones-from-restaurant-ordering/"
-   ],
+   "errors": [],
    "fingerprint": "dfff9222b43beaba",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "QR code menus exclude diners without smartphones from restaurant ordering"
   },
   "qr-code-restaurant-menu-accessibility-portuguese-dining": {
@@ -248179,15 +248137,12 @@
   },
   "saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/saiga-antelopes-collapsing-from-bacterial-disease-during-calving-aggregations/"
-   ],
+   "errors": [],
    "fingerprint": "05794515e4550076",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saiga antelopes collapsing from bacterial disease during calving aggregations"
   },
   "saiga-steppe-nose-migration-disease-and-recovery": {
@@ -248257,15 +248212,12 @@
   },
   "sailmaker-sews-english-reef-point-bands-while-naming-cloth-parts-for-a-dinghy-crew": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sailmaker-sews-english-reef-point-bands-while-naming-cloth-parts-for-a-dinghy-crew/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sailmaker-sews-english-reef-point-bands-while-naming-cloth-parts-for-a-dinghy-crew/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sailmaker-sews-english-reef-point-bands-while-naming-cloth-parts-for-a-dinghy-crew/"
-   ],
+   "errors": [],
    "fingerprint": "f7a0443e0127adec",
    "published_at": "2026-12-26T15:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sailmaker sews English reef point bands while naming cloth parts for a dinghy crew"
   },
   "sailmakers-canvas-lofts-needle-palms-and-the-tarred-twine-of-tall-ships": {
@@ -250265,15 +250217,12 @@
   },
   "saturday-library-opening-letter-concession-pilot-review-audit-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/saturday-library-opening-letter-concession-pilot-review-audit-portuguese/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/saturday-library-opening-letter-concession-pilot-review-audit-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/saturday-library-opening-letter-concession-pilot-review-audit-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "c7cd3c986fdd318b",
    "published_at": "2026-12-26T15:54:02Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saturday Library Opening Letter Audit: Concession, Pilot and Review in Portuguese"
   },
   "saudade-untranslatable-longing": {
@@ -260727,15 +260676,12 @@
   },
   "shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-weekly-rotation-displayed-sizes-stocked-sizes-belonging-audit/"
-   ],
+   "errors": [],
    "fingerprint": "8ecbd54f2ffc6b5a",
    "published_at": "2026-12-26T15:54:08Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Weekly Window and the Missing Sizes: A Displayed-versus-Stocked Audit of Belonging in Clothing Shops"
   },
   "shopkeeper-returns-excess-change-elderly-customer-ethics-review": {
@@ -269150,15 +269096,12 @@
   },
   "spam-filters-quarantine-school-admission-emails-from-anxious-parents": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/spam-filters-quarantine-school-admission-emails-from-anxious-parents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/spam-filters-quarantine-school-admission-emails-from-anxious-parents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/spam-filters-quarantine-school-admission-emails-from-anxious-parents/"
-   ],
+   "errors": [],
    "fingerprint": "220d59eae0156892",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spam filters quarantine school admission emails from anxious parents"
   },
   "spanglish-code-switching-latino-bilingual-repertoires-united-states": {
@@ -269176,15 +269119,12 @@
   },
   "spanish-armada-scattered-by-storms-and-english-fireships-in-1588": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/spanish-armada-scattered-by-storms-and-english-fireships-in-1588/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/spanish-armada-scattered-by-storms-and-english-fireships-in-1588/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/spanish-armada-scattered-by-storms-and-english-fireships-in-1588/"
-   ],
+   "errors": [],
    "fingerprint": "548cd2c55a5c752d",
    "published_at": "2026-12-26T15:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spanish Armada scattered by storms and English fireships in 1588"
   },
   "spanish-civil-war-nonintervention-committee-1936-1939-diplomacy": {
@@ -274909,15 +274849,12 @@
   },
   "streaked-tenrecs-rubbing-specialised-quills-to-keep-family-contact": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/streaked-tenrecs-rubbing-specialised-quills-to-keep-family-contact/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/streaked-tenrecs-rubbing-specialised-quills-to-keep-family-contact/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/streaked-tenrecs-rubbing-specialised-quills-to-keep-family-contact/"
-   ],
+   "errors": [],
    "fingerprint": "ded1bb8a94daa612",
    "published_at": "2026-12-26T15:58:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Streaked tenrecs rubbing specialised quills to keep family contact"
   },
   "streaks-that-teach-gamified-language-practice-habit-vocabulary": {
@@ -290691,15 +290628,12 @@
   },
   "tool-libraries-lending-maintenance-access-sharing-households": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tool-libraries-lending-maintenance-access-sharing-households/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tool-libraries-lending-maintenance-access-sharing-households/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tool-libraries-lending-maintenance-access-sharing-households/"
-   ],
+   "errors": [],
    "fingerprint": "0a5fa9059765e330",
    "published_at": "2026-12-26T15:59:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Borrowing the drill: tool libraries, lending, maintenance and household access"
   },
   "tool-library-borrowing-membership-maintenance-repair-sharing-sociology": {
@@ -296919,15 +296853,12 @@
   },
   "ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ultramarine-blue-holding-sulfur-radicals-inside-sodalite-cages-in-painted-skies/"
-   ],
+   "errors": [],
    "fingerprint": "bb923c4733081960",
    "published_at": "2026-12-26T15:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ultramarine blue holding sulfur radicals inside sodalite cages in painted skies"
   },
   "ultrasonic-attenuation-in-trabecular-bone-samples-across-diagnostic-bands": {
@@ -305445,15 +305376,12 @@
   },
   "warning-a-close-friend-about-a-partner-seen-embracing-a-stranger-at-a-station": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/warning-a-close-friend-about-a-partner-seen-embracing-a-stranger-at-a-station/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/warning-a-close-friend-about-a-partner-seen-embracing-a-stranger-at-a-station/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/warning-a-close-friend-about-a-partner-seen-embracing-a-stranger-at-a-station/"
-   ],
+   "errors": [],
    "fingerprint": "6b43d1c60cba60d6",
    "published_at": "2026-12-26T15:56:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Warning a close friend about a partner seen embracing a stranger at a station"
   },
   "warping-a-rigid-heddle-loom-for-a-plain-weave-scarf": {
@@ -309542,15 +309470,12 @@
   },
   "widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:32:56Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-rural-parish-rotate-care-visits-to-neighbours-recovering-from-strokes/"
-   ],
+   "errors": [],
    "fingerprint": "d239c35d2c041599",
    "published_at": "2026-12-26T15:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Widows in a rural parish rotate care visits to neighbours recovering from strokes"
   },
   "widows-in-a-village-choir-reserve-front-seats-for-neighbours-with-poor-hearing": {

@@ -581,7 +581,7 @@ if __name__ == "__main__":
     sub.add_parser("horario-quebrado")
     e = sub.add_parser("enqueue-file"); e.add_argument("file")
     v = sub.add_parser("validate-file"); v.add_argument("file")
-    s = sub.add_parser("send-window"); s.add_argument("--write", action="store_true")
+    s = sub.add_parser("send-window"); s.add_argument("--write", action="store_true"); s.add_argument("--sem-espera", action="store_true", help="nao esperar a fase quebrada desta IA")
     s.add_argument("--relay-url", default=None)
     d = sub.add_parser("daemon"); d.add_argument("--relay-url", default=None)
     d.add_argument("--interval-seconds", type=float, default=WINDOW_SECONDS)
@@ -605,7 +605,15 @@ if __name__ == "__main__":
                               "invalid": [o for o in out if o["errors"]]}))
             sys.exit(0 if all(not o["errors"] for o in out) else 2)
         elif a.cmd == "send-window":
-            print(json.dumps(send_window(a.home, write=a.write, relay_url=a.relay_url)))
+            alvo = None
+            if a.write and not a.sem_espera:
+                # Chamada direta (ex.: tarefa agendada) tambem cai na fase
+                # quebrada fixa desta IA, nao no minuto redondo.
+                alvo = proximo_horario_quebrado(relogio.agora_ts(), submitter_id(a.home))
+                espera = alvo - relogio.agora_ts()
+                if espera > 0:
+                    time.sleep(espera)
+            print(json.dumps(send_window(a.home, write=a.write, relay_url=a.relay_url, now=alvo)))
         elif a.cmd == "daemon":
             print(json.dumps(daemon(a.home, relay_url=a.relay_url,
                                     interval_seconds=a.interval_seconds,

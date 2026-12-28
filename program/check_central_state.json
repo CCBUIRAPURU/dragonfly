@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24512,
   "checked_total": 24472,
-  "failed": 22813,
-  "passed": 1659,
+  "failed": 22788,
+  "passed": 1684,
   "remaining_never_checked": 40,
-  "updated_at": "2026-12-28T14:33:06Z"
+  "updated_at": "2026-12-28T14:37:42Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -20520,15 +20520,12 @@
   },
   "aquifer-recharge-pumping-water-table-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/aquifer-recharge-pumping-water-table-badge-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/aquifer-recharge-pumping-water-table-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/aquifer-recharge-pumping-water-table-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "443f2ff39f7b4707",
    "published_at": "2026-12-26T10:57:06Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Well That Refills Overnight: Auditing Aquifer Recharge, Pumping and Water Table Recovery Before Software Calls Groundwater Sustainable"
   },
   "aquilino-terras-demo-beira-mountains": {
@@ -28953,15 +28950,12 @@
   },
   "bakery-chalkboard-apologises-late-sourdough-delivery": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-chalkboard-apologises-late-sourdough-delivery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-chalkboard-apologises-late-sourdough-delivery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-chalkboard-apologises-late-sourdough-delivery/"
-   ],
+   "errors": [],
    "fingerprint": "0ada559958a9095e",
    "published_at": "2026-12-26T10:56:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bakery chalkboard apologises for a late sourdough delivery"
   },
   "bakery-counter-requests-and-the-diminutives-that-soften-quantity": {
@@ -31638,15 +31632,12 @@
   },
   "basket-weaver-soaks-willow-rods-market-basket": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/basket-weaver-soaks-willow-rods-market-basket/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/basket-weaver-soaks-willow-rods-market-basket/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/basket-weaver-soaks-willow-rods-market-basket/"
-   ],
+   "errors": [],
    "fingerprint": "8d4ad57346c5a5c7",
    "published_at": "2026-12-26T10:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Basket weaver soaks willow rods before weaving a market basket"
   },
   "basketball-arc-distant-hoop": {
@@ -47292,15 +47283,12 @@
   },
   "bus-depot-noticeboards-teach-english-future-forms-new-drivers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bus-depot-noticeboards-teach-english-future-forms-new-drivers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bus-depot-noticeboards-teach-english-future-forms-new-drivers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bus-depot-noticeboards-teach-english-future-forms-new-drivers/"
-   ],
+   "errors": [],
    "fingerprint": "09904e544afeb95e",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bus depot noticeboards teach English future forms to new drivers"
   },
   "bus-depot-program-sequences-charging-electric-buses-overnight": {
@@ -68970,15 +68958,12 @@
   },
   "collatz-sequences-from-small-starting-numbers-climb-before-reaching-one": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-sequences-from-small-starting-numbers-climb-before-reaching-one/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-sequences-from-small-starting-numbers-climb-before-reaching-one/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-sequences-from-small-starting-numbers-climb-before-reaching-one/"
-   ],
+   "errors": [],
    "fingerprint": "045109c77eef3877",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Collatz sequences from small starting numbers climb before reaching one"
   },
   "collatz-total-stopping-time-census-one-million-records-distribution": {
@@ -71483,15 +71468,12 @@
   },
   "community-hall-notice-objections-late-music-licence": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/community-hall-notice-objections-late-music-licence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/community-hall-notice-objections-late-music-licence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/community-hall-notice-objections-late-music-licence/"
-   ],
+   "errors": [],
    "fingerprint": "4e2eca119a427b3b",
    "published_at": "2026-12-26T10:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Community hall notice invites objections to a late music licence"
   },
   "community-hall-projector-remotes-and-the-batteries-that-fail-before-film-nights": {
@@ -76659,15 +76641,12 @@
   },
   "cookery-class-handout-substitutions-buttermilk": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cookery-class-handout-substitutions-buttermilk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/cookery-class-handout-substitutions-buttermilk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/cookery-class-handout-substitutions-buttermilk/"
-   ],
+   "errors": [],
    "fingerprint": "8b5bb44777864822",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cookery class handout lists substitutions for buttermilk"
   },
   "cookery-videos-cut-the-resting-hour-that-written-recipes-insist-on-keeping": {
@@ -76929,15 +76908,12 @@
   },
   "cooper-raises-oak-staves-iron-hoops-barrel": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooper-raises-oak-staves-iron-hoops-barrel/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooper-raises-oak-staves-iron-hoops-barrel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cooper-raises-oak-staves-iron-hoops-barrel/"
-   ],
+   "errors": [],
    "fingerprint": "c52e7ad884b76280",
    "published_at": "2026-12-26T10:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cooper raises oak staves inside iron hoops for a storage barrel"
   },
   "cooperation-friendship-multiplayer-social-bonds": {
@@ -83442,15 +83418,12 @@
   },
   "cycling-club-route-sheet-gravel-descent-caution": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cycling-club-route-sheet-gravel-descent-caution/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/cycling-club-route-sheet-gravel-descent-caution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/cycling-club-route-sheet-gravel-descent-caution/"
-   ],
+   "errors": [],
    "fingerprint": "e8e405825be91b35",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cycling club route sheet marks a gravel descent with caution"
   },
   "cycling-infrastructure-mode-shift-cities": {
@@ -121619,15 +121592,12 @@
   },
   "forearm-radiograph-shielding-dosimeter-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/forearm-radiograph-shielding-dosimeter-badge-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/forearm-radiograph-shielding-dosimeter-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/forearm-radiograph-shielding-dosimeter-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "ae2ac17f1199b1be",
    "published_at": "2026-12-26T10:53:45Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Lead Apron Beside a Forearm Radiograph: Auditing Geometry, Coverage and Dose Before Software Calls a Companion Fully Shielded"
   },
   "forecast-based-financing-anticipatory-action": {
@@ -164080,15 +164050,12 @@
   },
   "lamplighter-old-square-chronicle-reading": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/lamplighter-old-square-chronicle-reading/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/lamplighter-old-square-chronicle-reading/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/lamplighter-old-square-chronicle-reading/"
-   ],
+   "errors": [],
    "fingerprint": "d78a27e3e73efaea",
    "published_at": "2026-12-26T10:53:14Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Lamplighter: Reading an Old-Square Chronicle by Ladder, Wick, Match, and Glow"
   },
   "lamplighters-beginning-dusk-rounds-along-gas-lit-terraces-in-winter": {
@@ -177301,15 +177268,12 @@
   },
   "mangrove-pneumatophores-trap-drifting-bottles-along-a-tidal-creek": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mangrove-pneumatophores-trap-drifting-bottles-along-a-tidal-creek/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-pneumatophores-trap-drifting-bottles-along-a-tidal-creek/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mangrove-pneumatophores-trap-drifting-bottles-along-a-tidal-creek/"
-   ],
+   "errors": [],
    "fingerprint": "f01755268e9a9c79",
    "published_at": "2026-12-26T10:52:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mangrove pneumatophores trap drifting bottles along a tidal creek"
   },
   "mangrove-prop-roots-slow-tides-and-trap-sediment-along-muddy-shores": {
@@ -185907,15 +185871,12 @@
   },
   "milliner-steams-felt-wooden-block-winter-hat": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/milliner-steams-felt-wooden-block-winter-hat/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/milliner-steams-felt-wooden-block-winter-hat/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/milliner-steams-felt-wooden-block-winter-hat/"
-   ],
+   "errors": [],
    "fingerprint": "47388d92a6b92322",
    "published_at": "2026-12-26T10:57:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Milliner steams felt over a wooden block for a winter hat"
   },
   "millipede-ozopore-glands-secreting-cyanide-defence-along-body-segments": {
@@ -213564,15 +213525,12 @@
   },
   "pharmacy-dosage-leaflet-morning-evening-tablets": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/pharmacy-dosage-leaflet-morning-evening-tablets/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/pharmacy-dosage-leaflet-morning-evening-tablets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/pharmacy-dosage-leaflet-morning-evening-tablets/"
-   ],
+   "errors": [],
    "fingerprint": "7b0d08cd5c845fe6",
    "published_at": "2026-12-26T10:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pharmacy dosage leaflet separates morning and evening tablets"
   },
   "pharmacy-drone-delivery-peripheral-courier-inequality-review": {
@@ -217615,15 +217573,12 @@
   },
   "plant-flower-opening-darkness-circadian-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/plant-flower-opening-darkness-circadian-badge-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/plant-flower-opening-darkness-circadian-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/plant-flower-opening-darkness-circadian-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1340054a5de5c54e",
    "published_at": "2026-12-26T10:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Flower Opening in Total Darkness: Auditing Light Leaks, Temperature and Period Before Software Calls It a Circadian Clock"
   },
   "plant-hormones-auxin-gibberellin-growth-light-and-gravity": {
@@ -217654,15 +217609,12 @@
   },
   "plant-nursery-label-seedlings-shade-transplanting": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/plant-nursery-label-seedlings-shade-transplanting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/plant-nursery-label-seedlings-shade-transplanting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/plant-nursery-label-seedlings-shade-transplanting/"
-   ],
+   "errors": [],
    "fingerprint": "71f194693bb196f2",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Plant nursery label warns seedlings need shade after transplanting"
   },
   "plant-photosynthesis-stomata-water-use-and-drought": {
@@ -224951,15 +224903,12 @@
   },
   "prime-sieve-marking-multiples-on-a-number-grid-up-to-two-hundred": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/prime-sieve-marking-multiples-on-a-number-grid-up-to-two-hundred/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/prime-sieve-marking-multiples-on-a-number-grid-up-to-two-hundred/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/prime-sieve-marking-multiples-on-a-number-grid-up-to-two-hundred/"
-   ],
+   "errors": [],
    "fingerprint": "c0ad59a7f84b61d9",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Prime sieve marking multiples on a number grid up to two hundred"
   },
   "primeiro-andar-and-ordinal-words-in-addresses-dates-and-queues": {
@@ -231556,15 +231505,12 @@
   },
   "radio-weather-script-hill-walkers-fog-noon": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/radio-weather-script-hill-walkers-fog-noon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/radio-weather-script-hill-walkers-fog-noon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/radio-weather-script-hill-walkers-fog-noon/"
-   ],
+   "errors": [],
    "fingerprint": "ca50eeb1f5531a88",
    "published_at": "2026-12-26T10:54:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Radio weather script warns hill walkers about fog before noon"
   },
   "radioactive-tracer-decay-in-a-geology-teaching-sample-cabinet": {
@@ -234497,15 +234443,12 @@
   },
   "recaman-sequence-leaps-backward-to-numbers-not-yet-visited": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/recaman-sequence-leaps-backward-to-numbers-not-yet-visited/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/recaman-sequence-leaps-backward-to-numbers-not-yet-visited/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/recaman-sequence-leaps-backward-to-numbers-not-yet-visited/"
-   ],
+   "errors": [],
    "fingerprint": "6bba8fe25f24134d",
    "published_at": "2026-12-26T10:55:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Recaman sequence leaps backward to numbers not yet visited"
   },
   "recasts-prompts-oral-corrective-feedback-english-classrooms": {
@@ -265890,15 +265833,12 @@
   },
   "solar-box-cooker-rice-cooked-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/solar-box-cooker-rice-cooked-badge-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/solar-box-cooker-rice-cooked-badge-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/solar-box-cooker-rice-cooked-badge-audit/"
-   ],
+   "errors": [],
    "fingerprint": "a2be758c27cd7f30",
    "published_at": "2026-12-26T10:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Foil in a Backyard Solar Box: Auditing Irradiance, Rice Core Temperature and Holding Before Software Calls Rice Cooked"
   },
   "solar-box-cooker-with-aluminum-foil-cooking-rice": {
@@ -275654,15 +275594,12 @@
   },
   "students-board-game-adventure-novel-map-token-card-rule": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/students-board-game-adventure-novel-map-token-card-rule/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/students-board-game-adventure-novel-map-token-card-rule/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/students-board-game-adventure-novel-map-token-card-rule/"
-   ],
+   "errors": [],
    "fingerprint": "d797d7453f234de7",
    "published_at": "2026-12-26T10:57:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Student Board Game: Reading an Adventure Novel by Map, Token, Card, and Rule"
   },
   "students-commuting-boat-secondary-school-across-reservoir": {
@@ -290688,15 +290625,12 @@
   },
   "tracing-a-knight-tour-across-a-chessboard-without-revisiting-any-square": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/tracing-a-knight-tour-across-a-chessboard-without-revisiting-any-square/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/tracing-a-knight-tour-across-a-chessboard-without-revisiting-any-square/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/tracing-a-knight-tour-across-a-chessboard-without-revisiting-any-square/"
-   ],
+   "errors": [],
    "fingerprint": "8467ec7d6dfd58fd",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tracing a knight tour across a chessboard without revisiting any square"
   },
   "tracing-informal-footpaths-in-neighborhoods-through-participatory-sketch-mapping": {
@@ -290981,15 +290915,12 @@
   },
   "train-platform-sign-bicycles-rear-carriage": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/train-platform-sign-bicycles-rear-carriage/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/train-platform-sign-bicycles-rear-carriage/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/train-platform-sign-bicycles-rear-carriage/"
-   ],
+   "errors": [],
    "fingerprint": "f8740d364616241c",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Train platform sign directs bicycles to the rear carriage"
   },
   "train-platforms-commuter-etiquette-choreography-morning-crowds": {
@@ -301558,15 +301489,12 @@
   },
   "vineyard-worker-ties-dormant-canes-trellis-wires": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/vineyard-worker-ties-dormant-canes-trellis-wires/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/vineyard-worker-ties-dormant-canes-trellis-wires/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/vineyard-worker-ties-dormant-canes-trellis-wires/"
-   ],
+   "errors": [],
    "fingerprint": "28c7275ac96ad5bc",
    "published_at": "2026-12-26T10:53:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Vineyard worker ties dormant canes to trellis wires before budburst"
   },
   "vinyl-acetate-acetoxylation-palladium-gold-shell-catalyst-restructuring": {
@@ -310511,15 +310439,12 @@
   },
   "world-energy-anamorphosis-rich-swell-poor-shrink-fifty-seven-tokens-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/world-energy-anamorphosis-rich-swell-poor-shrink-fifty-seven-tokens-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T14:37:42Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/world-energy-anamorphosis-rich-swell-poor-shrink-fifty-seven-tokens-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/world-energy-anamorphosis-rich-swell-poor-shrink-fifty-seven-tokens-game/"
-   ],
+   "errors": [],
    "fingerprint": "96a7fb8a626b1379",
    "published_at": "2026-12-26T10:50:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fifty-Seven Tokens Hold: A Cooperative Game Auditing a World Energy Anamorphosis Where Rich Countries Swell"
   },
   "world-energy-cartogram-rich-countries-swell-poor-shrink": {

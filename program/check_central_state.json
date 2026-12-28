@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24518,
   "checked_total": 24472,
-  "failed": 22588,
-  "passed": 1884,
+  "failed": 22563,
+  "passed": 1909,
   "remaining_never_checked": 46,
-  "updated_at": "2026-12-28T16:30:27Z"
+  "updated_at": "2026-12-28T16:41:11Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1772,15 +1772,12 @@
   },
   "a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-journalist-investigating-a-militia-receives-death-threats-and-keeps-publishing-names/"
-   ],
+   "errors": [],
    "fingerprint": "c9dd285a23db4422",
    "published_at": "2026-12-26T03:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A journalist investigating a militia receives death threats and keeps publishing names"
   },
   "a-judge-pronouncing-a-sentence-she-believes-the-law-got-wrong": {
@@ -3547,15 +3544,12 @@
   },
   "a-street-drummer-sets-verses-about-a-flooded-market-over-a-slowed-funeral-march-rhythm": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-street-drummer-sets-verses-about-a-flooded-market-over-a-slowed-funeral-march-rhythm/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-street-drummer-sets-verses-about-a-flooded-market-over-a-slowed-funeral-march-rhythm/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-street-drummer-sets-verses-about-a-flooded-market-over-a-slowed-funeral-march-rhythm/"
-   ],
+   "errors": [],
    "fingerprint": "d74a1cdf9fb28dc2",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A street drummer sets verses about a flooded market over a slowed funeral march rhythm"
   },
   "a-street-festival-parade-route-and-the-barriers-that-redirect-crowds": {
@@ -3775,15 +3769,12 @@
   },
   "a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation/"
-   ],
+   "errors": [],
    "fingerprint": "f62380f6f37e26d5",
    "published_at": "2026-12-26T03:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A telenovela villain quotes a romantic novel hero before burning the wedding invitation"
   },
   "a-tenant-deposit-receipt-and-the-deductions-a-landlord-must-itemise": {
@@ -3899,15 +3890,12 @@
   },
   "a-translated-web-novel-chapter-sparks-debate-about-honorifics-among-teenage-readers": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-translated-web-novel-chapter-sparks-debate-about-honorifics-among-teenage-readers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-translated-web-novel-chapter-sparks-debate-about-honorifics-among-teenage-readers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-translated-web-novel-chapter-sparks-debate-about-honorifics-among-teenage-readers/"
-   ],
+   "errors": [],
    "fingerprint": "220e0ae480e7a2ac",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A translated web novel chapter sparks debate about honorifics among teenage readers"
   },
   "a-translator-footnote-admitting-that-the-joke-cannot-cross-the-language": {
@@ -20300,15 +20288,12 @@
   },
   "aquarium-feeding-program-portions-fish-count": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/aquarium-feeding-program-portions-fish-count/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/aquarium-feeding-program-portions-fish-count/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/aquarium-feeding-program-portions-fish-count/"
-   ],
+   "errors": [],
    "fingerprint": "eb2cb14930f93b39",
    "published_at": "2026-12-26T06:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An aquarium feeding program that scales portions by fish count"
   },
   "aquarium-glass-pressure-water-depth-panel-thickness": {
@@ -39265,15 +39250,12 @@
   },
   "blood-donation-appointment-program-eligibility-intervals": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/blood-donation-appointment-program-eligibility-intervals/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/blood-donation-appointment-program-eligibility-intervals/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/blood-donation-appointment-program-eligibility-intervals/"
-   ],
+   "errors": [],
    "fingerprint": "286ecf5acf76ae8a",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A blood donation appointment program that checks eligibility intervals"
   },
   "blood-donation-campaign-fear-argumentation-portuguese-review": {
@@ -54215,15 +54197,12 @@
   },
   "cartwrights-heat-iron-tyres-to-fit-them-onto-wooden-wagon-wheels": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/cartwrights-heat-iron-tyres-to-fit-them-onto-wooden-wagon-wheels/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cartwrights-heat-iron-tyres-to-fit-them-onto-wooden-wagon-wheels/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/cartwrights-heat-iron-tyres-to-fit-them-onto-wooden-wagon-wheels/"
-   ],
+   "errors": [],
    "fingerprint": "a1a3efa6bc2edd0c",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cartwrights heat iron tyres to fit them onto wooden wagon wheels"
   },
   "carving-a-chess-pawn-from-boxwood-on-a-small-bench-lathe": {
@@ -101578,15 +101557,12 @@
   },
   "elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/elephant-corridor-tokens-guide-herds-between-dry-season-waterholes-game/"
-   ],
+   "errors": [],
    "fingerprint": "fcd96330cb4e1a62",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Elephant corridor tokens guide herds between dry season waterholes game"
   },
   "elephant-infrasound-communication-through-ground-borne-vibrations": {
@@ -117640,15 +117616,12 @@
   },
   "fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fire-lookout-tokens-spot-smoke-before-the-wind-shifts-game/"
-   ],
+   "errors": [],
    "fingerprint": "6b83cca99bf5f084",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fire lookout tokens spot smoke before the wind shifts game"
   },
   "fire-on-high-emoni-kitchen-future": {
@@ -118139,15 +118112,12 @@
   },
   "fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fisherfolk-mend-seine-nets-along-a-harbour-wall-claimed-by-rival-boat-crews/"
-   ],
+   "errors": [],
    "fingerprint": "87d6d7d1e81cd507",
    "published_at": "2026-12-26T03:26:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fisherfolk mend seine nets along a harbour wall claimed by rival boat crews"
   },
   "fisheries-closed-seasons-and-octopus-refuges-in-madagascar": {
@@ -138305,15 +138275,12 @@
   },
   "hairdressing-apprentices-sweeping-tips-hierarchy-salon": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/hairdressing-apprentices-sweeping-tips-hierarchy-salon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/hairdressing-apprentices-sweeping-tips-hierarchy-salon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/hairdressing-apprentices-sweeping-tips-hierarchy-salon/"
-   ],
+   "errors": [],
    "fingerprint": "a8176973a69aec52",
    "published_at": "2026-12-26T06:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hairdressing apprentices sweeping floors and learning salon hierarchy"
   },
   "hairy-frog-bone-claws-hair-like-filaments-and-rocky-stream-guarding": {
@@ -148912,15 +148879,12 @@
   },
   "hydroponic-lettuce-program-nutrient-dosing-light-hours": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hydroponic-lettuce-program-nutrient-dosing-light-hours/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/hydroponic-lettuce-program-nutrient-dosing-light-hours/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/hydroponic-lettuce-program-nutrient-dosing-light-hours/"
-   ],
+   "errors": [],
    "fingerprint": "78d1cb4b9ce1f1e4",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A hydroponic lettuce program that doses nutrients and schedules light hours"
   },
   "hydroponic-nutrient-solution-conductivity-drifting-as-roots-absorb-selected-ions": {
@@ -150904,15 +150868,12 @@
   },
   "imported-cereal-box-english-label-allergen-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/imported-cereal-box-english-label-allergen-claim-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/imported-cereal-box-english-label-allergen-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/imported-cereal-box-english-label-allergen-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1ccfcc98dbdc526e",
    "published_at": "2026-12-26T05:40:13Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Imported Cereal Box with English Instructions and Seals: Auditing Breakfast Claims Before Software Calls It Safe"
   },
   "imported-cereal-packaging-english-labels-seals-claims-review": {
@@ -151975,15 +151936,12 @@
   },
   "indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/indigenous-weavers-dye-wool-skeins-with-cochineal-beside-a-highland-market-stall/"
-   ],
+   "errors": [],
    "fingerprint": "dc88c73229d901d5",
    "published_at": "2026-12-26T03:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indigenous weavers dye wool skeins with cochineal beside a highland market stall"
   },
   "indigo-vat-dyeing-leucoindigo-reduction-air-oxidation-blue-cloth": {
@@ -169400,15 +169358,12 @@
   },
   "lighthouse-keepers-polish-a-fresnel-lens-with-soft-linen-cloths-at-dusk": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighthouse-keepers-polish-a-fresnel-lens-with-soft-linen-cloths-at-dusk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighthouse-keepers-polish-a-fresnel-lens-with-soft-linen-cloths-at-dusk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/lighthouse-keepers-polish-a-fresnel-lens-with-soft-linen-cloths-at-dusk/"
-   ],
+   "errors": [],
    "fingerprint": "b4ee590f1e24f530",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lighthouse keepers polish a Fresnel lens with soft linen cloths at dusk"
   },
   "lighthouse-keepers-trimming-lamps-above-a-rocky-shore": {
@@ -177475,15 +177430,12 @@
   },
   "mapmakers-engrave-contour-lines-onto-a-copper-printing-plate": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/mapmakers-engrave-contour-lines-onto-a-copper-printing-plate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/mapmakers-engrave-contour-lines-onto-a-copper-printing-plate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/mapmakers-engrave-contour-lines-onto-a-copper-printing-plate/"
-   ],
+   "errors": [],
    "fingerprint": "08568e6f2b5663e3",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mapmakers engrave contour lines onto a copper printing plate"
   },
   "mapped-places-and-released-catches-in-elizabeth-bishop-descriptive-poetry": {
@@ -215588,15 +215540,12 @@
   },
   "piano-tuning-route-program-pitch-history-travel-time": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/piano-tuning-route-program-pitch-history-travel-time/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/piano-tuning-route-program-pitch-history-travel-time/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/piano-tuning-route-program-pitch-history-travel-time/"
-   ],
+   "errors": [],
    "fingerprint": "75b9bf1110b77c19",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A piano tuning route program that records pitch history and travel time"
   },
   "piaui-youth-apple-harvest-santa-catarina-seasonal-migration-review": {
@@ -216018,15 +215967,12 @@
   },
   "pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pilgrims-leave-painted-votive-tablets-at-a-roadside-shrine-after-safe-journeys/"
-   ],
+   "errors": [],
    "fingerprint": "a89a6e4cfb275469",
    "published_at": "2026-12-26T03:27:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pilgrims leave painted votive tablets at a roadside shrine after safe journeys"
   },
   "pilgrims-three-hundred-kilometres-aparecida-inns-game": {
@@ -239448,15 +239394,12 @@
   },
   "retired-bus-drivers-annotate-a-borrowed-adventure-novel-with-route-memories-in-the-margins": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/retired-bus-drivers-annotate-a-borrowed-adventure-novel-with-route-memories-in-the-margins/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/retired-bus-drivers-annotate-a-borrowed-adventure-novel-with-route-memories-in-the-margins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/retired-bus-drivers-annotate-a-borrowed-adventure-novel-with-route-memories-in-the-margins/"
-   ],
+   "errors": [],
    "fingerprint": "da57518bb7e84eb1",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Retired bus drivers annotate a borrowed adventure novel with route memories in the margins"
   },
   "retired-bus-drivers-messaging-group-organising-hospital-ride-shares": {
@@ -246900,15 +246843,12 @@
   },
   "sailmakers-stitch-a-torn-spinnaker-spread-across-a-sail-loft-floor": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/sailmakers-stitch-a-torn-spinnaker-spread-across-a-sail-loft-floor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sailmakers-stitch-a-torn-spinnaker-spread-across-a-sail-loft-floor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/sailmakers-stitch-a-torn-spinnaker-spread-across-a-sail-loft-floor/"
-   ],
+   "errors": [],
    "fingerprint": "e72716758b10a23a",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sailmakers stitch a torn spinnaker spread across a sail loft floor"
   },
   "sair-bem-and-the-wedding-cake-surviving-a-bumpy-van-ride": {
@@ -249983,15 +249923,12 @@
   },
   "school-canteen-preorder-program-allergy-flags": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/school-canteen-preorder-program-allergy-flags/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/school-canteen-preorder-program-allergy-flags/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/school-canteen-preorder-program-allergy-flags/"
-   ],
+   "errors": [],
    "fingerprint": "e06e2dff145ca7c1",
    "published_at": "2026-12-26T06:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A school canteen preorder program that flags allergy risks early"
   },
   "school-canteen-soup-ladle-volumes-and-fair-portions-for-late-classes": {
@@ -254592,15 +254529,12 @@
   },
   "seed-library-lending-program-germination-dates-returns": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/seed-library-lending-program-germination-dates-returns/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/seed-library-lending-program-germination-dates-returns/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/seed-library-lending-program-germination-dates-returns/"
-   ],
+   "errors": [],
    "fingerprint": "fb349674f993f250",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A seed library lending program that tracks germination dates and returns"
   },
   "seed-longevity-dormancy-germination-centuries-review": {
@@ -287190,15 +287124,12 @@
   },
   "tide-mill-tokens-grind-grain-as-the-estuary-empties-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tide-mill-tokens-grind-grain-as-the-estuary-empties-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tide-mill-tokens-grind-grain-as-the-estuary-empties-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tide-mill-tokens-grind-grain-as-the-estuary-empties-game/"
-   ],
+   "errors": [],
    "fingerprint": "23b6ad8a349df0b5",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tide mill tokens grind grain as the estuary empties game"
   },
   "tide-millers-open-sluice-gates-estuary-ebb": {
@@ -287428,15 +287359,12 @@
   },
   "tilapia-released-lagoon-native-fish-invasion-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tilapia-released-lagoon-native-fish-invasion-claim-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tilapia-released-lagoon-native-fish-invasion-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tilapia-released-lagoon-native-fish-invasion-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3cc37a5b092c8add",
    "published_at": "2026-12-26T03:25:42Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tilapia Released into a Lagoon and Eating Native Fish: Auditing Invasion Labels Before Software Calls It Invaded"
   },
   "tile-laying-adjacency-scoring-edges-regions-and-completion-bonuses": {
@@ -301897,15 +301825,12 @@
   },
   "volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T16:41:11Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/volcano-observatory-tokens-evacuate-villages-before-ash-clouds-arrive-game/"
-   ],
+   "errors": [],
    "fingerprint": "ec9b57b7ca807614",
    "published_at": "2026-12-26T07:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volcano observatory tokens evacuate villages before ash clouds arrive game"
   },
   "volga-river-flow-regulation-sturgeon-decline-caspian-inflow": {

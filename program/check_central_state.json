@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24440,
   "checked_total": 23983,
-  "failed": 21434,
-  "passed": 2549,
+  "failed": 21409,
+  "passed": 2574,
   "remaining_never_checked": 457,
-  "updated_at": "2026-12-28T07:51:09Z"
+  "updated_at": "2026-12-28T08:13:35Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -13098,15 +13098,12 @@
   },
   "aluminium-recycling-infographic-science-fair-omissions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/"
-   ],
+   "errors": [],
    "fingerprint": "f3a925bacc5fad60",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An aluminium recycling infographic at a school science fair and what it leaves out"
   },
   "aluminium-smelter-anode-event-frequency-and-bath-ratio-control-in-potlines": {
@@ -16789,15 +16786,12 @@
   },
   "anonymous-donor-name-on-hospital-wing-vanity-gratitude": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/anonymous-donor-name-on-hospital-wing-vanity-gratitude/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/anonymous-donor-name-on-hospital-wing-vanity-gratitude/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/anonymous-donor-name-on-hospital-wing-vanity-gratitude/"
-   ],
+   "errors": [],
    "fingerprint": "075402d225b317f6",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An anonymous donor refuses a name on the hospital wing and gratitude changes shape"
   },
   "anonymous-gamete-donation-offspring-identifying-information": {
@@ -17004,15 +16998,12 @@
   },
   "antacid-tablets-compared-acid-neutralising-capacity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/"
-   ],
+   "errors": [],
    "fingerprint": "302a7ab24650dd12",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Antacid tablets compared by how much acid each one neutralises"
   },
   "antarctic-expedition-sledging-rations-and-depot-laying-in-1911": {
@@ -36905,15 +36896,12 @@
   },
   "bioluminescent-fungi-glow-rotting-wood-night": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bioluminescent-fungi-glow-rotting-wood-night/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bioluminescent-fungi-glow-rotting-wood-night/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bioluminescent-fungi-glow-rotting-wood-night/"
-   ],
+   "errors": [],
    "fingerprint": "84beb938f35caf3c",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bioluminescent fungi glow on rotting wood through the forest night"
   },
   "bioluminescent-wayfinding-darkness-visibility-undersea-game-design": {
@@ -49330,15 +49318,12 @@
   },
   "camel-oval-red-cells-survive-dehydration-rehydration": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/camel-oval-red-cells-survive-dehydration-rehydration/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/camel-oval-red-cells-survive-dehydration-rehydration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/camel-oval-red-cells-survive-dehydration-rehydration/"
-   ],
+   "errors": [],
    "fingerprint": "080e7734b2a83d38",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Camel oval red blood cells keep flowing through dehydration and sudden drinking"
   },
   "camellia-tea-shrub-caffeine-catechins": {
@@ -72667,15 +72652,12 @@
   },
   "conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/"
-   ],
+   "errors": [],
    "fingerprint": "265ad642f5a9fd19",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conditioned ice packs in a vaccine box and the freezing risk lower limit"
   },
   "condolence-chain-whatsapp-family-group-portuguese": {
@@ -83283,15 +83265,12 @@
   },
   "dark-windows-service-charges-blocks-bought-distant-investments": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/"
-   ],
+   "errors": [],
    "fingerprint": "efb16651fc05be4e",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dark windows and service charges in blocks bought as distant investments"
   },
   "darkness-night-light-bedtime-picture-books": {
@@ -87310,15 +87289,12 @@
   },
   "deposit-bottles-returned-small-shops-reverse-route-glass": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/"
-   ],
+   "errors": [],
    "fingerprint": "a1dbb3b582d11218",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deposit bottles returned to small shops and the reverse route of glass"
   },
   "deposit-return-schemes-bottle-deposits-container-recycling": {
@@ -112372,15 +112348,12 @@
   },
   "fence-gates-watering-rotas-community-garden-vacant-municipal-land": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fence-gates-watering-rotas-community-garden-vacant-municipal-land/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fence-gates-watering-rotas-community-garden-vacant-municipal-land/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fence-gates-watering-rotas-community-garden-vacant-municipal-land/"
-   ],
+   "errors": [],
    "fingerprint": "653aa70e8c3ef673",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fence gates and watering rotas in a community garden on vacant municipal land"
   },
   "fence-line-moved-riverbank-collapse-two-cattle-farms": {
@@ -122941,15 +122914,12 @@
   },
   "galvanised-bucket-zinc-coating-sacrificial-protection-steel": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/"
-   ],
+   "errors": [],
    "fingerprint": "2469d674b7007a16",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A galvanised bucket resisting rust through its sacrificial zinc coating"
   },
   "gambaro-information-foreigners-argentina-violence": {
@@ -139373,15 +139343,12 @@
   },
   "hibernating-bear-preserves-muscle-recycles-urea": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/hibernating-bear-preserves-muscle-recycles-urea/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/hibernating-bear-preserves-muscle-recycles-urea/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/hibernating-bear-preserves-muscle-recycles-urea/"
-   ],
+   "errors": [],
    "fingerprint": "18c9bcaa69295b53",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A hibernating bear preserves muscle for months while recycling urea nitrogen"
   },
   "hibernating-marmots-dropping-body-temperature-near-freezing-point": {
@@ -168669,15 +168636,12 @@
   },
   "lottery-winner-family-claims-luck-desert-sharing": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lottery-winner-family-claims-luck-desert-sharing/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/lottery-winner-family-claims-luck-desert-sharing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/lottery-winner-family-claims-luck-desert-sharing/"
-   ],
+   "errors": [],
    "fingerprint": "6bc91f9db771fd29",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A lottery winner faces family claims and luck tests ideas of desert"
   },
   "lottery-winners-sudden-wealth-friendships-strained-requests": {
@@ -171495,15 +171459,12 @@
   },
   "male-pufferfish-builds-sand-circles-seabed": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/male-pufferfish-builds-sand-circles-seabed/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/male-pufferfish-builds-sand-circles-seabed/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/male-pufferfish-builds-sand-circles-seabed/"
-   ],
+   "errors": [],
    "fingerprint": "90fc37b1c1c4243c",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A male pufferfish builds huge sand circles on the seabed to attract a mate"
   },
   "malebranche-occasionalism-vision-god": {
@@ -194824,15 +194785,12 @@
   },
   "octopus-edits-rna-cold-water-nerve-proteins": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/octopus-edits-rna-cold-water-nerve-proteins/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/octopus-edits-rna-cold-water-nerve-proteins/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/octopus-edits-rna-cold-water-nerve-proteins/"
-   ],
+   "errors": [],
    "fingerprint": "db4dc721f8107494",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An octopus edits RNA in cold water and retunes nerve proteins"
   },
   "octopus-farming-sentience-animal-ethics-philosophy-review": {
@@ -204028,15 +203986,12 @@
   },
   "pauses-punctuation-transcribing-veteran-oral-testimony-transcript": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/"
-   ],
+   "errors": [],
    "fingerprint": "4743f9f05340ec89",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pauses and punctuation when transcribing a veteran oral testimony transcript"
   },
   "pausing-patterns-in-comic-strip-speech-bubbles": {
@@ -207246,15 +207201,12 @@
   },
   "ph-meter-buffer-calibration-before-trusting-reading": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/"
-   ],
+   "errors": [],
    "fingerprint": "4de6df56e3dced3a",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calibrating a pH meter with buffer solutions before trusting its reading"
   },
   "pha-bioplastics-bacterial-polyhydroxyalkanoates-packaging": {
@@ -221903,15 +221855,12 @@
   },
   "published-creche-waiting-list-privacy-audit-queue-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/"
-   ],
+   "errors": [],
    "fingerprint": "7c9782df14507989",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Published creche waiting lists and the privacy audit of queue order"
   },
   "publisher-greenlight-processes-and-pitch-decks-vertical-slices-market-comparables-and-milest": {
@@ -230070,15 +230019,12 @@
   },
   "reindeer-eyes-change-colour-winter-darkness": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/reindeer-eyes-change-colour-winter-darkness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/reindeer-eyes-change-colour-winter-darkness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/reindeer-eyes-change-colour-winter-darkness/"
-   ],
+   "errors": [],
    "fingerprint": "925cdcfc3cd62ed3",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reindeer eyes change colour with the seasons to cope with Arctic winter darkness"
   },
   "reindeer-migration-corridors-and-road-crossings-in-northern-norway-tundra": {
@@ -261804,15 +261750,12 @@
   },
   "spelling-choices-bilingual-school-booklet-indigenous-orthography": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/"
-   ],
+   "errors": [],
    "fingerprint": "23542ee247a93acb",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spelling choices in a bilingual school booklet and Indigenous orthography"
   },
   "spelling-names-numbers-reception-desk-listening-english-review": {
@@ -262770,15 +262713,12 @@
   },
   "sponsored-hotel-posts-english-followers-asking-who-paid-breakfast": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/"
-   ],
+   "errors": [],
    "fingerprint": "2326fc552ea3f4cf",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sponsored hotel posts in English and followers asking who paid for breakfast"
   },
   "sponsored-luxury-hotel-travel-posts-disclosure-and-english-persuasion": {
@@ -266300,15 +266240,12 @@
   },
   "straightened-bus-route-maps-walking-distance-hide-between-stops": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/straightened-bus-route-maps-walking-distance-hide-between-stops/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/straightened-bus-route-maps-walking-distance-hide-between-stops/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/straightened-bus-route-maps-walking-distance-hide-between-stops/"
-   ],
+   "errors": [],
    "fingerprint": "8a30f562d6eff9e2",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Straightened bus route maps and the walking distance they hide between stops"
   },
   "strain-gauge-bridge-temperature-compensation-and-load-cell-creep-under-load": {
@@ -278693,15 +278630,12 @@
   },
   "thermal-cutout-reset-cooling-stalled-blender-motor": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/"
-   ],
+   "errors": [],
    "fingerprint": "e8d5a44565a756aa",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermal cutout reset and cooling after a stalled blender motor"
   },
   "thermal-hall-response-in-kagome-magnet-crystals-under-rotated-magnetic-axes": {
@@ -280718,15 +280652,12 @@
   },
   "timestamped-corrections-english-cooking-video-recipe-readers-rebuild": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/"
-   ],
+   "errors": [],
    "fingerprint": "814ad364c7e8c332",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Timestamped corrections under an English cooking video and the recipe readers rebuild"
   },
   "timetable-clash-program-flags-overlapping-music-lessons-pupils": {
@@ -289074,15 +289005,12 @@
   },
   "unregistered-seasonal-pickers-specialty-coffee-european-cafe": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/"
-   ],
+   "errors": [],
    "fingerprint": "7ffc143ddeb16c4c",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Unregistered seasonal pickers behind specialty coffee served in a European cafe"
   },
   "unreliable-narration-contemporary-english-novels-reader-repair": {
@@ -302848,15 +302776,12 @@
   },
   "young-salmon-changes-body-river-sea-migration": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/young-salmon-changes-body-river-sea-migration/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:13:35Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/young-salmon-changes-body-river-sea-migration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/young-salmon-changes-body-river-sea-migration/"
-   ],
+   "errors": [],
    "fingerprint": "a65632d534e10b9e",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A young salmon changes its whole body before migrating from river to sea"
   },
   "young-street-trees-watering-survival-inventory-stewardship": {

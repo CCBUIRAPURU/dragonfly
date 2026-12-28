@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 05:13:35 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 05:23:37 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 05:13:35 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21878
+- restantes: 21853
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21878
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21853
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS sponsored-hotel-posts-english-followers-asking-who-paid-breakfast
-- titulo: Sponsored hotel posts in English and followers asking who paid for breakfast
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/
-- erro: nenhum
-
-### PASS timestamped-corrections-english-cooking-video-recipe-readers-rebuild
-- titulo: Timestamped corrections under an English cooking video and the recipe readers rebuild
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/
-- erro: nenhum
-
-### PASS aluminium-recycling-infographic-science-fair-omissions
-- titulo: An aluminium recycling infographic at a school science fair and what it leaves out
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/
-- erro: nenhum
-
-### PASS antacid-tablets-compared-acid-neutralising-capacity
-- titulo: Antacid tablets compared by how much acid each one neutralises
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/
-- erro: nenhum
-
-### PASS galvanised-bucket-zinc-coating-sacrificial-protection-steel
-- titulo: A galvanised bucket resisting rust through its sacrificial zinc coating
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/
-- erro: nenhum
-
-### PASS ph-meter-buffer-calibration-before-trusting-reading
-- titulo: Calibrating a pH meter with buffer solutions before trusting its reading
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/
-- erro: nenhum
-
-### PASS conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit
-- titulo: Conditioned ice packs in a vaccine box and the freezing risk lower limit
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/
-- erro: nenhum
-
-### PASS thermal-cutout-reset-cooling-stalled-blender-motor
-- titulo: Thermal cutout reset and cooling after a stalled blender motor
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/
-- erro: nenhum
-
-### PASS pauses-punctuation-transcribing-veteran-oral-testimony-transcript
-- titulo: Pauses and punctuation when transcribing a veteran oral testimony transcript
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/
-- erro: nenhum
-
-### PASS published-creche-waiting-list-privacy-audit-queue-order
-- titulo: Published creche waiting lists and the privacy audit of queue order
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/
-- erro: nenhum
-
-### PASS spelling-choices-bilingual-school-booklet-indigenous-orthography
-- titulo: Spelling choices in a bilingual school booklet and Indigenous orthography
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/
-- erro: nenhum
-
-### PASS unregistered-seasonal-pickers-specialty-coffee-european-cafe
-- titulo: Unregistered seasonal pickers behind specialty coffee served in a European cafe
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/
-- erro: nenhum
-
-### PASS dark-windows-service-charges-blocks-bought-distant-investments
-- titulo: Dark windows and service charges in blocks bought as distant investments
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/
-- erro: nenhum
-
-### PASS deposit-bottles-returned-small-shops-reverse-route-glass
-- titulo: Deposit bottles returned to small shops and the reverse route of glass
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/
-- erro: nenhum
-
-### PASS fence-gates-watering-rotas-community-garden-vacant-municipal-land
-- titulo: Fence gates and watering rotas in a community garden on vacant municipal land
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fence-gates-watering-rotas-community-garden-vacant-municipal-land/
-- erro: nenhum
-
-### PASS straightened-bus-route-maps-walking-distance-hide-between-stops
-- titulo: Straightened bus route maps and the walking distance they hide between stops
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/straightened-bus-route-maps-walking-distance-hide-between-stops/
-- erro: nenhum
-
-### PASS bioluminescent-fungi-glow-rotting-wood-night
-- titulo: Bioluminescent fungi glow on rotting wood through the forest night
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/bioluminescent-fungi-glow-rotting-wood-night/
-- erro: nenhum
-
-### PASS camel-oval-red-cells-survive-dehydration-rehydration
-- titulo: Camel oval red blood cells keep flowing through dehydration and sudden drinking
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/camel-oval-red-cells-survive-dehydration-rehydration/
-- erro: nenhum
-
-### PASS hibernating-bear-preserves-muscle-recycles-urea
-- titulo: A hibernating bear preserves muscle for months while recycling urea nitrogen
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hibernating-bear-preserves-muscle-recycles-urea/
-- erro: nenhum
-
-### PASS octopus-edits-rna-cold-water-nerve-proteins
-- titulo: An octopus edits RNA in cold water and retunes nerve proteins
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/octopus-edits-rna-cold-water-nerve-proteins/
-- erro: nenhum
-
-### PASS male-pufferfish-builds-sand-circles-seabed
-- titulo: A male pufferfish builds huge sand circles on the seabed to attract a mate
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/male-pufferfish-builds-sand-circles-seabed/
-- erro: nenhum
-
-### PASS reindeer-eyes-change-colour-winter-darkness
-- titulo: Reindeer eyes change colour with the seasons to cope with Arctic winter darkness
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/reindeer-eyes-change-colour-winter-darkness/
-- erro: nenhum
-
-### PASS young-salmon-changes-body-river-sea-migration
-- titulo: A young salmon changes its whole body before migrating from river to sea
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/young-salmon-changes-body-river-sea-migration/
-- erro: nenhum
-
-### PASS anonymous-donor-name-on-hospital-wing-vanity-gratitude
-- titulo: An anonymous donor refuses a name on the hospital wing and gratitude changes shape
+### PASS refusing-transfusion-adult-faith-autonomy-hospital
+- titulo: An adult refuses a transfusion on grounds of faith while doctors watch time narrow
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/anonymous-donor-name-on-hospital-wing-vanity-gratitude/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/refusing-transfusion-adult-faith-autonomy-hospital/
 - erro: nenhum
 
-### PASS lottery-winner-family-claims-luck-desert-sharing
-- titulo: A lottery winner faces family claims and luck tests ideas of desert
+### PASS whistleblower-copies-documents-before-resigning-loyalty
+- titulo: A whistleblower copies documents before resigning and loyalty pulls two ways
 - disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/lottery-winner-family-claims-luck-desert-sharing/
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/whistleblower-copies-documents-before-resigning-loyalty/
+- erro: nenhum
+
+### PASS bystander-films-assault-instead-intervening-help
+- titulo: A bystander films an assault instead of intervening to help
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/bystander-films-assault-instead-intervening-help/
+- erro: nenhum
+
+### PASS former-prisoner-asks-newspaper-remove-old-crime-report
+- titulo: A former prisoner asks a newspaper to remove an old crime report
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/former-prisoner-asks-newspaper-remove-old-crime-report/
+- erro: nenhum
+
+### PASS museum-returns-ceremonial-mask-community-makers
+- titulo: A museum returns a ceremonial mask to the community that made it
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/museum-returns-ceremonial-mask-community-makers/
+- erro: nenhum
+
+### PASS village-chooses-new-well-repairing-only-bridge
+- titulo: A village must choose between a new well and repairing its only bridge
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/village-chooses-new-well-repairing-only-bridge/
+- erro: nenhum
+
+### PASS falling-gini-figures-rising-rents-neighbourhood-budget-hearings
+- titulo: Falling Gini figures beside rising rents in neighbourhood budget hearings
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/falling-gini-figures-rising-rents-neighbourhood-budget-hearings/
+- erro: nenhum
+
+### PASS seating-lighting-sightlines-sign-language-interpreters-council-hearings
+- titulo: Seating and lighting sightlines for sign language interpreters at council hearings
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/seating-lighting-sightlines-sign-language-interpreters-council-hearings/
+- erro: nenhum
+
+### PASS standpipe-queues-infant-health-records-settlements-awaiting-sewerage
+- titulo: Standpipe queues and infant health records in settlements awaiting sewerage connections
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/standpipe-queues-infant-health-records-settlements-awaiting-sewerage/
+- erro: nenhum
+
+### PASS waste-pickers-photographing-scales-direct-sale-trust-disputes
+- titulo: Waste pickers photographing scales to settle trust disputes in direct application sales
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/waste-pickers-photographing-scales-direct-sale-trust-disputes/
+- erro: nenhum
+
+### PASS crowd-recognises-borrowed-verse-three-bars-late
+- titulo: The Crowd Recognises the Borrowed Verse Three Bars Too Late
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/crowd-recognises-borrowed-verse-three-bars-late/
+- erro: nenhum
+
+### PASS delivery-ant-modern-fable-parcels-refuses-moral
+- titulo: The Delivery Ant in a Modern Fable Carries Parcels and Refuses the Moral
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/delivery-ant-modern-fable-parcels-refuses-moral/
+- erro: nenhum
+
+### PASS a-school-play-adapts-a-river-myth-while-elders-correct-its-flood-scenes
+- titulo: A school play adapts a river myth while elders correct its flood scenes
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/a-school-play-adapts-a-river-myth-while-elders-correct-its-flood-scenes/
+- erro: nenhum
+
+### PASS furniture-assembly-diagrams-without-words-reversed-step
+- titulo: Furniture assembly diagrams without words and the step everyone reverses
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/furniture-assembly-diagrams-without-words-reversed-step/
+- erro: nenhum
+
+### PASS navigation-apps-sending-drivers-quiet-side-street
+- titulo: Navigation apps sending every driver down the same quiet side street
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/navigation-apps-sending-drivers-quiet-side-street/
+- erro: nenhum
+
+### PASS old-photograph-main-street-same-corner-today-comparison
+- titulo: An old photograph of the main street held against the same corner today
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/old-photograph-main-street-same-corner-today-comparison/
+- erro: nenhum
+
+### PASS rain-probability-forecasts-open-air-market-vendors
+- titulo: Rain probability in weather forecasts read by open air market vendors
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/rain-probability-forecasts-open-air-market-vendors/
+- erro: nenhum
+
+### PASS library-due-date-reminder-program-grace-days-overdue-flags
+- titulo: A library due date reminder program with date differences grace days and overdue flags
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/library-due-date-reminder-program-grace-days-overdue-flags/
+- erro: nenhum
+
+### PASS repeated-words-song-lyric-dictionary-counter-tie-breaks
+- titulo: Counting repeated words in a song lyric with a dictionary counter and honest tie breaks
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/repeated-words-song-lyric-dictionary-counter-tie-breaks/
+- erro: nenhum
+
+### PASS sorting-donated-books-shelf-code-comparisons-stable-order
+- titulo: Sorting donated books by shelf code with comparisons swaps and a stable final order
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/sorting-donated-books-shelf-code-comparisons-stable-order/
+- erro: nenhum
+
+### PASS vending-machine-change-program-coin-stock-greedy-choices
+- titulo: A vending machine change program with coin denominations stock limits and greedy choices
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/vending-machine-change-program-coin-stock-greedy-choices/
+- erro: nenhum
+
+### PASS borrowed-slang-arcade-table-rulebook-translates
+- titulo: Borrowed Slang at the Arcade Table and the Rulebook Nobody Fully Translates
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/borrowed-slang-arcade-table-rulebook-translates/
+- erro: nenhum
+
+### PASS put-it-beside-that-one-shelf-lost-pronouns
+- titulo: Put It Beside That One and the Shelf Building Game of Lost Pronouns
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/put-it-beside-that-one-shelf-lost-pronouns/
+- erro: nenhum
+
+### PASS three-emoji-team-chat-healer-guess-plan
+- titulo: Three Emoji in the Team Chat and the Healer Who Must Guess the Plan
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/three-emoji-team-chat-healer-guess-plan/
+- erro: nenhum
+
+### PASS tutorial-voice-arrives-late-new-players-watching-hands
+- titulo: The Tutorial Voice Arrives Late and New Players Learn by Watching Hands
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/tutorial-voice-arrives-late-new-players-watching-hands/
 - erro: nenhum

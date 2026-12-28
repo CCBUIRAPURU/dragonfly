@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 08:11:26 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 08:24:57 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24449
+- catalogo_total: 24452
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 08:11:26 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21512
+- restantes: 21490
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21512
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21490
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS chess960-starting-position-opening-theory-balance-design
-- titulo: Nine hundred sixty first moves: starting-position structure, opening theory and balance in Chess960 design
+### PASS lighthouse-keeper-shift-routine-lamp-maintenance-game-design
+- titulo: Lighthouse keeper shift routine and lamp-maintenance gameplay: night watches, oil, wick and lens care, weather logging, fatigue and routine as game systems
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/chess960-starting-position-opening-theory-balance-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/lighthouse-keeper-shift-routine-lamp-maintenance-game-design/
 - erro: nenhum
 
-### PASS difficulty-calibration-solve-time-escape-rate-puzzle-room-design
-- titulo: Calibrating the locked door: solve-time distributions, escape-rate targets and adaptive difficulty in escape room design
+### PASS lighthouse-light-character-identification-navigation-game-design
+- titulo: Lighthouse light-character identification gameplay: flash patterns, occulting and isophase characters at sea
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/difficulty-calibration-solve-time-escape-rate-puzzle-room-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/lighthouse-light-character-identification-navigation-game-design/
 - erro: nenhum
 
-### PASS engine-evaluation-self-play-variant-playtesting-chess-design
-- titulo: Engines at the playtest table: self-play evaluation of chess and abstract-strategy variants
+### PASS oxygen-endurance-return-margin-submersible-exploration-game-design
+- titulo: The price of getting home: oxygen, endurance and the turn-back decision in submersible exploration games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/engine-evaluation-self-play-variant-playtesting-chess-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/oxygen-endurance-return-margin-submersible-exploration-game-design/
 - erro: nenhum
 
-### PASS fairy-piece-mobility-value-balance-chess-variant-design
-- titulo: What is a fairy piece worth? Mobility, colour and crowding in chess variant design
+### PASS oxygen-generation-carbon-dioxide-scrubbing-balance-orbital-habitat-design
+- titulo: The breathing machine: oxygen generation and carbon-dioxide scrubbing balance in space station life-support management games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fairy-piece-mobility-value-balance-chess-variant-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/oxygen-generation-carbon-dioxide-scrubbing-balance-orbital-habitat-design/
 - erro: nenhum
 
-### PASS gate-assignment-turnaround-management-airport-management-game-design
-- titulo: Whose gate is it anyway: gate assignment and turnaround management in airport management games
+### PASS queen-rearing-swarm-split-genetic-selection-apiary-game-design
+- titulo: Breeding without bottlenecks: queen rearing, swarm splits and genetic selection in apiary game design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/gate-assignment-turnaround-management-airport-management-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/queen-rearing-swarm-split-genetic-selection-apiary-game-design/
 - erro: nenhum
 
-### PASS naval-broadside-combat-wind-positioning-sail-damage-pirate-game-design
-- titulo: Wind before broadsides: weather gauge, tacking, rake shots and sail damage in pirate game design
+### PASS radiator-heat-rejection-eclipse-cycle-thermal-orbital-habitat-design
+- titulo: Breathing with the orbit: radiator heat rejection, eclipse-cycle scheduling and thermal control in space station management games
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/naval-broadside-combat-wind-positioning-sail-damage-pirate-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/radiator-heat-rejection-eclipse-cycle-thermal-orbital-habitat-design/
 - erro: nenhum
 
-### PASS port-economy-rum-sugar-prices-smuggling-pirate-game-design
-- titulo: Rum, sugar and stale rumours: port economies, smuggling and reputation in pirate game design
+### PASS resewing-signatures-thread-tension-opening-angle-bookbinding-repair-game-design
+- titulo: Sewn neither loose nor tight: thread tension, opening angle and signature resewing in bookbinding repair game design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/port-economy-rum-sugar-prices-smuggling-pirate-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/resewing-signatures-thread-tension-opening-angle-bookbinding-repair-game-design/
 - erro: nenhum
 
-### PASS reactionary-delay-propagation-recovery-airport-airline-management-game-design
-- titulo: When one late aircraft ruins the day: delay propagation and recovery decisions in airport and airline management games
+### PASS torn-page-fragment-reassembly-edge-matching-text-continuity-archive-restoration-game-design
+- titulo: Islands of certainty: torn page fragment reassembly, edge matching and text continuity in archive restoration game design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/reactionary-delay-propagation-recovery-airport-airline-management-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/torn-page-fragment-reassembly-edge-matching-text-continuity-archive-restoration-game-design/
 - erro: nenhum
 
-### PASS runway-scheduling-wake-turbulence-interleaving-airport-management-game-design
-- titulo: One strip, two queues: runway scheduling, wake turbulence separation and arrival-departure interleaving in airport management games
+### PASS varroa-mite-threshold-treatment-timing-colony-health-game-design
+- titulo: Count before you treat: Varroa mite thresholds, brood-cycle timing and resistance as a colony-health strategy game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/runway-scheduling-wake-turbulence-interleaving-airport-management-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/varroa-mite-threshold-treatment-timing-colony-health-game-design/
 - erro: nenhum
 
-### PASS team-roles-communication-bottlenecks-escape-room-game-design
-- titulo: Who searches, who solves, who speaks: team roles, communication bottlenecks and parallel work in escape room game design
+### PASS visitor-flow-gallery-congestion-dwell-time-museum-tycoon-design
+- titulo: The masterpiece in the doorway: visitor flow, gallery congestion and dwell time in museum tycoon design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/team-roles-communication-bottlenecks-escape-room-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/visitor-flow-gallery-congestion-dwell-time-museum-tycoon-design/
 - erro: nenhum
 
-### PASS training-camps-periodisation-sparring-load-boxing-management-game-design
-- titulo: Peaking on time: training camps, periodisation, sparring load and tapering in boxing management game design
+### PASS waggle-dance-vector-decoding-foraging-communication-game-design
+- titulo: Reading the dance: waggle dance vector decoding as a foraging communication puzzle game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/training-camps-periodisation-sparring-load-boxing-management-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/waggle-dance-vector-decoding-foraging-communication-game-design/
 - erro: nenhum
 
-### PASS treasure-map-clues-landmark-navigation-digging-pirate-game-design
-- titulo: Dig here: landmark clues, bearings, false maps and rival hunters in pirate treasure game design
+### PASS wild-pollinator-habitat-corridor-nesting-conservation-game-design
+- titulo: Living routes: wild pollinator habitat corridors, nesting sites and pesticide-drift timing in landscape conservation game design
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/treasure-map-clues-landmark-navigation-digging-pirate-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/wild-pollinator-habitat-corridor-nesting-conservation-game-design/
 - erro: nenhum
 
-### PASS visitor-education-misconception-correction-dinosaur-park-game-design
-- titulo: Guests who arrived wrong: visitor education, misconception correction and science communication in dinosaur park game design
+### PASS parcel-locker-placement-coverage-pickup-network-game-design
+- titulo: Equal sites, unequal banks: parcel locker placement and pickup coverage in a postal network game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/visitor-education-misconception-correction-dinosaur-park-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/parcel-locker-placement-coverage-pickup-network-game-design/
 - erro: nenhum
 
-### PASS weight-classes-weigh-in-rehydration-boxing-management-game-design
-- titulo: Making weight: weigh-in timing, rapid weight cutting and rehydration in boxing management game design
+### PASS rural-postbox-collection-relay-scheduling-postal-game-design
+- titulo: Rural postbox collection and relay scheduling in a postal network game: cutoff slack, handoffs, weather delay and low-volume fairness
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/weight-classes-weigh-in-rehydration-boxing-management-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/rural-postbox-collection-relay-scheduling-postal-game-design/
 - erro: nenhum
 
-### PASS exam-candidates-phone-silence-rule-dawn-public-library
-- titulo: Exam candidates reading a phone silence rule at dawn in a public library
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/exam-candidates-phone-silence-rule-dawn-public-library/
+### PASS waiter-section-assignment-station-load-balancing-restaurant-game
+- titulo: Waiter section assignment and station load balancing in a restaurant service game: distance, party mix, bursts, quality and tips
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/waiter-section-assignment-station-load-balancing-restaurant-game/
 - erro: nenhum
 
-### PASS airlock-cycling-eva-suit-consumables-scheduling-orbital-habitat-design
-- titulo: The door is not free: airlock cycling and EVA suit consumables scheduling in orbital habitat management games
+### PASS accuracy-weighted-combo-multiplier-rhythm-game-scoring-design
+- titulo: Accuracy-weighted combo multiplier design for rhythm game scoring: judgement quality, multiplier decay and player separation
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/airlock-cycling-eva-suit-consumables-scheduling-orbital-habitat-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/accuracy-weighted-combo-multiplier-rhythm-game-scoring-design/
 - erro: nenhum
 
-### PASS artifact-condition-decay-restoration-loan-rotation-museum-tycoon-design
-- titulo: Spending the object to show it: artifact condition decay, restoration, loan rotation and storage-versus-display decisions in museum tycoon design
+### PASS buy-max-bulk-purchase-geometric-series-idle-clicker-design
+- titulo: Buy-max and bulk purchase in idle clicker design: the geometric series behind x1, x10 and x100 buying
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/artifact-condition-decay-restoration-loan-rotation-museum-tycoon-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/buy-max-bulk-purchase-geometric-series-idle-clicker-design/
 - erro: nenhum
 
-### PASS bioluminescent-wayfinding-darkness-visibility-undersea-game-design
-- titulo: Reading the dark: bioluminescence, darkness budgets and wayfinding in undersea exploration games
+### PASS checkpoint-spacing-retry-distance-frustration-platformer-design
+- titulo: Checkpoint spacing and retry distance in platform games: clear probability, repeated seconds and frustration
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bioluminescent-wayfinding-darkness-visibility-undersea-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/checkpoint-spacing-retry-distance-frustration-platformer-design/
 - erro: nenhum
 
-### PASS bouldering-grade-calibration-beta-attempts-game-design
-- titulo: Grades are promises: bouldering grade calibration, beta discovery and attempt budgets in climbing game design
+### PASS floor-surface-creak-noise-propagation-horror-sound-design
+- titulo: Floor surface creak noise propagation in horror sound design: wood, carpet, tile and metal as a readable instrument
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bouldering-grade-calibration-beta-attempts-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/floor-surface-creak-noise-propagation-horror-sound-design/
 - erro: nenhum
 
-### PASS chart-plotting-dead-reckoning-bearing-fix-navigation-game-design
-- titulo: Chart plotting, dead reckoning and bearing fixes in maritime navigation games: compass bearings, running fixes, set and drift as a core loop
+### PASS gaze-aversion-sanity-cost-information-horror-design
+- titulo: Gaze aversion in horror game design: sanity cost, information gain, weak points, direction and timing
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/chart-plotting-dead-reckoning-bearing-fix-navigation-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/gaze-aversion-sanity-cost-information-horror-design/
 - erro: nenhum
 
-### PASS closed-loop-water-recycling-recovery-orbital-habitat-design
-- titulo: Closed-loop water recycling in orbital habitat management games: urine, condensate, brine and the price of cleanliness
+### PASS handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design
+- titulo: Handbrake drift entry in arcade racing: weight transfer, front grip recovery and release timing
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/closed-loop-water-recycling-recovery-orbital-habitat-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/handbrake-drift-entry-weight-transfer-front-grip-recovery-racing-design/
 - erro: nenhum
 
-### PASS exhibit-theme-synergy-adjacency-buzz-museum-tycoon-design
-- titulo: Neighbours make the museum: exhibit theme synergy, adjacency scoring and buzz in museum tycoon design
+### PASS irrigation-scheduling-water-budget-drought-farming-simulation-design
+- titulo: Irrigation scheduling and water budgeting under drought in farming simulation games: soil deficit, evapotranspiration and forecast risk
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/exhibit-theme-synergy-adjacency-buzz-museum-tycoon-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/irrigation-scheduling-water-budget-drought-farming-simulation-design/
 - erro: nenhum
 
-### PASS fog-signal-sound-ranging-lighthouse-navigation-game-design
-- titulo: Fog signal and sound-signal navigation in lighthouse-keeping games: horn characteristics, bearing by ear and flash-to-blast ranging
+### PASS landing-buffer-window-refresh-rate-platformer-jump-design
+- titulo: The landing buffer window in platformer jump design: milliseconds, refresh rate, latency and accessible timing
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/fog-signal-sound-ranging-lighthouse-navigation-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/landing-buffer-window-refresh-rate-platformer-jump-design/
 - erro: nenhum
 
-### PASS grip-stamina-rest-spacing-route-reading-climbing-game-design
-- titulo: Burning forearms, readable walls: grip stamina, rest spacing and route reading in climbing game design
+### PASS livestock-production-cycles-feed-conversion-farming-simulation-design
+- titulo: Livestock production cycles in farming simulation games: gestation, lactation curves, egg rhythms, feed conversion, welfare and barn capacity
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/grip-stamina-rest-spacing-route-reading-climbing-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/livestock-production-cycles-feed-conversion-farming-simulation-design/
 - erro: nenhum
 
-### PASS hydrothermal-vent-ecosystem-sampling-expedition-game-design
-- titulo: Reading the gradient: hydrothermal vent ecosystem sampling in undersea expedition game design
+### PASS mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design
+- titulo: Mixed-use zoning and ground-floor retail demand spillover in a city builder: catchment, vacancy, amenity, noise and delivery
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/hydrothermal-vent-ecosystem-sampling-expedition-game-design/
+- url: https://andradepsa.github.io/dragonfly-game/articles/mixed-use-zoning-ground-floor-retail-demand-spillover-city-builder-design/
 - erro: nenhum

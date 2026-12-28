@@ -1,14 +1,14 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35296,
+  "codigos": 35327,
   "papers": 24383
  },
  "erros": {
-  "b0e7ad0871c45c49": {
+  "8e12260d7640ce4e": {
    "primeiro": "2026-12-27",
-   "regra": "nenhum-mudo",
-   "top": 20,
+   "regra": "paginas-abrem",
+   "top": 21,
    "ultimo_relatorio": "2026-12-27"
   },
   "b87e00b5cd1ae46c": {
@@ -22,97 +22,39 @@
    "regra": "compilou-juntos",
    "top": 13,
    "ultimo_relatorio": "2026-12-27"
+  },
+  "e4bbb665ac701311": {
+   "primeiro": "2026-12-27",
+   "regra": "nucleos-padrao",
+   "top": 21,
+   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "ff1d7f45e340444de47d51b307bebc2e44cc0ae0081e738eac72f6882c693a6a",
- "impressao_anterior": "a8dbe1e6c32c3ef512b1c18a8ef88490cd47b314303714b2b18638bb8f920788",
+ "impressao": "5b02c8f1c440b523129920716265fd8b80de7023a05749c73e69366010ae11d2",
+ "impressao_anterior": "ff1d7f45e340444de47d51b307bebc2e44cc0ae0081e738eac72f6882c693a6a",
  "quarentena": {
   "09ab55e007f2f7c1": {
    "regra": "pages-fecha",
    "top": 12
   },
-  "09c6d2a12f9e343e": {
-   "regra": "nucleos-conteudo",
-   "top": 21
-  },
-  "291317d4ac7098ae": {
-   "regra": "impressao-digital",
-   "top": 8
-  },
   "2e9da659ce458f6a": {
    "regra": "headers-cache-curto",
    "top": 26
-  },
-  "3b033d1f8a3461f9": {
-   "regra": "auditor-mudo",
-   "top": 19
-  },
-  "3c8e49d19f841614": {
-   "regra": "codigo-conhecido-resolve",
-   "top": 4
-  },
-  "510b6cb43b5f6d1c": {
-   "regra": "auditor-mudo",
-   "top": 21
-  },
-  "68e55d52e67d1927": {
-   "regra": "total-codigos-andando",
-   "top": 4
-  },
-  "6c33bad5fc664db4": {
-   "regra": "codigo-propria-pagina",
-   "top": 19
-  },
-  "7c1d6d21c33544c0": {
-   "regra": "codigo-errado-nao-acha",
-   "top": 16
   },
   "827c3a9f225f4b0b": {
    "regra": "pages-fecha-build",
    "top": 30
   },
-  "861981a03a16915a": {
-   "regra": "paginas-abrem",
-   "top": 21
-  },
   "879afbef82a27bf7": {
    "regra": "doi-caminho-separado",
    "top": 3
-  },
-  "8e38d53bf6ab8fd3": {
-   "regra": "nucleos-padrao",
-   "top": 21
-  },
-  "8eec87ff59df05e8": {
-   "regra": "formato-paper-novo",
-   "top": 1
-  },
-  "b8804720a11f6676": {
-   "regra": "codigo-certo-acha",
-   "top": 16
-  },
-  "cf48635ef9f39b2d": {
-   "regra": "copia-mapa-bate",
-   "top": 8
-  },
-  "d7b25c9bdba2e391": {
-   "regra": "pasta-json-pdf",
-   "top": 19
-  },
-  "eb16a26b8e3ea04c": {
-   "regra": "pasta-tex-index",
-   "top": 19
-  },
-  "ec0cbe1452e1a673": {
-   "regra": "backup-bate",
-   "top": 23
   }
  },
  "resumo": {
   "1": [
    true,
    true,
-   null
+   true
   ],
   "10": [
    true,
@@ -145,8 +87,8 @@
    true
   ],
   "16": [
-   null,
-   null,
+   true,
+   true,
    true
   ],
   "17": [
@@ -160,9 +102,9 @@
    true
   ],
   "19": [
-   null,
-   null,
-   null
+   true,
+   true,
+   true
   ],
   "2": [
    true,
@@ -171,13 +113,13 @@
   ],
   "20": [
    true,
-   false,
+   true,
    true
   ],
   "21": [
-   null,
-   null,
-   null
+   false,
+   true,
+   false
   ],
   "22": [
    true,
@@ -187,7 +129,7 @@
   "23": [
    true,
    true,
-   null
+   true
   ],
   "24": [
    true,
@@ -255,9 +197,9 @@
    true
   ],
   "4": [
-   null,
    true,
-   null
+   true,
+   true
   ],
   "5": [
    true,
@@ -276,8 +218,8 @@
   ],
   "8": [
    true,
-   null,
-   null
+   true,
+   true
   ],
   "9": [
    true,

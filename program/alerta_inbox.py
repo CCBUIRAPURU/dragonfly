@@ -2,9 +2,15 @@
 # AUX 112 | dragonfly/program/alerta_inbox.py | TOP 24 | estado: usado, correcao lacunas 2026-12-27 10:57
 # Resumo: alerta inbox parada e fila velha
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/alerta_inbox.py#P01-alertas | parte alertas | linha 0016
+# INDICE-MARCA dragonfly/program/alerta_inbox.py#P01-alertas | parte alertas | linha 0024
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
+#   teste: caso bom passa e caso ruim barra na rodada testes-linha
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/alerta_inbox.py#P02-main | parte main | linha 0041
+#   entrada: execucao direta | saida: self-test bom cala e ruim alerta | quem chama: manual e testes-linha
+#   erro que pega: alerta quebrado, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
@@ -31,6 +37,7 @@ def alertas(fila, agora=None):
         if (d.get("fila") or 0)>0 and idade>IDADE_MAX_HORAS:
             out.append(f"{nome}: inbox com {d['fila']} esperando e dado velho, conferir parada")
     return out
+# INDICE-MARCA dragonfly/program/alerta_inbox.py#P02-main
 if __name__=="__main__":
     agora=datetime(2026,12,27,14,0,tzinfo=timezone.utc)
     bom={"generated_at":"2026-12-27T13:55:00Z","disciplines":{"Game":{"fila":3,"erro":""}}}

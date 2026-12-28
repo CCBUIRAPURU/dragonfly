@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24463,
+  "catalog_total": 24468,
   "checked_total": 24472,
-  "failed": 23263,
-  "passed": 1209,
+  "failed": 23238,
+  "passed": 1234,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-28T12:12:07Z"
+  "updated_at": "2026-12-28T12:14:18Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -14853,15 +14853,12 @@
   },
   "ampulex-compressa-jewel-wasp-brain-sting-cockroach-hypokinesia": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ampulex-compressa-jewel-wasp-brain-sting-cockroach-hypokinesia/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ampulex-compressa-jewel-wasp-brain-sting-cockroach-hypokinesia/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ampulex-compressa-jewel-wasp-brain-sting-cockroach-hypokinesia/"
-   ],
+   "errors": [],
    "fingerprint": "ed72d41e6fed284a",
    "published_at": "2026-12-26T16:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A sting that edits motivation: Ampulex compressa, jewel wasp brain envenomation and cockroach hypokinesia"
   },
   "amsterdam-canal-heritage-water": {
@@ -15881,15 +15878,12 @@
   },
   "ancient-seed-germination-centuries-radiocarbon-viability-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/ancient-seed-germination-centuries-radiocarbon-viability-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/ancient-seed-germination-centuries-radiocarbon-viability-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/ancient-seed-germination-centuries-radiocarbon-viability-audit/"
-   ],
+   "errors": [],
    "fingerprint": "65ac9b920b1fb894",
    "published_at": "2026-12-26T16:15:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ancient Seed Germination After Centuries: A Radiocarbon and Viability Audit"
   },
   "ancient-seeds-kept-centuries-germinate-water-keep-sleep-wake-tell": {
@@ -69271,15 +69265,12 @@
   },
   "collatz-total-stopping-time-census-one-million-records-distribution": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-total-stopping-time-census-one-million-records-distribution/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-total-stopping-time-census-one-million-records-distribution/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/collatz-total-stopping-time-census-one-million-records-distribution/"
-   ],
+   "errors": [],
    "fingerprint": "1b0902273ea9385e",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "524 steps to one: exact Collatz total stopping time census to one million"
   },
   "colleague-falsified-timesheet-whistleblowing-philosophy-review": {
@@ -79519,15 +79510,12 @@
   },
   "coumarin-in-cassia-cinnamon-and-tonka-beans-balancing-flavour-against-liver-toxicity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/coumarin-in-cassia-cinnamon-and-tonka-beans-balancing-flavour-against-liver-toxicity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/coumarin-in-cassia-cinnamon-and-tonka-beans-balancing-flavour-against-liver-toxicity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/coumarin-in-cassia-cinnamon-and-tonka-beans-balancing-flavour-against-liver-toxicity/"
-   ],
+   "errors": [],
    "fingerprint": "35caafb0c3ceaeac",
    "published_at": "2026-12-26T16:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Coumarin in cassia cinnamon and tonka beans balancing flavour against liver toxicity"
   },
   "council-of-europe-1949-strasbourg-human-rights-democracy": {
@@ -84430,15 +84418,12 @@
   },
   "dam-removal-sediment-pulse-reservoir-drawdown-salmon-passage-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dam-removal-sediment-pulse-reservoir-drawdown-salmon-passage-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dam-removal-sediment-pulse-reservoir-drawdown-salmon-passage-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dam-removal-sediment-pulse-reservoir-drawdown-salmon-passage-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "d3ab94b873afeab3",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Unbuilding the river: dam removal, sediment pulse, and salmon passage in game design"
   },
   "damage-numbers-floating-combat-text-readability-build-feedback-design": {
@@ -86209,15 +86194,12 @@
   },
   "ddmin-delta-debugging-cause-size-position-nonmonotonic-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ddmin-delta-debugging-cause-size-position-nonmonotonic-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/ddmin-delta-debugging-cause-size-position-nonmonotonic-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/ddmin-delta-debugging-cause-size-position-nonmonotonic-cost/"
-   ],
+   "errors": [],
    "fingerprint": "e8902e0da1d439a4",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What delta debugging costs: cause size, cause position and non-monotonic failure"
   },
   "de-boa-vontade-and-the-neighbour-lending-a-ladder-without-charge": {
@@ -89962,15 +89944,12 @@
   },
   "desert-road-crews-clearing-sand-drifts-from-single-carriageway-highways": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/desert-road-crews-clearing-sand-drifts-from-single-carriageway-highways/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/desert-road-crews-clearing-sand-drifts-from-single-carriageway-highways/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/desert-road-crews-clearing-sand-drifts-from-single-carriageway-highways/"
-   ],
+   "errors": [],
    "fingerprint": "3653fe3323ac7cd0",
    "published_at": "2026-12-26T16:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Desert road crews clearing sand drifts from single carriageway highways"
   },
   "desertification-monitoring-and-rangeland-enclosures-in-the-mongolian-steppe": {
@@ -123398,15 +123377,12 @@
   },
   "four-porque-forms-question-cause-noun-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/four-porque-forms-question-cause-noun-brazilian-portuguese/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/four-porque-forms-question-cause-noun-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/four-porque-forms-question-cause-noun-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "2571caba337cd291",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Por que, porque, por quê, porquê: question, cause, and noun in Brazilian Portuguese"
   },
   "four-star-average-hidden-distribution-one-star-risk-audit": {
@@ -138547,15 +138523,12 @@
   },
   "ha-dois-anos-versus-a-dois-anos-temporal-distance-brazilian-portuguese": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ha-dois-anos-versus-a-dois-anos-temporal-distance-brazilian-portuguese/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ha-dois-anos-versus-a-dois-anos-temporal-distance-brazilian-portuguese/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ha-dois-anos-versus-a-dois-anos-temporal-distance-brazilian-portuguese/"
-   ],
+   "errors": [],
    "fingerprint": "14304267f466b3fb",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Há dois anos or a dois anos: temporal direction and distance in Brazilian Portuguese"
   },
   "ha-dois-dias-and-daqui-a-dois-dias-on-a-parcel-receipt": {
@@ -142491,15 +142464,12 @@
   },
   "hedged-requests-delay-threshold-tail-latency-replica-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/hedged-requests-delay-threshold-tail-latency-replica-cost/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/hedged-requests-delay-threshold-tail-latency-replica-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/hedged-requests-delay-threshold-tail-latency-replica-cost/"
-   ],
+   "errors": [],
    "fingerprint": "6b4f18325700e41a",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pricing the hedge: delay thresholds, tail latency and replica cost in hedged requests"
   },
   "hedgehog-bookbinder-fable-visible-mends-readable-past-open-future": {
@@ -144423,15 +144393,12 @@
   },
   "highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/highway-wildlife-crossing-spacing-movement-scale-fencing-connectivity-geography/"
-   ],
+   "errors": [],
    "fingerprint": "d407c8a9aef7ec28",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How far will an animal walk to cross safely? Wildlife crossing spacing, movement scale and fenced highway connectivity"
   },
   "hiking-map-scale-contour-spacing-ridge-review": {
@@ -161315,15 +161282,12 @@
   },
   "kerbside-recycling-collection-contamination-participation-material-recovery": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/kerbside-recycling-collection-contamination-participation-material-recovery/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/kerbside-recycling-collection-contamination-participation-material-recovery/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/kerbside-recycling-collection-contamination-participation-material-recovery/"
-   ],
+   "errors": [],
    "fingerprint": "a751b1ab790e7ba9",
    "published_at": "2026-12-26T16:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The bin at the kerb: kerbside recycling, collection, contamination, participation and material recovery"
   },
   "kernel-bypass-packet-processing-for-software-routers-on-commodity-hardware": {
@@ -190813,15 +190777,12 @@
   },
   "mountain-refuge-wardens-carrying-gas-cylinders-up-mule-tracks-before-winter": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-refuge-wardens-carrying-gas-cylinders-up-mule-tracks-before-winter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/mountain-refuge-wardens-carrying-gas-cylinders-up-mule-tracks-before-winter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/mountain-refuge-wardens-carrying-gas-cylinders-up-mule-tracks-before-winter/"
-   ],
+   "errors": [],
    "fingerprint": "0a10fee23f37f4c8",
    "published_at": "2026-12-26T16:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mountain refuge wardens carrying gas cylinders up mule tracks before winter"
   },
   "mountain-rescue-callout-english-casualty-location-grid-references": {
@@ -208563,15 +208524,12 @@
   },
   "parafoveal-preview-benefit-word-frequency-english-reading-eye-movements": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/parafoveal-preview-benefit-word-frequency-english-reading-eye-movements/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/parafoveal-preview-benefit-word-frequency-english-reading-eye-movements/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/parafoveal-preview-benefit-word-frequency-english-reading-eye-movements/"
-   ],
+   "errors": [],
    "fingerprint": "9c5a8a23c3163b7d",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading ahead of the eyes: parafoveal preview, word frequency and English eye movements"
   },
   "paraglider-wing-loading-and-sink-rate-in-calm-evening-air": {
@@ -213147,15 +213105,12 @@
   },
   "permafrost-thermokarst-thaw-slump-carbon-infrastructure-arctic-settlement-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/permafrost-thermokarst-thaw-slump-carbon-infrastructure-arctic-settlement-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/permafrost-thermokarst-thaw-slump-carbon-infrastructure-arctic-settlement-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/permafrost-thermokarst-thaw-slump-carbon-infrastructure-arctic-settlement-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "6b4afc30b138c467",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Building on frozen ground that moves: permafrost thaw, thermokarst, and carbon in game design"
   },
   "permanent-court-international-justice-interwar-legal-order-1922-1946": {
@@ -243294,15 +243249,12 @@
   },
   "river-delta-sediment-diversion-discharge-land-building-subsidence-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/river-delta-sediment-diversion-discharge-land-building-subsidence-geography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/river-delta-sediment-diversion-discharge-land-building-subsidence-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/river-delta-sediment-diversion-discharge-land-building-subsidence-geography/"
-   ],
+   "errors": [],
    "fingerprint": "ad150238e08da34a",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Feeding a sinking delta: sediment diversion discharge, retention and the area that land building can sustain"
   },
   "river-ferry-landing-steps-and-the-silt-that-buries-them-each-winter": {
@@ -246806,15 +246758,12 @@
   },
   "runestone-carvers-in-uppland-commemorated-voyages-and-inheritance-claims-in-granite": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/runestone-carvers-in-uppland-commemorated-voyages-and-inheritance-claims-in-granite/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/runestone-carvers-in-uppland-commemorated-voyages-and-inheritance-claims-in-granite/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/runestone-carvers-in-uppland-commemorated-voyages-and-inheritance-claims-in-granite/"
-   ],
+   "errors": [],
    "fingerprint": "1eb2ec1f143c0c19",
    "published_at": "2026-12-26T16:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Runestone carvers in Uppland commemorated voyages and inheritance claims in granite"
   },
   "runge-kutta-stability-regions-and-step-size-limits-for-stiff-decay-equations": {
@@ -252677,15 +252626,12 @@
   },
   "school-meals-nutrition-procurement-uptake-dignity-learning": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/school-meals-nutrition-procurement-uptake-dignity-learning/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/school-meals-nutrition-procurement-uptake-dignity-learning/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/school-meals-nutrition-procurement-uptake-dignity-learning/"
-   ],
+   "errors": [],
    "fingerprint": "faae7e873cba0a18",
    "published_at": "2026-12-26T16:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lunch as infrastructure: school meals, nutrition, procurement, uptake, dignity and learning"
   },
   "school-mediators-english-restorative-meetings-pupil-conflict-repair": {
@@ -254724,15 +254670,12 @@
   },
   "seagrass-meadow-light-epiphyte-wasting-disease-seed-shoot-restoration-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/seagrass-meadow-light-epiphyte-wasting-disease-seed-shoot-restoration-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/seagrass-meadow-light-epiphyte-wasting-disease-seed-shoot-restoration-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/seagrass-meadow-light-epiphyte-wasting-disease-seed-shoot-restoration-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "88e8fb3092d6689c",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Planting into darkness: seagrass light, epiphytes, and seed timing in game design"
   },
   "seagrass-meadow-restoration-and-dugong-habitat-in-shark-bay": {
@@ -280269,15 +280212,12 @@
   },
   "sylvester-gallai-theorem-ordinary-lines-through-finite-point-sets-not-all-collinear": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/sylvester-gallai-theorem-ordinary-lines-through-finite-point-sets-not-all-collinear/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/sylvester-gallai-theorem-ordinary-lines-through-finite-point-sets-not-all-collinear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/sylvester-gallai-theorem-ordinary-lines-through-finite-point-sets-not-all-collinear/"
-   ],
+   "errors": [],
    "fingerprint": "688aebd2e2fb4ed1",
    "published_at": "2026-12-26T16:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sylvester Gallai theorem ordinary lines through finite point sets not all collinear"
   },
   "symmetric-square-lifts-and-langlands-functoriality-for-modular-forms": {
@@ -281954,15 +281894,12 @@
   },
   "tasmanian-devils-biting-through-a-transmissible-facial-cancer": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tasmanian-devils-biting-through-a-transmissible-facial-cancer/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tasmanian-devils-biting-through-a-transmissible-facial-cancer/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tasmanian-devils-biting-through-a-transmissible-facial-cancer/"
-   ],
+   "errors": [],
    "fingerprint": "cde1314141d29f48",
    "published_at": "2026-12-26T16:13:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tasmanian devils biting through a transmissible facial cancer"
   },
   "tasmanian-giant-kelp-urchin-range-shift": {
@@ -295767,15 +295704,12 @@
   },
   "turn-taking-gap-projection-overlap-english-conversation-timing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/turn-taking-gap-projection-overlap-english-conversation-timing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/turn-taking-gap-projection-overlap-english-conversation-timing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/turn-taking-gap-projection-overlap-english-conversation-timing/"
-   ],
+   "errors": [],
    "fingerprint": "978917cbd5a4dbcd",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two hundred milliseconds to speak: turn-taking, projection and overlap in English conversation"
   },
   "turning-a-compost-heap-with-a-fork-every-month": {
@@ -303575,15 +303509,12 @@
   },
   "voice-onset-time-boundary-talker-normalization-english-stop-consonants": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/voice-onset-time-boundary-talker-normalization-english-stop-consonants/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/voice-onset-time-boundary-talker-normalization-english-stop-consonants/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/voice-onset-time-boundary-talker-normalization-english-stop-consonants/"
-   ],
+   "errors": [],
    "fingerprint": "061af1e2cec60fb3",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The moving boundary: voice onset time, talker normalization and English stop consonants"
   },
   "voice-robot-accent-repeat-burden-human-escalation-queue-audit": {
@@ -303689,15 +303620,12 @@
   },
   "volcanic-ash-farmers-planting-potatoes-in-black-sand-fields-after-eruptions": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/volcanic-ash-farmers-planting-potatoes-in-black-sand-fields-after-eruptions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/volcanic-ash-farmers-planting-potatoes-in-black-sand-fields-after-eruptions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/volcanic-ash-farmers-planting-potatoes-in-black-sand-fields-after-eruptions/"
-   ],
+   "errors": [],
    "fingerprint": "66e7f45ff9ea88dd",
    "published_at": "2026-12-26T16:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volcanic ash farmers planting potatoes in black sand fields after eruptions"
   },
   "volcanic-ash-roof-load-rainfall-retention-pitch-span-geography": {
@@ -306435,15 +306363,12 @@
   },
   "watering-a-neighbour-garden-while-resenting-the-favour-that-was-asked": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/watering-a-neighbour-garden-while-resenting-the-favour-that-was-asked/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:14:18Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/watering-a-neighbour-garden-while-resenting-the-favour-that-was-asked/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/watering-a-neighbour-garden-while-resenting-the-favour-that-was-asked/"
-   ],
+   "errors": [],
    "fingerprint": "d9ae57a179b8ee37",
    "published_at": "2026-12-26T16:14:04Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Watering a neighbour garden while resenting the favour that was asked"
   },
   "watering-a-neighbour-plants-during-holidays-and-the-trust-of-house-keys": {

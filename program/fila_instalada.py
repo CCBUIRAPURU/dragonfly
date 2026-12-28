@@ -173,7 +173,7 @@ LIMIT_PER_WINDOW = 40
 WINDOW_SECONDS = 300
 MAX_WAITING_INSTALLED = 1000000
 RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
-    "https://d-fly-teste-envio.netlify.app/api/submit-article")
+    "https://dragonfly-envio-geral3.andradepsageral3.workers.dev/api/submit-article")
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P16-disciplina-prioritaria
 def disciplina_prioritaria(publicados, waiting):
@@ -287,7 +287,8 @@ def validate_article(it):
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P04-connect
 def connect(home):
     p = Path(home); p.mkdir(parents=True, exist_ok=True)
-    con = sqlite3.connect(p / "fila.db")
+    con = sqlite3.connect(p / "fila.db", timeout=60)
+    con.execute("PRAGMA journal_mode=WAL"); con.execute("PRAGMA busy_timeout=60000"); con.execute("PRAGMA temp_store=MEMORY")
     con.execute("""CREATE TABLE IF NOT EXISTS queue(
       id INTEGER PRIMARY KEY AUTOINCREMENT, slug TEXT UNIQUE, discipline TEXT,
       payload TEXT, sha TEXT, status TEXT DEFAULT 'waiting', released_at REAL)""")
@@ -329,12 +330,15 @@ def mmc_schedule(counts, limit=LIMIT_PER_WINDOW):
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P07-choose
 def choose(con):
-    rows = con.execute("SELECT id,slug,discipline,payload FROM queue WHERE status='waiting' ORDER BY id").fetchall()
-    counts = {}
-    for r in rows: counts[r[2]] = counts.get(r[2], 0) + 1
+    con.execute("CREATE INDEX IF NOT EXISTS idx_queue_status_disc_id ON queue(status,discipline,id)")
+    counts = dict(con.execute("SELECT discipline,COUNT(*) FROM queue WHERE status='waiting' GROUP BY discipline").fetchall())
+    order = mmc_schedule(counts)
+    need = {}
+    for d in order: need[d] = need.get(d, 0) + 1
     by = {}
-    for r in rows: by.setdefault(r[2], []).append(r)
-    return [by[d].pop(0) for d in mmc_schedule(counts)]
+    for d, n in need.items():
+        by[d] = con.execute("SELECT id,slug,discipline,payload FROM queue WHERE status='waiting' AND discipline=? ORDER BY id LIMIT ?", (d, n)).fetchall()
+    return [by[d].pop(0) for d in order]
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P08-status
 def status(home):
@@ -393,41 +397,36 @@ def to_relay_format(it):
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P11-relay-post
 def relay_post(home, articles, relay_url=None, opener=None, sleep=time.sleep):
-    """UMA chamada ao relay com o lote inteiro da janela (ate 40).
-
-    Correcao 2026-12-24 21:00 America/Sao_Paulo, so sem login:
-    lote grande vai compactado (gzip) para nao estourar os 2 MB do
-    relay (erro 413); leitura incompleta da resposta (IncompleteRead)
-    tenta de novo 1 vez o MESMO lote, o relay reconhece repeticao e
-    nao duplica. Padrao do paper nao muda: compacta o transporte.
-    """
-    body = json.dumps({"submitter": submitter_id(home),
-                       "articles": [to_relay_format(a) for a in articles]}).encode("utf-8")
-    headers = {"content-type": "application/json",
-               "user-agent": "dragonfly-fila-instalada"}
-    if len(body) > 1500000:
-        body = gzip.compress(body, compresslevel=9)
-        headers["content-encoding"] = "gzip"
-    open_fn = opener or urllib.request.urlopen
-    last = None
-    for attempt in (1, 2):
-        req = urllib.request.Request(relay_url or RELAY_URL, data=body,
-                                     method="POST", headers=headers)
-        try:
-            with open_fn(req, timeout=120) as r:
-                return r.status, json.loads(r.read() or b"{}")
-        except urllib.error.HTTPError as e:
-            raw = e.read().decode("utf-8", "replace")
+    fmt=[to_relay_format(a) for a in articles]; chunks=[]; cur=[]
+    for a in fmt:
+        trial=cur+[a]; size=len(json.dumps({"submitter":submitter_id(home),"articles":trial}).encode())
+        if cur and (len(trial)>4 or size>300000): chunks.append(cur); cur=[a]
+        else: cur=trial
+    if cur: chunks.append(cur)
+    delivered=[]; failed=[]; code=200
+    for chunk in chunks:
+        body=json.dumps({"submitter":submitter_id(home),"articles":chunk}).encode()
+        headers={"content-type":"application/json","user-agent":"dragonfly-fila-instalada"}
+        open_fn=opener or urllib.request.urlopen; out=None
+        for attempt in (1,2):
+            req=urllib.request.Request(relay_url or RELAY_URL,data=body,method="POST",headers=headers)
             try:
-                return e.code, json.loads(raw)
-            except Exception:
-                return e.code, {"ok": False, "error": raw[:500]}
-        except (http.client.IncompleteRead, urllib.error.URLError,
-                ConnectionError, TimeoutError) as e:
-            last = e
-            if attempt == 1:
-                sleep(5)
-    return 0, {"ok": False, "error": f"relay sem resposta completa: {last}"[:500]}
+                with open_fn(req,timeout=120) as r: code=r.status; out=json.loads(r.read() or b"{}"); break
+            except urllib.error.HTTPError as e:
+                code=e.code; raw=e.read().decode("utf-8","replace")
+                try: out=json.loads(raw)
+                except Exception: out={"ok":False,"error":raw[:500]}
+                break
+            except (http.client.IncompleteRead,urllib.error.URLError,ConnectionError,TimeoutError) as e:
+                out={"ok":False,"error":f"relay sem resposta completa: {e}"[:500]}
+                if attempt==1: sleep(5)
+        delivered += out.get("delivered",[]) if isinstance(out,dict) else []
+        if isinstance(out,dict) and out.get("failed"): failed += out["failed"]
+        elif len([d for d in delivered if d.get("slug") in {a.get("slug") for a in chunk}])<len(chunk):
+            err=str(out.get("error") or out.get("errors") or f"relay HTTP {code}")[:500] if isinstance(out,dict) else "relay"
+            have={d.get("slug") for d in delivered}
+            failed += [{"slug":a.get("slug"),"error":err} for a in chunk if a.get("slug") not in have]
+    return code,{"ok":bool(delivered),"delivered":delivered,"failed":failed}
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P12-send-window
 def send_window(home, write=False, relay_url=None, opener=None, now=None, window_seconds=WINDOW_SECONDS):
@@ -537,12 +536,7 @@ def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
     nunca duas liberacoes juntas. Falha numa rodada nao mata o
     programa; tenta de novo na proxima fase. Computador ligado e
     servico ativo sao o limite fisico."""
-    base_now = now_fn or relogio.agora_ts
-    def now_fn():
-        try:
-            return base_now()
-        except Exception:
-            return time.time()
+    now_fn = now_fn or relogio.agora_ts
     identity = submitter_id(home)
     offset = horario_quebrado_postador(identity, interval_seconds)
     target = proximo_horario_quebrado(now_fn(), identity, interval_seconds)

@@ -11,12 +11,6 @@
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
   },
-  "e3bb7cbc260caf4b": {
-   "primeiro": "2026-12-28",
-   "regra": "volumes-estrutura",
-   "top": 9,
-   "ultimo_relatorio": "2026-12-28"
-  },
   "ff9270a6ab486b68": {
    "primeiro": "2026-12-28",
    "regra": "repo-abaixo-1gb",
@@ -24,12 +18,20 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "1817146f1b67edaccf382f9bebad441c88895c4d87c9904489005354ddd34c5c",
- "impressao_anterior": "87bb774d3f3d2809fb5f7bc2b4ef6c7e017e9a052618b58bc5745e6310154da2",
+ "impressao": "9ea0ae32b57a0e46e3873c8e32a59ca3314c5934736c6918f0711c2cc700a461",
+ "impressao_anterior": "1817146f1b67edaccf382f9bebad441c88895c4d87c9904489005354ddd34c5c",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
    "top": 17
+  },
+  "83d2987290537d3a": {
+   "regra": "ativa-abaixo-1gb",
+   "top": 9
+  },
+  "d6861623fb5a9aaf": {
+   "regra": "volumes-estrutura",
+   "top": 9
   }
  },
  "resumo": {
@@ -204,8 +206,8 @@
    true
   ],
   "9": [
-   true,
-   false,
+   null,
+   null,
    true
   ]
  },

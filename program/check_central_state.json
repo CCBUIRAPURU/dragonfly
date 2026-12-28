@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24520,
   "checked_total": 24472,
-  "failed": 22438,
-  "passed": 2034,
+  "failed": 22413,
+  "passed": 2059,
   "remaining_never_checked": 48,
-  "updated_at": "2026-12-28T17:30:50Z"
+  "updated_at": "2026-12-28T17:41:08Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1712,15 +1712,12 @@
   },
   "a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament/"
-   ],
+   "errors": [],
    "fingerprint": "d3179492c5ad7032",
    "published_at": "2026-12-26T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A humorous tale imitates the archaic language of an invented testament"
   },
   "a-jail-chaplain-carrying-a-message-between-estranged-brothers": {
@@ -2779,15 +2776,12 @@
   },
   "a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate/"
-   ],
+   "errors": [],
    "fingerprint": "a39d9a47a3d1fb57",
    "published_at": "2026-12-26T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A printed bus map folds along creases that hide the newest housing estate"
   },
   "a-printing-apprentice-smuggles-pamphlets-in-historical-fiction": {
@@ -2932,15 +2926,12 @@
   },
   "a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles/"
-   ],
+   "errors": [],
    "fingerprint": "9177c8bc790edec2",
    "published_at": "2026-12-26T02:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A railway timetable poster uses colour bands to show which trains carry bicycles"
   },
   "a-rainwater-barrel-under-the-gutter-and-the-garden-watering-it-replaces": {
@@ -3538,15 +3529,12 @@
   },
   "a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim/"
-   ],
+   "errors": [],
    "fingerprint": "75887f392cb70c39",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A street sweeper collects lost gloves on a fence for owners to reclaim"
   },
   "a-street-vendor-permit-and-the-pitch-allocation-that-favours-early-applicants": {
@@ -26828,15 +26816,12 @@
   },
   "avenue-jam-school-leaving-time-traffic-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/avenue-jam-school-leaving-time-traffic-claim-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/avenue-jam-school-leaving-time-traffic-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/avenue-jam-school-leaving-time-traffic-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "0eb442826eab8bb1",
    "published_at": "2026-12-26T02:24:58Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Avenue Stops at School Leaving Time: Auditing Traffic Claims Before Calling Them Solved"
   },
   "average-function-grade-list-review": {
@@ -70048,15 +70033,12 @@
   },
   "comic-parody-sea-voyage-epic-helm-sail-reef-harbour": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/comic-parody-sea-voyage-epic-helm-sail-reef-harbour/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/comic-parody-sea-voyage-epic-helm-sail-reef-harbour/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/comic-parody-sea-voyage-epic-helm-sail-reef-harbour/"
-   ],
+   "errors": [],
    "fingerprint": "ecdbc251482a5c88",
    "published_at": "2026-12-26T02:24:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Hero Rows Backwards: Reading a Comic That Parodies a Sea-Voyage Epic by Helm, Sail, Reef, and Harbour"
   },
   "comic-sound-effects-portuguese-lettering": {
@@ -73882,15 +73864,12 @@
   },
   "condominium-residents-debating-elderly-dogs-shared-courtyard": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/condominium-residents-debating-elderly-dogs-shared-courtyard/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/condominium-residents-debating-elderly-dogs-shared-courtyard/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/condominium-residents-debating-elderly-dogs-shared-courtyard/"
-   ],
+   "errors": [],
    "fingerprint": "44bd7173ad66d8d7",
    "published_at": "2026-12-26T02:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Condominium residents debating whether elderly dogs may cross the shared courtyard"
   },
   "condorcet-jury-theorem-epistemic-democracy": {
@@ -76380,15 +76359,12 @@
   },
   "cooking-oil-tokens-spread-a-thin-film-across-a-neighbourhood-stream-board": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cooking-oil-tokens-spread-a-thin-film-across-a-neighbourhood-stream-board/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cooking-oil-tokens-spread-a-thin-film-across-a-neighbourhood-stream-board/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cooking-oil-tokens-spread-a-thin-film-across-a-neighbourhood-stream-board/"
-   ],
+   "errors": [],
    "fingerprint": "b37984289ad34a92",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cooking oil tokens spread a thin film across a neighbourhood stream board"
   },
   "cooking-systems-food-buffs-recipes-ingredient-economies-stacking": {
@@ -104492,15 +104468,12 @@
   },
   "english-dinner-conversation-host-grandmother-orchard-preserves": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-dinner-conversation-host-grandmother-orchard-preserves/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-dinner-conversation-host-grandmother-orchard-preserves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-dinner-conversation-host-grandmother-orchard-preserves/"
-   ],
+   "errors": [],
    "fingerprint": "f69a24f4680d0090",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English dinner conversation helping a host grandmother describe her orchard preserves"
   },
   "english-dog-cat-owners-feeding-vet-visits-neighbour-complaints": {
@@ -112316,15 +112289,12 @@
   },
   "factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell/"
-   ],
+   "errors": [],
    "fingerprint": "bfad1e848cddada5",
    "published_at": "2026-12-26T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Factory owners build a workers chapel beside the mill gate and ring its bell"
   },
   "fading-player-map-annotations-revisit-refresh-memory-exploration-game-design": {
@@ -115862,15 +115832,12 @@
   },
   "ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes/"
-   ],
+   "errors": [],
    "fingerprint": "7dd38dd4353698e2",
    "published_at": "2026-12-26T02:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ferry ticket clerks log island schoolchildren crossing to mainland classes"
   },
   "ferry-ticket-machine-english-prompts-coastal-terminal-passengers": {
@@ -119143,15 +119110,12 @@
   },
   "floodwater-isolates-a-riverside-settlement-while-a-supply-canoe-negotiates-the-current": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/floodwater-isolates-a-riverside-settlement-while-a-supply-canoe-negotiates-the-current/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/floodwater-isolates-a-riverside-settlement-while-a-supply-canoe-negotiates-the-current/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/floodwater-isolates-a-riverside-settlement-while-a-supply-canoe-negotiates-the-current/"
-   ],
+   "errors": [],
    "fingerprint": "29c90bd1e943065a",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Floodwater isolates a riverside settlement while a supply canoe negotiates the current"
   },
   "floor-surface-creak-noise-propagation-horror-sound-design": {
@@ -165492,15 +165456,12 @@
   },
   "layaway-deposits-for-a-sewing-machine-paid-in-weekly-instalments": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/layaway-deposits-for-a-sewing-machine-paid-in-weekly-instalments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/layaway-deposits-for-a-sewing-machine-paid-in-weekly-instalments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/layaway-deposits-for-a-sewing-machine-paid-in-weekly-instalments/"
-   ],
+   "errors": [],
    "fingerprint": "3d59194b6a248128",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Layaway deposits for a sewing machine compared with saving first and instalment credit"
   },
   "layered-nickelate-superconductivity-and-rare-earth-spacer-cation-size": {
@@ -196470,15 +196431,12 @@
   },
   "nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant/"
-   ],
+   "errors": [],
    "fingerprint": "7e2f265ce7345e04",
    "published_at": "2026-12-26T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nitrate in a corral side well and blue lips in a bottle fed infant"
   },
   "nitrate-reduction-over-bimetallic-palladium-copper-catalysts-in-groundwater-remediation-reactors": {
@@ -231714,15 +231672,12 @@
   },
   "rainwater-turning-faintly-alkaline-after-crossing-a-new-concrete-roof-tile": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rainwater-turning-faintly-alkaline-after-crossing-a-new-concrete-roof-tile/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/rainwater-turning-faintly-alkaline-after-crossing-a-new-concrete-roof-tile/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/rainwater-turning-faintly-alkaline-after-crossing-a-new-concrete-roof-tile/"
-   ],
+   "errors": [],
    "fingerprint": "b25cfb2d50f3731b",
    "published_at": "2026-12-26T02:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rainwater turning faintly alkaline after crossing a new concrete roof tile"
   },
   "rainy-forecast-school-picnic-expected-value-review": {
@@ -232254,15 +232209,12 @@
   },
   "ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy/"
-   ],
+   "errors": [],
    "fingerprint": "c90d59e2561afa88",
    "published_at": "2026-12-26T02:24:30Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ranking tongues as evolved or primitive mistakes difference for hierarchy"
   },
   "rans-frequency-precision-alphabet-size-quantisation-floor-census": {
@@ -243409,15 +243361,12 @@
   },
   "rope-makers-twist-sisal-fibres-along-a-village-football-touchline": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/rope-makers-twist-sisal-fibres-along-a-village-football-touchline/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/rope-makers-twist-sisal-fibres-along-a-village-football-touchline/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/rope-makers-twist-sisal-fibres-along-a-village-football-touchline/"
-   ],
+   "errors": [],
    "fingerprint": "8790fae9f5442cba",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Rope makers twist sisal fibres along a village football touchline"
   },
   "ropefish-air-breathing-finlets-and-swamp-walking-in-west-african-rivers": {
@@ -250119,15 +250068,12 @@
   },
   "school-festival-photo-archive-program-blurring-childrens-faces-before-sharing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/school-festival-photo-archive-program-blurring-childrens-faces-before-sharing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/school-festival-photo-archive-program-blurring-childrens-faces-before-sharing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/school-festival-photo-archive-program-blurring-childrens-faces-before-sharing/"
-   ],
+   "errors": [],
    "fingerprint": "4e638e2abddf2e96",
    "published_at": "2026-12-26T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A school festival photo archive program that blurs faces before sharing by consent tier"
   },
   "school-garden-bird-feeder-cleaning-and-the-disease-spread-at-crowded-perches": {
@@ -251281,15 +251227,12 @@
   },
   "schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration/"
-   ],
+   "errors": [],
    "fingerprint": "6f5480cc8e432615",
    "published_at": "2026-12-26T02:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Schoolchildren compare two newspaper accounts of the same bridge inauguration"
   },
   "schoolchildren-copy-empire-borders-outdated-classroom-atlas": {
@@ -265146,15 +265089,12 @@
   },
   "solar-panel-output-dropping-when-a-chimney-shadow-crosses-one-corner-at-noon": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/solar-panel-output-dropping-when-a-chimney-shadow-crosses-one-corner-at-noon/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/solar-panel-output-dropping-when-a-chimney-shadow-crosses-one-corner-at-noon/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/solar-panel-output-dropping-when-a-chimney-shadow-crosses-one-corner-at-noon/"
-   ],
+   "errors": [],
    "fingerprint": "9e371d2441e5372c",
    "published_at": "2026-12-26T02:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Solar panel output dropping when a chimney shadow crosses one corner at noon"
   },
   "solar-panel-tilt-angle-and-noon-output-on-a-level-workshop-roof": {
@@ -266497,15 +266437,12 @@
   },
   "sound-level-meter-peaking-as-a-bus-brakes-beside-a-school-crossing": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/sound-level-meter-peaking-as-a-bus-brakes-beside-a-school-crossing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/sound-level-meter-peaking-as-a-bus-brakes-beside-a-school-crossing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/sound-level-meter-peaking-as-a-bus-brakes-beside-a-school-crossing/"
-   ],
+   "errors": [],
    "fingerprint": "4590233adbd33d80",
    "published_at": "2026-12-26T02:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sound level meter peaking as a bus brakes beside a school crossing"
   },
   "sound-mapping-of-a-star-light-curve-for-blind-astronomy-students": {
@@ -269376,15 +269313,12 @@
   },
   "sports-headline-score-before-team-name-rain-delayed-final": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sports-headline-score-before-team-name-rain-delayed-final/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sports-headline-score-before-team-name-rain-delayed-final/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sports-headline-score-before-team-name-rain-delayed-final/"
-   ],
+   "errors": [],
    "fingerprint": "aed0b3e287c42d42",
    "published_at": "2026-12-26T02:24:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sports headline placing the score before the team name after a rain delayed final"
   },
   "sports-injuries-prevention-load-management": {
@@ -293855,15 +293789,12 @@
   },
   "two-clay-brick-sizes-delivered-to-a-kiln-yard-in-mixed-loads": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/two-clay-brick-sizes-delivered-to-a-kiln-yard-in-mixed-loads/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/two-clay-brick-sizes-delivered-to-a-kiln-yard-in-mixed-loads/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/two-clay-brick-sizes-delivered-to-a-kiln-yard-in-mixed-loads/"
-   ],
+   "errors": [],
    "fingerprint": "448103ea3c4d19fa",
    "published_at": "2026-12-26T02:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two clay brick sizes in mixed kiln yard loads separated by count and mass equations"
   },
   "two-component-phop-magnesium-sensing-bacteria": {
@@ -301668,15 +301599,12 @@
   },
   "volunteer-driver-program-pairing-dialysis-patients-by-distance-and-availability": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/volunteer-driver-program-pairing-dialysis-patients-by-distance-and-availability/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/volunteer-driver-program-pairing-dialysis-patients-by-distance-and-availability/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/volunteer-driver-program-pairing-dialysis-patients-by-distance-and-availability/"
-   ],
+   "errors": [],
    "fingerprint": "ad6326410f6e8979",
    "published_at": "2026-12-26T02:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A volunteer driver program that pairs dialysis patients by distance, availability and continuity"
   },
   "volunteer-drivers-hospital-journeys-conversation-with-anxious-passengers": {
@@ -301740,15 +301668,12 @@
   },
   "volunteer-marshal-english-directions-wheelchair-racers-start-pens": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/volunteer-marshal-english-directions-wheelchair-racers-start-pens/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T17:41:08Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/volunteer-marshal-english-directions-wheelchair-racers-start-pens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/volunteer-marshal-english-directions-wheelchair-racers-start-pens/"
-   ],
+   "errors": [],
    "fingerprint": "a8a8131890e200b3",
    "published_at": "2026-12-26T02:23:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Volunteer marshal giving English directions to wheelchair racers at the start pens"
   },
   "volunteer-owl-listening-surveys-english-night-routes-calls-quiet-reporting": {

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24285,
+  "catalog_total": 24313,
   "checked_total": 23983,
-  "failed": 22434,
-  "passed": 1549,
-  "remaining_never_checked": 302,
-  "updated_at": "2026-12-28T00:36:14Z"
+  "failed": 22409,
+  "passed": 1574,
+  "remaining_never_checked": 330,
+  "updated_at": "2026-12-28T00:39:39Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -531,15 +531,12 @@
   },
   "a-ceiling-fan-in-reverse-pushing-warm-air-down-from-the-ceiling": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-ceiling-fan-in-reverse-pushing-warm-air-down-from-the-ceiling/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-ceiling-fan-in-reverse-pushing-warm-air-down-from-the-ceiling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-ceiling-fan-in-reverse-pushing-warm-air-down-from-the-ceiling/"
-   ],
+   "errors": [],
    "fingerprint": "ca8b32ab867fc1c7",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A ceiling fan in reverse pushing warm air down from the ceiling"
   },
   "a-censor-pencil-removes-a-factory-strike-from-a-1978-newspaper-photograph": {
@@ -3047,15 +3044,12 @@
   },
   "a-refrigerator-door-seal-holding-shut-against-a-warm-kitchen": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-refrigerator-door-seal-holding-shut-against-a-warm-kitchen/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-refrigerator-door-seal-holding-shut-against-a-warm-kitchen/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-refrigerator-door-seal-holding-shut-against-a-warm-kitchen/"
-   ],
+   "errors": [],
    "fingerprint": "73d6fb98573dfbaf",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A refrigerator door seal holding shut against a warm kitchen"
   },
   "a-restorer-repainting-a-saint-face-that-pilgrims-keep-kissing": {
@@ -3639,15 +3633,12 @@
   },
   "a-stretched-rubber-band-storing-energy-before-a-paper-plane-launch": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-stretched-rubber-band-storing-energy-before-a-paper-plane-launch/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-stretched-rubber-band-storing-energy-before-a-paper-plane-launch/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-stretched-rubber-band-storing-energy-before-a-paper-plane-launch/"
-   ],
+   "errors": [],
    "fingerprint": "66b36954c664bbd9",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A stretched rubber band storing energy before a paper plane launch"
   },
   "a-student-reporting-a-friend-who-cheated-on-an-entrance-exam": {
@@ -32694,15 +32685,12 @@
   },
   "bean-root-nodules-house-nitrogen-fixing-bacteria-feeding-the-plant": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/bean-root-nodules-house-nitrogen-fixing-bacteria-feeding-the-plant/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/bean-root-nodules-house-nitrogen-fixing-bacteria-feeding-the-plant/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/bean-root-nodules-house-nitrogen-fixing-bacteria-feeding-the-plant/"
-   ],
+   "errors": [],
    "fingerprint": "94c0aa6741cf12b5",
    "published_at": "2026-12-26T09:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bean root nodules house nitrogen fixing bacteria feeding the plant"
   },
   "bean-root-nodules-rhizobia-nitrogen-fixation-review": {
@@ -33378,15 +33366,12 @@
   },
   "beekeepers-sell-hillside-honey-cooperative-online-shop": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/beekeepers-sell-hillside-honey-cooperative-online-shop/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/beekeepers-sell-hillside-honey-cooperative-online-shop/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/beekeepers-sell-hillside-honey-cooperative-online-shop/"
-   ],
+   "errors": [],
    "fingerprint": "5120859332a55829",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Beekeepers sell hillside honey through a cooperative online shop"
   },
   "beekeeping-hive-inspection-program-varroa-mite-counts": {
@@ -35516,15 +35501,12 @@
   },
   "bicycle-couriers-pedal-dynamos-to-light-flooded-lanes-at-dusk-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bicycle-couriers-pedal-dynamos-to-light-flooded-lanes-at-dusk-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bicycle-couriers-pedal-dynamos-to-light-flooded-lanes-at-dusk-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bicycle-couriers-pedal-dynamos-to-light-flooded-lanes-at-dusk-game/"
-   ],
+   "errors": [],
    "fingerprint": "d69550f1e317eb18",
    "published_at": "2026-12-26T09:25:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bicycle couriers pedal dynamos to light flooded lanes at dusk game"
   },
   "bicycle-couriers-swapping-route-warnings-at-a-city-junction": {
@@ -55316,15 +55298,12 @@
   },
   "cave-fish-lose-working-eyes-beneath-skin-in-permanent-darkness": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/cave-fish-lose-working-eyes-beneath-skin-in-permanent-darkness/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/cave-fish-lose-working-eyes-beneath-skin-in-permanent-darkness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/cave-fish-lose-working-eyes-beneath-skin-in-permanent-darkness/"
-   ],
+   "errors": [],
    "fingerprint": "784cd222c651c054",
    "published_at": "2026-12-26T09:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cave fish lose working eyes beneath skin in permanent darkness"
   },
   "cave-fish-players-trade-eye-tokens-for-taste-buds-in-dark-rounds": {
@@ -63208,15 +63187,12 @@
   },
   "cistern-keepers-ration-rooftop-rainwater-through-a-long-dry-season-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cistern-keepers-ration-rooftop-rainwater-through-a-long-dry-season-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cistern-keepers-ration-rooftop-rainwater-through-a-long-dry-season-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cistern-keepers-ration-rooftop-rainwater-through-a-long-dry-season-game/"
-   ],
+   "errors": [],
    "fingerprint": "fa9913398f2bb27c",
    "published_at": "2026-12-26T09:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cistern keepers ration rooftop rainwater through a long dry season game"
   },
   "citation-chaining-backward-forward-reading": {
@@ -65562,15 +65538,12 @@
   },
   "clinic-chart-rising-flu-visits-without-baseline": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/clinic-chart-rising-flu-visits-without-baseline/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/clinic-chart-rising-flu-visits-without-baseline/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/clinic-chart-rising-flu-visits-without-baseline/"
-   ],
+   "errors": [],
    "fingerprint": "2c064930f5e12a35",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clinic wall chart shows rising flu visits without a baseline"
   },
   "clinic-gene-test-reveals-brother-risk-without-consent": {
@@ -92843,15 +92816,12 @@
   },
   "dog-shelter-walking-rota-program-leash-colours-medication-flags": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/dog-shelter-walking-rota-program-leash-colours-medication-flags/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/dog-shelter-walking-rota-program-leash-colours-medication-flags/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/dog-shelter-walking-rota-program-leash-colours-medication-flags/"
-   ],
+   "errors": [],
    "fingerprint": "c1f0a99b735bce7a",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A dog shelter walking rota program with leash colours and medication flags"
   },
   "dog-trainers-english-cue-timing-owner-coaching-reward-schedules": {
@@ -102710,15 +102680,12 @@
   },
   "english-audio-tour-stops-describing-a-lighthouse-lamp-to-visiting-school-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-audio-tour-stops-describing-a-lighthouse-lamp-to-visiting-school-groups/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-audio-tour-stops-describing-a-lighthouse-lamp-to-visiting-school-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-audio-tour-stops-describing-a-lighthouse-lamp-to-visiting-school-groups/"
-   ],
+   "errors": [],
    "fingerprint": "1af14db0c6408e71",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English audio tour stops describing a lighthouse lamp to visiting school groups"
   },
   "english-audiologists-hearing-tests-hearing-aids-tinnitus-counselling": {
@@ -103726,15 +103693,12 @@
   },
   "english-labels-on-seed-packets-guiding-gardeners-through-sowing-months": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-labels-on-seed-packets-guiding-gardeners-through-sowing-months/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-labels-on-seed-packets-guiding-gardeners-through-sowing-months/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-labels-on-seed-packets-guiding-gardeners-through-sowing-months/"
-   ],
+   "errors": [],
    "fingerprint": "0612ca939ba25d29",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English labels on seed packets guiding gardeners through sowing months"
   },
   "english-labels-on-seedling-trays-and-the-watering-rota-in-a-school-greenhouse": {
@@ -104667,15 +104631,12 @@
   },
   "english-text-messages-from-couriers-confirming-apartment-block-entrances-during-storms": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/english-text-messages-from-couriers-confirming-apartment-block-entrances-during-storms/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/english-text-messages-from-couriers-confirming-apartment-block-entrances-during-storms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/english-text-messages-from-couriers-confirming-apartment-block-entrances-during-storms/"
-   ],
+   "errors": [],
    "fingerprint": "93404a713b164ec7",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "English text messages from couriers confirming apartment block entrances during storms"
   },
   "english-thesis-acknowledgements-gratitude-identity-academic-genre": {
@@ -114062,15 +114023,12 @@
   },
   "ferry-bicycle-rack-reservation-program-tide-delays": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ferry-bicycle-rack-reservation-program-tide-delays/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/ferry-bicycle-rack-reservation-program-tide-delays/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/ferry-bicycle-rack-reservation-program-tide-delays/"
-   ],
+   "errors": [],
    "fingerprint": "49ccd21ae69bca2f",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A ferry bicycle rack reservation program that absorbs tide delays"
   },
   "ferry-boarding-announcements-english-listening-port-review": {
@@ -128985,15 +128943,12 @@
   },
   "glassblowers-anneal-green-bottles-cooling-tunnel": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/glassblowers-anneal-green-bottles-cooling-tunnel/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/glassblowers-anneal-green-bottles-cooling-tunnel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/glassblowers-anneal-green-bottles-cooling-tunnel/"
-   ],
+   "errors": [],
    "fingerprint": "065680c6661b0b87",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glassblowers anneal green bottles in a cooling tunnel overnight"
   },
   "glassblowers-gathering-molten-glass-at-a-glory-hole": {
@@ -144146,15 +144101,12 @@
   },
   "hotel-receptionists-rehearse-polite-english-refusals-for-fully-booked-weekends": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hotel-receptionists-rehearse-polite-english-refusals-for-fully-booked-weekends/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hotel-receptionists-rehearse-polite-english-refusals-for-fully-booked-weekends/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hotel-receptionists-rehearse-polite-english-refusals-for-fully-booked-weekends/"
-   ],
+   "errors": [],
    "fingerprint": "11231e38fb5c94a5",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hotel receptionists rehearse polite English refusals for fully booked weekends"
   },
   "hotel-shower-complaint-email-english-politeness-review": {
@@ -188187,15 +188139,12 @@
   },
   "museum-timed-entry-program-gallery-crowding-rooms": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/museum-timed-entry-program-gallery-crowding-rooms/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/museum-timed-entry-program-gallery-crowding-rooms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/museum-timed-entry-program-gallery-crowding-rooms/"
-   ],
+   "errors": [],
    "fingerprint": "c14afc200a5333de",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A museum timed entry program that caps gallery crowding by room"
   },
   "museum-visitor-dwell-time-before-a-single-tapestry-case": {
@@ -189270,15 +189219,12 @@
   },
   "namib-fog-beetles-tilt-bumpy-wing-cases-toward-dawn-mist": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/namib-fog-beetles-tilt-bumpy-wing-cases-toward-dawn-mist/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/namib-fog-beetles-tilt-bumpy-wing-cases-toward-dawn-mist/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/namib-fog-beetles-tilt-bumpy-wing-cases-toward-dawn-mist/"
-   ],
+   "errors": [],
    "fingerprint": "90ad1d616d4afcb1",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Namib fog beetles tilt bumpy wing cases toward dawn mist"
   },
   "namib-fog-desert-dune-ecology": {
@@ -192821,15 +192767,12 @@
   },
   "night-ferry-captains-read-harbour-tides-before-the-fishing-boats-leave-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/night-ferry-captains-read-harbour-tides-before-the-fishing-boats-leave-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/night-ferry-captains-read-harbour-tides-before-the-fishing-boats-leave-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/night-ferry-captains-read-harbour-tides-before-the-fishing-boats-leave-game/"
-   ],
+   "errors": [],
    "fingerprint": "3407cda89d133463",
    "published_at": "2026-12-26T09:15:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night ferry captains read harbour tides before the fishing boats leave game"
   },
   "night-ferry-timetable-game-carries-island-nurses-across-winter-channels": {
@@ -192991,15 +192934,12 @@
   },
   "night-market-vendors-share-generator-argue-fuel-money": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/night-market-vendors-share-generator-argue-fuel-money/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/night-market-vendors-share-generator-argue-fuel-money/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/night-market-vendors-share-generator-argue-fuel-money/"
-   ],
+   "errors": [],
    "fingerprint": "da166f511d5a3f74",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night market vendors share one generator and argue over fuel money"
   },
   "night-market-vendors-translate-prices-for-newly-arrived-haitian-customers": {
@@ -206457,15 +206397,12 @@
   },
   "peacock-spider-males-fan-patterned-flaps-while-drumming-leaf-litter": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/peacock-spider-males-fan-patterned-flaps-while-drumming-leaf-litter/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/peacock-spider-males-fan-patterned-flaps-while-drumming-leaf-litter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/peacock-spider-males-fan-patterned-flaps-while-drumming-leaf-litter/"
-   ],
+   "errors": [],
    "fingerprint": "adf5a28d5c389837",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Peacock spider males fan patterned flaps while drumming leaf litter"
   },
   "peak-demand-surge-capacity-traffic-management-game-design": {
@@ -213265,15 +213202,12 @@
   },
   "planetarium-show-scheduling-program-dome-seats-school-groups": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/planetarium-show-scheduling-program-dome-seats-school-groups/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/planetarium-show-scheduling-program-dome-seats-school-groups/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/planetarium-show-scheduling-program-dome-seats-school-groups/"
-   ],
+   "errors": [],
    "fingerprint": "2a519c4ac121fdc8",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A planetarium show scheduling program for dome seats and school groups"
   },
   "planetarium-show-scripts-and-the-pause-points-where-audiences-look-up": {
@@ -231268,15 +231202,12 @@
   },
   "reef-corals-release-egg-sperm-bundles-on-predictable-spring-nights": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/reef-corals-release-egg-sperm-bundles-on-predictable-spring-nights/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/reef-corals-release-egg-sperm-bundles-on-predictable-spring-nights/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/reef-corals-release-egg-sperm-bundles-on-predictable-spring-nights/"
-   ],
+   "errors": [],
    "fingerprint": "bcfcf621b8e14fc9",
    "published_at": "2026-12-26T09:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reef corals release egg sperm bundles on predictable spring nights"
   },
   "reef-manta-ray-filter-feeding-cleaning-stations-and-brain-size": {
@@ -295694,15 +295625,12 @@
   },
   "village-post-office-video-kiosk-pensioner-documents": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/village-post-office-video-kiosk-pensioner-documents/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/village-post-office-video-kiosk-pensioner-documents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/village-post-office-video-kiosk-pensioner-documents/"
-   ],
+   "errors": [],
    "fingerprint": "2bb512246426ab00",
    "published_at": "2026-12-26T09:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Village post office video kiosk helps pensioners renew identity documents"
   },
   "village-pupils-raise-a-new-national-flag-over-a-former-customs-post": {
@@ -301816,15 +301744,12 @@
   },
   "whistling-kettle-short-poem-heat-sing-pour-quiet": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/whistling-kettle-short-poem-heat-sing-pour-quiet/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T00:39:39Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/whistling-kettle-short-poem-heat-sing-pour-quiet/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/whistling-kettle-short-poem-heat-sing-pour-quiet/"
-   ],
+   "errors": [],
    "fingerprint": "489165e9aa10f4ec",
    "published_at": "2026-12-26T09:14:23Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Before the Coffee: A Short Poem about a Whistling Kettle Read by Heating, Singing, Pouring, and Quieting"
   },
   "white-dwarf-asteroseismology-mode-trapping-in-hydrogen-envelope-layers": {

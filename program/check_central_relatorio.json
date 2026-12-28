@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 10:30:32 -03",
+  "gerado_em": "2026-12-28 10:37:47 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,34 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23000
+    "restantes": 22975
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23000",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22975",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "seven-riffle-shuffles-cutoff-total-variation-rising-sequences",
-      "title": "What seven riffle shuffles really do: cutoff, rising sequences and total variation",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seven-riffle-shuffles-cutoff-total-variation-rising-sequences/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "medicinal-leech-collectors-global-trade-wetlands-depletion",
-      "title": "Pearls from the pond: medicinal leech collectors, global trade and wetland depletion",
+      "slug": "knocker-uppers-paid-waking-industrial-britain-time-discipline",
+      "title": "Knocked up at dawn: knocker-uppers, paid waking and time discipline in industrial Britain",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/medicinal-leech-collectors-global-trade-wetlands-depletion/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/knocker-uppers-paid-waking-industrial-britain-time-discipline/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "thames-mudlarks-foreshore-scrap-heritage-permits-london",
-      "title": "From coal to context: Thames mudlarks, foreshore scrap and licensed heritage in London",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/thames-mudlarks-foreshore-scrap-heritage-permits-london/",
+      "slug": "coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography",
+      "title": "How many doors in a dune: boardwalk access spacing, trampling and vegetation recovery",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "public-defibrillators-aed-placement-registration-readiness-chain",
-      "title": "The cabinet is not the rescue: public defibrillators, registration, readiness and the chain of survival",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-defibrillators-aed-placement-registration-readiness-chain/",
+      "slug": "irrigation-canal-rotation-scheduling-tail-end-water-equity-geography",
+      "title": "Last in line, first in turn: canal rotation scheduling and tail-end water equity",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/irrigation-canal-rotation-scheduling-tail-end-water-equity-geography/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +68,70 @@
       "erros": []
     },
     {
-      "slug": "lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy",
-      "title": "Knowing it is a dream: lucid dreaming, moral responsibility and rehearsal of character",
+      "slug": "mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography",
+      "title": "Longer is gentler: switchback grade, drainage bars and mountain trail erosion",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause",
+      "title": "Losing water to survive ice: cryoprotective dehydration, freezing and diapause in Belgica antarctica",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence",
+      "title": "Renewed every dawn: crypt bottlenecks, expulsion and luminescence in the squid-Vibrio symbiosis",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair",
+      "title": "A seed programme in a leaf: desiccation, raffinose protection and repair in Xerophyta viscosa",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "diffuse-climate-harm-individual-responsibility-fair-shares-philosophy",
+      "title": "One flight, billions of emitters: diffuse climate harm, individual responsibility and fair shares",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/lucid-dreaming-moral-responsibility-agency-rehearsal-philosophy/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/diffuse-climate-harm-individual-responsibility-fair-shares-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "street-addressing-house-numbers-postal-codes-register",
-      "title": "Finding the right door: street names, house numbers, postal codes and the address register",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/street-addressing-house-numbers-postal-codes-register/",
+      "slug": "octopus-farming-sentience-precaution-moral-status-philosophy",
+      "title": "Farming a mind unlike ours: octopus sentience, precaution and moral status",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/octopus-farming-sentience-precaution-moral-status-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,100 +158,10 @@
       "erros": []
     },
     {
-      "slug": "seed-libraries-lending-return-germination-local-varieties",
-      "title": "Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/seed-libraries-lending-return-germination-local-varieties/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "island-ferry-timetable-frequency-mainland-access-thresholds-geography",
-      "title": "The last boat home: ferry frequency, waiting time and mainland access thresholds",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/island-ferry-timetable-frequency-mainland-access-thresholds-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "urban-allotment-plot-size-waiting-list-food-access-geography",
-      "title": "How big should a plot be: allotment size, waiting lists and urban food access",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/urban-allotment-plot-size-waiting-list-food-access-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer",
-      "title": "Drying, shattering and repairing the genome: desiccation and DNA repair in Adineta vaga",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/adineta-vaga-bdelloid-rotifer-desiccation-dna-repair-horizontal-transfer/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt",
-      "title": "Melting snow with mitochondrial heat: thermoregulation and alternative oxidase in Symplocarpus foetidus",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/symplocarpus-foetidus-skunk-cabbage-thermogenesis-alternative-oxidase-snowmelt/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "alternating-sign-matrices-refined-enumeration-first-row-minus-ones",
-      "title": "Beyond permutations: refined enumeration and minus-one counts in alternating sign matrices",
-      "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/alternating-sign-matrices-refined-enumeration-first-row-minus-ones/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "cemetery-grave-tending-tenure-expression-care-sociology",
-      "title": "Tenure, expression and care: governing remembrance in the municipal cemetery",
+      "slug": "dog-park-delegated-vigilance-gate-play-repair-sociology",
+      "title": "Delegated vigilance: gates, play, sanction and repair in the unstaffed dog park",
       "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/cemetery-grave-tending-tenure-expression-care-sociology/",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/dog-park-delegated-vigilance-gate-play-repair-sociology/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "preserved-indecision-fascicles-variants-emily-dickinson-manuscripts",
-      "title": "Preserved indecision: fascicles and variants in Emily Dickinson",
+      "slug": "sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop",
+      "title": "Permuted mourning: sestina rotation and domestic grief in Elizabeth Bishop",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/preserved-indecision-fascicles-variants-emily-dickinson-manuscripts/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry",
-      "title": "Deep Tread, Old Rubber: Auditing a Spare Tyre by Date Code, Heat and Ozone Before an Emergency",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/spare-tyre-deep-tread-date-code-heat-ozone-replacement-audit-chemistry/",
+      "slug": "food-hygiene-ratings-display-inspection-consumer-trust",
+      "title": "The sticker in the window: food hygiene ratings, mandatory display and trust",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-hygiene-ratings-display-inspection-consumer-trust/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +203,40 @@
       "erros": []
     },
     {
-      "slug": "fog-net-mesh-density-wind-direction-spacing-village-water-game-design",
-      "title": "Catching a cloud: fog net mesh density, wind direction and spacing in a village water game",
+      "slug": "portable-fire-extinguisher-inspection-maintenance-training-readiness",
+      "title": "The red cylinder by the door: portable fire extinguisher inspection, maintenance and readiness",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/portable-fire-extinguisher-inspection-maintenance-training-readiness/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "public-playground-inspection-surfacing-maintenance-child-safety",
+      "title": "Climb, fall, try again: playground inspection, surfacing and maintenance",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-playground-inspection-surfacing-maintenance-child-safety/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design",
+      "title": "Raising the water table: ditch blocking, carbon and methane in a peatland game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fog-net-mesh-density-wind-direction-spacing-village-water-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design",
-      "title": "The right air: grain silo aeration, equilibrium moisture and hot-spot spoilage in a storage game",
+      "slug": "vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design",
+      "title": "Borrowed warmth: frost fans, inversion layers and bud damage in a vineyard game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grain-silo-aeration-fan-equilibrium-moisture-hot-spot-spoilage-game-design/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,115 +263,130 @@
       "erros": []
     },
     {
-      "slug": "key-handover-message-thread-infinitive-confirmation-custody-portuguese",
-      "title": "Deliver the Keys by Six: Infinitive, Commitment and Confirmation in a Portuguese Work Message Thread",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/key-handover-message-thread-infinitive-confirmation-custody-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography",
-      "title": "Three Signs, One Locked Door: Midnight Pharmacy Rotas and Temporal Access from the Periphery",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/three-signs-one-locked-door-midnight-pharmacy-rota-temporal-access-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese",
-      "title": "Cachorro é mamífero: bare singular generics and kind reference in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bare-singular-generics-kind-reference-cachorro-mamifero-brazilian-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese",
-      "title": "Tem or há: existential presentation, register and agreement in Brazilian Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/existential-tem-versus-ha-presentation-register-agreement-brazilian-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer",
-      "title": "Hearing the same voice on the same topic: narrow listening, repetition and comprehension transfer in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/narrow-listening-same-speaker-topic-repetition-english-comprehension-transfer/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pragmatic-request-mitigation-downgraders-grounders-english-appropriateness",
-      "title": "Asking without imposing: pragmatic request mitigation, downgraders and grounders in English appropriateness",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/pragmatic-request-mitigation-downgraders-grounders-english-appropriateness/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing",
-      "title": "The bath that makes silver permanent: thiosulfate fixer, silver halide complexes and archival washing",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/photographic-fixer-thiosulfate-silver-halide-complex-exhaustion-archival-washing/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "adhesive-tape-peel-angle-speed-kendall-force-removal",
-      "title": "Fold it back and go slow: peel angle, speed and Kendall force in adhesive tape removal",
+      "slug": "ultraviolet-well-water-dose-attenuation-turbidity-claim-audit",
+      "title": "Clear Water Is Not a Dose: Auditing Ultraviolet Well-Water Disinfection Against Attenuation and Depth",
       "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/adhesive-tape-peel-angle-speed-kendall-force-removal/",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/ultraviolet-well-water-dose-attenuation-turbidity-claim-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication",
+      "title": "Fourteen Is Not Phosphorus: Reading the Oxide Convention on a Fertiliser Bag Before Dosing a Small Plot",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "clothing-repair-counter-beside-weekly-changing-shop-window",
+      "title": "The Counter Beside the Window: Clothing Repair Against Weekly Fashion Turnover",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/clothing-repair-counter-beside-weekly-changing-shop-window/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "post-trial-access-drug-tested-poor-community-exploitation-philosophy",
+      "title": "After the Last Dose: Post-Trial Access, Exploitation, and Fair Benefits in Research with Poor Communities",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/post-trial-access-drug-tested-poor-community-exploitation-philosophy/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics",
+      "title": "Sixteen Times Taller, Thirty-Seven Percent Larger: Truncated Axes in an Ice-Cream Shop Sales Chart",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "water-quality-report-community-poster-chemistry-communication",
+      "title": "From Laboratory Table to Community Poster: Summarising a Water Quality Report Without Losing the Chemistry",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/water-quality-report-community-poster-chemistry-communication/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit",
+      "title": "When Purple Means Nothing: Auditing False-Colour Microscope Captions for Colour-Vision and Greyscale Readers",
+      "discipline": "Dragonfly General Knowledge",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography",
+      "title": "Resting Landings on a Switchback Trail: Reading a Topographic Profile for an Accessible Viewpoint",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "families-waiting-outside-public-exam-centre-sharing-shade-food-information",
+      "title": "Shade, Water and News at the Gate: Families Waiting Outside a Public Exam Centre",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/families-waiting-outside-public-exam-centre-sharing-shade-food-information/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

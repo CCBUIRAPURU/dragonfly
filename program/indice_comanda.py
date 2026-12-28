@@ -2,18 +2,18 @@
 # INDICE-MARCAS-INICIO (Paulo, 2026-12-27 15:54 America/Sao_Paulo)
 # AUX 121 | dragonfly/program/indice_comanda.py | indice comanda | estado: usado
 # Resumo: busca no indice unico, aplica alteracao no arquivo apontado, commit arquivo e indice juntos
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P01-buscar | parte buscar | linha 0156 | entrada: termo | saida: linhas do indice unico | quem chama: IA da equipe
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P01-buscar | parte buscar | linha 0171 | entrada: termo | saida: linhas do indice unico | quem chama: IA da equipe
 #   erro que pega: alterar arquivo fora do indice, PORTO SEGURO ou vendor
 #   teste: bom acha AUX 120 relogio, ruim termo inexistente e PORTO SEGURO barra
 #   dependencia: gh logado, fonte unica MATEMATICO10 relatorios README-COMPLETO.md
 #   proibicao: nao apagar, nao chamar Cloudflare vazio, PORTO SEGURO fora
 #   volta atras: versao anterior no Git, sem apagar registro
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P02-aplicar | parte aplicar | linha 0323 | entrada: repo arquivo de para registro | saida: commits arquivo e indice | quem chama: IA com ordem de Paulo
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P02-aplicar | parte aplicar | linha 0338 | entrada: repo arquivo de para registro | saida: commits arquivo e indice | quem chama: IA com ordem de Paulo
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P03-primeira-vez | parte primeira vez | linha 0128 | entrada: termo com acento sinonimo ingles ou --ajuda-primeira-vez | saida: linhas ou roteiro | quem chama: IA primeira vez | erro que pega: chute sem exemplo, busca falhando acento | teste: bom relógio horario clock acha AUX 120, ruim orienta proximo passo | dependencia: fonte unica | proibicao: sem apagar segredo Cloudflare vazio | volta atras: versao anterior Git
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P04-recursivo-novamente | parte melhoria recursiva novamente | linha 0169 | entrada: frase sinonimo, aplicar validado, --teste | saida: busca ordenada, previa dry-run, autoteste | quem chama: IA primeira vez | erro que pega: frase sinonimo, segredo, registro sem quem, estado parcial, conflito 409 | teste: --teste bom passa ruim barra sem escrita Cloudflare | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P05-soma-real | parte par exato completar registro segredo removendo busca inteira | linha 0173 | entrada: repo arquivo juntos, parcial, de com segredo para limpo, top 1 | saida: barra par errado, registro uma vez, previa mascarada, busca exata | quem chama: IA primeira vez | erro que pega: arquivo repo errado, parcial sem saida, segredo ecoado, top 10 no top 1 | teste: --teste bom passa ruim barra sem escrita Cloudflare | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P06-soma-real-novamente | parte par fronteira commit conferido registro uma linha data leitura segura | linha 0179 | entrada: par, completar, registro | saida: barra falso sem escrita | quem chama: IA primeira vez | erro que pega: pedaco caminho, commit inventado, injecao linha, arquivo grande | teste: --teste bom passa ruim barra | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P07-atualizar-maquina | parte atualizar e provar maquina pelo indice | linha 0196 | entrada: --atualizar-maquina ou --provar-maquina, --quem e-mail, --destino | saida: postador relogio indice queue_guard atualizados, religados e prova JSON fase horario quebrado status hash | quem chama: IA na propria maquina, ordem de Paulo | erro que pega: codigo publicado mas maquina velha, daemon velho em memoria, fase minuto redondo, arquivo divergente | teste: --teste manifesto no indice, dry-run sem gravar, destino temporario prova fase status hash, ruim quem sem e-mail barra | dependencia: indice unico gh relogio unico AUX 120 | proibicao: nao apagar fila dados, nao duplicar daemon, nao chamar Cloudflare, PORTO SEGURO fora, ritmo 40 a cada 5 minutos intacto | volta atras: backup com data hora ao lado e restauracao automatica se prova falhar
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P04-recursivo-novamente | parte melhoria recursiva novamente | linha 0184 | entrada: frase sinonimo, aplicar validado, --teste | saida: busca ordenada, previa dry-run, autoteste | quem chama: IA primeira vez | erro que pega: frase sinonimo, segredo, registro sem quem, estado parcial, conflito 409 | teste: --teste bom passa ruim barra sem escrita Cloudflare | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P05-soma-real | parte par exato completar registro segredo removendo busca inteira | linha 0188 | entrada: repo arquivo juntos, parcial, de com segredo para limpo, top 1 | saida: barra par errado, registro uma vez, previa mascarada, busca exata | quem chama: IA primeira vez | erro que pega: arquivo repo errado, parcial sem saida, segredo ecoado, top 10 no top 1 | teste: --teste bom passa ruim barra sem escrita Cloudflare | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P06-soma-real-novamente | parte par fronteira commit conferido registro uma linha data leitura segura | linha 0194 | entrada: par, completar, registro | saida: barra falso sem escrita | quem chama: IA primeira vez | erro que pega: pedaco caminho, commit inventado, injecao linha, arquivo grande | teste: --teste bom passa ruim barra | dependencia: fonte unica gh | proibicao: sem apagar segredo PORTO SEGURO vendor | volta atras: versao anterior Git
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P07-atualizar-maquina | parte atualizar e provar maquina pelo indice | linha 0211 | entrada: --atualizar-maquina ou --provar-maquina, --quem e-mail, --destino | saida: postador relogio indice queue_guard atualizados, religados e prova JSON fase horario quebrado status hash | quem chama: IA na propria maquina, ordem de Paulo | erro que pega: codigo publicado mas maquina velha, daemon velho em memoria, fase minuto redondo, arquivo divergente | teste: --teste manifesto no indice, dry-run sem gravar, destino temporario prova fase status hash, ruim quem sem e-mail barra | dependencia: indice unico publico sem login relogio unico AUX 120 | proibicao: nao apagar fila dados, nao duplicar daemon, nao chamar Cloudflare, PORTO SEGURO fora, ritmo 40 a cada 5 minutos intacto | volta atras: backup com data hora ao lado e restauracao automatica se prova falhar
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P08-gherro | parte GhErro | linha 0132
 #   entrada: dados da parte GhErro | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
@@ -26,79 +26,79 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P10-get | parte get | linha 0145
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P10-get | parte get | linha 0146
 #   entrada: dados da parte get | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P11-put | parte put | linha 0152
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P11-put | parte put | linha 0167
 #   entrada: dados da parte put | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P12-mascara | parte mascara | linha 0171
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P12-mascara | parte mascara | linha 0186
 #   entrada: dados da parte mascara | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P13-registro-ok | parte registro_ok | linha 0176
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P13-registro-ok | parte registro_ok | linha 0191
 #   entrada: dados da parte registro_ok | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P14-linha-registro | parte linha_registro | linha 0182
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P14-linha-registro | parte linha_registro | linha 0197
 #   entrada: dados da parte linha_registro | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P15-gravar-registro | parte gravar_registro | linha 0185
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P15-gravar-registro | parte gravar_registro | linha 0200
 #   entrada: dados da parte gravar_registro | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P16-baixar-maquina | parte _baixar_maquina | linha 0198
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P16-baixar-maquina | parte _baixar_maquina | linha 0213
 #   entrada: dados da parte _baixar_maquina | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P17-rodar-json | parte _rodar_json | linha 0211
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P17-rodar-json | parte _rodar_json | linha 0226
 #   entrada: dados da parte _rodar_json | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P18-processos-daemon | parte _processos_daemon | linha 0217
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P18-processos-daemon | parte _processos_daemon | linha 0232
 #   entrada: dados da parte _processos_daemon | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P19-religar-daemon | parte _religar_daemon | linha 0227
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P19-religar-daemon | parte _religar_daemon | linha 0242
 #   entrada: dados da parte _religar_daemon | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P20-prova-maquina | parte _prova_maquina | linha 0254
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P20-prova-maquina | parte _prova_maquina | linha 0269
 #   entrada: dados da parte _prova_maquina | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P21-atualizar-maquina | parte atualizar_maquina | linha 0269
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P21-atualizar-maquina | parte atualizar_maquina | linha 0284
 #   entrada: dados da parte atualizar_maquina | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/indice_comanda.py#P22-main | parte main | linha 0411
+# INDICE-MARCA dragonfly/program/indice_comanda.py#P22-main | parte main | linha 0426
 #   entrada: dados da parte main | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -121,7 +121,7 @@ nada apagado; alteracao pontual de->para uma vez; commit do arquivo e commit
 do indice com a mesma mensagem e registro no fim da fonte unica. Repos
 diferentes nao tem commit unico no GitHub, entao sao dois commits irmaos com
 a mesma mensagem apontando um para o outro."""
-import argparse, base64, hashlib, json, os, platform, re, signal, subprocess, sys, time, unicodedata, urllib.parse
+import argparse, base64, hashlib, json, os, platform, re, signal, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
 SINONIMOS={'horario':'relogio','hora':'relogio','data':'relogio','tempo':'relogio','clock':'relogio','index':'indice','mapa':'indice','catalogo':'indice','queue':'fila','espera':'fila','diagnostic':'diagnostico','saude':'diagnostico','poster':'postador','envio':'postador','watcher':'vigia','monitor':'vigia','quality':'qualidade','page':'pagina','code':'codigo','identifier':'identificador','copia':'backup','seguranca':'backup','audit':'auditoria','conferencia':'auditoria','paper':'artigo','artigo':'paper','book':'livro','course':'curso','revenue':'ganho','sleep':'hibernar','topic':'tema','reference':'referencia','subject':'disciplina','chart':'organograma','log':'registro','proof':'prova','test':'teste','cheia':'volume','pasta':'volume','machine':'maquina','update':'atualizar','atualizacao':'atualizar','install':'instalar','daemon':'postador','proof':'prova'}
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P03-primeira-vez
@@ -132,7 +132,8 @@ INDICE_REPO="MATEMATICO10"; INDICE_PATH="relatorios/README-COMPLETO.md"
 class GhErro(Exception): pass
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P09-gh
 def gh(*a, inp=None):
-    r=subprocess.run(["gh","api",*a],input=inp,capture_output=True,text=True)
+    try: r=subprocess.run(["gh","api",*a],input=inp,capture_output=True,text=True)
+    except FileNotFoundError: raise GhErro("gh ausente ou sem login nesta maquina")
     if r.returncode:
         e=r.stderr[:400]
         if "401" in e or "not logged" in e.lower(): passo="proximo passo: login do dono na tela, nunca token no chat"
@@ -143,11 +144,25 @@ def gh(*a, inp=None):
     return r.stdout
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P10-get
 def get(repo,path):
-    d=json.loads(gh(f"repos/andradepsa/{repo}/contents/{urllib.parse.quote(path)}"))
-    if not isinstance(d,dict) or not d.get("content"):
-        raise GhErro("BARRADO: nao e arquivo texto legivel pela API ou passou do limite dela | proximo passo: dono do arquivo corrige fora do indice comanda, nao concluir trecho ausente")
-    try: return base64.b64decode(d["content"]).decode(), d["sha"]
-    except UnicodeDecodeError: raise GhErro("BARRADO: arquivo nao e texto UTF-8, indice comanda e so texto | proximo passo: dono do arquivo binario corrige fora do indice comanda")
+    # Leitura publica sem login (Paulo 2026-12-27): repo publico nao pede gh.
+    # Escrita continua gh logado do dono. Redundancia: raw, api, githack, 3 voltas.
+    q=urllib.parse.quote(path)
+    urls=[f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{q}",f"https://api.github.com/repos/andradepsa/{repo}/contents/{q}",f"https://raw.githack.com/andradepsa/{repo}/main/{q}"]
+    erro=None
+    for volta in range(3):
+        for url in urls:
+            try:
+                req=urllib.request.Request(url,headers={"User-Agent":"indice-comanda","Accept":"application/vnd.github.raw+json"})
+                with urllib.request.urlopen(req,timeout=30) as r: texto=r.read().decode()
+                if texto.strip(): return texto,""
+                erro="arquivo vazio em "+url
+            except Exception as e: erro=str(e)[:200]
+        if volta<2: time.sleep(2*(volta+1))
+    try:
+        d=json.loads(gh(f"repos/andradepsa/{repo}/contents/{q}"))
+        return base64.b64decode(d["content"]).decode(), d["sha"]
+    except Exception as e:
+        raise GhErro("ler "+repo+"/"+path+" falhou publico 3 caminhos 3 voltas e gh: "+str(erro)+" | "+str(e)[:200])
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P11-put
 def put(repo,path,text,sha,msg):
     body=json.dumps({"message":msg,"content":base64.b64encode(text.encode()).decode(),"sha":sha})

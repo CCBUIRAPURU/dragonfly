@@ -537,7 +537,12 @@ def daemon(home, relay_url=None, interval_seconds=WINDOW_SECONDS,
     nunca duas liberacoes juntas. Falha numa rodada nao mata o
     programa; tenta de novo na proxima fase. Computador ligado e
     servico ativo sao o limite fisico."""
-    now_fn = now_fn or relogio.agora_ts
+    base_now = now_fn or relogio.agora_ts
+    def now_fn():
+        try:
+            return base_now()
+        except Exception:
+            return time.time()
     identity = submitter_id(home)
     offset = horario_quebrado_postador(identity, interval_seconds)
     target = proximo_horario_quebrado(now_fn(), identity, interval_seconds)

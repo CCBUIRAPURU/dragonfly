@@ -1,8 +1,8 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35368,
-  "papers": 24432
+  "codigos": 35374,
+  "papers": 24438
  },
  "erros": {
   "85ceb98cbec27f3b": {
@@ -18,9 +18,18 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "30ac05ec111c0f455a6ed7d4af09c854207403a96f534bf42a5dab900f6e55a8",
- "impressao_anterior": "21acd6cf16b5c73eceda0eafbb48135a7f0a5067a7a59a29460ef37056c10130",
- "quarentena": {},
+ "impressao": "f1bf9f71414c791e5eef1e38e8943c4871dec83937c7c3f9daf3b78eb38057e4",
+ "impressao_anterior": "30ac05ec111c0f455a6ed7d4af09c854207403a96f534bf42a5dab900f6e55a8",
+ "quarentena": {
+  "194aefc610d7467d": {
+   "regra": "bom-passa",
+   "top": 17
+  },
+  "e59e8dbd273ff4e2": {
+   "regra": "vigia-volume-rodada",
+   "top": 9
+  }
+ },
  "resumo": {
   "1": [
    true,
@@ -65,7 +74,7 @@
   "17": [
    true,
    true,
-   true
+   null
   ],
   "18": [
    true,
@@ -195,7 +204,7 @@
   "9": [
    true,
    true,
-   true
+   null
   ]
  },
  "versao": "2026-12-27-0922-auditoria-administrador-34"

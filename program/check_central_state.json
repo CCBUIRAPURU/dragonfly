@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24442,
+  "catalog_total": 24443,
   "checked_total": 23983,
-  "failed": 21309,
-  "passed": 2674,
-  "remaining_never_checked": 459,
-  "updated_at": "2026-12-28T08:52:42Z"
+  "failed": 21284,
+  "passed": 2699,
+  "remaining_never_checked": 460,
+  "updated_at": "2026-12-28T08:57:26Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -5340,15 +5340,12 @@
   },
   "accent-variety-call-centre-agents-listener-competence-english": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/accent-variety-call-centre-agents-listener-competence-english/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/accent-variety-call-centre-agents-listener-competence-english/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/accent-variety-call-centre-agents-listener-competence-english/"
-   ],
+   "errors": [],
    "fingerprint": "8e5511b47e657e62",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Accent variety among call centre agents and listener judgements of competence in English"
   },
   "accentual-phrase-boundary-cues-portuguese": {
@@ -22212,15 +22209,12 @@
   },
   "artisan-embroidery-own-virtual-shop-selling-abroad": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/artisan-embroidery-own-virtual-shop-selling-abroad/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/artisan-embroidery-own-virtual-shop-selling-abroad/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/artisan-embroidery-own-virtual-shop-selling-abroad/"
-   ],
+   "errors": [],
    "fingerprint": "3749657ad4c5ee83",
    "published_at": "2026-12-25T19:32:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Selling Embroidery Abroad from Her Own Virtual Shop: Capacity, Cross-Border Commerce and Platform Independence"
   },
   "artisan-processing-queue-machine-margin-farming-life-sim-design": {
@@ -35791,15 +35785,12 @@
   },
   "bilingual-airport-signs-decision-points-missed-turn-cost": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/bilingual-airport-signs-decision-points-missed-turn-cost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/bilingual-airport-signs-decision-points-missed-turn-cost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/bilingual-airport-signs-decision-points-missed-turn-cost/"
-   ],
+   "errors": [],
    "fingerprint": "251ba62a5f56292d",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bilingual airport signs at decision points and the cost of a missed turn"
   },
   "bilingual-aphasia-recovery-portuguese-patients": {
@@ -51206,15 +51197,12 @@
   },
   "caption-naming-wrong-bridge-flood-photograph-proves": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/caption-naming-wrong-bridge-flood-photograph-proves/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/caption-naming-wrong-bridge-flood-photograph-proves/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/caption-naming-wrong-bridge-flood-photograph-proves/"
-   ],
+   "errors": [],
    "fingerprint": "014bf7587ca44ed9",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A caption naming the wrong bridge changes what a flood photograph proves"
   },
   "caption-speed-on-short-vertical-video-and-reading-load-for-new-english-viewers": {
@@ -63538,15 +63526,12 @@
   },
   "classroom-door-sensor-debounce-counter-double-counts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-door-sensor-debounce-counter-double-counts/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-door-sensor-debounce-counter-double-counts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-door-sensor-debounce-counter-double-counts/"
-   ],
+   "errors": [],
    "fingerprint": "2ec1e4ef3656db39",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Debouncing a classroom door sensor counter: timestamps, loops and double counts"
   },
   "classroom-gamification-points-badges-motivation": {
@@ -86696,15 +86681,12 @@
   },
   "dengue-heat-maps-city-block-smoothing-visit-lists": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-maps-city-block-smoothing-visit-lists/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-maps-city-block-smoothing-visit-lists/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-maps-city-block-smoothing-visit-lists/"
-   ],
+   "errors": [],
    "fingerprint": "4f50e8085f6be135",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dengue heat maps by city block and the smoothing choices behind visit lists"
   },
   "dengue-mosquito-notices-english-standing-water-larvae-household-action": {
@@ -99396,15 +99378,12 @@
   },
   "elevator-request-queue-simulation-direction-fairness-waiting": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/elevator-request-queue-simulation-direction-fairness-waiting/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/elevator-request-queue-simulation-direction-fairness-waiting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/elevator-request-queue-simulation-direction-fairness-waiting/"
-   ],
+   "errors": [],
    "fingerprint": "17cb3dc8144a0514",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Simulating an elevator request queue: direction, fairness and waiting time"
   },
   "elevator-small-talk-about-weather-and-the-safe-topics-neighbours-share": {
@@ -110012,15 +109991,12 @@
   },
   "falling-ball-phone-stopwatch-finger-delay-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/falling-ball-phone-stopwatch-finger-delay-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/falling-ball-phone-stopwatch-finger-delay-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/falling-ball-phone-stopwatch-finger-delay-game/"
-   ],
+   "errors": [],
    "fingerprint": "fb896ea625e84baf",
    "published_at": "2026-12-25T19:39:52Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Finger Is Part of the Instrument: A Falling Ball Game About Phone Stopwatches, Reaction Delay, and Uncertainty"
   },
   "falling-block-puzzle-gravity-speed-difficulty-curve-design": {
@@ -110149,15 +110125,12 @@
   },
   "families-discussion-phones-stored-during-lesson-argument": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/families-discussion-phones-stored-during-lesson-argument/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/families-discussion-phones-stored-during-lesson-argument/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/families-discussion-phones-stored-during-lesson-argument/"
-   ],
+   "errors": [],
    "fingerprint": "b997236ccf5d92ea",
    "published_at": "2026-12-25T19:36:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Phone in the Pouch: Families, Stored Phones, and the Argument over Attention in Class"
   },
   "families-leave-capital-jobs-empty-classroom-seats-transfer-audit": {
@@ -112013,15 +111986,12 @@
   },
   "fees-exchange-spreads-trust-remittance-corridor-haiti": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/fees-exchange-spreads-trust-remittance-corridor-haiti/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/fees-exchange-spreads-trust-remittance-corridor-haiti/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/fees-exchange-spreads-trust-remittance-corridor-haiti/"
-   ],
+   "errors": [],
    "fingerprint": "d53c73c3a7cba924",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fees exchange spreads and trust along a remittance corridor to Haiti"
   },
   "feiras-livres-rural-weekly-markets-northeast-brazil-1900-1980": {
@@ -140339,15 +140309,12 @@
   },
   "hive-entrance-bee-counts-sampling-times-forager-traffic-estimate": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hive-entrance-bee-counts-sampling-times-forager-traffic-estimate/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hive-entrance-bee-counts-sampling-times-forager-traffic-estimate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hive-entrance-bee-counts-sampling-times-forager-traffic-estimate/"
-   ],
+   "errors": [],
    "fingerprint": "12bd402ec849d2d2",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting bees at a hive entrance: sampling times and forager traffic estimates"
   },
   "hiving-a-swarm-from-a-low-branch-into-a-woven-skep": {
@@ -141433,15 +141400,12 @@
   },
   "honey-jars-two-sizes-market-stall-linear-equations": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/honey-jars-two-sizes-market-stall-linear-equations/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/honey-jars-two-sizes-market-stall-linear-equations/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/honey-jars-two-sizes-market-stall-linear-equations/"
-   ],
+   "errors": [],
    "fingerprint": "0842ea7fe59f2fc1",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two honey jar sizes at a market stall: counts and revenue as linear equations"
   },
   "honey-possum-nectar-pollination-and-fire-recovery": {
@@ -179624,15 +179588,12 @@
   },
   "microscope-photograph-tinted-purple-textbook-caption-lost": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-photograph-tinted-purple-textbook-caption-lost/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-photograph-tinted-purple-textbook-caption-lost/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/microscope-photograph-tinted-purple-textbook-caption-lost/"
-   ],
+   "errors": [],
    "fingerprint": "eea04e483b59a6b5",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A microscope photograph tinted purple after its textbook caption was lost"
   },
   "microscope-world-building-chronology-periods-events-and-scenes-built-out-of-order": {
@@ -203299,15 +203260,12 @@
   },
   "password-strength-checker-conditionals-length-character-classes": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/password-strength-checker-conditionals-length-character-classes/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/password-strength-checker-conditionals-length-character-classes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/password-strength-checker-conditionals-length-character-classes/"
-   ],
+   "errors": [],
    "fingerprint": "be4b642132a412f5",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A password strength checker with conditionals: length, character classes and feedback"
   },
   "passwords-two-factor-authentication-security": {
@@ -212474,15 +212432,12 @@
   },
   "playlist-shuffle-without-repeats-list-removal-random-index": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/playlist-shuffle-without-repeats-list-removal-random-index/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/playlist-shuffle-without-repeats-list-removal-random-index/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/playlist-shuffle-without-repeats-list-removal-random-index/"
-   ],
+   "errors": [],
    "fingerprint": "7ebcfde4fff0ddab",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shuffling a playlist without repeats: list removal, random index and fairness tests"
   },
   "playtesting-student-games-and-feedback-literacy-observation-bug-reports-and-revision": {
@@ -214662,15 +214617,12 @@
   },
   "popcorn-kernels-popping-rate-cumulative-curve-stopping-rule": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/popcorn-kernels-popping-rate-cumulative-curve-stopping-rule/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/popcorn-kernels-popping-rate-cumulative-curve-stopping-rule/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/popcorn-kernels-popping-rate-cumulative-curve-stopping-rule/"
-   ],
+   "errors": [],
    "fingerprint": "a1261ec3389fbaa4",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Popcorn kernels popping in a pan: cumulative curve, rate and a stopping rule"
   },
   "popcorn-vendors-pipoqueiros-cinema-streets-brazil-1920-1980": {
@@ -223986,15 +223938,12 @@
   },
   "quilombola-community-internet-offline-first-commerce-selling-production": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quilombola-community-internet-offline-first-commerce-selling-production/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/quilombola-community-internet-offline-first-commerce-selling-production/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/quilombola-community-internet-offline-first-commerce-selling-production/"
-   ],
+   "errors": [],
    "fingerprint": "edf11f4c2468a4f8",
    "published_at": "2026-12-25T19:27:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When the Signal Arrives: Internet Access, Offline-First Commerce and a Quilombola Community Selling Its Own Production"
   },
   "quilombola-community-internet-selling-production-review": {
@@ -233041,15 +232990,12 @@
   },
   "retired-bus-drivers-messaging-group-organising-hospital-ride-shares": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/retired-bus-drivers-messaging-group-organising-hospital-ride-shares/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/retired-bus-drivers-messaging-group-organising-hospital-ride-shares/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/retired-bus-drivers-messaging-group-organising-hospital-ride-shares/"
-   ],
+   "errors": [],
    "fingerprint": "111c2ed366108cc0",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Retired bus drivers keeping a messaging group that organises hospital ride shares"
   },
   "retired-lighthouse-keepers-community-orchard-roster": {
@@ -244680,15 +244626,12 @@
   },
   "school-rooftop-solar-meter-backwards-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/school-rooftop-solar-meter-backwards-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/school-rooftop-solar-meter-backwards-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/school-rooftop-solar-meter-backwards-game/"
-   ],
+   "errors": [],
    "fingerprint": "1a68f8b1131d2a88",
    "published_at": "2026-12-25T19:35:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Meter That Spins Backwards: A School Rooftop Solar Game About Sunlight, Self-Consumption, and Credits"
   },
   "school-ruler-desk-length-repeated-readings-uncertainty-game": {
@@ -254852,15 +254795,12 @@
   },
   "skate-ramp-paint-area-curved-transition-plywood-sheets": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/skate-ramp-paint-area-curved-transition-plywood-sheets/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/skate-ramp-paint-area-curved-transition-plywood-sheets/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/skate-ramp-paint-area-curved-transition-plywood-sheets/"
-   ],
+   "errors": [],
    "fingerprint": "ab681ce5f1ef6724",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Painting a skate ramp: curved transition area, coating volume and plywood sheets"
   },
   "skate-shop-owners-lending-tools-to-teenagers-repairing-boards": {
@@ -270570,15 +270510,12 @@
   },
   "suspect-would-have-fled-woods-news-modalization": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/suspect-would-have-fled-woods-news-modalization/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/suspect-would-have-fled-woods-news-modalization/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/suspect-would-have-fled-woods-news-modalization/"
-   ],
+   "errors": [],
    "fingerprint": "d70c3b7e8e4c952c",
    "published_at": "2026-12-25T19:39:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Would Have Fled into the Woods: The Conditional Suspect and the Grammar of Uncertain News"
   },
   "suspension-footbridge-cable-curve-between-two-stone-towers": {
@@ -281522,15 +281459,12 @@
   },
   "tomatoes-cheaper-harvest-dearer-corner-shop-price-gap": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/tomatoes-cheaper-harvest-dearer-corner-shop-price-gap/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tomatoes-cheaper-harvest-dearer-corner-shop-price-gap/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/tomatoes-cheaper-harvest-dearer-corner-shop-price-gap/"
-   ],
+   "errors": [],
    "fingerprint": "026cba19fd671334",
    "published_at": "2026-12-25T19:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tomatoes cheaper after harvest yet dearer at the corner shop"
   },
   "tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina": {
@@ -284519,15 +284453,12 @@
   },
   "tree-shade-west-wall-summer-fan-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tree-shade-west-wall-summer-fan-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tree-shade-west-wall-summer-fan-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tree-shade-west-wall-summer-fan-game/"
-   ],
+   "errors": [],
    "fingerprint": "5a180b0e358dfe65",
    "published_at": "2026-12-25T19:31:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shade on the West Wall, Breeze in the Room: A Tree and Fan Game About Sun, Heat, and Summer Comfort"
   },
   "tree-volatile-warning-neighbour-priming-distance-dilution-audit": {
@@ -291554,15 +291485,12 @@
   },
   "verb-first-safety-instructions-english-cabin-noise-comprehension": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/verb-first-safety-instructions-english-cabin-noise-comprehension/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/verb-first-safety-instructions-english-cabin-noise-comprehension/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/verb-first-safety-instructions-english-cabin-noise-comprehension/"
-   ],
+   "errors": [],
    "fingerprint": "f69938b7fd8ce0eb",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Verb first safety instructions in English and passenger comprehension under cabin noise"
   },
   "verb-interface-simplification-point-and-click-adventure-design": {
@@ -297286,15 +297214,12 @@
   },
   "weekly-street-market-temporary-territory-saturday-road": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/weekly-street-market-temporary-territory-saturday-road/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T08:57:26Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/weekly-street-market-temporary-territory-saturday-road/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/weekly-street-market-temporary-territory-saturday-road/"
-   ],
+   "errors": [],
    "fingerprint": "d0710649d972ad17",
    "published_at": "2026-12-25T19:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The weekly street market as temporary territory that returns the road on Saturday"
   },
   "wegener-continental-drift-paradigm-philosophy-review": {

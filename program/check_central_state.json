@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24455,
+  "catalog_total": 24456,
   "checked_total": 24472,
-  "failed": 23313,
-  "passed": 1159,
+  "failed": 23288,
+  "passed": 1184,
   "remaining_never_checked": 0,
-  "updated_at": "2026-12-28T12:00:31Z"
+  "updated_at": "2026-12-28T12:02:59Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1687,15 +1687,12 @@
   },
   "a-heavy-wardrobe-refusing-to-slide-until-it-suddenly-lurches-forward": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-heavy-wardrobe-refusing-to-slide-until-it-suddenly-lurches-forward/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-heavy-wardrobe-refusing-to-slide-until-it-suddenly-lurches-forward/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-heavy-wardrobe-refusing-to-slide-until-it-suddenly-lurches-forward/"
-   ],
+   "errors": [],
    "fingerprint": "99cb4f64589ad485",
    "published_at": "2026-12-26T16:22:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A heavy wardrobe refusing to slide until it suddenly lurches forward"
   },
   "a-hermit-accepting-a-radio-from-villagers-who-worry-about-him": {
@@ -23772,15 +23769,12 @@
   },
   "assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit/"
-   ],
+   "errors": [],
    "fingerprint": "1a9604ce32244180",
    "published_at": "2026-12-26T16:29:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Robot Was Fast, the Line Was Not: Safety-Sensor False Stops and Effective Output"
   },
   "assessing-literary-interpretation-validity-rubrics-evidence": {
@@ -27041,15 +27035,12 @@
   },
   "avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "b34bd1eaf6ba3012",
    "published_at": "2026-12-26T16:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reading a slope that remembers: avalanche weak layers, slope angle, and mitigation in game design"
   },
   "avalanche-transceiver-search-probe-shovelling-burial-survival-mountain-rescue-game-design": {
@@ -42751,15 +42742,12 @@
   },
   "bose-einstein-condensation-critical-temperature-density-atomic-mass-condensate-fraction": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/bose-einstein-condensation-critical-temperature-density-atomic-mass-condensate-fraction/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/bose-einstein-condensation-critical-temperature-density-atomic-mass-condensate-fraction/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/bose-einstein-condensation-critical-temperature-density-atomic-mass-condensate-fraction/"
-   ],
+   "errors": [],
    "fingerprint": "603f9f36c92722f5",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When matter waves overlap: critical temperature, density and atomic mass in Bose-Einstein condensation"
   },
   "bose-polaron-spectral-weight-in-ultracold-potassium-mixtures": {
@@ -60783,15 +60771,12 @@
   },
   "cherenkov-radiation-threshold-angle-refractive-index-photon-yield": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/cherenkov-radiation-threshold-angle-refractive-index-photon-yield/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/cherenkov-radiation-threshold-angle-refractive-index-photon-yield/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/cherenkov-radiation-threshold-angle-refractive-index-photon-yield/"
-   ],
+   "errors": [],
    "fingerprint": "94ed3e34bf1cc6e2",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Faster than light in matter: Cherenkov threshold, cone angle and photon yield across refractive media"
   },
   "cherenkov-ring-identification-neutrino-detectors": {
@@ -64032,15 +64017,12 @@
   },
   "cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity/"
-   ],
+   "errors": [],
    "fingerprint": "94f7dc8e0e3d766c",
    "published_at": "2026-12-26T16:28:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cisplatin aquation as a chloride switch: DNA platination, resistance and nephrotoxicity"
   },
   "cisplatine-war-1825-1828-uruguay-buffer-state-brazil-argentina-britain": {
@@ -120440,15 +120422,12 @@
   },
   "flower-opening-darkness-free-running-period-drift-cue-leak-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/flower-opening-darkness-free-running-period-drift-cue-leak-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/flower-opening-darkness-free-running-period-drift-cue-leak-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/flower-opening-darkness-free-running-period-drift-cue-leak-audit/"
-   ],
+   "errors": [],
    "fingerprint": "4b28cd7e9a5659e6",
    "published_at": "2026-12-26T16:22:36Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flower Opening in Darkness: A Free-Running Period Drift and Cue-Leak Audit"
   },
   "flower-tokens-open-in-total-darkness-on-a-plant-clock-board": {
@@ -123442,15 +123421,12 @@
   },
   "four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "30ee4fc2b6105160",
    "published_at": "2026-12-26T16:29:09Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Four Pharmacies, One Corner, None in the Periphery: A Catchment Walk-Time Audit"
   },
   "four-porque-forms-question-cause-noun-brazilian-portuguese": {
@@ -135522,15 +135498,12 @@
   },
   "gravitational-wave-chirp-mass-frequency-evolution-time-to-coalescence": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-frequency-evolution-time-to-coalescence/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-frequency-evolution-time-to-coalescence/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-frequency-evolution-time-to-coalescence/"
-   ],
+   "errors": [],
    "fingerprint": "2991ffa64e819961",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A rising tone with a clock inside: chirp mass, frequency evolution and time to coalescence in compact binaries"
   },
   "gravitational-wave-chirp-mass-measurement-from-binary-neutron-star-inspiral-signals": {
@@ -158469,15 +158442,12 @@
   },
   "jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography/"
-   ],
+   "errors": [],
    "fingerprint": "d573eebd465fe17f",
    "published_at": "2026-12-26T16:22:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium"
   },
   "jerboa-desert-hopping-ears-water-and-night-foraging": {
@@ -180055,15 +180025,12 @@
   },
   "market-stalls-square-packing-aisle-sidewalk-clear-game-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/market-stalls-square-packing-aisle-sidewalk-clear-game-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/market-stalls-square-packing-aisle-sidewalk-clear-game-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/market-stalls-square-packing-aisle-sidewalk-clear-game-audit/"
-   ],
+   "errors": [],
    "fingerprint": "0cc2cd3db3c7379a",
    "published_at": "2026-12-26T16:22:49Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sixty-Four Stalls on Paper, Thirty-Eight on the Square: A Market-Stall Packing Game of Aisles, Queues and a Clear Sidewalk"
   },
   "market-toll-collectors-and-the-disputes-over-stall-measurements": {
@@ -184764,15 +184731,12 @@
   },
   "metaphor-aptness-conventionality-english-figurative-comprehension": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/metaphor-aptness-conventionality-english-figurative-comprehension/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/metaphor-aptness-conventionality-english-figurative-comprehension/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/metaphor-aptness-conventionality-english-figurative-comprehension/"
-   ],
+   "errors": [],
    "fingerprint": "c0a8a9ac1ac33a86",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fit before freshness: aptness, conventionality and English metaphor comprehension"
   },
   "metaphor-cognition-figurative-language-thought": {
@@ -198823,15 +198787,12 @@
   },
   "nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa/"
-   ],
+   "errors": [],
    "fingerprint": "e96765ee2a4e1335",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Nonada and beyond: neologism, word creation and sertão speech in Guimarães Rosa"
   },
   "noncompete-clauses-low-wage-worker-mobility": {
@@ -217868,15 +217829,12 @@
   },
   "pisano-periods-fibonacci-moduli-census-two-thousand": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-moduli-census-two-thousand/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-moduli-census-two-thousand/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-moduli-census-two-thousand/"
-   ],
+   "errors": [],
    "fingerprint": "f2319c0598db3531",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Period 7,500 at modulus 1,250: exact Pisano census to 2,000"
   },
   "pisano-periods-fibonacci-modulo-ten-thousand-ratio-records-entry-points": {
@@ -237880,15 +237838,12 @@
   },
   "relative-clause-attachment-ambiguity-english-prosodic-phrasing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/relative-clause-attachment-ambiguity-english-prosodic-phrasing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/relative-clause-attachment-ambiguity-english-prosodic-phrasing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/relative-clause-attachment-ambiguity-english-prosodic-phrasing/"
-   ],
+   "errors": [],
    "fingerprint": "51c3377e3facf5c6",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who was on the balcony? Relative clause attachment, prosodic phrasing and context in English"
   },
   "relative-clause-stacking-in-land-registry-descriptions-of-boundary-hedges": {
@@ -246205,15 +246160,12 @@
   },
   "rowland-hill-uniform-penny-post-penny-black-1840": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/rowland-hill-uniform-penny-post-penny-black-1840/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/rowland-hill-uniform-penny-post-penny-black-1840/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/rowland-hill-uniform-penny-post-penny-black-1840/"
-   ],
+   "errors": [],
    "fingerprint": "710e52c651bd3d1d",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A penny for any distance: Rowland Hill, the Uniform Penny Post and the Penny Black, 1840"
   },
   "royal-african-company-gold-coast-forts-1672-1750": {
@@ -249594,15 +249546,12 @@
   },
   "samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890/"
-   ],
+   "errors": [],
    "fingerprint": "f754262ff4fdb5e5",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The painted limit: Samuel Plimsoll, the load line, freeboard and merchant ships, 1876-1890"
   },
   "san-francisco-peace-treaty-1951-japan-sovereignty-okinawa-bases": {
@@ -258219,15 +258168,12 @@
   },
   "serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids/"
-   ],
+   "errors": [],
    "fingerprint": "b6bea13b3ae4f628",
    "published_at": "2026-12-26T16:29:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Serpentinization of olivine: iron partitioning, hydrogen and methane generation and alkaline fluids"
   },
   "serpro-federal-data-processing-tax-administration-brazil-1964-1990": {
@@ -265299,15 +265245,12 @@
   },
   "snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit/"
-   ],
+   "errors": [],
    "fingerprint": "7489a71b1525b916",
    "published_at": "2026-12-26T16:28:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Snake Pelvic Spurs: A Hindlimb Vestige and Courtship Function Audit"
   },
   "snake-pelvic-spurs-vestigial-hind-limbs-review": {
@@ -276673,15 +276616,12 @@
   },
   "struvite-precipitation-magnesium-ratio-calcium-competition-ph-window": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/struvite-precipitation-magnesium-ratio-calcium-competition-ph-window/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/struvite-precipitation-magnesium-ratio-calcium-competition-ph-window/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/struvite-precipitation-magnesium-ratio-calcium-competition-ph-window/"
-   ],
+   "errors": [],
    "fingerprint": "828effe33f58180d",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Struvite precipitation window: magnesium dose, calcium competition and pH control"
   },
   "student-accessibility-map-wheelchair-places-school-surroundings-audit": {
@@ -277278,15 +277218,12 @@
   },
   "submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7c9b43525cb6e778",
    "published_at": "2026-12-26T16:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hooking a garden hose in the abyss: submarine cable fault, grapnel recovery, and splice in game design"
   },
   "submarine-cable-island-mainland-voltage-drop-review": {
@@ -282190,15 +282127,12 @@
   },
   "tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology/"
-   ],
+   "errors": [],
    "fingerprint": "09f2fe4a1aa11396",
    "published_at": "2026-12-26T16:22:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Permanent, but negotiable: consultation, stigma and mainstreaming in the tattoo studio"
   },
   "tatyana-larina-writing-a-confession-by-candlelight-in-eugene-onegin-by-alexander-pushkin": {
@@ -296458,15 +296392,12 @@
   },
   "two-primitive-root-artin-census-primes-hundred-thousand": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/two-primitive-root-artin-census-primes-hundred-thousand/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/two-primitive-root-artin-census-primes-hundred-thousand/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/two-primitive-root-artin-census-primes-hundred-thousand/"
-   ],
+   "errors": [],
    "fingerprint": "d2bbffc50f26ad0f",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "2 generates 37.57 percent: exact Artin primitive root census to 100,000"
   },
   "two-scholars-chasing-letters-between-victorian-poets": {
@@ -308588,15 +308519,12 @@
   },
   "wh-question-filler-gap-distance-english-sentence-processing": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/wh-question-filler-gap-distance-english-sentence-processing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/wh-question-filler-gap-distance-english-sentence-processing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/wh-question-filler-gap-distance-english-sentence-processing/"
-   ],
+   "errors": [],
    "fingerprint": "fe0aeb564093030a",
    "published_at": "2026-12-26T16:21:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Holding the question open: filler-gap distance and plausibility in English processing"
   },
   "whale-baleen-filter-feeding-keratin-plates": {
@@ -311567,15 +311495,12 @@
   },
   "wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T12:02:59Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry/"
-   ],
+   "errors": [],
    "fingerprint": "26f4ab6ee276ac8b",
    "published_at": "2026-12-26T16:29:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ash Is Not Lime by Weight: Auditing the Calcium Carbonate Equivalent Denominator"
   },
   "wood-frog-freezes-solid-then-thaws-with-a-beating-heart": {

@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 21:55:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 22:00:26 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24321
+- catalogo_total: 24327
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,10 +14,10 @@ Data/hora: 2026-12-27 21:55:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22684
+- restantes: 22690
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22684
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22690
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 

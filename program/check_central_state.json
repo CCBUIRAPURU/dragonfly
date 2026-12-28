@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24497,
   "checked_total": 24472,
-  "failed": 22938,
-  "passed": 1534,
+  "failed": 22913,
+  "passed": 1559,
   "remaining_never_checked": 25,
-  "updated_at": "2026-12-28T13:37:47Z"
+  "updated_at": "2026-12-28T13:49:17Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -10544,15 +10544,12 @@
   },
   "airport-restroom-english-word-under-pictogram-sign-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/airport-restroom-english-word-under-pictogram-sign-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/airport-restroom-english-word-under-pictogram-sign-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/airport-restroom-english-word-under-pictogram-sign-audit/"
-   ],
+   "errors": [],
    "fingerprint": "89ba36ab31e2ae22",
    "published_at": "2026-12-26T13:00:16Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Word Under the Pictogram: Auditing English Labels on Airport Restroom Signs"
   },
   "airport-restroom-pictograms-english-words-signage-review": {
@@ -14810,15 +14807,12 @@
   },
   "amplitude-dependence-simple-pendulum-period-correction-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/amplitude-dependence-simple-pendulum-period-correction-claim-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/amplitude-dependence-simple-pendulum-period-correction-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/amplitude-dependence-simple-pendulum-period-correction-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "3e572e8527d0a638",
    "published_at": "2026-12-26T13:00:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Amplitude Dependence of the Simple Pendulum Period: Auditing the Claim That Only Length Matters"
   },
   "ampulex-compressa-jewel-wasp-brain-sting-cockroach-hypokinesia": {
@@ -24446,15 +24440,12 @@
   },
   "ate-even-scalar-focus-particle-surprise-expectation-portuguese-pragmatics": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/ate-even-scalar-focus-particle-surprise-expectation-portuguese-pragmatics/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/ate-even-scalar-focus-particle-surprise-expectation-portuguese-pragmatics/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/ate-even-scalar-focus-particle-surprise-expectation-portuguese-pragmatics/"
-   ],
+   "errors": [],
    "fingerprint": "8fffd58c22374d77",
    "published_at": "2026-12-26T12:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Even the director waited: até, scalar focus and surprise in Portuguese pragmatics"
   },
   "ate-logo-and-the-neighbours-waving-from-a-gate-after-supper": {
@@ -32140,15 +32131,12 @@
   },
   "bathroom-humidity-sensor-exhaust-fan-never-mould-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bathroom-humidity-sensor-exhaust-fan-never-mould-claim-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bathroom-humidity-sensor-exhaust-fan-never-mould-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bathroom-humidity-sensor-exhaust-fan-never-mould-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "48a2b76c842a2801",
    "published_at": "2026-12-26T12:52:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Bathroom Humidity Sensor and Exhaust Fan That Never Lets Mould Grow: Auditing Hysteresis, Persistence and Fault Guards"
   },
   "bathroom-mirror-demister-pad-power-condensation-clearing-and-safe-wiring-zones": {
@@ -33322,15 +33310,12 @@
   },
   "beaver-dam-keeper-fable-holding-releasing-river-moral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/beaver-dam-keeper-fable-holding-releasing-river-moral/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/beaver-dam-keeper-fable-holding-releasing-river-moral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/beaver-dam-keeper-fable-holding-releasing-river-moral/"
-   ],
+   "errors": [],
    "fingerprint": "5b927bc535cba2b2",
    "published_at": "2026-12-26T12:56:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Beaver Dam-Keeper: Holding, Releasing, and the Earned Moral"
   },
   "beaver-dam-ponds-retaining-nitrogen-in-headwater-streams": {
@@ -46491,15 +46476,12 @@
   },
   "buffon-needles-dropped-across-floorboards-and-estimating-pi-from-crossings": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/buffon-needles-dropped-across-floorboards-and-estimating-pi-from-crossings/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/buffon-needles-dropped-across-floorboards-and-estimating-pi-from-crossings/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/buffon-needles-dropped-across-floorboards-and-estimating-pi-from-crossings/"
-   ],
+   "errors": [],
    "fingerprint": "fc7a679e3ccdb0b9",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Buffon needles dropped across floorboards and estimating pi from crossings"
   },
   "bug-zapper-grid-voltage-ultraviolet-attraction-and-the-crackle-at-dusk": {
@@ -47275,15 +47257,12 @@
   },
   "burying-beetle-parents-bury-mouse-carcass-feed-their-larvae": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/burying-beetle-parents-bury-mouse-carcass-feed-their-larvae/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/burying-beetle-parents-bury-mouse-carcass-feed-their-larvae/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/burying-beetle-parents-bury-mouse-carcass-feed-their-larvae/"
-   ],
+   "errors": [],
    "fingerprint": "d6c11a0151d4037c",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Burying beetle parents bury a mouse carcass and feed their larvae"
   },
   "bus-arrival-app-stale-location-data": {
@@ -120063,15 +120042,12 @@
   },
   "flower-auction-clock-game-drops-tulip-prices-until-first-buyer-bids": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/flower-auction-clock-game-drops-tulip-prices-until-first-buyer-bids/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/flower-auction-clock-game-drops-tulip-prices-until-first-buyer-bids/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/flower-auction-clock-game-drops-tulip-prices-until-first-buyer-bids/"
-   ],
+   "errors": [],
    "fingerprint": "a6f5a181008c5ebe",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Flower auction clock game drops tulip prices until the first buyer bids"
   },
   "flower-clocks-open-petals-at-dawn-even-inside-darkened-rooms": {
@@ -120760,15 +120736,12 @@
   },
   "foley-artist-game-matches-footsteps-cloth-rustles-silent-film-scenes": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/foley-artist-game-matches-footsteps-cloth-rustles-silent-film-scenes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/foley-artist-game-matches-footsteps-cloth-rustles-silent-film-scenes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/foley-artist-game-matches-footsteps-cloth-rustles-silent-film-scenes/"
-   ],
+   "errors": [],
    "fingerprint": "5fa4453762a20da6",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Foley artist game matches footsteps and cloth rustles to silent film scenes"
   },
   "folhetim-serial-novels-newspapers-readers-brazil-1840-1910": {
@@ -125541,15 +125514,12 @@
   },
   "funeral-order-service-hymns-readings-mourners": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/funeral-order-service-hymns-readings-mourners/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/funeral-order-service-hymns-readings-mourners/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/funeral-order-service-hymns-readings-mourners/"
-   ],
+   "errors": [],
    "fingerprint": "43039ed9c86ae003",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Funeral order of service guides mourners through hymns and readings"
   },
   "funeral-societies-burial-costs-workers-brazil-1890-1940": {
@@ -131455,15 +131425,12 @@
   },
   "glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night/"
-   ],
+   "errors": [],
    "fingerprint": "5540b2aa5749f9d5",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Glass eel fishers setting fyke nets where a tidal creek narrows at night"
   },
   "glass-frog-translucent-skin-stream-nurseries-and-camouflage": {
@@ -142129,15 +142096,12 @@
   },
   "hedgehog-bookbinder-fable-visible-mends-readable-past-open-future": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/hedgehog-bookbinder-fable-visible-mends-readable-past-open-future/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/hedgehog-bookbinder-fable-visible-mends-readable-past-open-future/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/hedgehog-bookbinder-fable-visible-mends-readable-past-open-future/"
-   ],
+   "errors": [],
    "fingerprint": "435594c3f6540cea",
    "published_at": "2026-12-26T12:49:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Hedgehog Bookbinder: Visible Mends, a Readable Past, and an Open Future"
   },
   "hedgehog-garden-highways-and-the-fence-gaps-that-connect-feeding-grounds": {
@@ -152288,15 +152252,12 @@
   },
   "indian-pipe-steals-carbon-from-fungi-flowering-without-chlorophyll": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/indian-pipe-steals-carbon-from-fungi-flowering-without-chlorophyll/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/indian-pipe-steals-carbon-from-fungi-flowering-without-chlorophyll/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/indian-pipe-steals-carbon-from-fungi-flowering-without-chlorophyll/"
-   ],
+   "errors": [],
    "fingerprint": "d88d19b4811612fe",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Indian pipe steals carbon from fungi while flowering without chlorophyll"
   },
   "indian-rhinoceros-floodplain-grasslands-and-poaching": {
@@ -162032,15 +161993,12 @@
   },
   "kitchen-sink-leak-sensor-auto-shutoff-valve-never-flood-claim-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/kitchen-sink-leak-sensor-auto-shutoff-valve-never-flood-claim-audit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/kitchen-sink-leak-sensor-auto-shutoff-valve-never-flood-claim-audit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/kitchen-sink-leak-sensor-auto-shutoff-valve-never-flood-claim-audit/"
-   ],
+   "errors": [],
    "fingerprint": "b0a26270f4c4e7fe",
    "published_at": "2026-12-26T12:54:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Kitchen Sink Leak Sensor and Shutoff Valve That Never Floods: Auditing Coverage, Volume and Proof"
   },
   "kitchen-sponges-bacterial-growth-drying-replacement-review": {
@@ -165801,15 +165759,12 @@
   },
   "latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position/"
-   ],
+   "errors": [],
    "fingerprint": "357f0e4a4cb628eb",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Latin squares rotating tasting panel orders so each sample meets each position"
   },
   "latinisms-at-graduation-and-honoris-causa-under-the-gown": {
@@ -169462,15 +169417,12 @@
   },
   "library-self-checkout-screens-teach-english-polite-requests-borrowers": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/library-self-checkout-screens-teach-english-polite-requests-borrowers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/library-self-checkout-screens-teach-english-polite-requests-borrowers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/library-self-checkout-screens-teach-english-polite-requests-borrowers/"
-   ],
+   "errors": [],
    "fingerprint": "190ea1ac602fbb49",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Library self checkout screens teach English polite requests to borrowers"
   },
   "library-shelf-end-panels-and-the-growth-of-a-donated-book-collection": {
@@ -188067,15 +188019,12 @@
   },
   "mole-cartographer-fable-listening-dark-tunnels-true-map-moral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/mole-cartographer-fable-listening-dark-tunnels-true-map-moral/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/mole-cartographer-fable-listening-dark-tunnels-true-map-moral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/mole-cartographer-fable-listening-dark-tunnels-true-map-moral/"
-   ],
+   "errors": [],
    "fingerprint": "ab45efdc160396c3",
    "published_at": "2026-12-26T12:52:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Mole Cartographer: Listening in the Dark and the True Map"
   },
   "mole-concept-misconceptions-teaching": {
@@ -209714,15 +209663,12 @@
   },
   "password-manager-recovery-drills-family-computer-helpers-lockouts": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-recovery-drills-family-computer-helpers-lockouts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-recovery-drills-family-computer-helpers-lockouts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-recovery-drills-family-computer-helpers-lockouts/"
-   ],
+   "errors": [],
    "fingerprint": "b575159a47f009d5",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Password manager recovery drills prepare family computer helpers for lockouts"
   },
   "password-manager-vault-encryption-master-key-review": {
@@ -247339,15 +247285,12 @@
   },
   "saffron-pickers-gathering-crocus-flowers-before-sunrise-on-a-cold-plateau": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/saffron-pickers-gathering-crocus-flowers-before-sunrise-on-a-cold-plateau/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/saffron-pickers-gathering-crocus-flowers-before-sunrise-on-a-cold-plateau/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/saffron-pickers-gathering-crocus-flowers-before-sunrise-on-a-cold-plateau/"
-   ],
+   "errors": [],
    "fingerprint": "0315ebe590d865fc",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saffron pickers gathering crocus flowers before sunrise on a cold plateau"
   },
   "saga-compensation-for-airline-rebooking-across-partner-carriers": {
@@ -247417,15 +247360,12 @@
   },
   "sago-palm-processors-washing-starch-beside-a-slow-swamp-river": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/sago-palm-processors-washing-starch-beside-a-slow-swamp-river/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/sago-palm-processors-washing-starch-beside-a-slow-swamp-river/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/sago-palm-processors-washing-starch-beside-a-slow-swamp-river/"
-   ],
+   "errors": [],
    "fingerprint": "818e4cc9bbaae533",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sago palm processors washing starch beside a slow swamp river"
   },
   "sagoff-citizen-consumer-environmental-policy-preferences": {
@@ -247443,15 +247383,12 @@
   },
   "saguaro-pleats-swell-with-rainwater-then-shrink-through-desert-drought": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/saguaro-pleats-swell-with-rainwater-then-shrink-through-desert-drought/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/saguaro-pleats-swell-with-rainwater-then-shrink-through-desert-drought/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/saguaro-pleats-swell-with-rainwater-then-shrink-through-desert-drought/"
-   ],
+   "errors": [],
    "fingerprint": "bd9fd1c914318708",
    "published_at": "2026-12-26T13:00:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Saguaro pleats swell with rainwater then shrink through desert drought"
   },
   "sahara-dust-atlantic-nutrient-transport": {
@@ -256898,15 +256835,12 @@
   },
   "sentence-combining-subordination-writing-instruction-portuguese-classrooms": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/sentence-combining-subordination-writing-instruction-portuguese-classrooms/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/sentence-combining-subordination-writing-instruction-portuguese-classrooms/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/sentence-combining-subordination-writing-instruction-portuguese-classrooms/"
-   ],
+   "errors": [],
    "fingerprint": "c225198502724335",
    "published_at": "2026-12-26T12:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Joining ideas on purpose: sentence combining and subordination in Portuguese writing instruction"
   },
   "sentence-stress-information-focus-english": {
@@ -269682,15 +269616,12 @@
   },
   "spider-mender-fable-visible-thread-torn-nets-trustworthy-mend": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/"
-   ],
+   "errors": [],
    "fingerprint": "eb7b55e435535e3e",
    "published_at": "2026-12-26T13:01:27Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Spider Mender: Visible Thread and the Trustworthy Mend"
   },
   "spider-silk-webs-hunting-and-biomaterials": {
@@ -295050,15 +294981,12 @@
   },
   "turtle-librarian-fable-slow-shelves-borrowed-stories-memory-moral": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/turtle-librarian-fable-slow-shelves-borrowed-stories-memory-moral/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/turtle-librarian-fable-slow-shelves-borrowed-stories-memory-moral/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/turtle-librarian-fable-slow-shelves-borrowed-stories-memory-moral/"
-   ],
+   "errors": [],
    "fingerprint": "f98e2e6b082c4545",
    "published_at": "2026-12-26T12:45:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Turtle Librarian: Slow Shelves, Borrowed Stories, and a Moral of Circulation"
   },
   "turtle-shell-rib-fusion-protection-evolution": {
@@ -299276,15 +299204,12 @@
   },
   "value-per-kilogram-density-greedy-exact-dynamic-programming-knapsack": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/value-per-kilogram-density-greedy-exact-dynamic-programming-knapsack/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T13:49:17Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/value-per-kilogram-density-greedy-exact-dynamic-programming-knapsack/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/value-per-kilogram-density-greedy-exact-dynamic-programming-knapsack/"
-   ],
+   "errors": [],
    "fingerprint": "ffed7ca8ea510c94",
    "published_at": "2026-12-26T12:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "When value per kilogram misleads: density greedy against exact dynamic programming in correlated knapsack instances"
   },
   "values-science-objectivity-social-epistemology": {

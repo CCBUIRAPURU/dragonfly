@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 10:37:47 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 10:49:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 10:37:47 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22975
+- restantes: 22950
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22975
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22950
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS knocker-uppers-paid-waking-industrial-britain-time-discipline
-- titulo: Knocked up at dawn: knocker-uppers, paid waking and time discipline in industrial Britain
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/knocker-uppers-paid-waking-industrial-britain-time-discipline/
-- erro: nenhum
-
-### PASS coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography
-- titulo: How many doors in a dune: boardwalk access spacing, trampling and vegetation recovery
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/coastal-dune-boardwalk-access-spacing-trampling-vegetation-recovery-geography/
-- erro: nenhum
-
-### PASS irrigation-canal-rotation-scheduling-tail-end-water-equity-geography
-- titulo: Last in line, first in turn: canal rotation scheduling and tail-end water equity
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/irrigation-canal-rotation-scheduling-tail-end-water-equity-geography/
-- erro: nenhum
-
-### PASS mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography
-- titulo: Longer is gentler: switchback grade, drainage bars and mountain trail erosion
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mountain-trail-switchback-grade-drainage-bar-spacing-erosion-geography/
-- erro: nenhum
-
-### PASS belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause
-- titulo: Losing water to survive ice: cryoprotective dehydration, freezing and diapause in Belgica antarctica
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/belgica-antarctica-cryoprotective-dehydration-freezing-aquaporin-diapause/
-- erro: nenhum
-
-### PASS euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence
-- titulo: Renewed every dawn: crypt bottlenecks, expulsion and luminescence in the squid-Vibrio symbiosis
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/euprymna-scolopes-vibrio-fischeri-dawn-expulsion-crypt-bottleneck-luminescence/
-- erro: nenhum
-
-### PASS xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair
-- titulo: A seed programme in a leaf: desiccation, raffinose protection and repair in Xerophyta viscosa
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/xerophyta-viscosa-seed-programme-leaf-desiccation-raffinose-lea-repair/
-- erro: nenhum
-
-### PASS diffuse-climate-harm-individual-responsibility-fair-shares-philosophy
-- titulo: One flight, billions of emitters: diffuse climate harm, individual responsibility and fair shares
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/diffuse-climate-harm-individual-responsibility-fair-shares-philosophy/
-- erro: nenhum
-
-### PASS octopus-farming-sentience-precaution-moral-status-philosophy
-- titulo: Farming a mind unlike ours: octopus sentience, precaution and moral status
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/octopus-farming-sentience-precaution-moral-status-philosophy/
-- erro: nenhum
-
-### PASS dog-park-delegated-vigilance-gate-play-repair-sociology
-- titulo: Delegated vigilance: gates, play, sanction and repair in the unstaffed dog park
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/dog-park-delegated-vigilance-gate-play-repair-sociology/
-- erro: nenhum
-
-### PASS sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop
-- titulo: Permuted mourning: sestina rotation and domestic grief in Elizabeth Bishop
+### PASS spider-mender-fable-visible-thread-torn-nets-trustworthy-mend
+- titulo: The Spider Mender: Visible Thread and the Trustworthy Mend
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/sestina-permutation-permuted-mourning-domestic-grief-elizabeth-bishop/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/spider-mender-fable-visible-thread-torn-nets-trustworthy-mend/
 - erro: nenhum
 
-### PASS food-hygiene-ratings-display-inspection-consumer-trust
-- titulo: The sticker in the window: food hygiene ratings, mandatory display and trust
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/food-hygiene-ratings-display-inspection-consumer-trust/
+### PASS airport-restroom-english-word-under-pictogram-sign-audit
+- titulo: The Word Under the Pictogram: Auditing English Labels on Airport Restroom Signs
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/airport-restroom-english-word-under-pictogram-sign-audit/
 - erro: nenhum
 
-### PASS portable-fire-extinguisher-inspection-maintenance-training-readiness
-- titulo: The red cylinder by the door: portable fire extinguisher inspection, maintenance and readiness
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/portable-fire-extinguisher-inspection-maintenance-training-readiness/
-- erro: nenhum
-
-### PASS public-playground-inspection-surfacing-maintenance-child-safety
-- titulo: Climb, fall, try again: playground inspection, surfacing and maintenance
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/public-playground-inspection-surfacing-maintenance-child-safety/
-- erro: nenhum
-
-### PASS peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design
-- titulo: Raising the water table: ditch blocking, carbon and methane in a peatland game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/peatland-ditch-blocking-water-table-carbon-methane-rewetting-game-design/
-- erro: nenhum
-
-### PASS vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design
-- titulo: Borrowed warmth: frost fans, inversion layers and bud damage in a vineyard game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design/
-- erro: nenhum
-
-### PASS ultraviolet-well-water-dose-attenuation-turbidity-claim-audit
-- titulo: Clear Water Is Not a Dose: Auditing Ultraviolet Well-Water Disinfection Against Attenuation and Depth
+### PASS amplitude-dependence-simple-pendulum-period-correction-claim-audit
+- titulo: Amplitude Dependence of the Simple Pendulum Period: Auditing the Claim That Only Length Matters
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/ultraviolet-well-water-dose-attenuation-turbidity-claim-audit/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/amplitude-dependence-simple-pendulum-period-correction-claim-audit/
 - erro: nenhum
 
-### PASS npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication
-- titulo: Fourteen Is Not Phosphorus: Reading the Oxide Convention on a Fertiliser Bag Before Dosing a Small Plot
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/npk-bag-label-oxide-convention-smallholder-dose-chemistry-communication/
-- erro: nenhum
-
-### PASS clothing-repair-counter-beside-weekly-changing-shop-window
-- titulo: The Counter Beside the Window: Clothing Repair Against Weekly Fashion Turnover
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/clothing-repair-counter-beside-weekly-changing-shop-window/
-- erro: nenhum
-
-### PASS post-trial-access-drug-tested-poor-community-exploitation-philosophy
-- titulo: After the Last Dose: Post-Trial Access, Exploitation, and Fair Benefits in Research with Poor Communities
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/post-trial-access-drug-tested-poor-community-exploitation-philosophy/
-- erro: nenhum
-
-### PASS ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics
-- titulo: Sixteen Times Taller, Thirty-Seven Percent Larger: Truncated Axes in an Ice-Cream Shop Sales Chart
+### PASS latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position
+- titulo: Latin squares rotating tasting panel orders so each sample meets each position
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/ice-cream-shop-sales-truncated-axis-bar-length-ratio-mathematics/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/latin-squares-rotating-tasting-panel-orders-so-each-sample-meets-each-position/
 - erro: nenhum
 
-### PASS water-quality-report-community-poster-chemistry-communication
-- titulo: From Laboratory Table to Community Poster: Summarising a Water Quality Report Without Losing the Chemistry
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/water-quality-report-community-poster-chemistry-communication/
+### PASS buffon-needles-dropped-across-floorboards-and-estimating-pi-from-crossings
+- titulo: Buffon needles dropped across floorboards and estimating pi from crossings
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/buffon-needles-dropped-across-floorboards-and-estimating-pi-from-crossings/
 - erro: nenhum
 
-### PASS false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit
-- titulo: When Purple Means Nothing: Auditing False-Colour Microscope Captions for Colour-Vision and Greyscale Readers
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit/
+### PASS funeral-order-service-hymns-readings-mourners
+- titulo: Funeral order of service guides mourners through hymns and readings
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/funeral-order-service-hymns-readings-mourners/
 - erro: nenhum
 
-### PASS accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography
-- titulo: Resting Landings on a Switchback Trail: Reading a Topographic Profile for an Accessible Viewpoint
+### PASS library-self-checkout-screens-teach-english-polite-requests-borrowers
+- titulo: Library self checkout screens teach English polite requests to borrowers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/library-self-checkout-screens-teach-english-polite-requests-borrowers/
+- erro: nenhum
+
+### PASS glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night
+- titulo: Glass eel fishers setting fyke nets where a tidal creek narrows at night
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/accessible-viewpoint-switchback-gradient-resting-landings-trail-profile-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/glass-eel-fishers-setting-fyke-nets-where-a-tidal-creek-narrows-at-night/
 - erro: nenhum
 
-### PASS families-waiting-outside-public-exam-centre-sharing-shade-food-information
-- titulo: Shade, Water and News at the Gate: Families Waiting Outside a Public Exam Centre
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/families-waiting-outside-public-exam-centre-sharing-shade-food-information/
+### PASS saffron-pickers-gathering-crocus-flowers-before-sunrise-on-a-cold-plateau
+- titulo: Saffron pickers gathering crocus flowers before sunrise on a cold plateau
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/saffron-pickers-gathering-crocus-flowers-before-sunrise-on-a-cold-plateau/
+- erro: nenhum
+
+### PASS sago-palm-processors-washing-starch-beside-a-slow-swamp-river
+- titulo: Sago palm processors washing starch beside a slow swamp river
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/sago-palm-processors-washing-starch-beside-a-slow-swamp-river/
+- erro: nenhum
+
+### PASS burying-beetle-parents-bury-mouse-carcass-feed-their-larvae
+- titulo: Burying beetle parents bury a mouse carcass and feed their larvae
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/burying-beetle-parents-bury-mouse-carcass-feed-their-larvae/
+- erro: nenhum
+
+### PASS saguaro-pleats-swell-with-rainwater-then-shrink-through-desert-drought
+- titulo: Saguaro pleats swell with rainwater then shrink through desert drought
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/saguaro-pleats-swell-with-rainwater-then-shrink-through-desert-drought/
+- erro: nenhum
+
+### PASS indian-pipe-steals-carbon-from-fungi-flowering-without-chlorophyll
+- titulo: Indian pipe steals carbon from fungi while flowering without chlorophyll
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/indian-pipe-steals-carbon-from-fungi-flowering-without-chlorophyll/
+- erro: nenhum
+
+### PASS password-manager-recovery-drills-family-computer-helpers-lockouts
+- titulo: Password manager recovery drills prepare family computer helpers for lockouts
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/password-manager-recovery-drills-family-computer-helpers-lockouts/
+- erro: nenhum
+
+### PASS flower-auction-clock-game-drops-tulip-prices-until-first-buyer-bids
+- titulo: Flower auction clock game drops tulip prices until the first buyer bids
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/flower-auction-clock-game-drops-tulip-prices-until-first-buyer-bids/
+- erro: nenhum
+
+### PASS foley-artist-game-matches-footsteps-cloth-rustles-silent-film-scenes
+- titulo: Foley artist game matches footsteps and cloth rustles to silent film scenes
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/foley-artist-game-matches-footsteps-cloth-rustles-silent-film-scenes/
+- erro: nenhum
+
+### PASS beaver-dam-keeper-fable-holding-releasing-river-moral
+- titulo: The Beaver Dam-Keeper: Holding, Releasing, and the Earned Moral
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/beaver-dam-keeper-fable-holding-releasing-river-moral/
+- erro: nenhum
+
+### PASS kitchen-sink-leak-sensor-auto-shutoff-valve-never-flood-claim-audit
+- titulo: The Kitchen Sink Leak Sensor and Shutoff Valve That Never Floods: Auditing Coverage, Volume and Proof
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/kitchen-sink-leak-sensor-auto-shutoff-valve-never-flood-claim-audit/
+- erro: nenhum
+
+### PASS mole-cartographer-fable-listening-dark-tunnels-true-map-moral
+- titulo: The Mole Cartographer: Listening in the Dark and the True Map
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/mole-cartographer-fable-listening-dark-tunnels-true-map-moral/
+- erro: nenhum
+
+### PASS bathroom-humidity-sensor-exhaust-fan-never-mould-claim-audit
+- titulo: The Bathroom Humidity Sensor and Exhaust Fan That Never Lets Mould Grow: Auditing Hysteresis, Persistence and Fault Guards
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bathroom-humidity-sensor-exhaust-fan-never-mould-claim-audit/
+- erro: nenhum
+
+### PASS hedgehog-bookbinder-fable-visible-mends-readable-past-open-future
+- titulo: The Hedgehog Bookbinder: Visible Mends, a Readable Past, and an Open Future
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/hedgehog-bookbinder-fable-visible-mends-readable-past-open-future/
+- erro: nenhum
+
+### PASS turtle-librarian-fable-slow-shelves-borrowed-stories-memory-moral
+- titulo: The Turtle Librarian: Slow Shelves, Borrowed Stories, and a Moral of Circulation
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/turtle-librarian-fable-slow-shelves-borrowed-stories-memory-moral/
+- erro: nenhum
+
+### PASS value-per-kilogram-density-greedy-exact-dynamic-programming-knapsack
+- titulo: When value per kilogram misleads: density greedy against exact dynamic programming in correlated knapsack instances
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/value-per-kilogram-density-greedy-exact-dynamic-programming-knapsack/
+- erro: nenhum
+
+### PASS ate-even-scalar-focus-particle-surprise-expectation-portuguese-pragmatics
+- titulo: Even the director waited: até, scalar focus and surprise in Portuguese pragmatics
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/ate-even-scalar-focus-particle-surprise-expectation-portuguese-pragmatics/
+- erro: nenhum
+
+### PASS sentence-combining-subordination-writing-instruction-portuguese-classrooms
+- titulo: Joining ideas on purpose: sentence combining and subordination in Portuguese writing instruction
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sentence-combining-subordination-writing-instruction-portuguese-classrooms/
 - erro: nenhum

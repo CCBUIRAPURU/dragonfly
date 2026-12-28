@@ -5,11 +5,12 @@
     "volumes": [
       "dragonfly",
       "dragonfly-2",
-      "dragonfly-3"
+      "dragonfly-3",
+      "dragonfly-4"
     ],
-    "active": "dragonfly",
-    "next": "dragonfly-2",
-    "after_next": "dragonfly-3",
+    "active": "dragonfly-2",
+    "next": "dragonfly-3",
+    "after_next": "dragonfly-4",
     "open_to": [
       4,
       5

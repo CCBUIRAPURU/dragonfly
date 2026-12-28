@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 12:25:44 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 12:38:37 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 12:25:44 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22790
+- restantes: 22765
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22790
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22765
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS a-witness-remembering-a-face-after-seeing-a-suspect-photograph
-- titulo: A witness remembering a face after seeing a suspect photograph
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-witness-remembering-a-face-after-seeing-a-suspect-photograph/
+### PASS treated-sewage-map-municipalities-coverage-concentrated-southeast-south-audit
+- titulo: Treated Sewage Maps by Municipality: Auditing Collection, Treatment Capacity and Household Connection Before Software Says Covered
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/treated-sewage-map-municipalities-coverage-concentrated-southeast-south-audit/
 - erro: nenhum
 
-### PASS a-jury-member-searching-social-media-during-a-murder-trial
-- titulo: A jury member searching social media during a murder trial
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-jury-member-searching-social-media-during-a-murder-trial/
+### PASS student-accessibility-map-wheelchair-places-school-surroundings-audit
+- titulo: Students Mapping Wheelchair Accessible Places Around the School: Auditing Routes, Entrances and Toilets Before Software Says Accessible
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/student-accessibility-map-wheelchair-places-school-surroundings-audit/
 - erro: nenhum
 
-### PASS clock-repairers-borrowing-mainsprings-market-arcade
-- titulo: Clock repairers borrowing mainsprings across a market arcade
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/clock-repairers-borrowing-mainsprings-market-arcade/
+### PASS campsite-notice-shake-sand-shower-mats
+- titulo: Campsite notice asks campers to shake sand from shower mats
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/campsite-notice-shake-sand-shower-mats/
 - erro: nenhum
 
-### PASS retired-miners-guiding-visitors-closed-pit-village
-- titulo: Retired miners guiding visitors through a closed pit village
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/retired-miners-guiding-visitors-closed-pit-village/
+### PASS bookshop-staff-pick-card-novel-lighthouse-twins
+- titulo: Bookshop staff pick card praises a novel about lighthouse twins
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bookshop-staff-pick-card-novel-lighthouse-twins/
 - erro: nenhum
 
-### PASS bookbinders-sew-blank-leaves-repaired-novels-future-readers
-- titulo: Bookbinders sew blank leaves into repaired novels for future readers
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bookbinders-sew-blank-leaves-repaired-novels-future-readers/
+### PASS neighbourhood-raffle-poster-hamper-drawn-saturday
+- titulo: Neighbourhood raffle poster promises a hamper drawn on Saturday
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/neighbourhood-raffle-poster-hamper-drawn-saturday/
 - erro: nenhum
 
-### PASS clock-repairer-reads-scratched-initials-inside-watch-cases-microfiction
-- titulo: A clock repairer reads scratched initials inside watch cases as microfiction
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/clock-repairer-reads-scratched-initials-inside-watch-cases-microfiction/
+### PASS school-choir-programme-thanks-pianist-footnote
+- titulo: School choir programme thanks the pianist in a footnote
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/school-choir-programme-thanks-pianist-footnote/
 - erro: nenhum
 
-### PASS grandmother-retells-river-flood-three-kitchen-objects
-- titulo: A grandmother retells the river flood through three kitchen objects
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/grandmother-retells-river-flood-three-kitchen-objects/
+### PASS chocolate-blooming-grey-on-a-bar-stored-in-a-warm-cupboard
+- titulo: Chocolate blooming grey on a bar stored in a warm cupboard
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/chocolate-blooming-grey-on-a-bar-stored-in-a-warm-cupboard/
 - erro: nenhum
 
-### PASS street-sweeper-collects-discarded-theatre-tickets-city-diary
-- titulo: A street sweeper collects discarded theatre tickets as a city diary
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/street-sweeper-collects-discarded-theatre-tickets-city-diary/
+### PASS gelatine-jelly-kept-liquid-by-fresh-pineapple-juice-in-a-dessert-bowl
+- titulo: Gelatine jelly kept liquid by fresh pineapple juice in a dessert bowl
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/gelatine-jelly-kept-liquid-by-fresh-pineapple-juice-in-a-dessert-bowl/
 - erro: nenhum
 
-### PASS blacksmith-quenches-garden-hoe-blade-oil
-- titulo: Blacksmith quenches a garden hoe blade in oil
+### PASS plaster-of-paris-hardening-around-a-broken-arm-cast-in-a-clinic
+- titulo: Plaster of Paris hardening around a broken arm cast in a clinic
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/plaster-of-paris-hardening-around-a-broken-arm-cast-in-a-clinic/
+- erro: nenhum
+
+### PASS aspirin-tablet-crumbling-in-a-humid-bathroom-cabinet-over-months
+- titulo: Aspirin tablet crumbling in a humid bathroom cabinet over months
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/aspirin-tablet-crumbling-in-a-humid-bathroom-cabinet-over-months/
+- erro: nenhum
+
+### PASS foundling-hospital-tokens-left-by-mothers-with-abandoned-babies
+- titulo: Foundling hospital tokens left by mothers with abandoned babies
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/foundling-hospital-tokens-left-by-mothers-with-abandoned-babies/
+- erro: nenhum
+
+### PASS vaccinators-carrying-cowpox-lymph-on-ivory-points-between-villages
+- titulo: Vaccinators carrying cowpox lymph on ivory points between villages
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/vaccinators-carrying-cowpox-lymph-on-ivory-points-between-villages/
+- erro: nenhum
+
+### PASS quarantine-clerks-fumigating-letters-arriving-from-infected-ports
+- titulo: Quarantine clerks fumigating letters arriving from infected ports
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/quarantine-clerks-fumigating-letters-arriving-from-infected-ports/
+- erro: nenhum
+
+### PASS ale-conners-testing-brewed-ale-quality-for-a-medieval-borough-court
+- titulo: Ale conners testing brewed ale quality for a medieval borough court
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/ale-conners-testing-brewed-ale-quality-for-a-medieval-borough-court/
+- erro: nenhum
+
+### PASS coopers-chalk-tally-marks-barrel-warehouse-door
+- titulo: Coopers chalk tally marks inside a barrel warehouse door
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/blacksmith-quenches-garden-hoe-blade-oil/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/coopers-chalk-tally-marks-barrel-warehouse-door/
 - erro: nenhum
 
-### PASS farrier-trims-hooves-fitting-shoes-farm-horse
-- titulo: Farrier trims hooves before fitting shoes on a farm horse
+### PASS falconry-centre-weighs-kestrel-school-demonstration
+- titulo: Falconry centre weighs a kestrel before a school demonstration
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/farrier-trims-hooves-fitting-shoes-farm-horse/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/falconry-centre-weighs-kestrel-school-demonstration/
 - erro: nenhum
 
-### PASS locksmith-cuts-spare-key-worn-brass-original
-- titulo: Locksmith cuts a spare key from a worn brass original
+### PASS tide-millers-open-sluice-gates-estuary-ebb
+- titulo: Tide millers open sluice gates as the estuary begins to ebb
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/locksmith-cuts-spare-key-worn-brass-original/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tide-millers-open-sluice-gates-estuary-ebb/
 - erro: nenhum
 
-### PASS potter-wedges-recycled-clay-throwing-breakfast-bowls
-- titulo: Potter wedges recycled clay before throwing breakfast bowls
+### PASS piano-tuners-dated-card-upright-cabinet
+- titulo: Piano tuners leave a dated card inside the upright cabinet
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/potter-wedges-recycled-clay-throwing-breakfast-bowls/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/piano-tuners-dated-card-upright-cabinet/
 - erro: nenhum
 
-### PASS bakery-oven-preheat-program-staggers-dawn-batches
-- titulo: A bakery oven preheat program that staggers dawn baking batches
+### PASS phosphorus-sewage-algae-urban-lagoon-recovered-badge-audit
+- titulo: Phosphorus, Sewage and Algae: Auditing Nutrient Load, Chlorophyll and Dawn Oxygen Before Software Calls a Lagoon Recovered
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bakery-oven-preheat-program-staggers-dawn-batches/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/phosphorus-sewage-algae-urban-lagoon-recovered-badge-audit/
 - erro: nenhum
 
-### PASS beekeeping-hive-inspection-program-varroa-mite-counts
-- titulo: A beekeeping hive inspection program that tracks varroa mite counts
+### PASS teacher-student-messages-midnight-availability-response-audit
+- titulo: A Teacher Answering Student Messages Until Midnight: Auditing Contracted Hours, Notification Boundaries and Response Promises Before Software Says Responsive
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/beekeeping-hive-inspection-program-varroa-mite-counts/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/teacher-student-messages-midnight-availability-response-audit/
 - erro: nenhum
 
-### PASS harbour-crane-maintenance-program-cable-inspections
-- titulo: A harbour crane maintenance program that sequences cable inspections
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/harbour-crane-maintenance-program-cable-inspections/
+### PASS a-bakery-queue-survey-counts-only-sourdough-buyers-on-saturday-mornings
+- titulo: A bakery queue survey counts only sourdough buyers on Saturday mornings
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/a-bakery-queue-survey-counts-only-sourdough-buyers-on-saturday-mornings/
 - erro: nenhum
 
-### PASS beekeepers-move-hive-frames-in-a-cooperative-orchard-pollination-game
-- titulo: Beekeepers move hive frames in a cooperative orchard pollination game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/beekeepers-move-hive-frames-in-a-cooperative-orchard-pollination-game/
+### PASS tomato-and-pepper-seedling-trays-sold-at-a-community-nursery-gate
+- titulo: Tomato and pepper seedling trays sold at a community nursery gate
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/tomato-and-pepper-seedling-trays-sold-at-a-community-nursery-gate/
 - erro: nenhum
 
-### PASS night-ferry-timetable-game-carries-island-nurses-across-winter-channels
-- titulo: Night ferry timetable game carries island nurses across winter channels
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/night-ferry-timetable-game-carries-island-nurses-across-winter-channels/
+### PASS water-pressure-falls-in-a-hillside-apartment-block-during-the-morning-shower-peak
+- titulo: Water pressure falls in a hillside apartment block during the morning shower peak
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/water-pressure-falls-in-a-hillside-apartment-block-during-the-morning-shower-peak/
 - erro: nenhum
 
-### PASS rooftop-rain-barrel-game-shares-storm-water-among-apartment-gardens
-- titulo: Rooftop rain barrel game shares storm water among apartment gardens
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rooftop-rain-barrel-game-shares-storm-water-among-apartment-gardens/
+### PASS glove-sizes-requested-by-volunteer-litter-pickers-before-a-river-clean-up
+- titulo: Glove sizes requested by volunteer litter pickers before a river clean up
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/glove-sizes-requested-by-volunteer-litter-pickers-before-a-river-clean-up/
 - erro: nenhum
 
-### PASS village-well-pump-repair-game-restores-water-before-harvest-festival
-- titulo: Village well pump repair game restores water before harvest festival
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/village-well-pump-repair-game-restores-water-before-harvest-festival/
-- erro: nenhum
-
-### PASS umbrella-mender-station-chronicle-reading
-- titulo: The Umbrella Mender: Reading a Station Chronicle by Rib, Runner, Ferrule, and Canopy
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/umbrella-mender-station-chronicle-reading/
-- erro: nenhum
-
-### PASS pressure-cooker-repairer-market-chronicle-reading
-- titulo: The Pressure-Cooker Repairer: Reading a Market Chronicle by Lid, Valve, Gasket, and Whistle
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/pressure-cooker-repairer-market-chronicle-reading/
-- erro: nenhum
-
-### PASS glucose-yeast-ethanol-fermentation-complete-badge-audit
-- titulo: Glucose, Yeast and Ethanol: Auditing Residual Sugar, Yield and Viability Before Software Says Fermentation Complete
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/glucose-yeast-ethanol-fermentation-complete-badge-audit/
-- erro: nenhum
-
-### PASS white-painted-classroom-roof-cool-badge-audit
-- titulo: White Paint on a Classroom Roof: Auditing Albedo, Ceiling Heat and Afternoon Comfort Before Software Calls a Room Cool
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/white-painted-classroom-roof-cool-badge-audit/
-- erro: nenhum
-
-### PASS elegant-theory-empty-trench-predicted-trace-sixty-two-tokens-game
-- titulo: Sixty-Two Tokens Hold: A Cooperative Game Auditing an Elegant Theory After an Empty Trench
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/elegant-theory-empty-trench-predicted-trace-sixty-two-tokens-game/
-- erro: nenhum
-
-### PASS european-retirees-northeastern-coast-exchange-climate-relocation-badge-audit
-- titulo: European Retirees on the Northeastern Coast: Auditing Residence, Exchange Cost and Health Care Before Software Says Retirement Ready
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/european-retirees-northeastern-coast-exchange-climate-relocation-badge-audit/
+### PASS beekeepers-move-hives-at-night-following-orange-blossom-across-a-dry-valley
+- titulo: Beekeepers move hives at night following orange blossom across a dry valley
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/beekeepers-move-hives-at-night-following-orange-blossom-across-a-dry-valley/
 - erro: nenhum

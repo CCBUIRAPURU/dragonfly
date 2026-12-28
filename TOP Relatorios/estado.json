@@ -18,13 +18,9 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "f1bf9f71414c791e5eef1e38e8943c4871dec83937c7c3f9daf3b78eb38057e4",
- "impressao_anterior": "30ac05ec111c0f455a6ed7d4af09c854207403a96f534bf42a5dab900f6e55a8",
+ "impressao": "6633f18ea53fc3f2b2134b94af01e032fea8301afa963a6a377c87288f8ec836",
+ "impressao_anterior": "f1bf9f71414c791e5eef1e38e8943c4871dec83937c7c3f9daf3b78eb38057e4",
  "quarentena": {
-  "194aefc610d7467d": {
-   "regra": "bom-passa",
-   "top": 17
-  },
   "e59e8dbd273ff4e2": {
    "regra": "vigia-volume-rodada",
    "top": 9
@@ -74,7 +70,7 @@
   "17": [
    true,
    true,
-   null
+   true
   ],
   "18": [
    true,

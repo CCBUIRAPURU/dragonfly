@@ -145,6 +145,7 @@ import base64, copy, json, os, pathlib, subprocess, sys
 import urllib.request, urllib.error
 
 LIMIT = 1_000_000_000
+PREPARE_AT = 950_000_000  # 95%: cria/prepara proximo sozinho, sem IA; 100%: vira ativo
 OWNER = "andradepsa"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CODES = {"Mathematics": "mat", "Portuguese": "por", "English": "eng",
@@ -170,7 +171,7 @@ def vol_num(repo):
 # INDICE-MARCA dragonfly/program/volume_flip.py#P03-flip
 def flip(vol, sizes):
     """Pure logic. sizes: repo -> bytes. Returns (new_vol, flips, missing)."""
-    vol = copy.deepcopy(vol); flips = []; missing = []
+    vol = copy.deepcopy(vol); flips = []; missing = []; prepare = []
     for name, e in entries(vol):
         active = e["active"]; size = sizes.get(active)
         if size is None:
@@ -188,9 +189,12 @@ def flip(vol, sizes):
             e["after_next"] = f"{base}-{num + 1}"
             flips.append((name, active, nxt, size))
             print(f"{name}: VIRADA {active} -> {nxt} (antiga continua em volumes={e['volumes']}); criar/preparar antes de precisar: {e['after_next']}")
+        elif size >= PREPARE_AT:
+            prepare.append((name, active, e.get("next"), size))
+            print(f"{name}: 95%+ prepara proximo {e.get('next')} sem virar, active continua {active}")
         else:
-            print(f"{name}: abaixo de 1 GB, sem virada, active continua {active}")
-    return vol, flips, missing
+            print(f"{name}: abaixo de 95%, sem virada, active continua {active}")
+    return vol, flips, missing, prepare
 
 
 # INDICE-MARCA dragonfly/program/volume_flip.py#P04-token
@@ -397,14 +401,17 @@ def test():
     assert len(names) == 15, names
     ok = 0
     for name, e in entries(vol):
-        v2, flips, _ = flip(vol, {e["active"]: LIMIT - 1})
+        v2, flips, _, prep = flip(vol, {e["active"]: PREPARE_AT - 1})
+        assert not prep, (name, prep)
+        v2, flips, _, prep = flip(vol, {e["active"]: PREPARE_AT})
+        assert not flips and prep and dict(entries(v2))[name]["active"] == e["active"], (name, prep)
         assert not flips and dict(entries(v2))[name]["active"] == e["active"], name
         cur, seen = vol, [e["active"]]
         start = vol_num(e["active"])
         for step in (1, 2, 3):
             expect_suffix = f"-{start + step}"
             active = dict(entries(cur))[name]["active"]
-            cur, flips, missing = flip(cur, {active: LIMIT})
+            cur, flips, missing, prep = flip(cur, {active: LIMIT})
             got = dict(entries(cur))[name]
             assert len(flips) == 1 and got["active"].endswith(expect_suffix), (name, flips, got)
             assert all(s in got["volumes"] for s in seen), (name, got)
@@ -435,8 +442,12 @@ def main():
         print("RESUMO prepare-existing: volumes listados preparados, nenhum novo criado")
         return 0
     sizes = real_sizes(vol)
-    new, flips, missing = flip(vol, sizes)
-    print(f"RESUMO flips={flips} sem_next={missing}")
+    new, flips, missing, prepare = flip(vol, sizes)
+    print(f"RESUMO flips={flips} preparar95={prepare} sem_next={missing}")
+    if mode == "--apply" and prepare and not flips:
+        for name, active, nxt, size in prepare:
+            ensure_repo(name, nxt, new, create=True)
+        print("95%: proximo criado/preparado sozinho, sem virada")
     if mode == "--apply" and flips:
         for name, old, active, size in flips:
             e = dict(entries(new))[name]

@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 13:51:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 14:04:02 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 13:51:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22596
+- restantes: 22571
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22596
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22571
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year
-- titulo: A contractor refuses a bribe and loses the largest tender of the year
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-contractor-refuses-a-bribe-and-loses-the-largest-tender-of-the-year/
+### PASS flower-clocks-open-petals-at-dawn-even-inside-darkened-rooms
+- titulo: Flower clocks open petals at dawn even inside darkened rooms
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/flower-clocks-open-petals-at-dawn-even-inside-darkened-rooms/
 - erro: nenhum
 
-### PASS rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse
-- titulo: Rice millers sort broken grains on bamboo sieves beside a canal warehouse
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/rice-millers-sort-broken-grains-on-bamboo-sieves-beside-a-canal-warehouse/
-- erro: nenhum
-
-### PASS a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish
-- titulo: A mural painter hides verses from three poets inside the scales of a river fish
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish/
-- erro: nenhum
-
-### PASS pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe
-- titulo: Pastoralist families pitch felt tents beside winter wells on a frozen steppe
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/pastoralist-families-pitch-felt-tents-beside-winter-wells-on-a-frozen-steppe/
-- erro: nenhum
-
-### PASS a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest
-- titulo: A school garden trial separates watering shade and luck in the tomato harvest
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-school-garden-trial-separates-watering-shade-and-luck-in-the-tomato-harvest/
-- erro: nenhum
-
-### PASS seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise
-- titulo: Seasonal orchard workers queue for buses outside a rural hiring hall at sunrise
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/seasonal-orchard-workers-queue-for-buses-outside-a-rural-hiring-hall-at-sunrise/
-- erro: nenhum
-
-### PASS a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain
-- titulo: A weather forecast written as a haiku sequence misleads nobody about the coming rain
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain/
-- erro: nenhum
-
-### PASS blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing
-- titulo: Blacksmiths repair iron ploughshares beside a village forge before spring sowing
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/blacksmiths-repair-iron-ploughshares-beside-a-village-forge-before-spring-sowing/
-- erro: nenhum
-
-### PASS a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon
-- titulo: A city counts trees planted but not shade where bus passengers wait at noon
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-city-counts-trees-planted-but-not-shade-where-bus-passengers-wait-at-noon/
-- erro: nenhum
-
-### PASS mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients
-- titulo: Mountain guides mark avalanche slopes on laminated cards for winter clients
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/mountain-guides-mark-avalanche-slopes-on-laminated-cards-for-winter-clients/
-- erro: nenhum
-
-### PASS students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper
-- titulo: Students bind a chapbook of poems printed on recycled examination paper
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper/
-- erro: nenhum
-
-### PASS a-watchmaker-poises-a-balance-wheel-with-tiny-timing-screws
-- titulo: A watchmaker poises a balance wheel with tiny timing screws
+### PASS beekeepers-mark-queen-bees-with-a-coloured-dot-for-the-year
+- titulo: Beekeepers mark queen bees with a coloured dot for the year
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-watchmaker-poises-a-balance-wheel-with-tiny-timing-screws/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/beekeepers-mark-queen-bees-with-a-coloured-dot-for-the-year/
 - erro: nenhum
 
-### PASS fathers-braid-their-daughters-hair-along-the-touchline-at-football-training
-- titulo: Fathers braid their daughters hair along the touchline at football training
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/fathers-braid-their-daughters-hair-along-the-touchline-at-football-training/
-- erro: nenhum
-
-### PASS tea-tasters-slurp-liquor-from-a-spoon-to-judge-a-new-harvest
-- titulo: Tea tasters slurp liquor from a spoon to judge a new harvest
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/tea-tasters-slurp-liquor-from-a-spoon-to-judge-a-new-harvest/
-- erro: nenhum
-
-### PASS school-canteen-menu-board-abbreviations-soup-day
-- titulo: School canteen menu board abbreviations for the soup of the day
+### PASS funeral-wreath-ribbons-short-farewell-phrases
+- titulo: Funeral wreath ribbons carrying short farewell phrases
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/school-canteen-menu-board-abbreviations-soup-day/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/funeral-wreath-ribbons-short-farewell-phrases/
 - erro: nenhum
 
-### PASS night-bakers-share-childcare-lifts-before-the-first-oven-is-lit
-- titulo: Night bakers share childcare lifts before the first oven is lit
+### PASS domestic-workers-swap-remittance-advice-at-a-sunday-picnic-under-fig-trees
+- titulo: Domestic workers swap remittance advice at a Sunday picnic under fig trees
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/night-bakers-share-childcare-lifts-before-the-first-oven-is-lit/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/domestic-workers-swap-remittance-advice-at-a-sunday-picnic-under-fig-trees/
 - erro: nenhum
 
-### PASS oral-history-transcription-queue-program-consent-access
-- titulo: An oral history transcription queue program that protects consent and access levels
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/oral-history-transcription-queue-program-consent-access/
+### PASS pearl-diving-tokens-surface-before-breath-runs-out-game
+- titulo: Pearl diving tokens surface before breath runs out game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/pearl-diving-tokens-surface-before-breath-runs-out-game/
 - erro: nenhum
 
-### PASS orchard-tree-spacing-hexagonal-packing-sunlight-rows
-- titulo: Orchard tree spacing, hexagonal packing and sunlight between rows
+### PASS archery-target-ring-areas-scoring-probability-grouping
+- titulo: Archery target ring areas, scoring probability and arrow grouping
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/orchard-tree-spacing-hexagonal-packing-sunlight-rows/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/archery-target-ring-areas-scoring-probability-grouping/
 - erro: nenhum
 
-### PASS english-beekeeping-glossary-cards-visiting-school-pupils
-- titulo: English beekeeping glossary cards handed to visiting school pupils
+### PASS english-apology-note-broken-vending-machine-dormitory
+- titulo: English apology note taped to a broken vending machine in a dormitory
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-beekeeping-glossary-cards-visiting-school-pupils/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-apology-note-broken-vending-machine-dormitory/
 - erro: nenhum
 
-### PASS bookbinders-sew-folded-signatures-on-a-wooden-sewing-frame
-- titulo: Bookbinders sew folded signatures on a wooden sewing frame
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/bookbinders-sew-folded-signatures-on-a-wooden-sewing-frame/
+### PASS snow-squeaking-under-boots-on-a-very-cold-morning-path
+- titulo: Snow squeaking under boots on a very cold morning path
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/snow-squeaking-under-boots-on-a-very-cold-morning-path/
 - erro: nenhum
 
-### PASS neighbourhood-watch-whistle-codes-gate-notice
-- titulo: Neighbourhood watch whistle codes explained on a gate notice
+### PASS cemetery-flower-seller-price-tags-all-souls-visitors
+- titulo: Cemetery flower seller price tags written for All Souls visitors
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/neighbourhood-watch-whistle-codes-gate-notice/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/cemetery-flower-seller-price-tags-all-souls-visitors/
 - erro: nenhum
 
-### PASS grandfathers-teach-domino-scoring-to-teenagers-outside-a-credit-union
-- titulo: Grandfathers teach domino scoring to teenagers outside a credit union
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/grandfathers-teach-domino-scoring-to-teenagers-outside-a-credit-union/
+### PASS photographic-print-silvering-at-the-edges-inside-a-damp-album
+- titulo: Photographic print silvering at the edges inside a damp album
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/photographic-print-silvering-at-the-edges-inside-a-damp-album/
 - erro: nenhum
 
-### PASS makerspace-machine-booking-program-induction-safety-checks
-- titulo: A makerspace machine booking program that checks induction and safety records
+### PASS olive-mill-pressing-queue-program-ripeness-oil-yield
+- titulo: An olive mill pressing queue program that tracks fruit ripeness and oil yield
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/makerspace-machine-booking-program-induction-safety-checks/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/olive-mill-pressing-queue-program-ripeness-oil-yield/
 - erro: nenhum
 
-### PASS aquarium-glass-pressure-water-depth-panel-thickness
-- titulo: Aquarium glass pressure, water depth and panel thickness
+### PASS flood-gate-cards-release-reservoir-water-before-spring-melt-game
+- titulo: Flood gate cards release reservoir water before spring melt game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/flood-gate-cards-release-reservoir-water-before-spring-melt-game/
+- erro: nenhum
+
+### PASS pan-flute-tube-lengths-pitch-ratios-stopped-pipes
+- titulo: Pan flute tube lengths, pitch ratios and stopped pipe tuning
 - disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/aquarium-glass-pressure-water-depth-panel-thickness/
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pan-flute-tube-lengths-pitch-ratios-stopped-pipes/
 - erro: nenhum
 
-### PASS english-auctioneer-chant-transcribed-online-bidders
-- titulo: English auctioneer chant transcribed for online bidders watching silently
+### PASS english-crossword-clues-train-buffet-tray-liner
+- titulo: English crossword clues printed on a train buffet tray liner
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-auctioneer-chant-transcribed-online-bidders/
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-crossword-clues-train-buffet-tray-liner/
+- erro: nenhum
+
+### PASS salad-spinner-plastering-lettuce-leaves-against-its-perforated-basket-wall
+- titulo: Salad spinner plastering lettuce leaves against its perforated basket wall
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/salad-spinner-plastering-lettuce-leaves-against-its-perforated-basket-wall/
+- erro: nenhum
+
+### PASS meerkat-sentinels-scan-the-sky-while-pups-forage-nearby
+- titulo: Meerkat sentinels scan the sky while pups forage nearby
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/meerkat-sentinels-scan-the-sky-while-pups-forage-nearby/
+- erro: nenhum
+
+### PASS brass-door-handle-staying-bright-where-hands-touch-it-daily
+- titulo: Brass door handle staying bright where hands touch it daily
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/brass-door-handle-staying-bright-where-hands-touch-it-daily/
+- erro: nenhum
+
+### PASS mushroom-log-tokens-fruit-after-rain-soaks-oak-bark-game
+- titulo: Mushroom log tokens fruit after rain soaks oak bark game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/mushroom-log-tokens-fruit-after-rain-soaks-oak-bark-game/
+- erro: nenhum
+
+### PASS polarised-sunglasses-blackening-a-laptop-screen-when-tilted-sideways
+- titulo: Polarised sunglasses blackening a laptop screen when tilted sideways
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/polarised-sunglasses-blackening-a-laptop-screen-when-tilted-sideways/
+- erro: nenhum
+
+### PASS giant-isopods-endure-years-without-food-on-the-deep-sea-floor
+- titulo: Giant isopods endure years without food on the deep sea floor
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/giant-isopods-endure-years-without-food-on-the-deep-sea-floor/
+- erro: nenhum
+
+### PASS butter-turning-rancid-in-a-warm-pantry-after-its-foil-wrapper-opens
+- titulo: Butter turning rancid in a warm pantry after its foil wrapper opens
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/butter-turning-rancid-in-a-warm-pantry-after-its-foil-wrapper-opens/
+- erro: nenhum
+
+### PASS bicycle-repair-queue-program-parts-ordering-stand-time
+- titulo: A bicycle repair queue program that orders parts and protects stand time
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bicycle-repair-queue-program-parts-ordering-stand-time/
+- erro: nenhum
+
+### PASS dune-fence-tokens-trap-windblown-sand-before-beach-houses-game
+- titulo: Dune fence tokens trap windblown sand before beach houses game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/dune-fence-tokens-trap-windblown-sand-before-beach-houses-game/
+- erro: nenhum
+
+### PASS hammock-suspension-angle-sag-load-garden-posts
+- titulo: Hammock suspension angle, sag and anchor load between two garden posts
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/hammock-suspension-angle-sag-load-garden-posts/
+- erro: nenhum
+
+### PASS power-lines-sagging-lower-above-a-road-on-a-hot-still-afternoon
+- titulo: Power lines sagging lower above a road on a hot still afternoon
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/power-lines-sagging-lower-above-a-road-on-a-hot-still-afternoon/
 - erro: nenhum

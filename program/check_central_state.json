@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24628,
+  "catalog_total": 24630,
   "checked_total": 24472,
-  "failed": 21688,
-  "passed": 2784,
-  "remaining_never_checked": 156,
-  "updated_at": "2026-12-28T21:51:35Z"
+  "failed": 21663,
+  "passed": 2809,
+  "remaining_never_checked": 158,
+  "updated_at": "2026-12-28T21:58:12Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -13157,15 +13157,12 @@
   },
   "aluminium-recycling-infographic-science-fair-omissions": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/aluminium-recycling-infographic-science-fair-omissions/"
-   ],
+   "errors": [],
    "fingerprint": "f3a925bacc5fad60",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An aluminium recycling infographic at a school science fair and what it leaves out"
   },
   "aluminium-smelter-anode-event-frequency-and-bath-ratio-control-in-potlines": {
@@ -17113,15 +17110,12 @@
   },
   "antacid-tablets-compared-acid-neutralising-capacity": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/antacid-tablets-compared-acid-neutralising-capacity/"
-   ],
+   "errors": [],
    "fingerprint": "302a7ab24650dd12",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Antacid tablets compared by how much acid each one neutralises"
   },
   "antarctic-expedition-sledging-rations-and-depot-laying-in-1911": {
@@ -57230,15 +57224,12 @@
   },
   "chalk-abbreviations-mechanic-workshop-price-board-customer-trust": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chalk-abbreviations-mechanic-workshop-price-board-customer-trust/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/chalk-abbreviations-mechanic-workshop-price-board-customer-trust/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/chalk-abbreviations-mechanic-workshop-price-board-customer-trust/"
-   ],
+   "errors": [],
    "fingerprint": "8c5a60126a0d0027",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Chalk abbreviations on a mechanic workshop price board and customer trust"
   },
   "chalk-dry-valleys-and-periglacial-deposits-of-the-south-downs": {
@@ -73277,15 +73268,12 @@
   },
   "conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/conditioned-ice-packs-vaccine-box-freezing-risk-lower-limit/"
-   ],
+   "errors": [],
    "fingerprint": "265ad642f5a9fd19",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Conditioned ice packs in a vaccine box and the freezing risk lower limit"
   },
   "condolence-chain-whatsapp-family-group-portuguese": {
@@ -84051,15 +84039,12 @@
   },
   "dark-windows-service-charges-blocks-bought-distant-investments": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dark-windows-service-charges-blocks-bought-distant-investments/"
-   ],
+   "errors": [],
    "fingerprint": "efb16651fc05be4e",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dark windows and service charges in blocks bought as distant investments"
   },
   "darkness-night-light-bedtime-picture-books": {
@@ -88151,15 +88136,12 @@
   },
   "deposit-bottles-returned-small-shops-reverse-route-glass": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/deposit-bottles-returned-small-shops-reverse-route-glass/"
-   ],
+   "errors": [],
    "fingerprint": "a1dbb3b582d11218",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Deposit bottles returned to small shops and the reverse route of glass"
   },
   "deposit-return-schemes-bottle-deposits-container-recycling": {
@@ -124926,15 +124908,12 @@
   },
   "galvanised-bucket-zinc-coating-sacrificial-protection-steel": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/galvanised-bucket-zinc-coating-sacrificial-protection-steel/"
-   ],
+   "errors": [],
    "fingerprint": "2469d674b7007a16",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A galvanised bucket resisting rust through its sacrificial zinc coating"
   },
   "galveston-hurricane-1900-storm-surge-seawall-grade-raising": {
@@ -141762,15 +141741,12 @@
   },
   "hexagonal-garden-path-triangular-pavers-cuts-waste-spares": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/hexagonal-garden-path-triangular-pavers-cuts-waste-spares/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/hexagonal-garden-path-triangular-pavers-cuts-waste-spares/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/hexagonal-garden-path-triangular-pavers-cuts-waste-spares/"
-   ],
+   "errors": [],
    "fingerprint": "2b67a006201962e9",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tiling a hexagonal garden path with triangular pavers and planning cuts waste and spare pieces"
   },
   "hexavalent-chromium-reduction-by-zero-valent-iron-permeable-barriers": {
@@ -145330,15 +145306,12 @@
   },
   "hourly-rain-bars-after-midnight-english-weather-app-night-shift": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/hourly-rain-bars-after-midnight-english-weather-app-night-shift/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/hourly-rain-bars-after-midnight-english-weather-app-night-shift/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/hourly-rain-bars-after-midnight-english-weather-app-night-shift/"
-   ],
+   "errors": [],
    "fingerprint": "6f8239c7a6e8991a",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Hourly rain bars after midnight in an English weather app for night shift workers"
   },
   "house-clearance-english-probate-sensitivity-valuation-waste-notes": {
@@ -165012,15 +164985,12 @@
   },
   "leaking-garden-hose-rain-barrel-falling-flow-rate-pressure": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/leaking-garden-hose-rain-barrel-falling-flow-rate-pressure/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/leaking-garden-hose-rain-barrel-falling-flow-rate-pressure/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/leaking-garden-hose-rain-barrel-falling-flow-rate-pressure/"
-   ],
+   "errors": [],
    "fingerprint": "03d43eb42fcf3d65",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A leaking garden hose filling a rain barrel and the falling flow rate as pressure drops"
   },
   "leap-day-birthdays-and-the-calendar-rule-that-keeps-seasons-in-place": {
@@ -176988,15 +176958,12 @@
   },
   "market-entrance-shopper-counts-timed-samples-footfall-estimate": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/market-entrance-shopper-counts-timed-samples-footfall-estimate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/market-entrance-shopper-counts-timed-samples-footfall-estimate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/market-entrance-shopper-counts-timed-samples-footfall-estimate/"
-   ],
+   "errors": [],
    "fingerprint": "455afc2510e45204",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting shoppers at one market entrance and estimating whole market footfall from timed samples"
   },
   "market-fish-names-across-regions-and-the-confusion-at-the-counter": {
@@ -177912,15 +177879,12 @@
   },
   "mascot-eyes-prize-promises-english-cereal-box-child-height": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/mascot-eyes-prize-promises-english-cereal-box-child-height/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/mascot-eyes-prize-promises-english-cereal-box-child-height/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/mascot-eyes-prize-promises-english-cereal-box-child-height/"
-   ],
+   "errors": [],
    "fingerprint": "06baa1c2c3aefe15",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Mascot eyes and prize promises on an English cereal box at child height"
   },
   "masked-abilities-conditional-analysis-freedom": {
@@ -185521,15 +185485,12 @@
   },
   "modal-verbs-school-closure-messages-rainy-mornings-parental-certainty": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/modal-verbs-school-closure-messages-rainy-mornings-parental-certainty/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/modal-verbs-school-closure-messages-rainy-mornings-parental-certainty/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/modal-verbs-school-closure-messages-rainy-mornings-parental-certainty/"
-   ],
+   "errors": [],
    "fingerprint": "8df071f562f09f32",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Modal verbs in school closure messages on rainy mornings and parental certainty"
   },
   "modalization-uncertainty-portuguese-weather-forecasts": {
@@ -207800,15 +207761,12 @@
   },
   "pauses-punctuation-transcribing-veteran-oral-testimony-transcript": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/pauses-punctuation-transcribing-veteran-oral-testimony-transcript/"
-   ],
+   "errors": [],
    "fingerprint": "4743f9f05340ec89",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Pauses and punctuation when transcribing a veteran oral testimony transcript"
   },
   "pausing-patterns-in-comic-strip-speech-bubbles": {
@@ -211051,15 +211009,12 @@
   },
   "ph-meter-buffer-calibration-before-trusting-reading": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/ph-meter-buffer-calibration-before-trusting-reading/"
-   ],
+   "errors": [],
    "fingerprint": "4de6df56e3dced3a",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Calibrating a pH meter with buffer solutions before trusting its reading"
   },
   "pha-bioplastics-bacterial-polyhydroxyalkanoates-packaging": {
@@ -225893,15 +225848,12 @@
   },
   "published-creche-waiting-list-privacy-audit-queue-order": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/published-creche-waiting-list-privacy-audit-queue-order/"
-   ],
+   "errors": [],
    "fingerprint": "7c9782df14507989",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Published creche waiting lists and the privacy audit of queue order"
   },
   "publisher-greenlight-processes-and-pitch-decks-vertical-slices-market-comparables-and-milest": {
@@ -232124,15 +232076,12 @@
   },
   "recipe-exchanges-english-cup-measures-oven-temperatures-travel": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/recipe-exchanges-english-cup-measures-oven-temperatures-travel/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/recipe-exchanges-english-cup-measures-oven-temperatures-travel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/recipe-exchanges-english-cup-measures-oven-temperatures-travel/"
-   ],
+   "errors": [],
    "fingerprint": "ec7aad0d0b92f37a",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Recipe exchanges in English when cup measures and oven temperatures do not travel"
   },
   "recipe-headnotes-promise-grandmother-secrets-before-ingredients": {
@@ -256554,15 +256503,12 @@
   },
   "shift-worker-testimonies-arguments-saturday-opening-public-libraries": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/shift-worker-testimonies-arguments-saturday-opening-public-libraries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/shift-worker-testimonies-arguments-saturday-opening-public-libraries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/shift-worker-testimonies-arguments-saturday-opening-public-libraries/"
-   ],
+   "errors": [],
    "fingerprint": "48b6bb21524abc86",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shift worker testimonies in arguments for Saturday opening of public libraries"
   },
   "shifted-indexicals-role-shift-sign-language-reporting": {
@@ -266280,15 +266226,12 @@
   },
   "spelling-choices-bilingual-school-booklet-indigenous-orthography": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/spelling-choices-bilingual-school-booklet-indigenous-orthography/"
-   ],
+   "errors": [],
    "fingerprint": "23542ee247a93acb",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spelling choices in a bilingual school booklet and Indigenous orthography"
   },
   "spelling-names-numbers-reception-desk-listening-english-review": {
@@ -267256,15 +267199,12 @@
   },
   "sponsored-hotel-posts-english-followers-asking-who-paid-breakfast": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/sponsored-hotel-posts-english-followers-asking-who-paid-breakfast/"
-   ],
+   "errors": [],
    "fingerprint": "2326fc552ea3f4cf",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sponsored hotel posts in English and followers asking who paid for breakfast"
   },
   "sponsored-luxury-hotel-travel-posts-disclosure-and-english-persuasion": {
@@ -283245,15 +283185,12 @@
   },
   "thermal-cutout-reset-cooling-stalled-blender-motor": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/thermal-cutout-reset-cooling-stalled-blender-motor/"
-   ],
+   "errors": [],
    "fingerprint": "e8d5a44565a756aa",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Thermal cutout reset and cooling after a stalled blender motor"
   },
   "thermal-hall-response-in-kagome-magnet-crystals-under-rotated-magnetic-axes": {
@@ -285306,15 +285243,12 @@
   },
   "timestamped-corrections-english-cooking-video-recipe-readers-rebuild": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/timestamped-corrections-english-cooking-video-recipe-readers-rebuild/"
-   ],
+   "errors": [],
    "fingerprint": "814ad364c7e8c332",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Timestamped corrections under an English cooking video and the recipe readers rebuild"
   },
   "timetable-clash-program-flags-overlapping-music-lessons-pupils": {
@@ -294021,15 +293955,12 @@
   },
   "unregistered-seasonal-pickers-specialty-coffee-european-cafe": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/unregistered-seasonal-pickers-specialty-coffee-european-cafe/"
-   ],
+   "errors": [],
    "fingerprint": "7ffc143ddeb16c4c",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Unregistered seasonal pickers behind specialty coffee served in a European cafe"
   },
   "unreliable-narration-contemporary-english-novels-reader-repair": {
@@ -302355,15 +302286,12 @@
   },
   "wearing-english-cannot-read-slogans-market-t-shirts-prestige": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/wearing-english-cannot-read-slogans-market-t-shirts-prestige/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/wearing-english-cannot-read-slogans-market-t-shirts-prestige/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/wearing-english-cannot-read-slogans-market-t-shirts-prestige/"
-   ],
+   "errors": [],
    "fingerprint": "a2b7d7de04c63071",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wearing English you cannot read slogans on market T shirts and borrowed prestige"
   },
   "wearing-mourning-clothes-longer-than-custom-expects": {
@@ -305848,15 +305776,12 @@
   },
   "windowless-rooms-called-cosy-rental-listings-cropped-photographs": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/windowless-rooms-called-cosy-rental-listings-cropped-photographs/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:58:12Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/windowless-rooms-called-cosy-rental-listings-cropped-photographs/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/windowless-rooms-called-cosy-rental-listings-cropped-photographs/"
-   ],
+   "errors": [],
    "fingerprint": "bba35eb3a9fd3f93",
    "published_at": "2026-12-25T20:30:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Windowless rooms called cosy in rental listings with cropped photographs"
   },
   "windrush-generation-caribbean-migration-britain-1948-1971-citizenship": {

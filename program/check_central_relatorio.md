@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 06:32:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 06:45:17 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 06:32:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21658
+- restantes: 21633
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21658
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21633
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS haul-out-yard-travel-lift-scheduling-winter-storage-marina-management-game-design
-- titulo: Blocked lanes, full yards: haul-out scheduling, travel lift capacity and winter storage in a marina management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/haul-out-yard-travel-lift-scheduling-winter-storage-marina-management-game-design/
-- erro: nenhum
-
-### PASS in-store-performance-events-footfall-record-store-management-game-design
-- titulo: A crowd between the racks: in-store performance events, footfall and community loyalty in a record store management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/in-store-performance-events-footfall-record-store-management-game-design/
-- erro: nenhum
-
-### PASS junior-academy-progression-tennis-club-management-game-design
-- titulo: Red ball, long game: junior academy progression, parental pressure and safeguarding in a tennis club management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/junior-academy-progression-tennis-club-management-game-design/
-- erro: nenhum
-
-### PASS lane-oil-pattern-maintenance-bowling-alley-management-game-design
-- titulo: Oil, margin and the house shot: lane-pattern and maintenance scheduling in a bowling alley management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/lane-oil-pattern-maintenance-bowling-alley-management-game-design/
-- erro: nenhum
-
-### PASS league-open-play-lane-allocation-bowling-alley-management-game-design
-- titulo: League lanes or open play? Contracted capacity, prime-time pricing and wait times in a bowling alley management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/league-open-play-lane-allocation-bowling-alley-management-game-design/
-- erro: nenhum
-
-### PASS listening-station-discovery-conversion-record-store-management-game-design
-- titulo: Needle-drop economics: listening-station discovery, curation and conversion in a record store management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/listening-station-discovery-conversion-record-store-management-game-design/
-- erro: nenhum
-
-### PASS membership-pricing-peak-demand-tennis-club-management-game-design
-- titulo: Full courts, empty Tuesdays: membership pricing and peak demand in a tennis club management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/membership-pricing-peak-demand-tennis-club-management-game-design/
-- erro: nenhum
-
-### PASS provenance-research-value-antique-shop-management-game-design
-- titulo: Paper trails, honest shelves: provenance research, archivist cost and trust in an antique shop management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/provenance-research-value-antique-shop-management-game-design/
-- erro: nenhum
-
-### PASS release-day-event-staffing-queue-host-runner-comic-book-shop-management-game-design
-- titulo: The queue is the event: release-day staffing roles in a comic book shop management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/release-day-event-staffing-queue-host-runner-comic-book-shop-management-game-design/
-- erro: nenhum
-
-### PASS repair-returns-policy-toy-store-management-game-design
-- titulo: Repair first, refund last: returns policy, spare parts and open-box resale in a toy store management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/repair-returns-policy-toy-store-management-game-design/
-- erro: nenhum
-
-### PASS route-setting-rotation-grade-distribution-climbing-gym-management-game-design
-- titulo: Fresh holds, fair grades: route-setting rotation and grade distribution in a climbing gym management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/route-setting-rotation-grade-distribution-climbing-gym-management-game-design/
-- erro: nenhum
-
-### PASS seasonal-inventory-holiday-peak-toy-store-management-game-design
-- titulo: Full shelves before the holiday peak: seasonal inventory, pre-booking and January markdowns in a toy store management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/seasonal-inventory-holiday-peak-toy-store-management-game-design/
-- erro: nenhum
-
-### PASS shoe-rental-pinsetter-operations-bowling-alley-management-game-design
-- titulo: Shoes that fit, pins that reset: shoe rental fleet and pinsetter operations in a bowling alley management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/shoe-rental-pinsetter-operations-bowling-alley-management-game-design/
-- erro: nenhum
-
-### PASS tidal-window-dredging-siltation-channel-depth-marina-management-game-design
-- titulo: Tidal windows, siltation and dredging depth: channel access, grounding risk and reputation in a marina management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/tidal-window-dredging-siltation-channel-depth-marina-management-game-design/
-- erro: nenhum
-
-### PASS youth-team-progression-coaching-pathways-climbing-gym-management-game-design
-- titulo: Protected fingers, funded pathways: youth team progression and coaching choices in a climbing gym management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/youth-team-progression-coaching-pathways-climbing-gym-management-game-design/
-- erro: nenhum
-
-### PASS early-bird-entry-pricing-flea-market-management-game-design
-- titulo: Early-Bird Entry Pricing in a Flea Market Management Game: Fairness, Congestion, and Vendor Sales
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/early-bird-entry-pricing-flea-market-management-game-design/
-- erro: nenhum
-
-### PASS grower-stall-seasonality-crop-calendar-farmers-market-management-game-design
-- titulo: The empty stall in February: grower stall seasonality and crop-calendar planning in a farmers market management game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/grower-stall-seasonality-crop-calendar-farmers-market-management-game-design/
-- erro: nenhum
-
-### PASS harvest-glut-dynamic-pricing-farmers-market-management-game-design
-- titulo: Harvest Gluts and Honest Prices: Dynamic Pricing, Markdowns, and Seconds Crates in a Farmers Market Management Game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/harvest-glut-dynamic-pricing-farmers-market-management-game-design/
-- erro: nenhum
-
-### PASS market-day-cold-chain-logistics-farmers-market-management-game-design
-- titulo: Cold Chain Logistics on Market Day: Precooling, Dwell Time and Quality Trade-Offs in a Farmers Market Management Game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/market-day-cold-chain-logistics-farmers-market-management-game-design/
-- erro: nenhum
-
-### PASS right-hand-on-the-wall-maze-robot-island-walls-game
-- titulo: Right Hand on the Wall and the Maze Robot That Circles an Island
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/right-hand-on-the-wall-maze-robot-island-walls-game/
-- erro: nenhum
-
-### PASS stationery-notebook-stock-back-to-school-newsvendor-forecast
-- titulo: Notebook Stock at the Stationery Shop Before Back to School: Newsvendor Arithmetic, Censored Demand and a Spreadsheet That Learns
+### PASS bilingual-airport-signs-boarding-baggage-wayfinding
+- titulo: Departures in Two Languages: Bilingual Airport Signs as a Wayfinding Interface for Boarding and Baggage
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/stationery-notebook-stock-back-to-school-newsvendor-forecast/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bilingual-airport-signs-boarding-baggage-wayfinding/
 - erro: nenhum
 
-### PASS parish-hall-access-ramp-wheelchair-stroller-slope-game
-- titulo: One in Twelve to the Parish Hall: A Ramp Game About Slope, Landings, Width, and Getting Everyone In
+### PASS invented-dish-names-neighbourhood-restaurant-menu-simple-food
+- titulo: Grand Names for Humble Plates: Invented Dish Names on a Neighbourhood Restaurant Menu
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/invented-dish-names-neighbourhood-restaurant-menu-simple-food/
+- erro: nenhum
+
+### PASS repainting-neighborhood-court-lines-surroundings-paint-game
+- titulo: How Many Cans of Paint Does a Court Need? A Measurement Game About Lines, Surroundings, Coverage, and the Perimeter That Is Not an Area
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/parish-hall-access-ramp-wheelchair-stroller-slope-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/repainting-neighborhood-court-lines-surroundings-paint-game/
 - erro: nenhum
 
-### PASS students-invitation-rural-school-june-festival-festa-junina
-- titulo: Come to Our June Festival: A Student-Made Invitation from a Rural School
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/students-invitation-rural-school-june-festival-festa-junina/
+### PASS agility-sport-coaching-trial-entry-dog-training-academy-management-game-design
+- titulo: Sound dogs, full rings: coaching load, course equipment and trial-entry economics in an agility academy management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/agility-sport-coaching-trial-entry-dog-training-academy-management-game-design/
 - erro: nenhum
 
-### PASS bus-stop-waiting-time-itinerary-change-headway-regularity
-- titulo: Waiting at the Bus Stop Before and After an Itinerary Change: Headway Regularity, Bunching and the Arithmetic of Expected Wait
+### PASS breaking-news-verification-deadline-newspaper-newsroom-management-game-design
+- titulo: Breaking News, Verification Workflow and Deadline Pressure in a Newspaper Newsroom Management Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/breaking-news-verification-deadline-newspaper-newsroom-management-game-design/
+- erro: nenhum
+
+### PASS cabana-locker-dynamic-pricing-water-park-management-game-design
+- titulo: Shade for sale: cabana and locker dynamic pricing, scarcity and guest fairness in a water park management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/cabana-locker-dynamic-pricing-water-park-management-game-design/
+- erro: nenhum
+
+### PASS filtration-chlorine-water-quality-water-park-management-game-design
+- titulo: Clear water is earned hourly: filtration turnover, chlorine dosing and bather-load water quality in a water park management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/filtration-chlorine-water-quality-water-park-management-game-design/
+- erro: nenhum
+
+### PASS glasshouse-climate-irrigation-energy-budgeting-botanical-garden-management-game-design
+- titulo: Glasshouse Climate, Irrigation and Energy Budgeting in a Botanical Garden Management Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/glasshouse-climate-irrigation-energy-budgeting-botanical-garden-management-game-design/
+- erro: nenhum
+
+### PASS instructor-scheduling-tatami-capacity-martial-arts-dojo-management-game-design
+- titulo: Tatami, timetables and tired sensei: instructor scheduling, class capacity and space allocation in martial-arts dojo management game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/instructor-scheduling-tatami-capacity-martial-arts-dojo-management-game-design/
+- erro: nenhum
+
+### PASS puppy-socialization-cohort-scheduling-dog-training-academy-management-game-design
+- titulo: The Puppy Cannot Wait: Cohort Scheduling, Cohort Size and Sensitive-Period Timing in a Dog Training Academy Management Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/puppy-socialization-cohort-scheduling-dog-training-academy-management-game-design/
+- erro: nenhum
+
+### PASS reactive-dog-caseload-trainer-specialisation-dog-training-academy-management-game-design
+- titulo: Caseload, Specialisation, and Safety: Designing a Reactive-Dog Behaviour Modification Academy Management Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/reactive-dog-caseload-trainer-specialisation-dog-training-academy-management-game-design/
+- erro: nenhum
+
+### PASS student-progression-exam-grades-competition-selection-dance-studio-management-game-design
+- titulo: Levels, pointe shoes and team places: student progression, exam grades and competition selection in dance studio management game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/student-progression-exam-grades-competition-selection-dance-studio-management-game-design/
+- erro: nenhum
+
+### PASS water-wastewater-power-hookups-campground-management-game-design
+- titulo: Hookups under pressure: water, wastewater and electric capacity in campground management game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/water-wastewater-power-hookups-campground-management-game-design/
+- erro: nenhum
+
+### PASS fasting-instructions-softened-elderly-patients-blood-examination
+- titulo: Fasting instructions softened for elderly patients arriving before a blood examination
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/fasting-instructions-softened-elderly-patients-blood-examination/
+- erro: nenhum
+
+### PASS phone-not-charging-english-tech-support-diagnostic-chat
+- titulo: It Will Not Charge: An English Tech-Support Conversation as a Diagnostic Interface
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bus-stop-waiting-time-itinerary-change-headway-regularity/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/phone-not-charging-english-tech-support-diagnostic-chat/
 - erro: nenhum
 
-### PASS light-luminous-airy-perfume-advertising-adjectives-lightness-shine
-- titulo: Light, Luminous, Airy: Perfume Advertising Built Only from Adjectives of Lightness and Shine
+### PASS affectionate-nickname-friends-insult-stranger-mouth
+- titulo: The Same Name, Another Mouth: How an Affectionate Nickname Among Friends Becomes an Insult from a Stranger
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/light-luminous-airy-perfume-advertising-adjectives-lightness-shine/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/affectionate-nickname-friends-insult-stranger-mouth/
+- erro: nenhum
+
+### PASS football-boot-sizes-frequency-table-ordering-game
+- titulo: Forty-Eight Pairs of Boots: A Frequency-Table Game About Shoe Sizes, the Average Player Who Does Not Exist, and Ordering for a Championship
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/football-boot-sizes-frequency-table-ordering-game/
+- erro: nenhum
+
+### PASS commented-playlist-city-songs-urban-poems-sequence
+- titulo: A City You Can Press Play On: The Commented Playlist Linking Songs About the City to Urban Poems
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/commented-playlist-city-songs-urban-poems-sequence/
+- erro: nenhum
+
+### PASS national-park-trail-signage-symbols-english-warnings
+- titulo: Symbols at the Fork: Trail Signage, English Warnings, and Wayfinding in a National Park
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/national-park-trail-signage-symbols-english-warnings/
+- erro: nenhum
+
+### PASS neighborhood-fanzine-short-stories-residents-writing-place
+- titulo: Stapled Streets: A Neighborhood Fanzine of Short Stories Written by Its Own Residents
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/neighborhood-fanzine-short-stories-residents-writing-place/
+- erro: nenhum
+
+### PASS rural-school-cistern-roof-rainwater-sizing-game
+- titulo: How Big Should the Cistern Be? A Rural School Game of Roof Rain, Storage, and the Dry Season
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/rural-school-cistern-roof-rainwater-sizing-game/
+- erro: nenhum
+
+### PASS weather-app-weekend-rain-charts-probability-uncertainty
+- titulo: Reading the Weekend Rain Chart: Probability, Uncertainty, and Design in a Weather App
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/weather-app-weekend-rain-charts-probability-uncertainty/
+- erro: nenhum
+
+### PASS bakery-electricity-bill-gas-oven-three-months-game
+- titulo: The Bakery Electricity Bill After the Gas Oven: A Three-Month Management Game of Percentages and Variation
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/bakery-electricity-bill-gas-oven-three-months-game/
+- erro: nenhum
+
+### PASS online-game-chat-emojis-abbreviations-english-phrases
+- titulo: Reading the Lobby: Emojis, Abbreviations, and English Phrases in Online Game Chat
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/online-game-chat-emojis-abbreviations-english-phrases/
+- erro: nenhum
+
+### PASS new-refrigerator-cash-discount-installment-notebook-game
+- titulo: Cash Discount or the Store Notebook: A Refrigerator Game of Percentages, Instalments, and Household Decisions
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/new-refrigerator-cash-discount-installment-notebook-game/
 - erro: nenhum

@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 06:32:30 -03",
+  "gerado_em": "2026-12-28 06:45:17 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
@@ -14,319 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21658
+    "restantes": 21633
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21658",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21633",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "haul-out-yard-travel-lift-scheduling-winter-storage-marina-management-game-design",
-      "title": "Blocked lanes, full yards: haul-out scheduling, travel lift capacity and winter storage in a marina management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/haul-out-yard-travel-lift-scheduling-winter-storage-marina-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "in-store-performance-events-footfall-record-store-management-game-design",
-      "title": "A crowd between the racks: in-store performance events, footfall and community loyalty in a record store management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/in-store-performance-events-footfall-record-store-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "junior-academy-progression-tennis-club-management-game-design",
-      "title": "Red ball, long game: junior academy progression, parental pressure and safeguarding in a tennis club management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/junior-academy-progression-tennis-club-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lane-oil-pattern-maintenance-bowling-alley-management-game-design",
-      "title": "Oil, margin and the house shot: lane-pattern and maintenance scheduling in a bowling alley management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/lane-oil-pattern-maintenance-bowling-alley-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "league-open-play-lane-allocation-bowling-alley-management-game-design",
-      "title": "League lanes or open play? Contracted capacity, prime-time pricing and wait times in a bowling alley management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/league-open-play-lane-allocation-bowling-alley-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "listening-station-discovery-conversion-record-store-management-game-design",
-      "title": "Needle-drop economics: listening-station discovery, curation and conversion in a record store management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/listening-station-discovery-conversion-record-store-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "membership-pricing-peak-demand-tennis-club-management-game-design",
-      "title": "Full courts, empty Tuesdays: membership pricing and peak demand in a tennis club management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/membership-pricing-peak-demand-tennis-club-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "provenance-research-value-antique-shop-management-game-design",
-      "title": "Paper trails, honest shelves: provenance research, archivist cost and trust in an antique shop management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/provenance-research-value-antique-shop-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "release-day-event-staffing-queue-host-runner-comic-book-shop-management-game-design",
-      "title": "The queue is the event: release-day staffing roles in a comic book shop management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/release-day-event-staffing-queue-host-runner-comic-book-shop-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "repair-returns-policy-toy-store-management-game-design",
-      "title": "Repair first, refund last: returns policy, spare parts and open-box resale in a toy store management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/repair-returns-policy-toy-store-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "route-setting-rotation-grade-distribution-climbing-gym-management-game-design",
-      "title": "Fresh holds, fair grades: route-setting rotation and grade distribution in a climbing gym management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/route-setting-rotation-grade-distribution-climbing-gym-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "seasonal-inventory-holiday-peak-toy-store-management-game-design",
-      "title": "Full shelves before the holiday peak: seasonal inventory, pre-booking and January markdowns in a toy store management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/seasonal-inventory-holiday-peak-toy-store-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "shoe-rental-pinsetter-operations-bowling-alley-management-game-design",
-      "title": "Shoes that fit, pins that reset: shoe rental fleet and pinsetter operations in a bowling alley management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/shoe-rental-pinsetter-operations-bowling-alley-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "tidal-window-dredging-siltation-channel-depth-marina-management-game-design",
-      "title": "Tidal windows, siltation and dredging depth: channel access, grounding risk and reputation in a marina management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/tidal-window-dredging-siltation-channel-depth-marina-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "youth-team-progression-coaching-pathways-climbing-gym-management-game-design",
-      "title": "Protected fingers, funded pathways: youth team progression and coaching choices in a climbing gym management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/youth-team-progression-coaching-pathways-climbing-gym-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "early-bird-entry-pricing-flea-market-management-game-design",
-      "title": "Early-Bird Entry Pricing in a Flea Market Management Game: Fairness, Congestion, and Vendor Sales",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/early-bird-entry-pricing-flea-market-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "grower-stall-seasonality-crop-calendar-farmers-market-management-game-design",
-      "title": "The empty stall in February: grower stall seasonality and crop-calendar planning in a farmers market management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/grower-stall-seasonality-crop-calendar-farmers-market-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "harvest-glut-dynamic-pricing-farmers-market-management-game-design",
-      "title": "Harvest Gluts and Honest Prices: Dynamic Pricing, Markdowns, and Seconds Crates in a Farmers Market Management Game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/harvest-glut-dynamic-pricing-farmers-market-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "market-day-cold-chain-logistics-farmers-market-management-game-design",
-      "title": "Cold Chain Logistics on Market Day: Precooling, Dwell Time and Quality Trade-Offs in a Farmers Market Management Game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/market-day-cold-chain-logistics-farmers-market-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "right-hand-on-the-wall-maze-robot-island-walls-game",
-      "title": "Right Hand on the Wall and the Maze Robot That Circles an Island",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/right-hand-on-the-wall-maze-robot-island-walls-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "stationery-notebook-stock-back-to-school-newsvendor-forecast",
-      "title": "Notebook Stock at the Stationery Shop Before Back to School: Newsvendor Arithmetic, Censored Demand and a Spreadsheet That Learns",
+      "slug": "bilingual-airport-signs-boarding-baggage-wayfinding",
+      "title": "Departures in Two Languages: Bilingual Airport Signs as a Wayfinding Interface for Boarding and Baggage",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/stationery-notebook-stock-back-to-school-newsvendor-forecast/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bilingual-airport-signs-boarding-baggage-wayfinding/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +38,25 @@
       "erros": []
     },
     {
-      "slug": "parish-hall-access-ramp-wheelchair-stroller-slope-game",
-      "title": "One in Twelve to the Parish Hall: A Ramp Game About Slope, Landings, Width, and Getting Everyone In",
+      "slug": "invented-dish-names-neighbourhood-restaurant-menu-simple-food",
+      "title": "Grand Names for Humble Plates: Invented Dish Names on a Neighbourhood Restaurant Menu",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/invented-dish-names-neighbourhood-restaurant-menu-simple-food/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "repainting-neighborhood-court-lines-surroundings-paint-game",
+      "title": "How Many Cans of Paint Does a Court Need? A Measurement Game About Lines, Surroundings, Coverage, and the Perimeter That Is Not an Area",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/parish-hall-access-ramp-wheelchair-stroller-slope-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/repainting-neighborhood-court-lines-surroundings-paint-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +68,10 @@
       "erros": []
     },
     {
-      "slug": "students-invitation-rural-school-june-festival-festa-junina",
-      "title": "Come to Our June Festival: A Student-Made Invitation from a Rural School",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/students-invitation-rural-school-june-festival-festa-junina/",
+      "slug": "agility-sport-coaching-trial-entry-dog-training-academy-management-game-design",
+      "title": "Sound dogs, full rings: coaching load, course equipment and trial-entry economics in an agility academy management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/agility-sport-coaching-trial-entry-dog-training-academy-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +83,160 @@
       "erros": []
     },
     {
-      "slug": "bus-stop-waiting-time-itinerary-change-headway-regularity",
-      "title": "Waiting at the Bus Stop Before and After an Itinerary Change: Headway Regularity, Bunching and the Arithmetic of Expected Wait",
+      "slug": "breaking-news-verification-deadline-newspaper-newsroom-management-game-design",
+      "title": "Breaking News, Verification Workflow and Deadline Pressure in a Newspaper Newsroom Management Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/breaking-news-verification-deadline-newspaper-newsroom-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cabana-locker-dynamic-pricing-water-park-management-game-design",
+      "title": "Shade for sale: cabana and locker dynamic pricing, scarcity and guest fairness in a water park management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cabana-locker-dynamic-pricing-water-park-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "filtration-chlorine-water-quality-water-park-management-game-design",
+      "title": "Clear water is earned hourly: filtration turnover, chlorine dosing and bather-load water quality in a water park management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/filtration-chlorine-water-quality-water-park-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "glasshouse-climate-irrigation-energy-budgeting-botanical-garden-management-game-design",
+      "title": "Glasshouse Climate, Irrigation and Energy Budgeting in a Botanical Garden Management Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/glasshouse-climate-irrigation-energy-budgeting-botanical-garden-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "instructor-scheduling-tatami-capacity-martial-arts-dojo-management-game-design",
+      "title": "Tatami, timetables and tired sensei: instructor scheduling, class capacity and space allocation in martial-arts dojo management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/instructor-scheduling-tatami-capacity-martial-arts-dojo-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "puppy-socialization-cohort-scheduling-dog-training-academy-management-game-design",
+      "title": "The Puppy Cannot Wait: Cohort Scheduling, Cohort Size and Sensitive-Period Timing in a Dog Training Academy Management Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/puppy-socialization-cohort-scheduling-dog-training-academy-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "reactive-dog-caseload-trainer-specialisation-dog-training-academy-management-game-design",
+      "title": "Caseload, Specialisation, and Safety: Designing a Reactive-Dog Behaviour Modification Academy Management Game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/reactive-dog-caseload-trainer-specialisation-dog-training-academy-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "student-progression-exam-grades-competition-selection-dance-studio-management-game-design",
+      "title": "Levels, pointe shoes and team places: student progression, exam grades and competition selection in dance studio management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/student-progression-exam-grades-competition-selection-dance-studio-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "water-wastewater-power-hookups-campground-management-game-design",
+      "title": "Hookups under pressure: water, wastewater and electric capacity in campground management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/water-wastewater-power-hookups-campground-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fasting-instructions-softened-elderly-patients-blood-examination",
+      "title": "Fasting instructions softened for elderly patients arriving before a blood examination",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/fasting-instructions-softened-elderly-patients-blood-examination/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "phone-not-charging-english-tech-support-diagnostic-chat",
+      "title": "It Will Not Charge: An English Tech-Support Conversation as a Diagnostic Interface",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bus-stop-waiting-time-itinerary-change-headway-regularity/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/phone-not-charging-english-tech-support-diagnostic-chat/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +248,145 @@
       "erros": []
     },
     {
-      "slug": "light-luminous-airy-perfume-advertising-adjectives-lightness-shine",
-      "title": "Light, Luminous, Airy: Perfume Advertising Built Only from Adjectives of Lightness and Shine",
+      "slug": "affectionate-nickname-friends-insult-stranger-mouth",
+      "title": "The Same Name, Another Mouth: How an Affectionate Nickname Among Friends Becomes an Insult from a Stranger",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/light-luminous-airy-perfume-advertising-adjectives-lightness-shine/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/affectionate-nickname-friends-insult-stranger-mouth/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "football-boot-sizes-frequency-table-ordering-game",
+      "title": "Forty-Eight Pairs of Boots: A Frequency-Table Game About Shoe Sizes, the Average Player Who Does Not Exist, and Ordering for a Championship",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/football-boot-sizes-frequency-table-ordering-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "commented-playlist-city-songs-urban-poems-sequence",
+      "title": "A City You Can Press Play On: The Commented Playlist Linking Songs About the City to Urban Poems",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/commented-playlist-city-songs-urban-poems-sequence/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "national-park-trail-signage-symbols-english-warnings",
+      "title": "Symbols at the Fork: Trail Signage, English Warnings, and Wayfinding in a National Park",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/national-park-trail-signage-symbols-english-warnings/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "neighborhood-fanzine-short-stories-residents-writing-place",
+      "title": "Stapled Streets: A Neighborhood Fanzine of Short Stories Written by Its Own Residents",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/neighborhood-fanzine-short-stories-residents-writing-place/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "rural-school-cistern-roof-rainwater-sizing-game",
+      "title": "How Big Should the Cistern Be? A Rural School Game of Roof Rain, Storage, and the Dry Season",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/rural-school-cistern-roof-rainwater-sizing-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "weather-app-weekend-rain-charts-probability-uncertainty",
+      "title": "Reading the Weekend Rain Chart: Probability, Uncertainty, and Design in a Weather App",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/weather-app-weekend-rain-charts-probability-uncertainty/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "bakery-electricity-bill-gas-oven-three-months-game",
+      "title": "The Bakery Electricity Bill After the Gas Oven: A Three-Month Management Game of Percentages and Variation",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/bakery-electricity-bill-gas-oven-three-months-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "online-game-chat-emojis-abbreviations-english-phrases",
+      "title": "Reading the Lobby: Emojis, Abbreviations, and English Phrases in Online Game Chat",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/online-game-chat-emojis-abbreviations-english-phrases/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "new-refrigerator-cash-discount-installment-notebook-game",
+      "title": "Cash Discount or the Store Notebook: A Refrigerator Game of Percentages, Instalments, and Household Decisions",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/new-refrigerator-cash-discount-installment-notebook-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

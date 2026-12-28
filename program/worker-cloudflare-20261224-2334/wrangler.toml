@@ -1,29 +1,16 @@
-# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 09:53 America/Sao_Paulo)
-# AUX 92 | dragonfly/program/worker-cloudflare-20261224-2334/wrangler.toml | documento | estado: guardado
-# Resumo: config Worker envio, sem chave
-# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/wrangler.toml#P01-arquivo | parte arquivo | linha 0018
-#   entrada: leitura IA | saida: orientacao | quem chama: IA
-#   erro que pega: divergencia desta parte contra o esperado do documento, com prova, nunca silencio
-#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
-#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
-#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCAS-FIM
-# Dragonfly Worker Cloudflare sem login
-# Versao: 2026-12-24 23:34 America/Sao_Paulo
-# Limite: 40 papers no total a cada 5 minutos por IA. MMC gerencia a fila.
-# NAO coloque chave GitHub neste arquivo. Ela entra so como segredo
-# GITHUB_TOKEN no painel Cloudflare, colada pelo proprio Paulo.
-# INDICE-MARCA dragonfly/program/worker-cloudflare-20261224-2334/wrangler.toml#P01-arquivo
-name = "dragonfly-envio"
-main = "worker.js"
-compatibility_date = "2026-12-24"
-workers_dev = true
+name="dragonfly-envio-ccbuirapuru"
+main="worker.js"
+compatibility_date="2026-12-24"
+workers_dev=true
 
-# Banco do limite. Paulo cria o D1 chamado dragonfly-envio-limite no
-# painel Cloudflare e troca o database_id abaixo pelo id que a tela
-# mostrar (id de banco nao e segredo). Depois roda schema.sql no D1.
 [[d1_databases]]
-binding = "DB"
-database_name = "dragonfly-envio-limite"
-database_id = "TROCAR-PELO-ID-DO-D1"
+binding="DB"
+database_name="dragonfly-envio-limite-ccbuirapuru"
+database_id="3faf2ac3-1341-4229-8f87-96ecd586d449"
+
+
+
+
+
+
+

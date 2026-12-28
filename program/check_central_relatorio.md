@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-27 22:35:30 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-27 22:45:21 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24398
+- catalogo_total: 24404
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-27 22:35:30 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22611
+- restantes: 22592
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22611
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22592
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS empires-proclaim-universal-rights-while-governing-colonies-overseas
-- titulo: Empires proclaim universal rights while governing colonies overseas
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/empires-proclaim-universal-rights-while-governing-colonies-overseas/
+### PASS english-dinner-conversation-host-grandmother-orchard-preserves
+- titulo: English dinner conversation helping a host grandmother describe her orchard preserves
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-dinner-conversation-host-grandmother-orchard-preserves/
 - erro: nenhum
 
-### PASS smartphone-slow-motion-revealing-a-dropped-ball-rebounding-lower-on-each-bounce
-- titulo: Smartphone slow motion revealing a dropped ball rebounding lower on each bounce
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/smartphone-slow-motion-revealing-a-dropped-ball-rebounding-lower-on-each-bounce/
-- erro: nenhum
-
-### PASS village-pupils-raise-a-new-national-flag-over-a-former-customs-post
-- titulo: Village pupils raise a new national flag over a former customs post
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/village-pupils-raise-a-new-national-flag-over-a-former-customs-post/
-- erro: nenhum
-
-### PASS hydrogen-peroxide-bubbles-on-a-scraped-knee-and-the-limits-of-antisepsis
-- titulo: Hydrogen peroxide bubbles on a scraped knee and the limits of antisepsis
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/hydrogen-peroxide-bubbles-on-a-scraped-knee-and-the-limits-of-antisepsis/
-- erro: nenhum
-
-### PASS one-house-holds-three-generations-whose-rooms-keep-incompatible-memories
-- titulo: One house holds three generations whose rooms keep incompatible memories
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/one-house-holds-three-generations-whose-rooms-keep-incompatible-memories/
-- erro: nenhum
-
-### PASS a-brass-padlock-on-a-community-orchard-gate-carries-keys-held-by-five-streets
-- titulo: A brass padlock on a community orchard gate carries keys held by five streets
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-brass-padlock-on-a-community-orchard-gate-carries-keys-held-by-five-streets/
-- erro: nenhum
-
-### PASS night-shelter-bed-program-matching-families-to-rooms-before-curfew
-- titulo: A night shelter bed program that matches families to rooms before curfew with fair priorities
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/night-shelter-bed-program-matching-families-to-rooms-before-curfew/
-- erro: nenhum
-
-### PASS a-medicine-tested-on-poor-volunteers-remains-unaffordable-after-approval
-- titulo: A medicine tested on poor volunteers remains unaffordable after approval
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/a-medicine-tested-on-poor-volunteers-remains-unaffordable-after-approval/
-- erro: nenhum
-
-### PASS copper-sulphate-solution-depositing-bright-metal-on-an-iron-nail-surface
-- titulo: Copper sulphate solution depositing bright metal on an iron nail surface
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/copper-sulphate-solution-depositing-bright-metal-on-an-iron-nail-surface/
-- erro: nenhum
-
-### PASS tide-gauge-readers-chalk-harbour-water-levels-on-a-painted-board-each-morning
-- titulo: Tide gauge readers chalk harbour water levels on a painted board each morning
+### PASS rope-makers-twist-sisal-fibres-along-a-village-football-touchline
+- titulo: Rope makers twist sisal fibres along a village football touchline
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/tide-gauge-readers-chalk-harbour-water-levels-on-a-painted-board-each-morning/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/rope-makers-twist-sisal-fibres-along-a-village-football-touchline/
 - erro: nenhum
 
-### PASS retired-tram-conductors-keep-a-domino-table-beside-the-depot-canteen-window
-- titulo: Retired tram conductors keep a domino table beside the depot canteen window
+### PASS a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim
+- titulo: A street sweeper collects lost gloves on a fence for owners to reclaim
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/retired-tram-conductors-keep-a-domino-table-beside-the-depot-canteen-window/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim/
 - erro: nenhum
 
-### PASS a-morning-train-poem-is-compressed-into-a-vertical-video-microscript
-- titulo: A morning train poem is compressed into a vertical video microscript
+### PASS floodwater-isolates-a-riverside-settlement-while-a-supply-canoe-negotiates-the-current
+- titulo: Floodwater isolates a riverside settlement while a supply canoe negotiates the current
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-morning-train-poem-is-compressed-into-a-vertical-video-microscript/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/floodwater-isolates-a-riverside-settlement-while-a-supply-canoe-negotiates-the-current/
 - erro: nenhum
 
-### PASS seedling-trays-overheat-at-noon-inside-a-plastic-covered-nursery-tunnel-game
-- titulo: Seedling trays overheat at noon inside a plastic covered nursery tunnel game
+### PASS cooking-oil-tokens-spread-a-thin-film-across-a-neighbourhood-stream-board
+- titulo: Cooking oil tokens spread a thin film across a neighbourhood stream board
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/seedling-trays-overheat-at-noon-inside-a-plastic-covered-nursery-tunnel-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/cooking-oil-tokens-spread-a-thin-film-across-a-neighbourhood-stream-board/
 - erro: nenhum
 
-### PASS good-appearance-in-a-job-advert-quietly-screens-out-black-applicants
-- titulo: Good appearance in a job advert quietly screens out black applicants
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/good-appearance-in-a-job-advert-quietly-screens-out-black-applicants/
-- erro: nenhum
-
-### PASS sound-level-meter-peaking-as-a-bus-brakes-beside-a-school-crossing
-- titulo: Sound level meter peaking as a bus brakes beside a school crossing
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/sound-level-meter-peaking-as-a-bus-brakes-beside-a-school-crossing/
-- erro: nenhum
-
-### PASS factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell
-- titulo: Factory owners build a workers chapel beside the mill gate and ring its bell
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/factory-owners-build-a-workers-chapel-beside-the-mill-gate-and-ring-its-bell/
-- erro: nenhum
-
-### PASS nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant
-- titulo: Nitrate in a corral side well and blue lips in a bottle fed infant
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/nitrate-in-a-corral-side-well-and-blue-lips-in-a-bottle-fed-infant/
-- erro: nenhum
-
-### PASS a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament
-- titulo: A humorous tale imitates the archaic language of an invented testament
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament/
-- erro: nenhum
-
-### PASS a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate
-- titulo: A printed bus map folds along creases that hide the newest housing estate
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate/
-- erro: nenhum
-
-### PASS school-festival-photo-archive-program-blurring-childrens-faces-before-sharing
-- titulo: A school festival photo archive program that blurs faces before sharing by consent tier
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/school-festival-photo-archive-program-blurring-childrens-faces-before-sharing/
-- erro: nenhum
-
-### PASS avenue-jam-school-leaving-time-traffic-claim-audit
-- titulo: The Avenue Stops at School Leaving Time: Auditing Traffic Claims Before Calling Them Solved
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/avenue-jam-school-leaving-time-traffic-claim-audit/
-- erro: nenhum
-
-### PASS ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy
-- titulo: Ranking tongues as evolved or primitive mistakes difference for hierarchy
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ranking-tongues-as-evolved-or-primitive-mistakes-difference-for-hierarchy/
-- erro: nenhum
-
-### PASS comic-parody-sea-voyage-epic-helm-sail-reef-harbour
-- titulo: The Hero Rows Backwards: Reading a Comic That Parodies a Sea-Voyage Epic by Helm, Sail, Reef, and Harbour
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/comic-parody-sea-voyage-epic-helm-sail-reef-harbour/
-- erro: nenhum
-
-### PASS layaway-deposits-for-a-sewing-machine-paid-in-weekly-instalments
-- titulo: Layaway deposits for a sewing machine compared with saving first and instalment credit
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/layaway-deposits-for-a-sewing-machine-paid-in-weekly-instalments/
-- erro: nenhum
-
-### PASS sports-headline-score-before-team-name-rain-delayed-final
-- titulo: Sports headline placing the score before the team name after a rain delayed final
+### PASS condominium-residents-debating-elderly-dogs-shared-courtyard
+- titulo: Condominium residents debating whether elderly dogs may cross the shared courtyard
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sports-headline-score-before-team-name-rain-delayed-final/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/condominium-residents-debating-elderly-dogs-shared-courtyard/
+- erro: nenhum
+
+### PASS volunteer-marshal-english-directions-wheelchair-racers-start-pens
+- titulo: Volunteer marshal giving English directions to wheelchair racers at the start pens
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/volunteer-marshal-english-directions-wheelchair-racers-start-pens/
+- erro: nenhum
+
+### PASS solar-panel-output-dropping-when-a-chimney-shadow-crosses-one-corner-at-noon
+- titulo: Solar panel output dropping when a chimney shadow crosses one corner at noon
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/solar-panel-output-dropping-when-a-chimney-shadow-crosses-one-corner-at-noon/
+- erro: nenhum
+
+### PASS schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration
+- titulo: Schoolchildren compare two newspaper accounts of the same bridge inauguration
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/schoolchildren-compare-two-newspaper-accounts-of-the-same-bridge-inauguration/
+- erro: nenhum
+
+### PASS a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles
+- titulo: A railway timetable poster uses colour bands to show which trains carry bicycles
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles/
+- erro: nenhum
+
+### PASS volunteer-driver-program-pairing-dialysis-patients-by-distance-and-availability
+- titulo: A volunteer driver program that pairs dialysis patients by distance, availability and continuity
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/volunteer-driver-program-pairing-dialysis-patients-by-distance-and-availability/
+- erro: nenhum
+
+### PASS two-clay-brick-sizes-delivered-to-a-kiln-yard-in-mixed-loads
+- titulo: Two clay brick sizes in mixed kiln yard loads separated by count and mass equations
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/two-clay-brick-sizes-delivered-to-a-kiln-yard-in-mixed-loads/
+- erro: nenhum
+
+### PASS rainwater-turning-faintly-alkaline-after-crossing-a-new-concrete-roof-tile
+- titulo: Rainwater turning faintly alkaline after crossing a new concrete roof tile
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/rainwater-turning-faintly-alkaline-after-crossing-a-new-concrete-roof-tile/
+- erro: nenhum
+
+### PASS ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes
+- titulo: Ferry ticket clerks log island schoolchildren crossing to mainland classes
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/ferry-ticket-clerks-log-island-schoolchildren-crossing-to-mainland-classes/
+- erro: nenhum
+
+### PASS widows-in-a-village-choir-reserve-front-seats-for-neighbours-with-poor-hearing
+- titulo: Widows in a village choir reserve front seats for neighbours with poor hearing
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/widows-in-a-village-choir-reserve-front-seats-for-neighbours-with-poor-hearing/
+- erro: nenhum
+
+### PASS sisters-captioning-faded-ferry-photograph-tea-caddy
+- titulo: Sisters captioning a faded ferry photograph found inside a tea caddy
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sisters-captioning-faded-ferry-photograph-tea-caddy/
+- erro: nenhum
+
+### PASS frost-heave-lifting-paving-slabs-above-a-buried-water-pipe-in-january
+- titulo: Frost heave lifting paving slabs above a buried water pipe in January
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/frost-heave-lifting-paving-slabs-above-a-buried-water-pipe-in-january/
+- erro: nenhum
+
+### PASS tinsmiths-repair-enamel-mugs-at-a-market-stall-piled-with-dented-kettles
+- titulo: Tinsmiths repair enamel mugs at a market stall piled with dented kettles
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/tinsmiths-repair-enamel-mugs-at-a-market-stall-piled-with-dented-kettles/
+- erro: nenhum
+
+### PASS a-museum-label-explains-why-a-cracked-teapot-was-mended-with-visible-wire
+- titulo: A museum label explains why a cracked teapot was mended with visible wire
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-museum-label-explains-why-a-cracked-teapot-was-mended-with-visible-wire/
+- erro: nenhum
+
+### PASS orchard-irrigation-valve-program-rotating-watering-turns-during-drought-restrictions
+- titulo: An orchard irrigation valve program that rotates watering turns during drought restrictions
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/orchard-irrigation-valve-program-rotating-watering-turns-during-drought-restrictions/
+- erro: nenhum
+
+### PASS english-heat-wave-news-tourist-quotes-thermometer-shade-queue-ledger
+- titulo: Who Gets Quoted When the City Melts? Reading an English Heat-Wave News Story of Tourist Voices by Thermometer, Shade, Queue, and Ledger
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/english-heat-wave-news-tourist-quotes-thermometer-shade-queue-ledger/
+- erro: nenhum
+
+### PASS dry-stone-terrace-walls-measured-along-a-hillside-olive-grove
+- titulo: Dry stone terrace walls, batter, drainage and stone volume along a hillside olive grove
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dry-stone-terrace-walls-measured-along-a-hillside-olive-grove/
+- erro: nenhum
+
+### PASS english-metro-announcements-blind-football-supporters-stadium-interchange
+- titulo: English metro announcements guiding blind football supporters through a stadium interchange
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/english-metro-announcements-blind-football-supporters-stadium-interchange/
+- erro: nenhum
+
+### PASS mangrove-mud-releasing-a-rotten-egg-smell-when-a-boot-disturbs-black-sediment
+- titulo: Mangrove mud releasing a rotten egg smell when a boot disturbs black sediment
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mangrove-mud-releasing-a-rotten-egg-smell-when-a-boot-disturbs-black-sediment/
+- erro: nenhum
+
+### PASS night-bakers-load-bread-vans-in-an-alley-shared-with-refuse-trucks
+- titulo: Night bakers load bread vans in an alley shared with refuse trucks
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/night-bakers-load-bread-vans-in-an-alley-shared-with-refuse-trucks/
 - erro: nenhum

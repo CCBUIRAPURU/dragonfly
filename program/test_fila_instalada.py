@@ -99,11 +99,11 @@ with tempfile.TemporaryDirectory() as td:
         return Resp(json.dumps({"ok": True, "delivered":
             [{"slug": a["slug"]} for a in arts], "failed": []}).encode())
     r = F.send_window(home, write=True, opener=opener, now=1000.0)
-    assert r["released"] == 40 and len(calls) == 1, r
+    assert r["released"] == 40 and sum(len(c["articles"]) for c in calls) == 40 and all(len(c["articles"]) <= 4 for c in calls), r
     assert F.status(home)["sent"] == 40
     r = F.send_window(home, write=True, opener=opener, now=1060.0)
     assert r["released"] == 0 and r["wait_seconds"] == 240.0, r
-    assert F.MAX_WAITING_INSTALLED == 20000 and F.LIMIT_PER_WINDOW == 40
+    assert F.MAX_WAITING_INSTALLED == 1000000 and F.LIMIT_PER_WINDOW == 40
     # IncompleteRead na resposta: tenta de novo o mesmo lote e entrega.
     tries = []
     def flaky(req, timeout=0):

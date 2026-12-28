@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 11:10:39 -03",
+  "gerado_em": "2026-12-28 11:25:21 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24502,
+    "catalogo_total": 24511,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 22905
+    "restantes": 22889
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22905",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22889",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit",
-      "title": "The Egg Incubator That Never Cooks or Chills: Auditing Temperature Sensors, Hysteresis, and Heater Control Claims",
+      "slug": "good-appearance-job-advert-coded-exclusion-badge-audit",
+      "title": "Good Appearance Is Not Fair Hiring Proven: Auditing Coded Job Adverts Before Software Labels Hiring Fair",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/egg-incubator-temperature-sensor-heater-never-cooks-chills-claim-audit/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/good-appearance-job-advert-coded-exclusion-badge-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,40 +38,10 @@
       "erros": []
     },
     {
-      "slug": "chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit",
-      "title": "The Chicken Coop Door That Opens at Dawn: Auditing Light Sensors, Hysteresis, and the Hen Never Trapped Claim",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/chicken-coop-door-dawn-light-sensor-hen-trapped-claim-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "multiplication-table-loop-printing-rows-badge-audit",
-      "title": "The Loop That Printed the Whole Multiplication Table: Auditing Rows, Bounds, and Products Behind a Classroom Badge",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release",
-      "title": "The Empty Pulpit: Baroque Antithesis in a Contemporary Sermon-Poem of Address, Accusation, Consolation, and Release",
+      "slug": "lost-property-tag-tale-claim-shelf",
+      "title": "The Lost-Property Tag Tale: Writing Unclaimed Objects by Tag, Tale, Claim, and Shelf",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/lost-property-tag-tale-claim-shelf/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -83,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "contributor-badge-counted-bots-open-source-maintenance-claim-audit",
-      "title": "The Contributor Badge That Counted Bots: Auditing Maintenance Claims in an Open Source Project",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/contributor-badge-counted-bots-open-source-maintenance-claim-audit/",
+      "slug": "ducci-sequences-on-integer-quadruples-collapse-toward-zero",
+      "title": "Ducci sequences on integer quadruples collapse toward zero",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/ducci-sequences-on-integer-quadruples-collapse-toward-zero/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -98,25 +68,10 @@
       "erros": []
     },
     {
-      "slug": "anonymous-sticky-note-shared-class-whiteboard-attribution-audit",
-      "title": "The Sticky Note That Moved Itself: Auditing Anonymous Edits on a Shared Class Whiteboard",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/anonymous-sticky-note-shared-class-whiteboard-attribution-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply",
-      "title": "The Cork Noticeboard: Reading Colonial Satire and the City Hall Meme by Pin, Caption, Laugh, and Reply",
+      "slug": "elevator-collective-diary-landing-entry-margin-reply",
+      "title": "The Elevator Collective Diary: Writing Together by Landing, Entry, Margin, and Reply",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/colonial-satire-city-hall-meme-noticeboard-pin-caption-laugh-reply/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/elevator-collective-diary-landing-entry-margin-reply/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "saved-badge-cloud-document-editor-offline-claim-audit",
-      "title": "The Green Saved Badge That Had Not Reached the Server: Auditing Autosave in a School Cloud Document",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/saved-badge-cloud-document-editor-offline-claim-audit/",
+      "slug": "egg-white-turning-opaque-and-firm-in-graduated-hot-water-baths",
+      "title": "Egg white turning opaque and firm in graduated hot water baths",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/egg-white-turning-opaque-and-firm-in-graduated-hot-water-baths/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,10 +98,145 @@
       "erros": []
     },
     {
-      "slug": "drought-novel-rain-gauge-notebook-millimetre-mark-message-ration",
-      "title": "The Rain Gauge Notebook: Reading the Drought Novel by Millimetre, Mark, Message, and Ration",
+      "slug": "potato-slices-browning-in-air-but-staying-pale-under-lemon-water",
+      "title": "Potato slices browning in air but staying pale under lemon water",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/potato-slices-browning-in-air-but-staying-pale-under-lemon-water/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zinc-strip-bubbling-in-dilute-acid-while-copper-stays-almost-silent",
+      "title": "Zinc strip bubbling in dilute acid while copper stays almost silent",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zinc-strip-bubbling-in-dilute-acid-while-copper-stays-almost-silent/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "matches-flaring-as-red-phosphorus-strikes-the-rough-box-side",
+      "title": "Matches flaring as red phosphorus strikes the rough box side",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/matches-flaring-as-red-phosphorus-strikes-the-rough-box-side/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "han-dynasty-clerks-writing-tax-registers-on-bamboo-slips-with-brushes",
+      "title": "Han dynasty clerks writing tax registers on bamboo slips with brushes",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/han-dynasty-clerks-writing-tax-registers-on-bamboo-slips-with-brushes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "medieval-millers-taking-multure-grain-tolls-at-village-watermills",
+      "title": "Medieval millers taking multure grain tolls at village watermills",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/medieval-millers-taking-multure-grain-tolls-at-village-watermills/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina",
+      "title": "Tomb workers striking over delayed grain rations at Deir el Medina",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/tomb-workers-striking-over-delayed-grain-rations-at-deir-el-medina/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "venetian-glassmakers-confined-to-murano-furnaces-guarding-secret-recipes",
+      "title": "Venetian glassmakers confined to Murano furnaces guarding secret recipes",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/venetian-glassmakers-confined-to-murano-furnaces-guarding-secret-recipes/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "oxbow-lakes-trap-flood-sediment-beside-a-meandering-lowland-river",
+      "title": "Oxbow lakes trap flood sediment beside a meandering lowland river",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/oxbow-lakes-trap-flood-sediment-beside-a-meandering-lowland-river/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wood-frog-freezes-solid-then-thaws-with-a-beating-heart",
+      "title": "Wood frog freezes solid then thaws with a beating heart",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/wood-frog-freezes-solid-then-thaws-with-a-beating-heart/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "mending-circle-short-story-shirt-button-patch-reply",
+      "title": "The Mending Circle: Reading a Short Story by Shirt, Button, Patch, and Reply",
       "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/drought-novel-rain-gauge-notebook-millimetre-mark-message-ration/",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/mending-circle-short-story-shirt-button-patch-reply/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -158,40 +248,10 @@
       "erros": []
     },
     {
-      "slug": "private-window-untracked-badge-shared-school-computer-claim-audit",
-      "title": "The Private Window That Still Leaves Witnesses: Auditing an Untracked Badge on a Shared School Computer",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/private-window-untracked-badge-shared-school-computer-claim-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "exothermic-peak-between-two-samples-thermometer-claim-audit",
-      "title": "The Peak Between Two Samples: Auditing Thermometer Software Before It Certifies an Exothermic Reaction as Never Hot",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/exothermic-peak-between-two-samples-thermometer-claim-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "chemical-equation-drawing-fifty-two-tokens-younger-pupils-game",
-      "title": "Fifty-Two Tokens Survive the Drawing: A Cooperative Game Auditing a Chemical Equation Picture for Younger Pupils",
+      "slug": "subway-busker-permit-game-rotates-pitches-without-blocking-commuters",
+      "title": "Subway busker permit game rotates pitches without blocking commuters",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/chemical-equation-drawing-fifty-two-tokens-younger-pupils-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/subway-busker-permit-game-rotates-pitches-without-blocking-commuters/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +263,10 @@
       "erros": []
     },
     {
-      "slug": "river-myth-prompt-book-cue-margin-voice-return",
-      "title": "The River Myth Prompt Book: Reading Adaptation by Cue, Margin, Voice, and Return",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/river-myth-prompt-book-cue-margin-voice-return/",
+      "slug": "greedy-egyptian-fraction-expansions-make-denominators-explode",
+      "title": "Greedy Egyptian fraction expansions make denominators explode",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/greedy-egyptian-fraction-expansions-make-denominators-explode/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,40 +278,10 @@
       "erros": []
     },
     {
-      "slug": "terrace-chant-classic-verse-banner-drum-voice-reply",
-      "title": "The Terrace Chant and the Classic Verse: Reading Quotation by Banner, Drum, Voice, and Reply",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/terrace-chant-classic-verse-banner-drum-voice-reply/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "green-circle-centre-pivot-river-safe-claim-audit",
-      "title": "A Green Circle Is Not a River Kept Whole: Auditing Irrigation Software Before It Certifies a Centre-Pivot as River-Safe",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/green-circle-centre-pivot-river-safe-claim-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "phone-in-bed-school-night-forty-eight-tokens-game",
-      "title": "Forty-Eight Tokens Remain: A Cooperative Game Auditing the Claim That a Phone in Bed Costs a Teenager No School-Night Sleep",
+      "slug": "bookbindery-repair-game-matches-endpapers-to-damaged-spines",
+      "title": "Bookbindery repair game matches endpapers to damaged spines",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/phone-in-bed-school-night-forty-eight-tokens-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/bookbindery-repair-game-matches-endpapers-to-damaged-spines/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "irradiated-strawberries-preserved-taste-claim-audit",
-      "title": "Irradiated Strawberries Are Not Taste Preserved Proven: Auditing Food Software Before It Labels a Batch Fresh",
+      "slug": "catadoras-direct-contract-coleta-seletiva-badge-audit",
+      "title": "A Signed Contract Is Not a Fair Contract: Auditing Catadoras, Coleta Seletiva and Direct Municipal Payment Before Software Calls Recycling Inclusive",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/irradiated-strawberries-preserved-taste-claim-audit/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/catadoras-direct-contract-coleta-seletiva-badge-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -278,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "recommendation-algorithm-same-topic-videos-fifty-one-tokens-game",
-      "title": "Fifty-One Tokens Hold: A Cooperative Game Auditing the Claim That a Recommendation Algorithm Only Shows Same-Topic Videos",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/recommendation-algorithm-same-topic-videos-fifty-one-tokens-game/",
+      "slug": "a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout",
+      "title": "A kettle lid rattling as steam escapes through a narrow spout",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/a-kettle-lid-rattling-as-steam-escapes-through-a-narrow-spout/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -293,10 +323,10 @@
       "erros": []
     },
     {
-      "slug": "embroidery-sampler-stitch-motif-border-signature",
-      "title": "The Embroidery Sampler: Reading Derivative Creation by Stitch, Motif, Border, and Signature",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/embroidery-sampler-stitch-motif-border-signature/",
+      "slug": "a-magnet-dragging-iron-filings-into-arcs-beneath-a-glass-plate",
+      "title": "A magnet dragging iron filings into arcs beneath a glass plate",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/a-magnet-dragging-iron-filings-into-arcs-beneath-a-glass-plate/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "herbarium-sheet-label-pressing-locality-reply",
-      "title": "The Herbarium Sheet: Reading Intertextual Dialogue by Label, Pressing, Locality, and Reply",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/herbarium-sheet-label-pressing-locality-reply/",
+      "slug": "bicycle-spokes-humming-when-a-rider-coasts-past-a-metal-railing",
+      "title": "Bicycle spokes humming when a rider coasts past a metal railing",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bicycle-spokes-humming-when-a-rider-coasts-past-a-metal-railing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "class-wiki-edit-count-collaboration-proven-badge-audit",
-      "title": "A Class Wiki Full of Edits Is Not Collaboration Proven: Auditing School Software Before It Awards a Collaborative Learning Badge",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/class-wiki-edit-count-collaboration-proven-badge-audit/",
+      "slug": "bathwater-swirling-faster-as-the-tub-drains-through-a-narrow-outlet",
+      "title": "Bathwater swirling faster as the tub drains through a narrow outlet",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bathwater-swirling-faster-as-the-tub-drains-through-a-narrow-outlet/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +368,10 @@
       "erros": []
     },
     {
-      "slug": "library-due-date-slip-stamp-interval-trace-handover",
-      "title": "The Library Due-Date Slip: Reading Shared Meanings by Stamp, Interval, Trace, and Handover",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/library-due-date-slip-stamp-interval-trace-handover/",
+      "slug": "giant-kelp-anchors-to-rock-while-blades-chase-sunlight-upward",
+      "title": "Giant kelp anchors to rock while blades chase sunlight upward",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/giant-kelp-anchors-to-rock-while-blades-chase-sunlight-upward/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,40 +383,10 @@
       "erros": []
     },
     {
-      "slug": "pawnshop-pledge-ticket-object-sum-date-return",
-      "title": "The Pawnshop Pledge Ticket: Reading Micro-Narratives by Object, Sum, Date, and Return",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/pawnshop-pledge-ticket-object-sum-date-return/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "water-quality-report-community-poster-forty-nine-tokens-game",
-      "title": "Forty-Nine Tokens Hold: A Cooperative Game Auditing a Community Poster Summarising a Water Quality Report",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/water-quality-report-community-poster-forty-nine-tokens-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "obituary-notice-name-date-kin-silence",
-      "title": "The Small-Town Obituary Notice: Reading Micro-Biographies by Name, Date, Kin, and Silence",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/obituary-notice-name-date-kin-silence/",
+      "slug": "a-baker-giving-day-old-bread-to-strangers-rather-than-regular-customers",
+      "title": "A baker giving day old bread to strangers rather than regular customers",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-baker-giving-day-old-bread-to-strangers-rather-than-regular-customers/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

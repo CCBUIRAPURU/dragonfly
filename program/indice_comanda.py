@@ -145,9 +145,9 @@ def gh(*a, inp=None):
 # INDICE-MARCA dragonfly/program/indice_comanda.py#P10-get
 def get(repo,path):
     # Leitura publica sem login (Paulo 2026-12-27): repo publico nao pede gh.
-    # Escrita continua gh logado do dono. Redundancia: raw, api, githack, 3 voltas.
+    # Escrita continua gh logado do dono. Redundancia: api fresca, raw, githack, 3 voltas.
     q=urllib.parse.quote(path)
-    urls=[f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{q}",f"https://api.github.com/repos/andradepsa/{repo}/contents/{q}",f"https://raw.githack.com/andradepsa/{repo}/main/{q}"]
+    urls=[f"https://api.github.com/repos/andradepsa/{repo}/contents/{q}",f"https://raw.githubusercontent.com/andradepsa/{repo}/main/{q}",f"https://raw.githack.com/andradepsa/{repo}/main/{q}"]
     erro=None
     for volta in range(3):
         for url in urls:

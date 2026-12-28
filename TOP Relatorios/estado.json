@@ -1,8 +1,8 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35429,
-  "papers": 24493
+  "codigos": 35430,
+  "papers": 24494
  },
  "erros": {
   "85ceb98cbec27f3b": {
@@ -24,9 +24,18 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "32505dd53aa7bee5bc06ae99aeb9333d73c87ff57e88023cd9bdc052291a4d7b",
- "impressao_anterior": "f9fb5fbb227dad0f089343d10063502d95246bfd8f942d2491eda936c0e046b6",
- "quarentena": {},
+ "impressao": "6846438fec85db0824c29aee29297fdae2a358db5dd61aef7e2e30a0f5d0368d",
+ "impressao_anterior": "32505dd53aa7bee5bc06ae99aeb9333d73c87ff57e88023cd9bdc052291a4d7b",
+ "quarentena": {
+  "09ab55e007f2f7c1": {
+   "regra": "pages-fecha",
+   "top": 12
+  },
+  "827c3a9f225f4b0b": {
+   "regra": "pages-fecha-build",
+   "top": 30
+  }
+ },
  "resumo": {
   "1": [
    true,
@@ -45,7 +54,7 @@
   ],
   "12": [
    true,
-   true,
+   null,
    true
   ],
   "13": [
@@ -146,7 +155,7 @@
   "30": [
    true,
    false,
-   true
+   null
   ],
   "31": [
    true,

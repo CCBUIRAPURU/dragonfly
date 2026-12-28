@@ -1,22 +1,10 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35190,
-  "papers": 24254
+  "codigos": 35209,
+  "papers": 24273
  },
  "erros": {
-  "06dd373cfe02e408": {
-   "primeiro": "2026-12-27",
-   "regra": "corretor-rodada",
-   "top": 18,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "3b4a2a4a2de4af2a": {
-   "primeiro": "2026-12-27",
-   "regra": "verificador-rodada",
-   "top": 3,
-   "ultimo_relatorio": "2026-12-27"
-  },
   "5223e27e88d54914": {
    "primeiro": "2026-12-27",
    "regra": "indice-completo",
@@ -30,8 +18,8 @@
    "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "ad4c52f492b91d09fd74ecc33185e44882b6c21a2f7557c6474f19012c20506f",
- "impressao_anterior": "6998757ed9f110a18f0f703bd6b7a316ba811dc2326b3d34cba85a150a5aa6e5",
+ "impressao": "4946144ab3bfa1151b30c016c97255f5ae595d55cb945b8d00427ebeefb0584d",
+ "impressao_anterior": "ad4c52f492b91d09fd74ecc33185e44882b6c21a2f7557c6474f19012c20506f",
  "quarentena": {
   "19a9f05d64702a92": {
    "regra": "sem-reserva-dependente",
@@ -101,7 +89,7 @@
    true
   ],
   "18": [
-   false,
+   true,
    true,
    true
   ],
@@ -166,7 +154,7 @@
    true
   ],
   "3": [
-   false,
+   true,
    true,
    true
   ],

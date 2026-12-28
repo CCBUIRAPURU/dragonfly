@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24425,
+  "catalog_total": 24426,
   "checked_total": 23983,
-  "failed": 21709,
-  "passed": 2274,
-  "remaining_never_checked": 442,
-  "updated_at": "2026-12-28T05:54:09Z"
+  "failed": 21684,
+  "passed": 2299,
+  "remaining_never_checked": 443,
+  "updated_at": "2026-12-28T05:57:56Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -2973,15 +2973,12 @@
   },
   "a-road-tile-cuts-the-forest-and-isolates-monkey-groups-in-a-crossing-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/a-road-tile-cuts-the-forest-and-isolates-monkey-groups-in-a-crossing-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/a-road-tile-cuts-the-forest-and-isolates-monkey-groups-in-a-crossing-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/a-road-tile-cuts-the-forest-and-isolates-monkey-groups-in-a-crossing-game/"
-   ],
+   "errors": [],
    "fingerprint": "105ed4402c665662",
    "published_at": "2026-12-25T22:17:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A road tile cuts the forest and isolates monkey groups in a crossing game"
   },
   "a-sailor-following-a-chart-he-believes-is-wrong-in-a-storm": {
@@ -3691,15 +3688,12 @@
   },
   "a-tilapia-card-released-into-a-lagoon-eats-the-native-fish-tokens": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/a-tilapia-card-released-into-a-lagoon-eats-the-native-fish-tokens/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/a-tilapia-card-released-into-a-lagoon-eats-the-native-fish-tokens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/a-tilapia-card-released-into-a-lagoon-eats-the-native-fish-tokens/"
-   ],
+   "errors": [],
    "fingerprint": "dbf06cfd5c97a185",
    "published_at": "2026-12-25T22:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A tilapia card released into a lagoon eats the native fish tokens"
   },
   "a-town-clock-running-seven-minutes-slow-and-the-truth-of-shared-time": {
@@ -32447,15 +32441,12 @@
   },
   "bean-row-nodule-tokens-repay-a-nitrogen-debt-in-a-planting-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/bean-row-nodule-tokens-repay-a-nitrogen-debt-in-a-planting-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/bean-row-nodule-tokens-repay-a-nitrogen-debt-in-a-planting-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/bean-row-nodule-tokens-repay-a-nitrogen-debt-in-a-planting-game/"
-   ],
+   "errors": [],
    "fingerprint": "c1abb13a95de3ba5",
    "published_at": "2026-12-25T22:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bean row nodule tokens repay a nitrogen debt in a planting game"
   },
   "bearded-dragon-arid-woodland-beard-display-and-omnivorous-feeding": {
@@ -65097,15 +65088,12 @@
   },
   "clinic-waiting-lists-by-district-expose-unequal-access-to-physiotherapy-appointments": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/clinic-waiting-lists-by-district-expose-unequal-access-to-physiotherapy-appointments/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/clinic-waiting-lists-by-district-expose-unequal-access-to-physiotherapy-appointments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/clinic-waiting-lists-by-district-expose-unequal-access-to-physiotherapy-appointments/"
-   ],
+   "errors": [],
    "fingerprint": "9956fa07563b4a9b",
    "published_at": "2026-12-25T22:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clinic waiting lists by district expose unequal access to physiotherapy appointments"
   },
   "clinic-waiting-room-posters-and-wording-that-calms-or-commands": {
@@ -88361,15 +88349,12 @@
   },
   "detergent-foam-lingering-below-laundry-outflow-pipe": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/detergent-foam-lingering-below-laundry-outflow-pipe/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/detergent-foam-lingering-below-laundry-outflow-pipe/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/detergent-foam-lingering-below-laundry-outflow-pipe/"
-   ],
+   "errors": [],
    "fingerprint": "c762270fded443e6",
    "published_at": "2026-12-25T22:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Detergent foam lingering below a laundry outflow pipe"
   },
   "determinant-parallelogram-shear-area-scaling": {
@@ -97918,15 +97903,12 @@
   },
   "egg-carton-bedroom-door-acoustic-insulation-test-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/egg-carton-bedroom-door-acoustic-insulation-test-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/egg-carton-bedroom-door-acoustic-insulation-test-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/egg-carton-bedroom-door-acoustic-insulation-test-game/"
-   ],
+   "errors": [],
    "fingerprint": "188a12444da6b7d2",
    "published_at": "2026-12-25T22:04:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Egg Cartons on the Bedroom Door: A Cooperative Game of Absorption, Transmission and the Gap That Wins"
   },
   "egg-carton-door-acoustic-insulation-absorption-physics-review": {
@@ -98065,15 +98047,12 @@
   },
   "eggshell-dissolving-slowly-lemon-juice-overnight": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/eggshell-dissolving-slowly-lemon-juice-overnight/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/eggshell-dissolving-slowly-lemon-juice-overnight/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/eggshell-dissolving-slowly-lemon-juice-overnight/"
-   ],
+   "errors": [],
    "fingerprint": "cd6a76fec3f5b124",
    "published_at": "2026-12-25T22:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eggshell dissolving slowly in lemon juice overnight"
   },
   "eggshell-pore-canals-balancing-gas-exchange-and-water-loss": {
@@ -98472,15 +98451,12 @@
   },
   "elder-shares-seed-knowledge-refuses-company-contract": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/elder-shares-seed-knowledge-refuses-company-contract/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/elder-shares-seed-knowledge-refuses-company-contract/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/elder-shares-seed-knowledge-refuses-company-contract/"
-   ],
+   "errors": [],
    "fingerprint": "449834d26a23a5a5",
    "published_at": "2026-12-25T22:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An elder shares seed knowledge but refuses a company contract"
   },
   "elderly-care-homes-history-general-knowledge": {
@@ -108939,15 +108915,12 @@
   },
   "expired-sunscreen-separating-inside-hot-beach-bag": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/expired-sunscreen-separating-inside-hot-beach-bag/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/expired-sunscreen-separating-inside-hot-beach-bag/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/expired-sunscreen-separating-inside-hot-beach-bag/"
-   ],
+   "errors": [],
    "fingerprint": "0dd299c6fba24159",
    "published_at": "2026-12-25T22:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Expired sunscreen separating inside a hot beach bag"
   },
   "expiry-dates-and-batch-codes-on-food-packaging-when-a-recall-reaches-the-supermarket-shelf": {
@@ -117824,15 +117797,12 @@
   },
   "food-colouring-candy-daily-limit-child-intake-software-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/food-colouring-candy-daily-limit-child-intake-software-refusal/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/food-colouring-candy-daily-limit-child-intake-software-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/food-colouring-candy-daily-limit-child-intake-software-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "e0973535306e5f40",
    "published_at": "2026-12-25T22:04:26Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Food Colouring in Coloured Candy and the Daily Intake Limit: Cumulative Dose Accounting and the Software Refusal Rule"
   },
   "food-culture-cuisine-identity-migration": {
@@ -151697,15 +151667,12 @@
   },
   "iron-atoms-blood-forged-ancient-massive-stars": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/iron-atoms-blood-forged-ancient-massive-stars/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/iron-atoms-blood-forged-ancient-massive-stars/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/iron-atoms-blood-forged-ancient-massive-stars/"
-   ],
+   "errors": [],
    "fingerprint": "036399f890105ca9",
    "published_at": "2026-12-25T22:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iron atoms in blood forged inside ancient massive stars"
   },
   "iron-bacteria-ochre-well-clogging-chemistry-review": {
@@ -151801,15 +151768,12 @@
   },
   "iron-plaque-coats-rice-roots-and-traps-arsenic-in-flooded-paddies": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/iron-plaque-coats-rice-roots-and-traps-arsenic-in-flooded-paddies/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/iron-plaque-coats-rice-roots-and-traps-arsenic-in-flooded-paddies/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/iron-plaque-coats-rice-roots-and-traps-arsenic-in-flooded-paddies/"
-   ],
+   "errors": [],
    "fingerprint": "648dce1cd7086404",
    "published_at": "2026-12-25T22:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Iron plaque coats rice roots and traps arsenic in flooded paddies"
   },
   "iron-pnictide-vortex-activation-barriers-mapped-by-magnetic-relaxation-protocols": {
@@ -179068,15 +179032,12 @@
   },
   "metal-playground-slide-heating-under-midday-sun": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/metal-playground-slide-heating-under-midday-sun/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/metal-playground-slide-heating-under-midday-sun/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/metal-playground-slide-heating-under-midday-sun/"
-   ],
+   "errors": [],
    "fingerprint": "49e0459903168e68",
    "published_at": "2026-12-25T22:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Metal playground slide heating under midday sun"
   },
   "metal-spoon-feels-colder-than-wooden-spoon-thermal-effusivity": {
@@ -201171,15 +201132,12 @@
   },
   "paint-solvent-closed-room-mask-ventilation-exposure-software-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/paint-solvent-closed-room-mask-ventilation-exposure-software-refusal/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/paint-solvent-closed-room-mask-ventilation-exposure-software-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/paint-solvent-closed-room-mask-ventilation-exposure-software-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "aa46c43f6cc276d2",
    "published_at": "2026-12-25T22:16:46Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paint Solvent in a Closed Room: Ventilation, the Wrong Mask and the Software Refusal of a Safe Verdict"
   },
   "paint-solvent-closed-room-ventilation-mask-chemistry-review": {
@@ -202023,15 +201981,12 @@
   },
   "paper-helicopter-spinning-slower-longer-rotor-blades": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/paper-helicopter-spinning-slower-longer-rotor-blades/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/paper-helicopter-spinning-slower-longer-rotor-blades/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/paper-helicopter-spinning-slower-longer-rotor-blades/"
-   ],
+   "errors": [],
    "fingerprint": "2596f474a4b25256",
    "published_at": "2026-12-25T22:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Paper helicopter spinning slower with longer rotor blades"
   },
   "paper-mills-rag-sorting-watermarks-and-excise-duty-on-paper": {
@@ -206588,15 +206543,12 @@
   },
   "periphery-youth-public-university-dress-speech-codes-enter-dress-speak-stay": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/periphery-youth-public-university-dress-speech-codes-enter-dress-speak-stay/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/periphery-youth-public-university-dress-speech-codes-enter-dress-speak-stay/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/periphery-youth-public-university-dress-speech-codes-enter-dress-speak-stay/"
-   ],
+   "errors": [],
    "fingerprint": "6fbc5224ac717865",
    "published_at": "2026-12-25T22:15:48Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Gate Opens, the Code Remains: A Young Man from the Periphery Enters a Public University"
   },
   "periphrastic-future-ir-infinitive-spoken-review": {
@@ -229134,15 +229086,12 @@
   },
   "red-giant-engulfing-planets-expanding-sun-orbit-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/red-giant-engulfing-planets-expanding-sun-orbit-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/red-giant-engulfing-planets-expanding-sun-orbit-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/red-giant-engulfing-planets-expanding-sun-orbit-game/"
-   ],
+   "errors": [],
    "fingerprint": "015edacf39ca3ef6",
    "published_at": "2026-12-25T22:16:15Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Red Giant at the Shoreline: A Cooperative Game of Expanding Sun, Widening Orbit and Engulfed Planets"
   },
   "red-giant-star-engulfing-nearby-planets-review": {
@@ -234058,15 +234007,12 @@
   },
   "retired-tram-conductor-writes-quatrains-old-route-maps": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/retired-tram-conductor-writes-quatrains-old-route-maps/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/retired-tram-conductor-writes-quatrains-old-route-maps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/retired-tram-conductor-writes-quatrains-old-route-maps/"
-   ],
+   "errors": [],
    "fingerprint": "0c5153aedfdae708",
    "published_at": "2026-12-25T22:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A retired tram conductor writes quatrains on old route maps"
   },
   "retired-tram-conductors-keep-a-domino-table-beside-the-depot-canteen-window": {
@@ -254035,15 +253981,12 @@
   },
   "sieve-tube-elements-lose-their-nuclei-and-depend-on-companion-cells": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/sieve-tube-elements-lose-their-nuclei-and-depend-on-companion-cells/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/sieve-tube-elements-lose-their-nuclei-and-depend-on-companion-cells/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/sieve-tube-elements-lose-their-nuclei-and-depend-on-companion-cells/"
-   ],
+   "errors": [],
    "fingerprint": "411b47a18c946e36",
    "published_at": "2026-12-25T22:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sieve tube elements lose their nuclei and depend on companion cells"
   },
   "sifaka-lemur-vertical-clinging-leaping-madagascar-forests": {
@@ -268017,15 +267960,12 @@
   },
   "street-vendor-licence-hearing-own-language": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/street-vendor-licence-hearing-own-language/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/street-vendor-licence-hearing-own-language/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/street-vendor-licence-hearing-own-language/"
-   ],
+   "errors": [],
    "fingerprint": "e973f3bb9946e0ee",
    "published_at": "2026-12-25T22:04:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A street vendor asks for a licence hearing in her own language"
   },
   "street-vendor-price-calls-and-the-arithmetic-hidden-in-bundle-offers": {
@@ -275643,15 +275583,12 @@
   },
   "tempered-glass-shower-screen-small-blunt-fragments-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/tempered-glass-shower-screen-small-blunt-fragments-game/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/tempered-glass-shower-screen-small-blunt-fragments-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/tempered-glass-shower-screen-small-blunt-fragments-game/"
-   ],
+   "errors": [],
    "fingerprint": "7b2320cf6dbfa920",
    "published_at": "2026-12-25T22:08:44Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Shower Screen That Breaks into Dice: A Cooperative Game of Tempered Glass and Safe Failure"
   },
   "tempered-glass-small-fragments": {
@@ -275809,15 +275746,12 @@
   },
   "ten-years-service-elevator-domestic-worker-enter-clean-wait-belong": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/ten-years-service-elevator-domestic-worker-enter-clean-wait-belong/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/ten-years-service-elevator-domestic-worker-enter-clean-wait-belong/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/ten-years-service-elevator-domestic-worker-enter-clean-wait-belong/"
-   ],
+   "errors": [],
    "fingerprint": "948e0da341bd170c",
    "published_at": "2026-12-25T22:04:01Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ten Years at the Service Elevator: A Domestic Worker and Two Doors"
   },
   "tenancy-deposit-protection-english-prescribed-information-deductions": {
@@ -280939,15 +280873,12 @@
   },
   "tide-pool-level-lagging-behind-harbour-tide-tables": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/tide-pool-level-lagging-behind-harbour-tide-tables/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/tide-pool-level-lagging-behind-harbour-tide-tables/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/tide-pool-level-lagging-behind-harbour-tide-tables/"
-   ],
+   "errors": [],
    "fingerprint": "089019cf056fddf2",
    "published_at": "2026-12-25T22:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tide pool level lagging behind harbour tide tables"
   },
   "tide-pool-survey-program-flags-unsafe-rock-sampling-times": {
@@ -287020,15 +286951,12 @@
   },
   "tuna-purse-seine-dolphin-encirclement-pacific-label-software-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/tuna-purse-seine-dolphin-encirclement-pacific-label-software-refusal/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/tuna-purse-seine-dolphin-encirclement-pacific-label-software-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/tuna-purse-seine-dolphin-encirclement-pacific-label-software-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "dcfbd51cac3597e8",
    "published_at": "2026-12-25T22:09:11Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tuna Purse-Seine Fishing and Dolphins in the Pacific: Set Records, Segregated Wells and the Dolphin-Safe Label Refusal Rule"
   },
   "tuna-purse-seine-dolphins-pacific-bycatch-geography-review": {
@@ -292496,15 +292424,12 @@
   },
   "venezuelan-immigrants-food-fair-boa-vista-square-cook-sell-taste-belong": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/venezuelan-immigrants-food-fair-boa-vista-square-cook-sell-taste-belong/",
-   "checked_at": "2026-12-27T10:40:30Z",
+   "checked_at": "2026-12-28T05:57:56Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/venezuelan-immigrants-food-fair-boa-vista-square-cook-sell-taste-belong/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/venezuelan-immigrants-food-fair-boa-vista-square-cook-sell-taste-belong/"
-   ],
+   "errors": [],
    "fingerprint": "f8e6768725b79538",
    "published_at": "2026-12-25T22:11:51Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Arepas in the Square: Venezuelan Immigrants, a Food Fair, and Belonging in Boa Vista"
   },
   "venice-lagoon-subsidence-tourism": {

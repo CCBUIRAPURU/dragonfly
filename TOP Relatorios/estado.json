@@ -11,6 +11,12 @@
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
   },
+  "e21b1f3d7449c8ca": {
+   "primeiro": "2026-12-28",
+   "regra": "ultimo-lote-recente",
+   "top": 5,
+   "ultimo_relatorio": "2026-12-28"
+  },
   "e3bb7cbc260caf4b": {
    "primeiro": "2026-12-28",
    "regra": "volumes-estrutura",
@@ -24,8 +30,8 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "98502e9c07fe9a46edbf012aaf4de703e4524eeacc26d41189360ea86a2fe294",
- "impressao_anterior": "998e6d295933a17817f96b7774543f44196470bcb9d90cf53aa3f5f68890832a",
+ "impressao": "7894bdadc3e4a1ff00c4eabeaf1095921c4e7abbd7e7fd735b1fb6d549d12c5e",
+ "impressao_anterior": "98502e9c07fe9a46edbf012aaf4de703e4524eeacc26d41189360ea86a2fe294",
  "quarentena": {},
  "resumo": {
   "1": [
@@ -181,7 +187,7 @@
   "5": [
    true,
    true,
-   true
+   false
   ],
   "6": [
    true,

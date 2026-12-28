@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 17:35:19 -03",
+  "gerado_em": "2026-12-28 17:50:09 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24600,
+    "catalogo_total": 24616,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 22028
+    "restantes": 22019
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22028",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 22019",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "natural-potassium-backyard-soil-samples-background-radiation-game",
-      "title": "The Garden That Clicks Softly: A Cooperative Game of Natural Potassium, Backyard Soil and Background Radiation",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/natural-potassium-backyard-soil-samples-background-radiation-game/",
+      "slug": "market-stall-canopy-rain-runoff-gutter-fall-neighbouring-pitches",
+      "title": "Market stall canopy rain runoff and gutter fall between neighbouring pitches",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/market-stall-canopy-rain-runoff-gutter-fall-neighbouring-pitches/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "benzene-gasoline-vapour-car-fuelling-attendant-exposure-software-refusal",
-      "title": "Benzene in Gasoline Vapour during Car Fuelling: Attendant Exposure Accounting and the Pump Refusal Rule",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/benzene-gasoline-vapour-car-fuelling-attendant-exposure-software-refusal/",
+      "slug": "portuguese-taxi-driver-voice-message-airport-pickup-terminal",
+      "title": "Portuguese taxi driver voice messages arranging an airport pickup terminal",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-taxi-driver-voice-message-airport-pickup-terminal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,10 +53,10 @@
       "erros": []
     },
     {
-      "slug": "toy-unboxing-child-influencer-open-play-want-ask",
-      "title": "The Box Opens Before the Toy: Child Influencer Unboxing and the Lesson of Wanting",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/toy-unboxing-child-influencer-open-play-want-ask/",
+      "slug": "mothballs-shrinking-closed-wardrobe-drawer-through-winter",
+      "title": "Mothballs shrinking in a closed wardrobe drawer through winter",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/mothballs-shrinking-closed-wardrobe-drawer-through-winter/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -68,40 +68,10 @@
       "erros": []
     },
     {
-      "slug": "english-bus-driver-announcement-detour-flooded-street-passengers",
-      "title": "English bus driver announcements explaining a detour around a flooded street",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-bus-driver-announcement-detour-flooded-street-passengers/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bathroom-scale-readings-shifting-foot-placement-tiles",
-      "title": "Bathroom scale readings shifting with foot placement on tiles",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/bathroom-scale-readings-shifting-foot-placement-tiles/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "censored-prisoner-letters-black-ink-family-archive-box",
-      "title": "Censored prisoner letters with black ink lines in a family archive box",
+      "slug": "manumission-letter-folded-inside-family-bible-pages",
+      "title": "A manumission letter folded inside the pages of a family Bible",
       "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/censored-prisoner-letters-black-ink-family-archive-box/",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/manumission-letter-folded-inside-family-bible-pages/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,10 +83,160 @@
       "erros": []
     },
     {
-      "slug": "postage-stamp-perforations-tearing-straight-edge",
-      "title": "Postage stamp perforations and the art of tearing a straight edge",
+      "slug": "museum-label-primitive-hunter-gatherers-steel-tools-beside",
+      "title": "A museum label calling hunter gatherers primitive beside their steel tools",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/museum-label-primitive-hunter-gatherers-steel-tools-beside/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "naturalisation-oath-read-port-city-registry-office",
+      "title": "A naturalisation oath read aloud in a port city registry office",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/naturalisation-oath-read-port-city-registry-office/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "patched-school-satchel-kept-rural-school-closed",
+      "title": "A patched school satchel kept after a rural school closed",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/patched-school-satchel-kept-rural-school-closed/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "charcoal-sacks-weighed-roadside-depot-city-barbecue-shops",
+      "title": "Charcoal sacks weighed at a roadside depot before city barbecue shops",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/charcoal-sacks-weighed-roadside-depot-city-barbecue-shops/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fence-line-moved-riverbank-collapse-two-cattle-farms",
+      "title": "A fence line moved after riverbank collapse between two cattle farms",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fence-line-moved-riverbank-collapse-two-cattle-farms/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "night-bus-drivers-marking-flooded-underpasses-shared-phone-map",
+      "title": "Night bus drivers marking flooded underpasses on a shared phone map",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/night-bus-drivers-marking-flooded-underpasses-shared-phone-map/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "students-commuting-boat-secondary-school-across-reservoir",
+      "title": "Students commuting by boat to a secondary school across a reservoir",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/students-commuting-boat-secondary-school-across-reservoir/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pavement-vendors-follow-bus-stop-shade-across-noon-street",
+      "title": "Pavement vendors follow bus stop shade across a noon street",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pavement-vendors-follow-bus-stop-shade-across-noon-street/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "newcomer-families-learn-school-lunch-customs-from-a-translated-noticeboard-by-the-gate",
+      "title": "Newcomer families learn school lunch customs from a translated noticeboard by the gate",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/newcomer-families-learn-school-lunch-customs-from-a-translated-noticeboard-by-the-gate/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "football-supporters-rewrite-club-anthem-women-players-win-regional-cup",
+      "title": "Football supporters rewrite a club anthem after women players win the regional cup",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/football-supporters-rewrite-club-anthem-women-players-win-regional-cup/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "thermometer-sun-shade-readings-same-afternoon",
+      "title": "Two thermometers in sun and shade giving different readings on one afternoon",
       "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/postage-stamp-perforations-tearing-straight-edge/",
+      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/thermometer-sun-shade-readings-same-afternoon/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -128,10 +248,10 @@
       "erros": []
     },
     {
-      "slug": "extension-cord-warming-under-rug-space-heater",
-      "title": "Extension cord warming under a rug powering a space heater",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/extension-cord-warming-under-rug-space-heater/",
+      "slug": "beverage-sponsored-music-festival-installment-tickets-hear-brand-borrow-belong",
+      "title": "The Chorus on Credit: A Beverage-Sponsored Festival and Tickets in Installments",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/beverage-sponsored-music-festival-installment-tickets-hear-brand-borrow-belong/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -143,25 +263,10 @@
       "erros": []
     },
     {
-      "slug": "radio-announcer-reads-election-results-candlelight-town-hall",
-      "title": "A radio announcer reads election results by candlelight in a town hall",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/radio-announcer-reads-election-results-candlelight-town-hall/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lead-paint-peeling-old-school-classroom-wall-dust-clearance-software-refusal",
-      "title": "Lead Paint Peeling from an Old School Classroom Wall: Dust, Clearance Wipes and the Refusal Rule",
+      "slug": "broken-fluorescent-lamp-mercury-kitchen-incident-software-ventilation-refusal",
+      "title": "Mercury from a Broken Fluorescent Lamp on the Kitchen Floor: Incident Software, Ventilation Decay and the Refusal Rule",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lead-paint-peeling-old-school-classroom-wall-dust-clearance-software-refusal/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/broken-fluorescent-lamp-mercury-kitchen-incident-software-ventilation-refusal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -173,25 +278,10 @@
       "erros": []
     },
     {
-      "slug": "telenovela-outfit-sold-out-popular-shops-watch-copy-wear-belong",
-      "title": "The Dress Everyone Saw on Monday: A Telenovela Outfit and the Sold-Out Popular Shops",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/telenovela-outfit-sold-out-popular-shops-watch-copy-wear-belong/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "market-scale-wind-gusts-pan-oscillation-uncertainty-game",
-      "title": "Weighing Oranges in the Wind: A Cooperative Game of Market Scales, Gusts and Honest Uncertainty",
+      "slug": "lemon-juice-test-lamp-copper-zinc-electrodes-series-cells-game",
+      "title": "Lighting a Lamp with Lemon Juice: A Cooperative Game of Copper Electrodes and Series Cells",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/market-scale-wind-gusts-pan-oscillation-uncertainty-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/lemon-juice-test-lamp-copper-zinc-electrodes-series-cells-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +293,10 @@
       "erros": []
     },
     {
-      "slug": "microwave-door-mesh-holes-smaller-cooking-wavelength",
-      "title": "Microwave door mesh holes smaller than the cooking wavelength",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/microwave-door-mesh-holes-smaller-cooking-wavelength/",
+      "slug": "chess-club-score-sheet-portuguese-notation-disputed-move-argument",
+      "title": "A chess club score sheet and Portuguese notation when a disputed move needs argument",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/chess-club-score-sheet-portuguese-notation-disputed-move-argument/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +308,10 @@
       "erros": []
     },
     {
-      "slug": "schoolchildren-copy-empire-borders-outdated-classroom-atlas",
-      "title": "Schoolchildren copy empire borders from an outdated classroom atlas",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/schoolchildren-copy-empire-borders-outdated-classroom-atlas/",
+      "slug": "asbestos-roof-tile-removal-registry-exposure-control-software-refusal",
+      "title": "Asbestos in an Old Roof Tile: Removal Registry Software, Fibre Exposure Control and the Refusal Rule",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/asbestos-roof-tile-removal-registry-exposure-control-software-refusal/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,115 +323,10 @@
       "erros": []
     },
     {
-      "slug": "clay-roof-tiles-releasing-stored-afternoon-heat-bedrooms",
-      "title": "Clay roof tiles releasing stored afternoon heat into bedrooms",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/clay-roof-tiles-releasing-stored-afternoon-heat-bedrooms/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "widow-keeps-ration-coupons-sewn-inside-coat-lining",
-      "title": "A widow keeps ration coupons sewn inside a coat lining",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/widow-keeps-ration-coupons-sewn-inside-coat-lining/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "rain-rinsing-sunscreen-swimmers-small-reservoir",
-      "title": "Rain rinsing sunscreen from swimmers into a small reservoir",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/rain-rinsing-sunscreen-swimmers-small-reservoir/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "well-diggers-read-ant-trails-choosing-dryland-drilling-spot",
-      "title": "Well diggers read ant trails before choosing a dryland drilling spot",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/well-diggers-read-ant-trails-choosing-dryland-drilling-spot/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pool-chlorine-test-strip-chart-colour-blind-attendant",
-      "title": "Pool chlorine test strip chart read by a colour blind attendant",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/pool-chlorine-test-strip-chart-colour-blind-attendant/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "goat-herders-rotate-grazing-after-rain-pools-caatinga",
-      "title": "Goat herders rotate grazing after rain pools form in the caatinga",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/goat-herders-rotate-grazing-after-rain-pools-caatinga/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "car-advertisement-freedom-alone-empty-road-show-empty-promise-drive",
-      "title": "Freedom with Nobody Else on the Road: A Car Advertisement and the Empty Highway",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/car-advertisement-freedom-alone-empty-road-show-empty-promise-drive/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "leaf-pigments-filter-paper-chromatography-retention-factor-game",
-      "title": "Separating Leaf Pigments on Filter Paper: A Cooperative Game of Solvent Fronts and Retention Factors",
+      "slug": "sugar-crystals-seeded-stick-supersaturated-syrup-nucleation-growth-game",
+      "title": "Crystals on a Stick: A Cooperative Game of Sugar Growing in Supersaturated Syrup",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/leaf-pigments-filter-paper-chromatography-retention-factor-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/sugar-crystals-seeded-stick-supersaturated-syrup-nucleation-growth-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +338,10 @@
       "erros": []
     },
     {
-      "slug": "baking-soda-fizzing-vinegar-cloth-lifting-tomato-stain",
-      "title": "Baking soda fizzing on a vinegar cloth lifting a tomato stain",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/baking-soda-fizzing-vinegar-cloth-lifting-tomato-stain/",
+      "slug": "weekly-shop-window-last-month-clothes-look-old-show-age-shame-replace",
+      "title": "New This Week, Old by Friday: The Weekly Shop Window and Manufactured Age",
+      "discipline": "Dragonfly Literature",
+      "url": "https://andradepsa.github.io/dragonfly-literature/articles/weekly-shop-window-last-month-clothes-look-old-show-age-shame-replace/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +353,10 @@
       "erros": []
     },
     {
-      "slug": "hovercraft-skirt-lifting-a-plywood-disc-on-a-leaf-blower-cushion",
-      "title": "Hovercraft skirt lifting a plywood disc on a leaf blower cushion",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/hovercraft-skirt-lifting-a-plywood-disc-on-a-leaf-blower-cushion/",
+      "slug": "pygmy-seahorses-match-gorgonian-coral-colour-and-tubercle-texture",
+      "title": "Pygmy seahorses match gorgonian coral colour and tubercle texture",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/pygmy-seahorses-match-gorgonian-coral-colour-and-tubercle-texture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +368,25 @@
       "erros": []
     },
     {
-      "slug": "mountain-pass-fog-strands-potato-trucks-village-square",
-      "title": "Mountain pass fog strands potato trucks in a village square",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/mountain-pass-fog-strands-potato-trucks-village-square/",
+      "slug": "shark-skeleton-cartilage-tesserae-stiffen-jaws",
+      "title": "A shark skeleton remains cartilage while mineralised tesserae stiffen its jaws",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/shark-skeleton-cartilage-tesserae-stiffen-jaws/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "english-charity-shop-window-sign-donations-please-no-furniture",
+      "title": "English charity shop window signs asking for donations but no furniture",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/english-charity-shop-window-sign-donations-please-no-furniture/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

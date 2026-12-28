@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 09:02:59 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 09:08:05 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24456
+- catalogo_total: 24462
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 09:02:59 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 23284
+- restantes: 23265
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23284
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 23265
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design
-- titulo: Reading a slope that remembers: avalanche weak layers, slope angle, and mitigation in game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/avalanche-snowpack-weak-layer-slope-angle-mitigation-forecast-game-design/
-- erro: nenhum
-
-### PASS submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design
-- titulo: Hooking a garden hose in the abyss: submarine cable fault, grapnel recovery, and splice in game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/submarine-cable-fault-grapnel-recovery-splice-weather-window-repair-game-design/
-- erro: nenhum
-
-### PASS wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry
-- titulo: Ash Is Not Lime by Weight: Auditing the Calcium Carbonate Equivalent Denominator
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry/
-- erro: nenhum
-
-### PASS four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography
-- titulo: Four Pharmacies, One Corner, None in the Periphery: A Catchment Walk-Time Audit
+### PASS irrigation-well-spacing-interference-drawdown-alluvial-aquifer-geography
+- titulo: Neighbours in the cone: irrigation well spacing, interference drawdown and alluvial aquifer management
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/four-pharmacies-one-corner-none-in-periphery-catchment-walk-time-audit-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/irrigation-well-spacing-interference-drawdown-alluvial-aquifer-geography/
 - erro: nenhum
 
-### PASS assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit
-- titulo: The Robot Was Fast, the Line Was Not: Safety-Sensor False Stops and Effective Output
-- disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/assembly-robot-safety-sensor-false-stop-downtime-effective-output-audit/
-- erro: nenhum
-
-### PASS serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids
-- titulo: Serpentinization of olivine: iron partitioning, hydrogen and methane generation and alkaline fluids
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids/
-- erro: nenhum
-
-### PASS snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit
-- titulo: Snake Pelvic Spurs: A Hindlimb Vestige and Courtship Function Audit
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/snake-pelvic-spurs-hindlimb-vestige-courtship-function-audit/
-- erro: nenhum
-
-### PASS cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity
-- titulo: Cisplatin aquation as a chloride switch: DNA platination, resistance and nephrotoxicity
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity/
-- erro: nenhum
-
-### PASS market-stalls-square-packing-aisle-sidewalk-clear-game-audit
-- titulo: Sixty-Four Stalls on Paper, Thirty-Eight on the Square: A Market-Stall Packing Game of Aisles, Queues and a Clear Sidewalk
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/market-stalls-square-packing-aisle-sidewalk-clear-game-audit/
-- erro: nenhum
-
-### PASS flower-opening-darkness-free-running-period-drift-cue-leak-audit
-- titulo: Flower Opening in Darkness: A Free-Running Period Drift and Cue-Leak Audit
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/flower-opening-darkness-free-running-period-drift-cue-leak-audit/
-- erro: nenhum
-
-### PASS jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography
-- titulo: From Valley Ore to a European Car: A Mass-Balance and Value-Share Audit of Jequitinhonha Lithium
+### PASS riparian-buffer-width-groundwater-nitrate-removal-residence-time-geography
+- titulo: Width is not treatment: riparian buffer width, groundwater residence time and nitrate removal
 - disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/jequitinhonha-lithium-ore-to-european-electric-car-battery-mass-balance-audit-geography/
+- url: https://andradepsa.github.io/dragonfly-geography/articles/riparian-buffer-width-groundwater-nitrate-removal-residence-time-geography/
 - erro: nenhum
 
-### PASS a-heavy-wardrobe-refusing-to-slide-until-it-suddenly-lurches-forward
-- titulo: A heavy wardrobe refusing to slide until it suddenly lurches forward
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/a-heavy-wardrobe-refusing-to-slide-until-it-suddenly-lurches-forward/
+### PASS henneguya-salminicola-mitochondrial-genome-loss-anaerobic-animal
+- titulo: An animal without a mitochondrial genome: Henneguya salminicola and the limits of aerobic life
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/henneguya-salminicola-mitochondrial-genome-loss-anaerobic-animal/
 - erro: nenhum
 
-### PASS tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology
-- titulo: Permanent, but negotiable: consultation, stigma and mainstreaming in the tattoo studio
+### PASS thiomargarita-magnifica-pepin-organelle-bacterial-gigantism
+- titulo: A centimetre-long bacterium: Thiomargarita magnifica, pepin organelles and the limits of bacterial size
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/thiomargarita-magnifica-pepin-organelle-bacterial-gigantism/
+- erro: nenhum
+
+### PASS promises-to-the-dying-fidelity-after-death-obligation-philosophy
+- titulo: Promises to the dying: fidelity, obligation and care after death
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/promises-to-the-dying-fidelity-after-death-obligation-philosophy/
+- erro: nenhum
+
+### PASS pharmacy-supervised-methadone-consumption-stigma-queue-sociology
+- titulo: The watched swallow: supervised methadone consumption, pharmacy queues and the daily production of stigma
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/pharmacy-supervised-methadone-consumption-stigma-queue-sociology/
 - erro: nenhum
 
-### PASS pisano-periods-fibonacci-moduli-census-two-thousand
-- titulo: Period 7,500 at modulus 1,250: exact Pisano census to 2,000
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/pisano-periods-fibonacci-moduli-census-two-thousand/
+### PASS school-admissions-appeal-hearing-parental-advocacy-allocation-sociology
+- titulo: The second application: parental advocacy, legibility and fairness in the school admissions appeal hearing
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/school-admissions-appeal-hearing-parental-advocacy-allocation-sociology/
 - erro: nenhum
 
-### PASS two-primitive-root-artin-census-primes-hundred-thousand
-- titulo: 2 generates 37.57 percent: exact Artin primitive root census to 100,000
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/two-primitive-root-artin-census-primes-hundred-thousand/
+### PASS tenant-deposit-deduction-checkout-inventory-dispute-sociology
+- titulo: Charged for living there: tenant deposit deductions, check-out inventories and the price of wear and tear
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/tenant-deposit-deduction-checkout-inventory-dispute-sociology/
 - erro: nenhum
 
-### PASS nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa
-- titulo: Nonada and beyond: neologism, word creation and sertão speech in Guimarães Rosa
+### PASS church-bell-ringing-tower-apprenticeship-soundscape-recruitment-sociology
+- titulo: Heard but seldom seen: apprenticeship, soundscape and recruitment in church bell ringing
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/church-bell-ringing-tower-apprenticeship-soundscape-recruitment-sociology/
+- erro: nenhum
+
+### PASS charity-shops-donations-sorting-volunteers-reuse-waste
+- titulo: The second life of a coat: charity shops, donations, sorting, volunteers and reuse
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/charity-shops-donations-sorting-volunteers-reuse-waste/
+- erro: nenhum
+
+### PASS community-composting-food-scraps-contamination-participation-soil
+- titulo: The shared heap: community composting, food scraps, contamination, participation and soil
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/community-composting-food-scraps-contamination-participation-soil/
+- erro: nenhum
+
+### PASS delayed-mimic-rival-copies-player-inputs-tutorial-boss-game-design
+- titulo: The delayed mimic rival: copying player inputs as tutorial and boss in game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/delayed-mimic-rival-copies-player-inputs-tutorial-boss-game-design/
+- erro: nenhum
+
+### PASS fading-player-map-annotations-revisit-refresh-memory-exploration-game-design
+- titulo: Fading player map annotations: revisit refresh and memory in exploration game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/fading-player-map-annotations-revisit-refresh-memory-exploration-game-design/
+- erro: nenhum
+
+### PASS gender-stereotype-role-nouns-pronoun-resolution-english-reading
+- titulo: The electrician herself: gender stereotypes, role nouns and pronoun resolution in English reading
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/gender-stereotype-role-nouns-pronoun-resolution-english-reading/
+- erro: nenhum
+
+### PASS lexical-bias-spoonerism-feedback-monitoring-english-speech-errors
+- titulo: Why slips become words: lexical bias, feedback and monitoring in English speech errors
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/lexical-bias-spoonerism-feedback-monitoring-english-speech-errors/
+- erro: nenhum
+
+### PASS phonological-neighborhood-density-lexical-competition-english-spoken-words
+- titulo: Crowded sounds: phonological neighborhood density and lexical competition in English spoken words
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/phonological-neighborhood-density-lexical-competition-english-spoken-words/
+- erro: nenhum
+
+### PASS bingo-hall-eyes-down-sociability-stake-control-sociology
+- titulo: Eyes down, stakes bounded: sociability, respectability and controlled chance in the bingo hall
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/bingo-hall-eyes-down-sociability-stake-control-sociology/
+- erro: nenhum
+
+### PASS a-sunburn-appearing-hours-after-a-cloudy-afternoon-at-the-beach
+- titulo: A sunburn appearing hours after a cloudy afternoon at the beach
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/a-sunburn-appearing-hours-after-a-cloudy-afternoon-at-the-beach/
+- erro: nenhum
+
+### PASS foster-carer-home-assessment-intimacy-state-scrutiny-sociology
+- titulo: Love under inspection: foster carer assessment, domestic intimacy and state scrutiny
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/foster-carer-home-assessment-intimacy-state-scrutiny-sociology/
+- erro: nenhum
+
+### PASS a-cast-iron-skillet-staying-hot-long-after-the-gas-flame-is-turned-off
+- titulo: A cast iron skillet staying hot long after the gas flame is turned off
+- disciplina: Dragonfly Physics
+- url: https://andradepsa.github.io/dragonfly-physics/articles/a-cast-iron-skillet-staying-hot-long-after-the-gas-flame-is-turned-off/
+- erro: nenhum
+
+### PASS portuguese-windmill-sail-setting-note-names-reef-point-brake-rope-grain-hopper
+- titulo: Portuguese windmill sail setting note names reef point brake rope and grain hopper
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/nonada-neologisms-word-creation-grande-sertao-guimaraes-rosa/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-windmill-sail-setting-note-names-reef-point-brake-rope-grain-hopper/
 - erro: nenhum
 
-### PASS metaphor-aptness-conventionality-english-figurative-comprehension
-- titulo: Fit before freshness: aptness, conventionality and English metaphor comprehension
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/metaphor-aptness-conventionality-english-figurative-comprehension/
+### PASS cemetery-gravediggers-rotate-weekend-burials-and-share-tools-across-family-plots
+- titulo: Cemetery gravediggers rotate weekend burials and share tools across family plots
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/cemetery-gravediggers-rotate-weekend-burials-and-share-tools-across-family-plots/
 - erro: nenhum
 
-### PASS relative-clause-attachment-ambiguity-english-prosodic-phrasing
-- titulo: Who was on the balcony? Relative clause attachment, prosodic phrasing and context in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/relative-clause-attachment-ambiguity-english-prosodic-phrasing/
+### PASS driving-test-examiner-discretion-nerves-licence-threshold-sociology
+- titulo: The stranger in the passenger seat: examiner discretion, nerves and the licence threshold
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/driving-test-examiner-discretion-nerves-licence-threshold-sociology/
 - erro: nenhum
 
-### PASS wh-question-filler-gap-distance-english-sentence-processing
-- titulo: Holding the question open: filler-gap distance and plausibility in English processing
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/wh-question-filler-gap-distance-english-sentence-processing/
+### PASS shopping-list-duplicate-items-quantity-merge-undo-audit
+- titulo: Milk Three Times: Auditing Duplicate Items, Quantity Merging and Undo in a Shopping List Program
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/shopping-list-duplicate-items-quantity-merge-undo-audit/
 - erro: nenhum
 
-### PASS struvite-precipitation-magnesium-ratio-calcium-competition-ph-window
-- titulo: Struvite precipitation window: magnesium dose, calcium competition and pH control
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/struvite-precipitation-magnesium-ratio-calcium-competition-ph-window/
-- erro: nenhum
-
-### PASS bose-einstein-condensation-critical-temperature-density-atomic-mass-condensate-fraction
-- titulo: When matter waves overlap: critical temperature, density and atomic mass in Bose-Einstein condensation
+### PASS jupiter-flyby-closer-periapsis-turn-overshoot-target-direction-audit
+- titulo: Closer Is Not Always Better: Periapsis Overshoot and Target Direction in a Jupiter Gravity Assist
 - disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/bose-einstein-condensation-critical-temperature-density-atomic-mass-condensate-fraction/
-- erro: nenhum
-
-### PASS cherenkov-radiation-threshold-angle-refractive-index-photon-yield
-- titulo: Faster than light in matter: Cherenkov threshold, cone angle and photon yield across refractive media
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/cherenkov-radiation-threshold-angle-refractive-index-photon-yield/
-- erro: nenhum
-
-### PASS gravitational-wave-chirp-mass-frequency-evolution-time-to-coalescence
-- titulo: A rising tone with a clock inside: chirp mass, frequency evolution and time to coalescence in compact binaries
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/gravitational-wave-chirp-mass-frequency-evolution-time-to-coalescence/
-- erro: nenhum
-
-### PASS rowland-hill-uniform-penny-post-penny-black-1840
-- titulo: A penny for any distance: Rowland Hill, the Uniform Penny Post and the Penny Black, 1840
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/rowland-hill-uniform-penny-post-penny-black-1840/
-- erro: nenhum
-
-### PASS samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890
-- titulo: The painted limit: Samuel Plimsoll, the load line, freeboard and merchant ships, 1876-1890
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/samuel-plimsoll-load-line-freeboard-merchant-ships-1876-1890/
+- url: https://andradepsa.github.io/dragonfly-physics/articles/jupiter-flyby-closer-periapsis-turn-overshoot-target-direction-audit/
 - erro: nenhum

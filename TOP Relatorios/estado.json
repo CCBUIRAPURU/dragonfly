@@ -1,15 +1,27 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35456,
-  "papers": 24520
+  "codigos": 35467,
+  "papers": 24531
  },
  "erros": {
+  "81dfefc7fe12c887": {
+   "primeiro": "2026-12-28",
+   "regra": "nucleos-padrao",
+   "top": 21,
+   "ultimo_relatorio": "2026-12-28"
+  },
   "85ceb98cbec27f3b": {
    "primeiro": "2026-12-27",
    "regra": "indice-completo",
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
+  },
+  "8e12260d7640ce4e": {
+   "primeiro": "2026-12-28",
+   "regra": "paginas-abrem",
+   "top": 21,
+   "ultimo_relatorio": "2026-12-28"
   },
   "e3bb7cbc260caf4b": {
    "primeiro": "2026-12-28",
@@ -24,16 +36,12 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "e6453eddd713f89c18d94ab8e1a599457c2ec2e1a37f37f7dd5e3129ec706bf9",
- "impressao_anterior": "a6bc2a17d41d8238de75992785cb456d42893d3f7d5f120a71043bf0734af418",
+ "impressao": "42fa70176428856791f0add236fbb1a1cdda5d0f6de8a0771abc81a9682e671e",
+ "impressao_anterior": "e6453eddd713f89c18d94ab8e1a599457c2ec2e1a37f37f7dd5e3129ec706bf9",
  "quarentena": {
-  "09ab55e007f2f7c1": {
-   "regra": "pages-fecha",
-   "top": 12
-  },
-  "827c3a9f225f4b0b": {
-   "regra": "pages-fecha-build",
-   "top": 30
+  "194aefc610d7467d": {
+   "regra": "bom-passa",
+   "top": 17
   }
  },
  "resumo": {
@@ -54,7 +62,7 @@
   ],
   "12": [
    true,
-   null,
+   true,
    true
   ],
   "13": [
@@ -80,7 +88,7 @@
   "17": [
    true,
    true,
-   true
+   null
   ],
   "18": [
    true,
@@ -103,9 +111,9 @@
    true
   ],
   "21": [
+   false,
    true,
-   true,
-   true
+   false
   ],
   "22": [
    true,
@@ -155,7 +163,7 @@
   "30": [
    true,
    false,
-   null
+   true
   ],
   "31": [
    true,

@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24674,
+  "catalog_total": 24685,
   "checked_total": 24472,
-  "failed": 21363,
-  "passed": 3109,
-  "remaining_never_checked": 202,
-  "updated_at": "2026-12-28T23:11:27Z"
+  "failed": 21338,
+  "passed": 3134,
+  "remaining_never_checked": 213,
+  "updated_at": "2026-12-28T23:18:34Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1287,15 +1287,12 @@
   },
   "a-frame-level-marking-contour-lines-hillside-planting-review": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/a-frame-level-marking-contour-lines-hillside-planting-review/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/a-frame-level-marking-contour-lines-hillside-planting-review/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/a-frame-level-marking-contour-lines-hillside-planting-review/"
-   ],
+   "errors": [],
    "fingerprint": "963a625cf97bcfd4",
    "published_at": "2026-12-25T16:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Marking true contour lines with an A frame level before hillside planting"
   },
   "a-free-verse-list-poem-from-a-supermarket-closing-shift": {
@@ -30739,15 +30736,12 @@
   },
   "barrel-ageing-oak-toast-blending-assemblage-winery-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/barrel-ageing-oak-toast-blending-assemblage-winery-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/barrel-ageing-oak-toast-blending-assemblage-winery-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/barrel-ageing-oak-toast-blending-assemblage-winery-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "c099a84d5b60b7b0",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Time in oak: barrel ageing, toast, ullage, assemblage and release timing in winery management game design"
   },
   "barrel-hoop-circumference-and-stave-width-around-a-bulging-cask": {
@@ -33356,15 +33350,12 @@
   },
   "before-phone-dies-family-photographs-triage-battery-countdown-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/before-phone-dies-family-photographs-triage-battery-countdown-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/before-phone-dies-family-photographs-triage-battery-countdown-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/before-phone-dies-family-photographs-triage-battery-countdown-game/"
-   ],
+   "errors": [],
    "fingerprint": "6a81c8226f5a44b2",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Before the Phone Dies and Family Photographs Need Triage Under a Battery Countdown"
   },
   "befriending-telephone-service-english-lonely-older-callers": {
@@ -67849,15 +67840,12 @@
   },
   "cold-storage-cooler-capacity-vase-life-flower-shop-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cold-storage-cooler-capacity-vase-life-flower-shop-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cold-storage-cooler-capacity-vase-life-flower-shop-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cold-storage-cooler-capacity-vase-life-flower-shop-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "a4ed0ad4c0a0310e",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cold rooms, warm choices: cold storage, cooler capacity and vase life in flower-shop management game design"
   },
   "cold-storage-warehouses-ammonia-safety-zones-and-truck-courts-near-housing": {
@@ -67927,15 +67915,12 @@
   },
   "collaborative-neighbourhood-story-map-consent-revision-history": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-neighbourhood-story-map-consent-revision-history/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-neighbourhood-story-map-consent-revision-history/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-neighbourhood-story-map-consent-revision-history/"
-   ],
+   "errors": [],
    "fingerprint": "6fdc5e37383f6457",
    "published_at": "2026-12-25T16:53:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Collaborative neighbourhood story map with consent precision and revision history"
   },
   "collaborative-whiteboard-moderation-tools-for-large-undergraduate-design-critiques": {
@@ -68090,15 +68075,12 @@
   },
   "collection-truck-routing-compaction-recycling-plant-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/collection-truck-routing-compaction-recycling-plant-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/collection-truck-routing-compaction-recycling-plant-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/collection-truck-routing-compaction-recycling-plant-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "6c4db757e2bae038",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Full bins, empty miles: collection truck routing, compaction and contamination in recycling-plant management game design"
   },
   "collective-efficacy-neighborhood-crime-safety": {
@@ -70064,15 +70046,12 @@
   },
   "community-bocce-court-measurement-gravel-edging-diagonal-checks": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/community-bocce-court-measurement-gravel-edging-diagonal-checks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/community-bocce-court-measurement-gravel-edging-diagonal-checks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/community-bocce-court-measurement-gravel-edging-diagonal-checks/"
-   ],
+   "errors": [],
    "fingerprint": "f0dd6e7c7c0fe4d9",
    "published_at": "2026-12-25T16:53:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Measuring a community bocce court for gravel edging drainage and square corners"
   },
   "community-centre-grandchild-mobile-banking-hands-off-autonomy-ladder-audit": {
@@ -71840,15 +71819,12 @@
   },
   "compostable-coffee-pod-shells-municipal-anaerobic-digestion": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/compostable-coffee-pod-shells-municipal-anaerobic-digestion/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/compostable-coffee-pod-shells-municipal-anaerobic-digestion/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/compostable-coffee-pod-shells-municipal-anaerobic-digestion/"
-   ],
+   "errors": [],
    "fingerprint": "b2f09e978f8f1ad4",
    "published_at": "2026-12-25T16:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Compostable coffee pod shells in municipal anaerobic digestion with digestate screening"
   },
   "composting-grass-clippings-mixed-with-shredded-cardboard": {
@@ -75985,15 +75961,12 @@
   },
   "cooperative-traffic-light-crossing-game-waiting-ledger-fairness": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/cooperative-traffic-light-crossing-game-waiting-ledger-fairness/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/cooperative-traffic-light-crossing-game-waiting-ledger-fairness/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/cooperative-traffic-light-crossing-game-waiting-ledger-fairness/"
-   ],
+   "errors": [],
    "fingerprint": "ab74ab8854521dba",
    "published_at": "2026-12-25T16:53:53Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cooperative Traffic Light Crossing Game and the Public Waiting Ledger"
   },
   "coopers-barrel-hoops-stave-seasoning-and-the-casks-of-the-brewery-yard": {
@@ -95518,15 +95491,12 @@
   },
   "dry-dock-scheduling-berth-occupancy-vessel-turnaround-shipyard-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dry-dock-scheduling-berth-occupancy-vessel-turnaround-shipyard-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dry-dock-scheduling-berth-occupancy-vessel-turnaround-shipyard-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dry-dock-scheduling-berth-occupancy-vessel-turnaround-shipyard-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "f8921fd2b4bf3a7a",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dry-dock scheduling, berth occupancy and vessel turnaround in shipyard management game design"
   },
   "dry-ice-fog-hugging-floor-sublimation-carbon-dioxide-density": {
@@ -111542,15 +111512,12 @@
   },
   "fake-bank-message-shortened-link-password-phishing": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fake-bank-message-shortened-link-password-phishing/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/fake-bank-message-shortened-link-password-phishing/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/fake-bank-message-shortened-link-password-phishing/"
-   ],
+   "errors": [],
    "fingerprint": "c221b4b9ffecb6b1",
    "published_at": "2026-12-25T16:44:35Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Bank Message That Was Not From the Bank: Shortened Links, Urgency, and Phishing"
   },
   "fake-barn-environmental-luck": {
@@ -114196,15 +114163,12 @@
   },
   "fermentation-temperature-yeast-nutrition-stuck-ferment-winery-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/fermentation-temperature-yeast-nutrition-stuck-ferment-winery-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/fermentation-temperature-yeast-nutrition-stuck-ferment-winery-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/fermentation-temperature-yeast-nutrition-stuck-ferment-winery-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "9758689f0585efea",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cool early, fed on time: fermentation temperature, yeast nutrition and stuck-ferment risk in winery management game design"
   },
   "fermentation-temperature-yeast-pitching-tank-scheduling-brewery-management-game-design": {
@@ -119555,15 +119519,12 @@
   },
   "football-commentator-stretching-the-goal-vowel-across-ten-seconds": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/football-commentator-stretching-the-goal-vowel-across-ten-seconds/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/football-commentator-stretching-the-goal-vowel-across-ten-seconds/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/football-commentator-stretching-the-goal-vowel-across-ten-seconds/"
-   ],
+   "errors": [],
    "fingerprint": "ed8d1731644bbc0e",
    "published_at": "2026-12-25T16:40:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Football commentator stretching the goal vowel across ten seconds"
   },
   "football-fans-painted-walls-bars-derby-territory-geography-review": {
@@ -121002,15 +120963,12 @@
   },
   "found-in-till-closing-time-late-discovery-restitution-change": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/found-in-till-closing-time-late-discovery-restitution-change/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/found-in-till-closing-time-late-discovery-restitution-change/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/found-in-till-closing-time-late-discovery-restitution-change/"
-   ],
+   "errors": [],
    "fingerprint": "f5df9dbb417b931a",
    "published_at": "2026-12-25T16:51:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Found in the till at closing time: late discovery and restitution after excess change"
   },
   "found-poetry-appropriation-conceptual-writing": {
@@ -135225,15 +135183,12 @@
   },
   "guarani-co-official-language-paraguay-1992-constitution-bilingual-state": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/guarani-co-official-language-paraguay-1992-constitution-bilingual-state/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/guarani-co-official-language-paraguay-1992-constitution-bilingual-state/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/guarani-co-official-language-paraguay-1992-constitution-bilingual-state/"
-   ],
+   "errors": [],
    "fingerprint": "b1f8a60d8d8326e7",
    "published_at": "2026-12-25T16:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Guarani as co-official language in Paraguay after the 1992 constitution"
   },
   "guarani-kaiowa-land-retomada-name-confine-return-plant": {
@@ -151736,15 +151691,12 @@
   },
   "instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "8fd1238651280a2a",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Closing to see farther: instrument maintenance, mirror recoating and detector downtime in observatory management game design"
   },
   "instrumental-variables-and-weak-instruments-in-causal-estimation": {
@@ -183309,15 +183261,12 @@
   },
   "milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "655e252636b4f93b",
    "published_at": "2026-12-25T16:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Steaming less, pouring better: pitcher size, split batches and alternative-milk waste in coffee-shop management game design"
   },
   "milking-a-dairy-goat-by-hand-into-a-steel-pail": {
@@ -257287,15 +257236,12 @@
   },
   "silent-english-captions-left-handed-viewers-eyeliner-steps": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/silent-english-captions-left-handed-viewers-eyeliner-steps/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/silent-english-captions-left-handed-viewers-eyeliner-steps/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/silent-english-captions-left-handed-viewers-eyeliner-steps/"
-   ],
+   "errors": [],
    "fingerprint": "0c79c1d70a10578d",
    "published_at": "2026-12-25T16:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Silent English captions guiding left handed viewers through eyeliner steps"
   },
   "silent-failures-in-executable-heritage-emulation-fidelity-bit-rot-and": {
@@ -297351,15 +297297,12 @@
   },
   "vineyard-disease-mildew-spraying-canopy-winery-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/vineyard-disease-mildew-spraying-canopy-winery-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/vineyard-disease-mildew-spraying-canopy-winery-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/vineyard-disease-mildew-spraying-canopy-winery-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "cea96585bfe7ee68",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Spray windows and open canopies: mildew pressure, resistance and sustainability in vineyard winery management game design"
   },
   "vineyard-frost-fan-inversion-layer-bud-damage-spring-night-game-design": {
@@ -297914,15 +297857,12 @@
   },
   "viviparous-propagules-of-red-mangrove-seedlings-on-mudflats": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/"
-   ],
+   "errors": [],
    "fingerprint": "9ea3a79dbd6d87a2",
    "published_at": "2026-12-25T16:42:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Viviparous propagules of red mangrove seedlings floating to new mudflats"
   },
   "vixe-and-the-northeastern-exclamation-of-alarm-and-wonder": {
@@ -299453,15 +299393,12 @@
   },
   "waiting-before-water-rises-irreversibility-option-value-dam": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/waiting-before-water-rises-irreversibility-option-value-dam/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/waiting-before-water-rises-irreversibility-option-value-dam/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/waiting-before-water-rises-irreversibility-option-value-dam/"
-   ],
+   "errors": [],
    "fingerprint": "d482138b06dcbae6",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Waiting before the water rises: irreversibility, option value and dam decisions"
   },
   "waiting-for-a-slow-elderly-cashier-and-the-patience-owed-to-dignity": {
@@ -301954,15 +301891,12 @@
   },
   "wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "b5349ca8f90a2c78",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Promises in bloom: wedding orders, lead time, deposits and substitution risk in flower-shop management game design"
   },
   "wedding-photographer-narrates-ceremony-detective-chronicle-album-captions": {
@@ -302401,15 +302335,12 @@
   },
   "welding-inspection-rework-defect-escalation-shipyard-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/welding-inspection-rework-defect-escalation-shipyard-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/welding-inspection-rework-defect-escalation-shipyard-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/welding-inspection-rework-defect-escalation-shipyard-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "1b2862a650906c82",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Looking where it hurts: welding inspection, rework and defect escalation in shipyard management game design"
   },
   "well-diggers-cistern-builders-water-brazil-1850-1960": {
@@ -305993,15 +305924,12 @@
   },
   "worker-safety-throughput-ergonomics-recycling-plant-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/worker-safety-throughput-ergonomics-recycling-plant-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/worker-safety-throughput-ergonomics-recycling-plant-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/worker-safety-throughput-ergonomics-recycling-plant-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "0e8e026dc892e100",
    "published_at": "2026-12-25T16:50:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Safe hands, steady belt: worker safety, throughput and ergonomics in recycling plant management game design"
   },
   "workers-games-sesi-factory-teams-brazil-1946-1980": {
@@ -308075,15 +308003,12 @@
   },
   "zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T23:18:34Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity/"
-   ],
+   "errors": [],
    "fingerprint": "1535cbe514b3ee12",
    "published_at": "2026-12-25T16:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Zeer clay pot evaporative cooling for off-grid storage without electricity"
   },
   "zeno-halving-a-stadium-track-until-motion-loses-its-footing": {

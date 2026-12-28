@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 20:11:27 -03",
+  "gerado_em": "2026-12-28 20:18:34 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24674,
+    "catalogo_total": 24685,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21577
+    "restantes": 21563
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21577",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21563",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "cash-machine-balance-password-withdrawal-game",
-      "title": "No Cash Before the Checks: An ATM Game About Passwords, Balances, and Release Decisions",
+      "slug": "cooperative-traffic-light-crossing-game-waiting-ledger-fairness",
+      "title": "Cooperative Traffic Light Crossing Game and the Public Waiting Ledger",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/cash-machine-balance-password-withdrawal-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cooperative-traffic-light-crossing-game-waiting-ledger-fairness/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "allergen-warnings-english-food-truck-menu-reading-order",
-      "title": "Allergen warnings on an English food truck menu and the order customers read them",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/allergen-warnings-english-food-truck-menu-reading-order/",
+      "slug": "community-bocce-court-measurement-gravel-edging-diagonal-checks",
+      "title": "Measuring a community bocce court for gravel edging drainage and square corners",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/community-bocce-court-measurement-gravel-edging-diagonal-checks/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,55 +53,10 @@
       "erros": []
     },
     {
-      "slug": "canteen-queue-flowchart-first-served-game",
-      "title": "Who Is Served First? A Canteen Queue Flowchart Game About Fair Waiting",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/canteen-queue-flowchart-first-served-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty",
-      "title": "A heart doctor on a television panel judging vaccine evidence outside his specialty",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "worn-coin-portrait-nobody-recognises-market-stall-change",
-      "title": "A worn coin whose portrait nobody recognises, passed as change at a market stall",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/worn-coin-portrait-nobody-recognises-market-stall-change/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "classroom-wiki-edit-history-every-change-remembered",
-      "title": "Every Change Remembered: The Edit History as the Memory of a Class Wiki",
+      "slug": "collaborative-neighbourhood-story-map-consent-revision-history",
+      "title": "Collaborative neighbourhood story map with consent precision and revision history",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-wiki-edit-history-every-change-remembered/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/collaborative-neighbourhood-story-map-consent-revision-history/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -113,250 +68,10 @@
       "erros": []
     },
     {
-      "slug": "binary-search-ordered-shelf-library-book-hunt-game",
-      "title": "The Middle Book Wins: Binary Search as a Library Shelf Hunt Game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/binary-search-ordered-shelf-library-book-hunt-game/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "two-point-three-point-baskets-simultaneous-equations-shot-choice",
-      "title": "Two Points or Three: Simultaneous Equations Hidden Inside Every Basketball Shot Choice",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/two-point-three-point-baskets-simultaneous-equations-shot-choice/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "screenshot-rumour-outlives-correction-context-stripping",
-      "title": "The Screenshot That Outlives the Correction: Context Stripping in Family Groups",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/screenshot-rumour-outlives-correction-context-stripping/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "ballots-sealed-seven-days-delayed-second-readings-literary-judgement",
-      "title": "Ballots Sealed for Seven Days: How Delayed Second Readings Change Literary Judgement",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/ballots-sealed-seven-days-delayed-second-readings-literary-judgement/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bakery-queue-tickets-called-by-number-polite-address-portuguese",
-      "title": "Bakery queue tickets called by number and polite address in Portuguese",
-      "discipline": "Dragonfly Portuguese",
-      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dented-tin-lunch-pails-women-weavers-cotton-mill-town-meal-breaks",
-      "title": "Dented tin lunch pails and the meal breaks of women weavers in a cotton mill town",
-      "discipline": "Dragonfly History",
-      "url": "https://andradepsa.github.io/dragonfly-history/articles/dented-tin-lunch-pails-women-weavers-cotton-mill-town-meal-breaks/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "merge-the-meadow-cooperative-editing-game-conflicting-map-changes",
-      "title": "Merge the Meadow: A Cooperative Editing Game of Conflicting Map Changes",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/merge-the-meadow-cooperative-editing-game-conflicting-map-changes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bespoke-client-retention-wardrobe-tailor-atelier-management-game-design",
-      "title": "The remembered wardrobe: client retention, repeat commissions and referrals in a tailor atelier management game",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/bespoke-client-retention-wardrobe-tailor-atelier-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "class-capacity-booking-waitlist-fitness-studio-management-game-design",
-      "title": "Full mats, empty places: class capacity, booking windows, waitlists and no-shows in fitness studio management game design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/class-capacity-booking-waitlist-fitness-studio-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "concessions-pricing-queue-combo-inventory-cinema-management-game-design",
-      "title": "Popcorn, patience and perishable stock: concessions pricing, queues, combos and inventory in cinema management game design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/concessions-pricing-queue-combo-inventory-cinema-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fermentation-temperature-yeast-pitching-tank-scheduling-brewery-management-game-design",
-      "title": "Warm speed, cold patience: fermentation temperature, yeast pitching, diacetyl rest and tank scheduling in brewery management game design",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/fermentation-temperature-yeast-pitching-tank-scheduling-brewery-management-game-design/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "counting-quoted-sources-english-heat-wave-news-role-audit",
-      "title": "Counting who gets quoted in English heat wave news: a source role audit for readers",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/counting-quoted-sources-english-heat-wave-news-role-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "vertical-exaggeration-trail-profiles-slope-readers-see",
-      "title": "Vertical exaggeration in trail profiles and the slope readers think they see",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/vertical-exaggeration-trail-profiles-slope-readers-see/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "women-waiting-unlit-bus-stops-night-shifts-lighting-audits",
-      "title": "Women waiting at unlit bus stops after night shifts and lighting audits",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/women-waiting-unlit-bus-stops-night-shifts-lighting-audits/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "lag-between-dust-pulse-and-bloom-soluble-iron-mixed-layer-chlorophyll",
-      "title": "The lag between a dust pulse and a bloom: soluble iron, mixed layers and delayed chlorophyll",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lag-between-dust-pulse-and-bloom-soluble-iron-mixed-layer-chlorophyll/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "kerosene-clear-water-jug-winter-kitchen-stove-storage",
-      "title": "Kerosene decanted into a clear water jug beside a winter kitchen stove",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/kerosene-clear-water-jug-winter-kitchen-stove-storage/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "when-three-sources-are-really-one-independence-checks-newsroom-allegation",
-      "title": "When three sources are really one: independence checks before a newsroom publishes an allegation",
+      "slug": "found-in-till-closing-time-late-discovery-restitution-change",
+      "title": "Found in the till at closing time: late discovery and restitution after excess change",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/when-three-sources-are-really-one-independence-checks-newsroom-allegation/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/found-in-till-closing-time-late-discovery-restitution-change/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +83,10 @@
       "erros": []
     },
     {
-      "slug": "reading-forty-percent-rain-forecast-promise-single-street",
-      "title": "Reading a forty percent rain forecast as a promise for a single street",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-forty-percent-rain-forecast-promise-single-street/",
+      "slug": "waiting-before-water-rises-irreversibility-option-value-dam",
+      "title": "Waiting before the water rises: irreversibility, option value and dam decisions",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/waiting-before-water-rises-irreversibility-option-value-dam/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +98,295 @@
       "erros": []
     },
     {
-      "slug": "run-length-encoding-scanned-attendance-sheet-loops-counters-edge-cases",
-      "title": "Run-length encoding a scanned attendance sheet with loops counters and edge cases",
+      "slug": "before-phone-dies-family-photographs-triage-battery-countdown-game",
+      "title": "Before the Phone Dies and Family Photographs Need Triage Under a Battery Countdown",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/before-phone-dies-family-photographs-triage-battery-countdown-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "barrel-ageing-oak-toast-blending-assemblage-winery-management-game-design",
+      "title": "Time in oak: barrel ageing, toast, ullage, assemblage and release timing in winery management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/barrel-ageing-oak-toast-blending-assemblage-winery-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cold-storage-cooler-capacity-vase-life-flower-shop-management-game-design",
+      "title": "Cold rooms, warm choices: cold storage, cooler capacity and vase life in flower-shop management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/cold-storage-cooler-capacity-vase-life-flower-shop-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "collection-truck-routing-compaction-recycling-plant-management-game-design",
+      "title": "Full bins, empty miles: collection truck routing, compaction and contamination in recycling-plant management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/collection-truck-routing-compaction-recycling-plant-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dry-dock-scheduling-berth-occupancy-vessel-turnaround-shipyard-management-game-design",
+      "title": "Dry-dock scheduling, berth occupancy and vessel turnaround in shipyard management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dry-dock-scheduling-berth-occupancy-vessel-turnaround-shipyard-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fermentation-temperature-yeast-nutrition-stuck-ferment-winery-management-game-design",
+      "title": "Cool early, fed on time: fermentation temperature, yeast nutrition and stuck-ferment risk in winery management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/fermentation-temperature-yeast-nutrition-stuck-ferment-winery-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design",
+      "title": "Closing to see farther: instrument maintenance, mirror recoating and detector downtime in observatory management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/instrument-maintenance-mirror-recoating-detector-downtime-observatory-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "vineyard-disease-mildew-spraying-canopy-winery-management-game-design",
+      "title": "Spray windows and open canopies: mildew pressure, resistance and sustainability in vineyard winery management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/vineyard-disease-mildew-spraying-canopy-winery-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design",
+      "title": "Promises in bloom: wedding orders, lead time, deposits and substitution risk in flower-shop management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/wedding-orders-lead-time-deposit-substitution-flower-shop-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "welding-inspection-rework-defect-escalation-shipyard-management-game-design",
+      "title": "Looking where it hurts: welding inspection, rework and defect escalation in shipyard management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/welding-inspection-rework-defect-escalation-shipyard-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "worker-safety-throughput-ergonomics-recycling-plant-management-game-design",
+      "title": "Safe hands, steady belt: worker safety, throughput and ergonomics in recycling plant management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/worker-safety-throughput-ergonomics-recycling-plant-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity",
+      "title": "Zeer clay pot evaporative cooling for off-grid storage without electricity",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/zeer-clay-pot-evaporative-cooling-off-grid-storage-without-electricity/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "guarani-co-official-language-paraguay-1992-constitution-bilingual-state",
+      "title": "Guarani as co-official language in Paraguay after the 1992 constitution",
+      "discipline": "Dragonfly History",
+      "url": "https://andradepsa.github.io/dragonfly-history/articles/guarani-co-official-language-paraguay-1992-constitution-bilingual-state/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design",
+      "title": "Steaming less, pouring better: pitcher size, split batches and alternative-milk waste in coffee-shop management game design",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/milk-steaming-pitcher-size-alt-milk-waste-latte-quality-coffee-shop-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "fake-bank-message-shortened-link-password-phishing",
+      "title": "The Bank Message That Was Not From the Bank: Shortened Links, Urgency, and Phishing",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/run-length-encoding-scanned-attendance-sheet-loops-counters-edge-cases/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/fake-bank-message-shortened-link-password-phishing/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "silent-english-captions-left-handed-viewers-eyeliner-steps",
+      "title": "Silent English captions guiding left handed viewers through eyeliner steps",
+      "discipline": "Dragonfly English",
+      "url": "https://andradepsa.github.io/dragonfly-english/articles/silent-english-captions-left-handed-viewers-eyeliner-steps/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "compostable-coffee-pod-shells-municipal-anaerobic-digestion",
+      "title": "Compostable coffee pod shells in municipal anaerobic digestion with digestate screening",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/compostable-coffee-pod-shells-municipal-anaerobic-digestion/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "a-frame-level-marking-contour-lines-hillside-planting-review",
+      "title": "Marking true contour lines with an A frame level before hillside planting",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/a-frame-level-marking-contour-lines-hillside-planting-review/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "viviparous-propagules-of-red-mangrove-seedlings-on-mudflats",
+      "title": "Viviparous propagules of red mangrove seedlings floating to new mudflats",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/viviparous-propagules-of-red-mangrove-seedlings-on-mudflats/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "football-commentator-stretching-the-goal-vowel-across-ten-seconds",
+      "title": "Football commentator stretching the goal vowel across ten seconds",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/football-commentator-stretching-the-goal-vowel-across-ten-seconds/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

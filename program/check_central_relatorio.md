@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 19:29:17 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 19:43:36 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24651
+- catalogo_total: 24663
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 19:29:17 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21704
+- restantes: 21691
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21704
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21691
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS accent-variety-call-centre-agents-listener-competence-english
-- titulo: Accent variety among call centre agents and listener judgements of competence in English
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/accent-variety-call-centre-agents-listener-competence-english/
-- erro: nenhum
-
-### PASS bilingual-airport-signs-decision-points-missed-turn-cost
-- titulo: Bilingual airport signs at decision points and the cost of a missed turn
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/bilingual-airport-signs-decision-points-missed-turn-cost/
-- erro: nenhum
-
-### PASS verb-first-safety-instructions-english-cabin-noise-comprehension
-- titulo: Verb first safety instructions in English and passenger comprehension under cabin noise
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/verb-first-safety-instructions-english-cabin-noise-comprehension/
-- erro: nenhum
-
-### PASS dengue-heat-maps-city-block-smoothing-visit-lists
-- titulo: Dengue heat maps by city block and the smoothing choices behind visit lists
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-maps-city-block-smoothing-visit-lists/
-- erro: nenhum
-
-### PASS fees-exchange-spreads-trust-remittance-corridor-haiti
-- titulo: Fees exchange spreads and trust along a remittance corridor to Haiti
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fees-exchange-spreads-trust-remittance-corridor-haiti/
-- erro: nenhum
-
-### PASS weekly-street-market-temporary-territory-saturday-road
-- titulo: The weekly street market as temporary territory that returns the road on Saturday
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/weekly-street-market-temporary-territory-saturday-road/
-- erro: nenhum
-
-### PASS classroom-door-sensor-debounce-counter-double-counts
-- titulo: Debouncing a classroom door sensor counter: timestamps, loops and double counts
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-door-sensor-debounce-counter-double-counts/
-- erro: nenhum
-
-### PASS elevator-request-queue-simulation-direction-fairness-waiting
-- titulo: Simulating an elevator request queue: direction, fairness and waiting time
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/elevator-request-queue-simulation-direction-fairness-waiting/
-- erro: nenhum
-
-### PASS password-strength-checker-conditionals-length-character-classes
-- titulo: A password strength checker with conditionals: length, character classes and feedback
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/password-strength-checker-conditionals-length-character-classes/
-- erro: nenhum
-
-### PASS playlist-shuffle-without-repeats-list-removal-random-index
-- titulo: Shuffling a playlist without repeats: list removal, random index and fairness tests
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/playlist-shuffle-without-repeats-list-removal-random-index/
-- erro: nenhum
-
-### PASS quilombola-community-internet-offline-first-commerce-selling-production
-- titulo: When the Signal Arrives: Internet Access, Offline-First Commerce and a Quilombola Community Selling Its Own Production
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/quilombola-community-internet-offline-first-commerce-selling-production/
-- erro: nenhum
-
-### PASS steel-thermos-ordinary-bottle-school-lunch-temperature-game
-- titulo: Still Hot at Lunch, Still Cold at Break: A Steel Thermos Game About Vacuum, Caps, Ice, and Time
+### PASS ultraviolet-lamp-well-water-disinfection-dose-game
+- titulo: Clear Water, Honest Dose: An Ultraviolet Lamp Game About Well Water Disinfection, Flow, and Turbidity
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/steel-thermos-ordinary-bottle-school-lunch-temperature-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/ultraviolet-lamp-well-water-disinfection-dose-game/
 - erro: nenhum
 
-### PASS food-trucks-weekend-square-hearing-argument
-- titulo: Who May Occupy the Square on Saturday? Food Trucks, a Public Hearing, and the Grammar of Shared Space
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/food-trucks-weekend-square-hearing-argument/
-- erro: nenhum
-
-### PASS telemarketing-attendant-replaced-voice-robot-regional-accent
-- titulo: The Robot That Cannot Hear the Accent: Voice Automation, Regional Speech and the Telemarketing Attendant It Replaced
+### PASS ride-app-refuses-peripheral-neighbourhoods-night-risk-map
+- titulo: The Ride That Never Comes: Risk Maps, Night Refusals and Peripheral Neighbourhoods in Ride-Hailing Apps
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/telemarketing-attendant-replaced-voice-robot-regional-accent/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/ride-app-refuses-peripheral-neighbourhoods-night-risk-map/
 - erro: nenhum
 
-### PASS solar-box-cooker-foil-reflector-rice-backyard-cloud-wind-game
-- titulo: Rice at Noon in a Foil-Lined Box: A Solar Cooker Game About Aperture, Losses, Clouds, and Wind
+### PASS ramp-ends-at-locked-door-accessibility-chain-school
+- titulo: The ramp ends at a locked door: accessibility as a chain, not a feature
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/ramp-ends-at-locked-door-accessibility-chain-school/
+- erro: nenhum
+
+### PASS after-admission-graduate-outcomes-prove-quotas
+- titulo: After admission: what graduate outcomes can and cannot prove about quotas
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/after-admission-graduate-outcomes-prove-quotas/
+- erro: nenhum
+
+### PASS one-vote-unequal-harvests-rural-cooperative-bad-year
+- titulo: One vote, unequal harvests: how a rural cooperative should share a bad year
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/one-vote-unequal-harvests-rural-cooperative-bad-year/
+- erro: nenhum
+
+### PASS long-exposure-photo-car-speed-avenue-streak-measurement
+- titulo: Estimating a Car Speed from a Long-Exposure Photograph: Streak Length, Road Scale and Honest Uncertainty
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/long-exposure-photo-car-speed-avenue-streak-measurement/
+- erro: nenhum
+
+### PASS simple-pendulum-ten-timings-spread-phone-stopwatch
+- titulo: Timing a Simple Pendulum Ten Times: Spread, Outliers and What the Stopwatch Program Must Report
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/simple-pendulum-ten-timings-spread-phone-stopwatch/
+- erro: nenhum
+
+### PASS cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger
+- titulo: A Cardboard and Newspaper Box for Vaccines on a Long Road: What the Temperature Logger Must Prove
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger/
+- erro: nenhum
+
+### PASS beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design
+- titulo: First pushes, full ramps: beginner lesson pricing, instructor ratio, beginner-zone allocation and retention in a skatepark management game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/solar-box-cooker-foil-reflector-rice-backyard-cloud-wind-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design/
 - erro: nenhum
 
-### PASS key-cutting-kiosk-english-questions-duplicate-keys-tenants
-- titulo: English questions at a key cutting kiosk and the duplicate keys tenants request
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/key-cutting-kiosk-english-questions-duplicate-keys-tenants/
-- erro: nenhum
-
-### PASS car-wash-menu-board-english-wash-options-drivers-choose-quickly
-- titulo: An English car wash menu board and the wash options drivers choose quickly
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/car-wash-menu-board-english-wash-options-drivers-choose-quickly/
-- erro: nenhum
-
-### PASS reader-letter-cycle-lane-market-avenue-argument
-- titulo: Dear Editor, the Market Avenue Needs a Lane: How a Reader Letter Argues for a Cycle Lane
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/reader-letter-cycle-lane-market-avenue-argument/
-- erro: nenhum
-
-### PASS solar-mini-grid-isolated-forest-school-battery-cloudy-days-game
-- titulo: Four Panels Over the Forest School: A Solar Mini-Grid Game About Loads, Batteries, Cloudy Days, and Fair Shedding
+### PASS boat-departure-site-rotation-reef-capacity-weather-window-dive-game
+- titulo: Two boats, one reef, a closing sky: departure scheduling, site rotation, carrying capacity and weather windows in a dive shop management game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/solar-mini-grid-isolated-forest-school-battery-cloudy-days-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/boat-departure-site-rotation-reef-capacity-weather-window-dive-game/
 - erro: nenhum
 
-### PASS tide-pool-guide-english-warnings-slippery-rocks-children-exploring
-- titulo: English warnings from a tide pool guide and the slippery rocks children cross
-- disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/tide-pool-guide-english-warnings-slippery-rocks-children-exploring/
-- erro: nenhum
-
-### PASS geostationary-satellite-parked-equator-period-coverage-latency-fuel-game
-- titulo: Parked Over the Equator: A Geostationary Satellite Game About Period, Coverage, Latency, and Fuel
+### PASS common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design
+- titulo: The room where strangers become a group: common-room social events, guest mixing and bar revenue in a hostel management game
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/geostationary-satellite-parked-equator-period-coverage-latency-fuel-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design/
 - erro: nenhum
 
-### PASS school-uniform-debate-mandatory-dress-argument
-- titulo: The Mandatory Uniform on Trial: How a School Debate Argues About Equality, Identity, and Evidence
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/school-uniform-debate-mandatory-dress-argument/
+### PASS compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design
+- titulo: Full tanks before the first boat: compressor banks, tank turnaround, air quality and nitrox blending in a dive shop management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design/
 - erro: nenhum
 
-### PASS too-small-to-collect-neodymium-losses-earbuds-household-waste
-- titulo: Too small to collect: neodymium losses when earbuds enter household waste
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/too-small-to-collect-neodymium-losses-earbuds-household-waste/
+### PASS contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design
+- titulo: Keeping the final dry: contest calendars, judging credibility, sponsor evidence and crowd capacity in a skatepark management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design/
 - erro: nenhum
 
-### PASS blue-blood-on-a-budget-hemocyanin-octopus-jets-rests
-- titulo: Blue blood on a budget: hemocyanin oxygen loading when an octopus jets and rests
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/blue-blood-on-a-budget-hemocyanin-octopus-jets-rests/
+### PASS contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design
+- titulo: On the tab or on the truck: contractor trade credit terms, late-payment risk and account limits in a hardware store management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design/
 - erro: nenhum
 
-### PASS repair-before-growth-dna-damage-imbibition-old-seeds
-- titulo: Repair before growth: DNA damage, imbibition timing and old seeds that wake unevenly
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/repair-before-growth-dna-damage-imbibition-old-seeds/
+### PASS conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design
+- titulo: Fast cloth, folded mirrors: conveyor speed, brush pressure, vehicle spacing and damage claims in a car wash management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design/
+- erro: nenhum
+
+### PASS coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design
+- titulo: Grind, crack, close, resurface: coping wear, concrete degradation and closure scheduling in a skatepark management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design/
+- erro: nenhum
+
+### PASS detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design
+- titulo: Shine, queue, guarantee: detailing bay labour, upsell packages, inspection and rewash promises in a car wash management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design/
+- erro: nenhum
+
+### PASS dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design
+- titulo: Who sleeps next to the snorer: dorm bunk allocation, noise and privacy in a hostel management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design/
+- erro: nenhum
+
+### PASS dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design
+- titulo: Full dorms, thin margins: dynamic bed pricing, seasonality and OTA commission in a hostel management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design/
+- erro: nenhum
+
+### PASS frame-size-inventory-assortment-stockout-bike-shop-management-game-design
+- titulo: Every size on the floor: frame-size inventory, component assortment and stockouts in a bike shop management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/frame-size-inventory-assortment-stockout-bike-shop-management-game-design/
+- erro: nenhum
+
+### PASS hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design
+- titulo: Ready for the weather: hardening-off, shade cloth, wind exposure and transplant shock in a plant nursery management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design/
+- erro: nenhum
+
+### PASS instructor-ratio-certification-progression-student-safety-dive-game
+- titulo: Eight students, one regulator drill: instructor ratios, certification progression, student safety and skill checks in a dive shop management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/instructor-ratio-certification-progression-student-safety-dive-game/
+- erro: nenhum
+
+### PASS lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design
+- titulo: Sawdust and patience: lumber cutting service queues, blade wear and offcut waste in a hardware store management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design/
+- erro: nenhum
+
+### PASS misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design
+- titulo: Wet leaves, warm roots: misting interval, humidity, bottom heat and cutting survival in a plant nursery management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design/
+- erro: nenhum
+
+### PASS paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design
+- titulo: The colour is almost right: paint mixing, colour matching, rework and tint inventory in a hardware store management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design/
 - erro: nenhum

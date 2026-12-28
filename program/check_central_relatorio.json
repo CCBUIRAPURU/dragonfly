@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 19:29:17 -03",
+  "gerado_em": "2026-12-28 19:43:36 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24651,
+    "catalogo_total": 24663,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,184 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 21704
+    "restantes": 21691
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21704",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 21691",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "accent-variety-call-centre-agents-listener-competence-english",
-      "title": "Accent variety among call centre agents and listener judgements of competence in English",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/accent-variety-call-centre-agents-listener-competence-english/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "bilingual-airport-signs-decision-points-missed-turn-cost",
-      "title": "Bilingual airport signs at decision points and the cost of a missed turn",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/bilingual-airport-signs-decision-points-missed-turn-cost/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "verb-first-safety-instructions-english-cabin-noise-comprehension",
-      "title": "Verb first safety instructions in English and passenger comprehension under cabin noise",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/verb-first-safety-instructions-english-cabin-noise-comprehension/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dengue-heat-maps-city-block-smoothing-visit-lists",
-      "title": "Dengue heat maps by city block and the smoothing choices behind visit lists",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-maps-city-block-smoothing-visit-lists/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "fees-exchange-spreads-trust-remittance-corridor-haiti",
-      "title": "Fees exchange spreads and trust along a remittance corridor to Haiti",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/fees-exchange-spreads-trust-remittance-corridor-haiti/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "weekly-street-market-temporary-territory-saturday-road",
-      "title": "The weekly street market as temporary territory that returns the road on Saturday",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/weekly-street-market-temporary-territory-saturday-road/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "classroom-door-sensor-debounce-counter-double-counts",
-      "title": "Debouncing a classroom door sensor counter: timestamps, loops and double counts",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-door-sensor-debounce-counter-double-counts/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "elevator-request-queue-simulation-direction-fairness-waiting",
-      "title": "Simulating an elevator request queue: direction, fairness and waiting time",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/elevator-request-queue-simulation-direction-fairness-waiting/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "password-strength-checker-conditionals-length-character-classes",
-      "title": "A password strength checker with conditionals: length, character classes and feedback",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/password-strength-checker-conditionals-length-character-classes/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "playlist-shuffle-without-repeats-list-removal-random-index",
-      "title": "Shuffling a playlist without repeats: list removal, random index and fairness tests",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/playlist-shuffle-without-repeats-list-removal-random-index/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "quilombola-community-internet-offline-first-commerce-selling-production",
-      "title": "When the Signal Arrives: Internet Access, Offline-First Commerce and a Quilombola Community Selling Its Own Production",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/quilombola-community-internet-offline-first-commerce-selling-production/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "steel-thermos-ordinary-bottle-school-lunch-temperature-game",
-      "title": "Still Hot at Lunch, Still Cold at Break: A Steel Thermos Game About Vacuum, Caps, Ice, and Time",
+      "slug": "ultraviolet-lamp-well-water-disinfection-dose-game",
+      "title": "Clear Water, Honest Dose: An Ultraviolet Lamp Game About Well Water Disinfection, Flow, and Turbidity",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/steel-thermos-ordinary-bottle-school-lunch-temperature-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/ultraviolet-lamp-well-water-disinfection-dose-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,25 +38,10 @@
       "erros": []
     },
     {
-      "slug": "food-trucks-weekend-square-hearing-argument",
-      "title": "Who May Occupy the Square on Saturday? Food Trucks, a Public Hearing, and the Grammar of Shared Space",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/food-trucks-weekend-square-hearing-argument/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "telemarketing-attendant-replaced-voice-robot-regional-accent",
-      "title": "The Robot That Cannot Hear the Accent: Voice Automation, Regional Speech and the Telemarketing Attendant It Replaced",
+      "slug": "ride-app-refuses-peripheral-neighbourhoods-night-risk-map",
+      "title": "The Ride That Never Comes: Risk Maps, Night Refusals and Peripheral Neighbourhoods in Ride-Hailing Apps",
       "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/telemarketing-attendant-replaced-voice-robot-regional-accent/",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ride-app-refuses-peripheral-neighbourhoods-night-risk-map/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +53,100 @@
       "erros": []
     },
     {
-      "slug": "solar-box-cooker-foil-reflector-rice-backyard-cloud-wind-game",
-      "title": "Rice at Noon in a Foil-Lined Box: A Solar Cooker Game About Aperture, Losses, Clouds, and Wind",
+      "slug": "ramp-ends-at-locked-door-accessibility-chain-school",
+      "title": "The ramp ends at a locked door: accessibility as a chain, not a feature",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ramp-ends-at-locked-door-accessibility-chain-school/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "after-admission-graduate-outcomes-prove-quotas",
+      "title": "After admission: what graduate outcomes can and cannot prove about quotas",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/after-admission-graduate-outcomes-prove-quotas/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "one-vote-unequal-harvests-rural-cooperative-bad-year",
+      "title": "One vote, unequal harvests: how a rural cooperative should share a bad year",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/one-vote-unequal-harvests-rural-cooperative-bad-year/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "long-exposure-photo-car-speed-avenue-streak-measurement",
+      "title": "Estimating a Car Speed from a Long-Exposure Photograph: Streak Length, Road Scale and Honest Uncertainty",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/long-exposure-photo-car-speed-avenue-streak-measurement/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "simple-pendulum-ten-timings-spread-phone-stopwatch",
+      "title": "Timing a Simple Pendulum Ten Times: Spread, Outliers and What the Stopwatch Program Must Report",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simple-pendulum-ten-timings-spread-phone-stopwatch/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger",
+      "title": "A Cardboard and Newspaper Box for Vaccines on a Long Road: What the Temperature Logger Must Prove",
+      "discipline": "Dragonfly Computer Science",
+      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design",
+      "title": "First pushes, full ramps: beginner lesson pricing, instructor ratio, beginner-zone allocation and retention in a skatepark management game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/solar-box-cooker-foil-reflector-rice-backyard-cloud-wind-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,55 +158,10 @@
       "erros": []
     },
     {
-      "slug": "key-cutting-kiosk-english-questions-duplicate-keys-tenants",
-      "title": "English questions at a key cutting kiosk and the duplicate keys tenants request",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/key-cutting-kiosk-english-questions-duplicate-keys-tenants/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "car-wash-menu-board-english-wash-options-drivers-choose-quickly",
-      "title": "An English car wash menu board and the wash options drivers choose quickly",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/car-wash-menu-board-english-wash-options-drivers-choose-quickly/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "reader-letter-cycle-lane-market-avenue-argument",
-      "title": "Dear Editor, the Market Avenue Needs a Lane: How a Reader Letter Argues for a Cycle Lane",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/reader-letter-cycle-lane-market-avenue-argument/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "solar-mini-grid-isolated-forest-school-battery-cloudy-days-game",
-      "title": "Four Panels Over the Forest School: A Solar Mini-Grid Game About Loads, Batteries, Cloudy Days, and Fair Shedding",
+      "slug": "boat-departure-site-rotation-reef-capacity-weather-window-dive-game",
+      "title": "Two boats, one reef, a closing sky: departure scheduling, site rotation, carrying capacity and weather windows in a dive shop management game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/solar-mini-grid-isolated-forest-school-battery-cloudy-days-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/boat-departure-site-rotation-reef-capacity-weather-window-dive-game/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -308,25 +173,10 @@
       "erros": []
     },
     {
-      "slug": "tide-pool-guide-english-warnings-slippery-rocks-children-exploring",
-      "title": "English warnings from a tide pool guide and the slippery rocks children cross",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/tide-pool-guide-english-warnings-slippery-rocks-children-exploring/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "geostationary-satellite-parked-equator-period-coverage-latency-fuel-game",
-      "title": "Parked Over the Equator: A Geostationary Satellite Game About Period, Coverage, Latency, and Fuel",
+      "slug": "common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design",
+      "title": "The room where strangers become a group: common-room social events, guest mixing and bar revenue in a hostel management game",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/geostationary-satellite-parked-equator-period-coverage-latency-fuel-game/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +188,10 @@
       "erros": []
     },
     {
-      "slug": "school-uniform-debate-mandatory-dress-argument",
-      "title": "The Mandatory Uniform on Trial: How a School Debate Argues About Equality, Identity, and Evidence",
-      "discipline": "Dragonfly Literature",
-      "url": "https://andradepsa.github.io/dragonfly-literature/articles/school-uniform-debate-mandatory-dress-argument/",
+      "slug": "compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design",
+      "title": "Full tanks before the first boat: compressor banks, tank turnaround, air quality and nitrox blending in a dive shop management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "too-small-to-collect-neodymium-losses-earbuds-household-waste",
-      "title": "Too small to collect: neodymium losses when earbuds enter household waste",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/too-small-to-collect-neodymium-losses-earbuds-household-waste/",
+      "slug": "contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design",
+      "title": "Keeping the final dry: contest calendars, judging credibility, sponsor evidence and crowd capacity in a skatepark management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "blue-blood-on-a-budget-hemocyanin-octopus-jets-rests",
-      "title": "Blue blood on a budget: hemocyanin oxygen loading when an octopus jets and rests",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/blue-blood-on-a-budget-hemocyanin-octopus-jets-rests/",
+      "slug": "contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design",
+      "title": "On the tab or on the truck: contractor trade credit terms, late-payment risk and account limits in a hardware store management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +233,160 @@
       "erros": []
     },
     {
-      "slug": "repair-before-growth-dna-damage-imbibition-old-seeds",
-      "title": "Repair before growth: DNA damage, imbibition timing and old seeds that wake unevenly",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/repair-before-growth-dna-damage-imbibition-old-seeds/",
+      "slug": "conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design",
+      "title": "Fast cloth, folded mirrors: conveyor speed, brush pressure, vehicle spacing and damage claims in a car wash management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design",
+      "title": "Grind, crack, close, resurface: coping wear, concrete degradation and closure scheduling in a skatepark management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design",
+      "title": "Shine, queue, guarantee: detailing bay labour, upsell packages, inspection and rewash promises in a car wash management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design",
+      "title": "Who sleeps next to the snorer: dorm bunk allocation, noise and privacy in a hostel management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design",
+      "title": "Full dorms, thin margins: dynamic bed pricing, seasonality and OTA commission in a hostel management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "frame-size-inventory-assortment-stockout-bike-shop-management-game-design",
+      "title": "Every size on the floor: frame-size inventory, component assortment and stockouts in a bike shop management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/frame-size-inventory-assortment-stockout-bike-shop-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design",
+      "title": "Ready for the weather: hardening-off, shade cloth, wind exposure and transplant shock in a plant nursery management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "instructor-ratio-certification-progression-student-safety-dive-game",
+      "title": "Eight students, one regulator drill: instructor ratios, certification progression, student safety and skill checks in a dive shop management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/instructor-ratio-certification-progression-student-safety-dive-game/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design",
+      "title": "Sawdust and patience: lumber cutting service queues, blade wear and offcut waste in a hardware store management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design",
+      "title": "Wet leaves, warm roots: misting interval, humidity, bottom heat and cutting survival in a plant nursery management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design",
+      "title": "The colour is almost right: paint mixing, colour matching, rework and tint inventory in a hardware store management game",
+      "discipline": "Dragonfly Game",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

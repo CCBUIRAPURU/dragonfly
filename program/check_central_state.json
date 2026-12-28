@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24651,
+  "catalog_total": 24663,
   "checked_total": 24472,
-  "failed": 21513,
-  "passed": 2959,
-  "remaining_never_checked": 179,
-  "updated_at": "2026-12-28T22:29:17Z"
+  "failed": 21488,
+  "passed": 2984,
+  "remaining_never_checked": 191,
+  "updated_at": "2026-12-28T22:43:36Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -8519,15 +8519,12 @@
   },
   "after-admission-graduate-outcomes-prove-quotas": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/after-admission-graduate-outcomes-prove-quotas/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/after-admission-graduate-outcomes-prove-quotas/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/after-admission-graduate-outcomes-prove-quotas/"
-   ],
+   "errors": [],
    "fingerprint": "a0c47613f2809aed",
    "published_at": "2026-12-25T19:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "After admission: what graduate outcomes can and cannot prove about quotas"
   },
   "after-fall-humpty-anxiety-climbing-again": {
@@ -33441,15 +33438,12 @@
   },
   "beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/beginner-lesson-instructor-ratio-progression-retention-skatepark-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "c4f80bbc4aa1c779",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "First pushes, full ramps: beginner lesson pricing, instructor ratio, beginner-zone allocation and retention in a skatepark management game"
   },
   "beguine-courtyard-almshouse-rules-and-rent-endowments-at-bruges": {
@@ -39765,15 +39759,12 @@
   },
   "boat-departure-site-rotation-reef-capacity-weather-window-dive-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/boat-departure-site-rotation-reef-capacity-weather-window-dive-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/boat-departure-site-rotation-reef-capacity-weather-window-dive-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/boat-departure-site-rotation-reef-capacity-weather-window-dive-game/"
-   ],
+   "errors": [],
    "fingerprint": "7f8827ca423837fa",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Two boats, one reef, a closing sky: departure scheduling, site rotation, carrying capacity and weather windows in a dive shop management game"
   },
   "boat-waterline-length-draft-marks-and-displacement-under-load": {
@@ -52320,15 +52311,12 @@
   },
   "cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/cardboard-newspaper-vaccine-cold-box-long-road-temperature-logger/"
-   ],
+   "errors": [],
    "fingerprint": "9db0791154d93b99",
    "published_at": "2026-12-25T18:35:55Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Cardboard and Newspaper Box for Vaccines on a Long Road: What the Temperature Logger Must Prove"
   },
   "cardboard-newspaper-vaccine-cooler-long-road-physics-review": {
@@ -69947,15 +69935,12 @@
   },
   "common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/common-room-social-events-guest-mixing-bar-revenue-hostel-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "5be654a16d2c9bf4",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The room where strangers become a group: common-room social events, guest mixing and bar revenue in a hostel management game"
   },
   "common-squirrel-monkey-large-troops-insect-hunting-canopy": {
@@ -72152,15 +72137,12 @@
   },
   "compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/compressor-bank-tank-turnaround-air-quality-nitrox-blending-dive-shop-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "e2de4093d01e2ad8",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Full tanks before the first boat: compressor banks, tank turnaround, air quality and nitrox blending in a dive shop management game"
   },
   "compton-wavelength-shift-at-large-scattering-angles-with-gamma-rays": {
@@ -74821,15 +74803,12 @@
   },
   "contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/contest-calendar-judging-sponsor-crowd-weather-skatepark-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "8d9756ca56e8a3b4",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Keeping the final dry: contest calendars, judging credibility, sponsor evidence and crowd capacity in a skatepark management game"
   },
   "contestado-war-brazil-railway-land-millenarian-1912-1916": {
@@ -75195,15 +75174,12 @@
   },
   "contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/contractor-trade-credit-terms-late-payment-risk-hardware-store-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "36f82104242316a6",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "On the tab or on the truck: contractor trade credit terms, late-payment risk and account limits in a hardware store management game"
   },
   "contradiction-confrontation-detective-deduction-game-design": {
@@ -75618,15 +75594,12 @@
   },
   "conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/conveyor-speed-brush-pressure-vehicle-spacing-damage-claims-car-wash-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "39480b03d009f59d",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fast cloth, folded mirrors: conveyor speed, brush pressure, vehicle spacing and damage claims in a car wash management game"
   },
   "convict-cichlid-barred-pattern-pair-defence-and-parental-care": {
@@ -76309,15 +76282,12 @@
   },
   "coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/coping-wear-surface-resurfacing-closure-scheduling-skatepark-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "e16be0040d18baad",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Grind, crack, close, resurface: coping wear, concrete degradation and closure scheduling in a skatepark management game"
   },
   "copo-de-vidro-beside-copo-com-agua-in-material-and-content-phrases": {
@@ -88807,15 +88777,12 @@
   },
   "detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/detailing-bay-labour-scheduling-upsell-inspection-rewash-car-wash-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "f7b7d88096741911",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shine, queue, guarantee: detailing bay labour, upsell packages, inspection and rewash promises in a car wash management game"
   },
   "detection-delays-english-incident-reviews-timestamp-evidence-ownership": {
@@ -94113,15 +94080,12 @@
   },
   "dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dorm-bunk-allocation-snoring-noise-privacy-hostel-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "834fe502ce68e0e5",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Who sleeps next to the snorer: dorm bunk allocation, noise and privacy in a hostel management game"
   },
   "dormancy-in-zooplankton-egg-banks-stores-genotypes-through-harsh-seasons": {
@@ -96933,15 +96897,12 @@
   },
   "dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/dynamic-bed-pricing-seasonality-ota-commission-hostel-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "7f0c7b64c22bbd09",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Full dorms, thin margins: dynamic bed pricing, seasonality and OTA commission in a hostel management game"
   },
   "dynamic-difficulty-adjustment-player-flow-balance": {
@@ -121702,15 +121663,12 @@
   },
   "frame-size-inventory-assortment-stockout-bike-shop-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/frame-size-inventory-assortment-stockout-bike-shop-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/frame-size-inventory-assortment-stockout-bike-shop-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/frame-size-inventory-assortment-stockout-bike-shop-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "22eabd1fbf7f3a17",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Every size on the floor: frame-size inventory, component assortment and stockouts in a bike shop management game"
   },
   "frames-against-clock-speedrunning-glitches-social-records": {
@@ -138457,15 +138415,12 @@
   },
   "hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/hardening-off-shade-cloth-light-acclimation-transplant-shock-plant-nursery-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "22adddb67a59b886",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ready for the weather: hardening-off, shade cloth, wind exposure and transplant shock in a plant nursery management game"
   },
   "hardly-had-the-soup-arrived-when-the-phone-rang-in-a-bistro-corner": {
@@ -151901,15 +151856,12 @@
   },
   "instructor-ratio-certification-progression-student-safety-dive-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/instructor-ratio-certification-progression-student-safety-dive-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/instructor-ratio-certification-progression-student-safety-dive-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/instructor-ratio-certification-progression-student-safety-dive-game/"
-   ],
+   "errors": [],
    "fingerprint": "74f3876d524f179c",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Eight students, one regulator drill: instructor ratios, certification progression, student safety and skill checks in a dive shop management game"
   },
   "instructor-scheduling-tatami-capacity-martial-arts-dojo-management-game-design": {
@@ -170822,15 +170774,12 @@
   },
   "long-exposure-photo-car-speed-avenue-streak-measurement": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/long-exposure-photo-car-speed-avenue-streak-measurement/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/long-exposure-photo-car-speed-avenue-streak-measurement/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/long-exposure-photo-car-speed-avenue-streak-measurement/"
-   ],
+   "errors": [],
    "fingerprint": "02d2683155857c58",
    "published_at": "2026-12-25T18:43:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Estimating a Car Speed from a Long-Exposure Photograph: Streak Length, Road Scale and Honest Uncertainty"
   },
   "long-exposure-photograph-car-speed-avenue-review": {
@@ -172038,15 +171987,12 @@
   },
   "lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/lumber-cutting-service-queue-blade-wear-offcut-waste-hardware-store-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "85067d68a8a37b18",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sawdust and patience: lumber cutting service queues, blade wear and offcut waste in a hardware store management game"
   },
   "luminol-chemiluminescence-after-bleach-exposure-on-washed-cotton": {
@@ -184606,15 +184552,12 @@
   },
   "misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/misting-interval-humidity-bottom-heat-cutting-survival-plant-nursery-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "2149513f737e1c53",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wet leaves, warm roots: misting interval, humidity, bottom heat and cutting survival in a plant nursery management game"
   },
   "mistletoe-haustorium-tapping-host-xylem-water-columns": {
@@ -199603,15 +199546,12 @@
   },
   "one-vote-unequal-harvests-rural-cooperative-bad-year": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/one-vote-unequal-harvests-rural-cooperative-bad-year/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/one-vote-unequal-harvests-rural-cooperative-bad-year/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/one-vote-unequal-harvests-rural-cooperative-bad-year/"
-   ],
+   "errors": [],
    "fingerprint": "92b388a2ba05a505",
    "published_at": "2026-12-25T19:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One vote, unequal harvests: how a rural cooperative should share a bad year"
   },
   "one-way-pairs-turning-restrictions-arterial-capacity-city-builder-design": {
@@ -204012,15 +203952,12 @@
   },
   "paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/paint-mixing-colour-matching-rework-tint-inventory-hardware-store-management-game-design/"
-   ],
+   "errors": [],
    "fingerprint": "14adf91af2fabe7f",
    "published_at": "2026-12-25T18:35:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The colour is almost right: paint mixing, colour matching, rework and tint inventory in a hardware store management game"
   },
   "paint-roller-loading-wall-coverage-and-cutting-in-beside-ceilings": {
@@ -230054,15 +229991,12 @@
   },
   "ramp-ends-at-locked-door-accessibility-chain-school": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/ramp-ends-at-locked-door-accessibility-chain-school/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/ramp-ends-at-locked-door-accessibility-chain-school/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/ramp-ends-at-locked-door-accessibility-chain-school/"
-   ],
+   "errors": [],
    "fingerprint": "d37d31ceb26772db",
    "published_at": "2026-12-25T19:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The ramp ends at a locked door: accessibility as a chain, not a feature"
   },
   "ramsar-convention-1971-wetlands-waterbirds-wise-use": {
@@ -238641,15 +238575,12 @@
   },
   "ride-app-refuses-peripheral-neighbourhoods-night-risk-map": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/ride-app-refuses-peripheral-neighbourhoods-night-risk-map/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/ride-app-refuses-peripheral-neighbourhoods-night-risk-map/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/ride-app-refuses-peripheral-neighbourhoods-night-risk-map/"
-   ],
+   "errors": [],
    "fingerprint": "d3617b81c3317de9",
    "published_at": "2026-12-25T19:08:19Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Ride That Never Comes: Risk Maps, Night Refusals and Peripheral Neighbourhoods in Ride-Hailing Apps"
   },
   "ride-application-drivers-build-rest-points-with-toilets-and-sockets": {
@@ -258297,15 +258228,12 @@
   },
   "simple-pendulum-ten-timings-spread-phone-stopwatch": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/simple-pendulum-ten-timings-spread-phone-stopwatch/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/simple-pendulum-ten-timings-spread-phone-stopwatch/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/simple-pendulum-ten-timings-spread-phone-stopwatch/"
-   ],
+   "errors": [],
    "fingerprint": "49ce07f1289607ab",
    "published_at": "2026-12-25T18:39:40Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Timing a Simple Pendulum Ten Times: Spread, Outliers and What the Stopwatch Program Must Report"
   },
   "simple-pendulum-timed-ten-times-period-uncertainty-review": {
@@ -292313,15 +292241,12 @@
   },
   "ultraviolet-lamp-well-water-disinfection-dose-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/ultraviolet-lamp-well-water-disinfection-dose-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T22:43:36Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/ultraviolet-lamp-well-water-disinfection-dose-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/ultraviolet-lamp-well-water-disinfection-dose-game/"
-   ],
+   "errors": [],
    "fingerprint": "17a8b3ce7688c246",
    "published_at": "2026-12-25T19:08:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clear Water, Honest Dose: An Ultraviolet Lamp Game About Well Water Disinfection, Flow, and Turbidity"
   },
   "ultraviolet-lamps-inactivating-bacteria-inside-narrow-drinking-water-reactors": {

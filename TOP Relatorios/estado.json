@@ -10,16 +10,10 @@
    "regra": "indice-completo",
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
-  },
-  "ff9270a6ab486b68": {
-   "primeiro": "2026-12-27",
-   "regra": "repo-abaixo-1gb",
-   "top": 30,
-   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "5df642b8f7f5cc0d5c030d71d4a27eb61e53df9c5b6f546249eb270827ad90b6",
- "impressao_anterior": "2e770e3672973ee988f3207b8c6f841d63a2cb5e015c1b080c8b445d3663cfa1",
+ "impressao": "a5bf10d6bef9626b5a138a2a598895345fdbf3cc163bb4d6b182abf3a5901940",
+ "impressao_anterior": "5df642b8f7f5cc0d5c030d71d4a27eb61e53df9c5b6f546249eb270827ad90b6",
  "quarentena": {
   "194aefc610d7467d": {
    "regra": "bom-passa",
@@ -144,7 +138,7 @@
   ],
   "30": [
    true,
-   false,
+   true,
    true
   ],
   "31": [

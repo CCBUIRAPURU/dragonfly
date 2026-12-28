@@ -1,11 +1,11 @@
 {
   "versao": 2,
-  "gerado_em": "2026-12-28 09:41:53 -03",
+  "gerado_em": "2026-12-28 09:53:13 -03",
   "fuso": "America/Sao_Paulo",
   "entrada": {
     "central": "https://andradepsa.github.io/fly",
     "lote_conferido": 25,
-    "catalogo_total": 24486,
+    "catalogo_total": 24489,
     "recent": 25,
     "slugs": "",
     "ordem": "indexador primeiro, verificador depois; sem disparo manual do indexador"
@@ -14,19 +14,19 @@
     "conferidas": 25,
     "passaram": 25,
     "falharam": 0,
-    "restantes": 23139
+    "restantes": 23117
   },
   "prova": {
-    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23139",
+    "resultado": "RESULT: 25/25 passed, 0 failed, remaining needing check: 23117",
     "arquivos": "program/check_central_relatorio.json + program/check_central_relatorio.md",
     "estado": "program/check_central_state.json"
   },
   "paginas": [
     {
-      "slug": "tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit",
-      "title": "One Flood, a Thousand Tilapia: Auditing Cage Escape and Propagule Pressure in a Native Fish Lagoon",
+      "slug": "bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing",
+      "title": "Bajau free divers carrying enlarged spleens for breath hold fishing",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/tilapia-cage-escape-flood-propagule-pressure-lagoon-establishment-audit/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/bajau-free-divers-carrying-enlarged-spleens-for-breath-hold-fishing/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -38,10 +38,10 @@
       "erros": []
     },
     {
-      "slug": "oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia",
-      "title": "Oil palm weevils pollinating plantation palms after introduction to Malaysia",
+      "slug": "greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water",
+      "title": "Greenland sharks reaching maturity after more than a century in Arctic water",
       "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/oil-palm-weevils-pollinating-plantation-palms-after-introduction-to-malaysia/",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/greenland-sharks-reaching-maturity-after-more-than-a-century-in-arctic-water/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -53,145 +53,10 @@
       "erros": []
     },
     {
-      "slug": "families-leave-capital-jobs-empty-classroom-seats-transfer-audit",
-      "title": "Families Leave for Capital Jobs: Empty Classroom Seats, Waiting Days and the Transfer Audit",
-      "discipline": "Dragonfly General Knowledge",
-      "url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/families-leave-capital-jobs-empty-classroom-seats-transfer-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography",
-      "title": "Water Every Ten Kilometres: Auditing Rest, Shade and Spacing on a Three-Hundred-Kilometre Pilgrim Route",
-      "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-route-rest-water-shade-spacing-three-hundred-kilometre-audit-geography/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit",
-      "title": "Eddington Limit, Inner Edge, and Disk Colour: A Mass-Scaling Audit of a Luminous Accretion Disk",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/accretion-disk-eddington-limit-inner-edge-efficiency-mass-scaling-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit",
-      "title": "A Crowded Mangrove Is Not Yet a Nursery: Auditing Juvenile Fish and Crab Survival and Connectivity",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/mangrove-nursery-juvenile-fish-crab-survival-connectivity-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia",
-      "title": "Armillaria fungal clone spreading through Oregon forest roots for millennia",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/armillaria-fungal-clone-spreading-through-oregon-forest-roots-for-millennia/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "autoplay-queues-keep-children-watching-after-homework-videos-end",
-      "title": "Autoplay queues keep children watching after homework videos end",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/autoplay-queues-keep-children-watching-after-homework-videos-end/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "battery-saver-modes-delay-family-messages-until-phones-wake",
-      "title": "Battery saver modes delay family messages until phones wake",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/battery-saver-modes-delay-family-messages-until-phones-wake/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues",
-      "title": "Captcha puzzles lock out low vision readers from ticket queues",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/captcha-puzzles-lock-out-low-vision-readers-from-ticket-queues/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses",
-      "title": "Face unlock fails for workers wearing dust masks and safety glasses",
-      "discipline": "Dragonfly Computer Science",
-      "url": "https://andradepsa.github.io/dragonfly-computer-science/articles/face-unlock-fails-for-workers-wearing-dust-masks-and-safety-glasses/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise",
-      "title": "Highway acoustic barrier game shielding roadside homes from night traffic noise",
+      "slug": "faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields",
+      "title": "Faraday cage keeper game shielding sensitive instruments from stray electric fields",
       "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/highway-acoustic-barrier-game-shielding-roadside-homes-from-night-traffic-noise/",
+      "url": "https://andradepsa.github.io/dragonfly-game/articles/faraday-cage-keeper-game-shielding-sensitive-instruments-from-stray-electric-fields/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -203,10 +68,70 @@
       "erros": []
     },
     {
-      "slug": "returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market",
-      "title": "Returning extra change handed over by a tired cashier at a crowded market",
+      "slug": "whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs",
+      "title": "Whiptail lizard lineages reproducing without males through cloned eggs",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/whiptail-lizard-lineages-reproducing-without-males-through-cloned-eggs/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit",
+      "title": "Lanmodulin and the Earbud Magnet: Auditing Biological Neodymium Recovery",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/lanmodulin-bacteria-neodymium-recovery-shredded-earbud-magnets-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage",
+      "title": "Ancient date palm seed germinating after two millennia in Masada storage",
+      "discipline": "Dragonfly Biology",
+      "url": "https://andradepsa.github.io/dragonfly-biology/articles/ancient-date-palm-seed-germinating-after-two-millennia-in-masada-storage/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit",
+      "title": "Open the Vents Before It Feels Hot: Thermal Lag, Shade, and Water Barrels in a Seedling Greenhouse",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/seedling-greenhouse-preventing-thermal-lag-noon-overheat-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "cloned-dog-not-same-dog-children-grief-identity-philosophy",
+      "title": "The Cloned Puppy Is Not the Same Dog: Children, Grief and Honest Naming",
       "discipline": "Dragonfly Philosophy",
-      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/returning-extra-change-handed-over-by-a-tired-cashier-at-a-crowded-market/",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/cloned-dog-not-same-dog-children-grief-identity-philosophy/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -218,10 +143,10 @@
       "erros": []
     },
     {
-      "slug": "paved-road-monkey-groups-canopy-bridge-isolation-audit",
-      "title": "A Bridge in the Canopy Is Not Yet a Corridor: Auditing Road Isolation of Monkey Groups",
-      "discipline": "Dragonfly Biology",
-      "url": "https://andradepsa.github.io/dragonfly-biology/articles/paved-road-monkey-groups-canopy-bridge-isolation-audit/",
+      "slug": "portuguese-birth-announcement-card-names-newborn-weight-visiting-hours",
+      "title": "Portuguese birth announcement card names newborn weight and visiting hours",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-birth-announcement-card-names-newborn-weight-visiting-hours/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -233,10 +158,10 @@
       "erros": []
     },
     {
-      "slug": "rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms",
-      "title": "Rural patients keep paper referral notes when telemedicine links fail during storms",
-      "discipline": "Dragonfly Sociology",
-      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/rural-patients-keep-paper-referral-notes-when-telemedicine-links-fail-during-storms/",
+      "slug": "portuguese-reading-log-records-nightly-pages-parent-signature",
+      "title": "Portuguese reading log records nightly pages and parent signature",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-reading-log-records-nightly-pages-parent-signature/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -248,10 +173,10 @@
       "erros": []
     },
     {
-      "slug": "maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels",
-      "title": "Maglev test track game floating a carriage above a guideway without wheels",
-      "discipline": "Dragonfly Game",
-      "url": "https://andradepsa.github.io/dragonfly-game/articles/maglev-test-track-game-floating-a-carriage-above-a-guideway-without-wheels/",
+      "slug": "cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese",
+      "title": "Cozy, but How Wide? A Tape-Measure Audit of a Portuguese House Listing",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/cozy-room-house-listing-tape-measure-floor-plan-audit-portuguese/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -263,55 +188,10 @@
       "erros": []
     },
     {
-      "slug": "harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit",
-      "title": "Harvest Moonrise Retardation by Latitude, Season, and Ecliptic Angle: A Geometric Audit",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/harvest-moonrise-retardation-latitude-season-ecliptic-angle-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry",
-      "title": "One Orange Afternoon, Two Labels: Auditing Sunset Yellow in an Ice Lolly and a Drink for a Child",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "submarine-ac-cable-capacitive-charging-current-length-limit-audit",
-      "title": "The Cable That Charges Itself: Capacitive Current and the Length Limit of a Submarine AC Link",
-      "discipline": "Dragonfly Physics",
-      "url": "https://andradepsa.github.io/dragonfly-physics/articles/submarine-ac-cable-capacitive-charging-current-length-limit-audit/",
-      "status": "PASS",
-      "categorias": {
-        "pagina": "PASS",
-        "json": "PASS",
-        "pdf": "PASS",
-        "latex": "PASS",
-        "indexador": "PASS"
-      },
-      "erros": []
-    },
-    {
-      "slug": "dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography",
-      "title": "Red Blocks, Wrong Denominator: Auditing Raw Counts and Incidence in a Dengue Heat Map",
+      "slug": "resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams",
+      "title": "Resident drawn bus maps recording informal stops missing from official network diagrams",
       "discipline": "Dragonfly Geography",
-      "url": "https://andradepsa.github.io/dragonfly-geography/articles/dengue-heat-map-raw-count-incidence-denominator-visit-priority-audit-geography/",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/resident-drawn-bus-maps-recording-informal-stops-missing-from-official-network-diagrams/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -323,10 +203,10 @@
       "erros": []
     },
     {
-      "slug": "fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing",
-      "title": "Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing/",
+      "slug": "voting-for-a-candidate-whose-policies-one-expects-to-fail",
+      "title": "Voting for a candidate whose policies one expects to fail",
+      "discipline": "Dragonfly Philosophy",
+      "url": "https://andradepsa.github.io/dragonfly-philosophy/articles/voting-for-a-candidate-whose-policies-one-expects-to-fail/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -338,10 +218,10 @@
       "erros": []
     },
     {
-      "slug": "zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units",
-      "title": "Zeolite molecular sieves trapping water vapour inside sealed double glazing units",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/zeolite-molecular-sieves-trapping-water-vapour-inside-sealed-double-glazing-units/",
+      "slug": "allotment-gardeners-defending-shared-plots-against-a-new-ring-road",
+      "title": "Allotment gardeners defending shared plots against a new ring road",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/allotment-gardeners-defending-shared-plots-against-a-new-ring-road/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -353,10 +233,10 @@
       "erros": []
     },
     {
-      "slug": "prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops",
-      "title": "Prussian blue pigment forming from iron salts and ferrocyanide in paint workshops",
-      "discipline": "Dragonfly Chemistry",
-      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops/",
+      "slug": "white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit",
+      "title": "How Fast Does a White Classroom Roof Stop Being White? Soiling, Albedo Decay, and the Repaint Interval",
+      "discipline": "Dragonfly Physics",
+      "url": "https://andradepsa.github.io/dragonfly-physics/articles/white-roof-paint-soiling-albedo-decay-repaint-interval-classroom-audit/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -368,10 +248,115 @@
       "erros": []
     },
     {
-      "slug": "homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics",
-      "title": "The Marmita Ledger: Break-Even Waste, Fees, and the Price of an Hour",
+      "slug": "shop-window-rotation-cost-per-wear-garment-life-audit",
+      "title": "The Window Moved, the Shirt Did Not: Weekly Display Rotation and Cost per Wear",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/shop-window-rotation-cost-per-wear-garment-life-audit/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices",
+      "title": "Shea butter cooperatives bargaining with cosmetic buyers over harvest prices",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/shea-butter-cooperatives-bargaining-with-cosmetic-buyers-over-harvest-prices/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography",
+      "title": "One Low Breach Drains the Hillside: Contour Bund Continuity, Storm Runoff and Soil Loss",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/one-low-breach-contour-bund-continuity-storm-runoff-soil-loss-audit-geography/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine",
+      "title": "Pilgrim hostels stringing overnight stops along a long walking route to a shrine",
+      "discipline": "Dragonfly Geography",
+      "url": "https://andradepsa.github.io/dragonfly-geography/articles/pilgrim-hostels-stringing-overnight-stops-along-a-long-walking-route-to-a-shrine/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums",
+      "title": "Football supporters collect spare tickets for unemployed fans outside stadiums",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/football-supporters-collect-spare-tickets-for-unemployed-fans-outside-stadiums/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves",
+      "title": "Tenants organise checking rotas for elderly neighbours during heatwaves",
+      "discipline": "Dragonfly Sociology",
+      "url": "https://andradepsa.github.io/dragonfly-sociology/articles/tenants-organise-checking-rotas-for-elderly-neighbours-during-heatwaves/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese",
+      "title": "Each or for the Pair? Agreement, Unit Price and Checkout Dispute in a Portuguese T-Shirt Poster",
+      "discipline": "Dragonfly Portuguese",
+      "url": "https://andradepsa.github.io/dragonfly-portuguese/articles/tshirt-poster-agreement-unit-price-checkout-dispute-audit-portuguese/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "string-art-curves-emerging-from-straight-chords-pinned-around-a-circle",
+      "title": "String art curves emerging from straight chords pinned around a circle",
       "discipline": "Dragonfly Mathematics",
-      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/homemade-lunchbox-versus-delivery-app-break-even-waste-time-value-mathematics/",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/string-art-curves-emerging-from-straight-chords-pinned-around-a-circle/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",
@@ -383,10 +368,25 @@
       "erros": []
     },
     {
-      "slug": "film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot",
-      "title": "Film continuity assistant logs English costume notes between takes on a location shoot",
-      "discipline": "Dragonfly English",
-      "url": "https://andradepsa.github.io/dragonfly-english/articles/film-continuity-assistant-logs-english-costume-notes-between-takes-on-a-location-shoot/",
+      "slug": "seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map",
+      "title": "Seven bridges of Konigsberg traced as a graph on a museum map",
+      "discipline": "Dragonfly Mathematics",
+      "url": "https://andradepsa.github.io/dragonfly-mathematics/articles/seven-bridges-of-konigsberg-traced-as-a-graph-on-a-museum-map/",
+      "status": "PASS",
+      "categorias": {
+        "pagina": "PASS",
+        "json": "PASS",
+        "pdf": "PASS",
+        "latex": "PASS",
+        "indexador": "PASS"
+      },
+      "erros": []
+    },
+    {
+      "slug": "stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry",
+      "title": "Brown Rings on a Stainless Sink: Auditing a Wet Pan, a Bleach Soak and the Difference Between Deposit and Pitting",
+      "discipline": "Dragonfly Chemistry",
+      "url": "https://andradepsa.github.io/dragonfly-chemistry/articles/stainless-sink-brown-rings-wet-pan-bleach-soak-pitting-audit-chemistry/",
       "status": "PASS",
       "categorias": {
         "pagina": "PASS",

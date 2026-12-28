@@ -1,11 +1,11 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 17:50:09 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 18:16:11 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
 - lote_conferido: 25
-- catalogo_total: 24616
+- catalogo_total: 24618
 - recent: 25
 - slugs: 
 - ordem: indexador primeiro, verificador depois; sem disparo manual do indexador
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 17:50:09 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 22019
+- restantes: 21996
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 22019
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21996
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS market-stall-canopy-rain-runoff-gutter-fall-neighbouring-pitches
-- titulo: Market stall canopy rain runoff and gutter fall between neighbouring pitches
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/market-stall-canopy-rain-runoff-gutter-fall-neighbouring-pitches/
-- erro: nenhum
-
-### PASS portuguese-taxi-driver-voice-message-airport-pickup-terminal
-- titulo: Portuguese taxi driver voice messages arranging an airport pickup terminal
-- disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-taxi-driver-voice-message-airport-pickup-terminal/
-- erro: nenhum
-
-### PASS mothballs-shrinking-closed-wardrobe-drawer-through-winter
-- titulo: Mothballs shrinking in a closed wardrobe drawer through winter
-- disciplina: Dragonfly Chemistry
-- url: https://andradepsa.github.io/dragonfly-chemistry/articles/mothballs-shrinking-closed-wardrobe-drawer-through-winter/
-- erro: nenhum
-
-### PASS manumission-letter-folded-inside-family-bible-pages
-- titulo: A manumission letter folded inside the pages of a family Bible
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/manumission-letter-folded-inside-family-bible-pages/
-- erro: nenhum
-
-### PASS museum-label-primitive-hunter-gatherers-steel-tools-beside
-- titulo: A museum label calling hunter gatherers primitive beside their steel tools
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/museum-label-primitive-hunter-gatherers-steel-tools-beside/
-- erro: nenhum
-
-### PASS naturalisation-oath-read-port-city-registry-office
-- titulo: A naturalisation oath read aloud in a port city registry office
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/naturalisation-oath-read-port-city-registry-office/
-- erro: nenhum
-
-### PASS patched-school-satchel-kept-rural-school-closed
-- titulo: A patched school satchel kept after a rural school closed
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/patched-school-satchel-kept-rural-school-closed/
-- erro: nenhum
-
-### PASS charcoal-sacks-weighed-roadside-depot-city-barbecue-shops
-- titulo: Charcoal sacks weighed at a roadside depot before city barbecue shops
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/charcoal-sacks-weighed-roadside-depot-city-barbecue-shops/
-- erro: nenhum
-
-### PASS fence-line-moved-riverbank-collapse-two-cattle-farms
-- titulo: A fence line moved after riverbank collapse between two cattle farms
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/fence-line-moved-riverbank-collapse-two-cattle-farms/
-- erro: nenhum
-
-### PASS night-bus-drivers-marking-flooded-underpasses-shared-phone-map
-- titulo: Night bus drivers marking flooded underpasses on a shared phone map
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/night-bus-drivers-marking-flooded-underpasses-shared-phone-map/
-- erro: nenhum
-
-### PASS students-commuting-boat-secondary-school-across-reservoir
-- titulo: Students commuting by boat to a secondary school across a reservoir
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/students-commuting-boat-secondary-school-across-reservoir/
-- erro: nenhum
-
-### PASS pavement-vendors-follow-bus-stop-shade-across-noon-street
-- titulo: Pavement vendors follow bus stop shade across a noon street
-- disciplina: Dragonfly Geography
-- url: https://andradepsa.github.io/dragonfly-geography/articles/pavement-vendors-follow-bus-stop-shade-across-noon-street/
-- erro: nenhum
-
-### PASS newcomer-families-learn-school-lunch-customs-from-a-translated-noticeboard-by-the-gate
-- titulo: Newcomer families learn school lunch customs from a translated noticeboard by the gate
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/newcomer-families-learn-school-lunch-customs-from-a-translated-noticeboard-by-the-gate/
-- erro: nenhum
-
-### PASS football-supporters-rewrite-club-anthem-women-players-win-regional-cup
-- titulo: Football supporters rewrite a club anthem after women players win the regional cup
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/football-supporters-rewrite-club-anthem-women-players-win-regional-cup/
-- erro: nenhum
-
-### PASS thermometer-sun-shade-readings-same-afternoon
-- titulo: Two thermometers in sun and shade giving different readings on one afternoon
+### PASS photocopied-map-scale-bar-distances-grow
+- titulo: The photocopied map whose scale bar makes distances grow
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/thermometer-sun-shade-readings-same-afternoon/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/photocopied-map-scale-bar-distances-grow/
 - erro: nenhum
 
-### PASS beverage-sponsored-music-festival-installment-tickets-hear-brand-borrow-belong
-- titulo: The Chorus on Credit: A Beverage-Sponsored Festival and Tickets in Installments
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/beverage-sponsored-music-festival-installment-tickets-hear-brand-borrow-belong/
-- erro: nenhum
-
-### PASS broken-fluorescent-lamp-mercury-kitchen-incident-software-ventilation-refusal
-- titulo: Mercury from a Broken Fluorescent Lamp on the Kitchen Floor: Incident Software, Ventilation Decay and the Refusal Rule
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/broken-fluorescent-lamp-mercury-kitchen-incident-software-ventilation-refusal/
-- erro: nenhum
-
-### PASS lemon-juice-test-lamp-copper-zinc-electrodes-series-cells-game
-- titulo: Lighting a Lamp with Lemon Juice: A Cooperative Game of Copper Electrodes and Series Cells
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/lemon-juice-test-lamp-copper-zinc-electrodes-series-cells-game/
-- erro: nenhum
-
-### PASS chess-club-score-sheet-portuguese-notation-disputed-move-argument
-- titulo: A chess club score sheet and Portuguese notation when a disputed move needs argument
+### PASS theatre-cloakroom-ticket-portuguese-word-order-lost-umbrella
+- titulo: A theatre cloakroom ticket and Portuguese word order when an umbrella goes missing
 - disciplina: Dragonfly Portuguese
-- url: https://andradepsa.github.io/dragonfly-portuguese/articles/chess-club-score-sheet-portuguese-notation-disputed-move-argument/
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/theatre-cloakroom-ticket-portuguese-word-order-lost-umbrella/
 - erro: nenhum
 
-### PASS asbestos-roof-tile-removal-registry-exposure-control-software-refusal
-- titulo: Asbestos in an Old Roof Tile: Removal Registry Software, Fibre Exposure Control and the Refusal Rule
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/asbestos-roof-tile-removal-registry-exposure-control-software-refusal/
-- erro: nenhum
-
-### PASS sugar-crystals-seeded-stick-supersaturated-syrup-nucleation-growth-game
-- titulo: Crystals on a Stick: A Cooperative Game of Sugar Growing in Supersaturated Syrup
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/sugar-crystals-seeded-stick-supersaturated-syrup-nucleation-growth-game/
-- erro: nenhum
-
-### PASS weekly-shop-window-last-month-clothes-look-old-show-age-shame-replace
-- titulo: New This Week, Old by Friday: The Weekly Shop Window and Manufactured Age
+### PASS dubbed-foreign-series-slang-brazilian-teenagers-hear-map-adopt-bend
+- titulo: Say It Like the Series: Dubbed Slang and Brazilian Teenage Speech
 - disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/weekly-shop-window-last-month-clothes-look-old-show-age-shame-replace/
+- url: https://andradepsa.github.io/dragonfly-literature/articles/dubbed-foreign-series-slang-brazilian-teenagers-hear-map-adopt-bend/
 - erro: nenhum
 
-### PASS pygmy-seahorses-match-gorgonian-coral-colour-and-tubercle-texture
-- titulo: Pygmy seahorses match gorgonian coral colour and tubercle texture
+### PASS localised-radiotherapy-tumour-neighbouring-tissues-planning-software-verification
+- titulo: Localised Radiotherapy and Neighbouring Tissues: Treatment Planning Software, Dose Verification and the Refusal Rule
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/localised-radiotherapy-tumour-neighbouring-tissues-planning-software-verification/
+- erro: nenhum
+
+### PASS luminous-accretion-disk-compact-object-angular-momentum-game
+- titulo: Feeding the Dark Centre: A Cooperative Game of a Luminous Accretion Disk Around a Compact Object
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/luminous-accretion-disk-compact-object-angular-momentum-game/
+- erro: nenhum
+
+### PASS sourdough-starter-jar-portuguese-recipe-cohesion-neighbours-feeding
+- titulo: A sourdough starter jar and Portuguese recipe cohesion among neighbours who feed it
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/sourdough-starter-jar-portuguese-recipe-cohesion-neighbours-feeding/
+- erro: nenhum
+
+### PASS bracken-fern-litter-leaches-compounds-that-suppress-competing-seedlings
+- titulo: Bracken fern litter leaches compounds that suppress competing seedlings
 - disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/pygmy-seahorses-match-gorgonian-coral-colour-and-tubercle-texture/
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bracken-fern-litter-leaches-compounds-that-suppress-competing-seedlings/
 - erro: nenhum
 
-### PASS shark-skeleton-cartilage-tesserae-stiffen-jaws
-- titulo: A shark skeleton remains cartilage while mineralised tesserae stiffen its jaws
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/shark-skeleton-cartilage-tesserae-stiffen-jaws/
+### PASS fluorescein-dye-tracing-a-leak-through-a-cracked-aquarium-seal
+- titulo: Fluorescein dye tracing a leak through a cracked aquarium seal
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/fluorescein-dye-tracing-a-leak-through-a-cracked-aquarium-seal/
 - erro: nenhum
 
-### PASS english-charity-shop-window-sign-donations-please-no-furniture
-- titulo: English charity shop window signs asking for donations but no furniture
+### PASS campsite-quiet-hours-notice-portuguese-modality-sleeping-neighbours
+- titulo: Quiet hours notices at a campsite and Portuguese modality that protects sleeping neighbours
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/campsite-quiet-hours-notice-portuguese-modality-sleeping-neighbours/
+- erro: nenhum
+
+### PASS photo-caption-changes-image-meaning-reportage-see-name-frame-check
+- titulo: The Same Queue, Another Story: How a Photo Caption Changes the Image
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/photo-caption-changes-image-meaning-reportage-see-name-frame-check/
+- erro: nenhum
+
+### PASS white-dwarf-cooling-planetary-nebula-ember-ring-game
+- titulo: The Ember in the Ring: A Cooperative Game of a Cooling White Dwarf Inside a Planetary Nebula
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/white-dwarf-cooling-planetary-nebula-ember-ring-game/
+- erro: nenhum
+
+### PASS haitian-remittances-brazil-hometown-school-transfer-software-cost-ledger
+- titulo: Money Sent Home from Brazil to Build a School in Haiti: Remittance Software, Total Cost and the Reconciliation Ledger
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/haitian-remittances-brazil-hometown-school-transfer-software-cost-ledger/
+- erro: nenhum
+
+### PASS portuguese-neighbour-note-dripping-tap-ceiling-stain-apology
+- titulo: Portuguese neighbour notes apologising for a dripping tap and ceiling stain
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-neighbour-note-dripping-tap-ceiling-stain-apology/
+- erro: nenhum
+
+### PASS busker-hat-sign-english-song-requests-coins-pavement
+- titulo: A busker hat sign in English and the song requests coins negotiate on the pavement
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/english-charity-shop-window-sign-donations-please-no-furniture/
+- url: https://andradepsa.github.io/dragonfly-english/articles/busker-hat-sign-english-song-requests-coins-pavement/
+- erro: nenhum
+
+### PASS water-truck-queues-drought-town-mayor-list
+- titulo: Water truck queues in a drought town and the list kept by the mayor
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/water-truck-queues-drought-town-mayor-list/
+- erro: nenhum
+
+### PASS bioluminescent-dinoflagellate-flashes-deter-grazing-copepods-at-night
+- titulo: Bioluminescent dinoflagellate flashes deter grazing copepods at night
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/bioluminescent-dinoflagellate-flashes-deter-grazing-copepods-at-night/
+- erro: nenhum
+
+### PASS blind-accordionist-moved-station-pitch-sighted-performers-keep-using
+- titulo: Blind accordionist is moved from a station pitch that sighted performers keep using
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/blind-accordionist-moved-station-pitch-sighted-performers-keep-using/
+- erro: nenhum
+
+### PASS a-weather-presenter-shows-rainfall-totals-without-naming-the-period-they-cover
+- titulo: A weather presenter shows rainfall totals without naming the period they cover
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/a-weather-presenter-shows-rainfall-totals-without-naming-the-period-they-cover/
+- erro: nenhum
+
+### PASS orchestra-stand-light-program-assigns-batteries-concert-nights
+- titulo: Orchestra stand light program assigns batteries for concert nights
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/orchestra-stand-light-program-assigns-batteries-concert-nights/
+- erro: nenhum
+
+### PASS bicycle-dock-english-instructions-return-slot-riders-misread
+- titulo: English instructions on a bicycle dock and the return slot riders misread
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/bicycle-dock-english-instructions-return-slot-riders-misread/
+- erro: nenhum
+
+### PASS mould-forgotten-orange-school-lunchbox-pocket
+- titulo: Mould on a forgotten orange inside a school lunchbox pocket
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/mould-forgotten-orange-school-lunchbox-pocket/
+- erro: nenhum
+
+### PASS jequitinhonha-lithium-battery-passport-mass-balance-traceability
+- titulo: Lithium from the Jequitinhonha Valley to a European Car: Battery Passports, Mass Balance and Traceability Software
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/jequitinhonha-lithium-battery-passport-mass-balance-traceability/
+- erro: nenhum
+
+### PASS notebook-charger-heating-fast-charge-efficiency-ventilation-game
+- titulo: The Warm Brick on the Desk: A Cooperative Game of Notebook Charger Heating During Fast Charge
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/notebook-charger-heating-fast-charge-efficiency-ventilation-game/
+- erro: nenhum
+
+### PASS pronoun-three-lines-back-character-chronicle-anchor-distance-rival-return
+- titulo: He, Three Lines Later: The Pronoun That Retrieves a Character in the Chronicle
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/pronoun-three-lines-back-character-chronicle-anchor-distance-rival-return/
+- erro: nenhum
+
+### PASS observatory-dome-queue-english-red-light-instructions-visitors
+- titulo: English instructions in an observatory dome queue and the red light visitors obey
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/observatory-dome-queue-english-red-light-instructions-visitors/
 - erro: nenhum

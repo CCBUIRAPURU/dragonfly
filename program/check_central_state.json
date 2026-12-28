@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24628,
   "checked_total": 24472,
-  "failed": 21763,
-  "passed": 2709,
+  "failed": 21738,
+  "passed": 2734,
   "remaining_never_checked": 156,
-  "updated_at": "2026-12-28T21:36:32Z"
+  "updated_at": "2026-12-28T21:46:45Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -28755,15 +28755,12 @@
   },
   "bakery-queue-grows-before-bread-leaves-oven": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queue-grows-before-bread-leaves-oven/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queue-grows-before-bread-leaves-oven/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queue-grows-before-bread-leaves-oven/"
-   ],
+   "errors": [],
    "fingerprint": "1858ba4c76d56de8",
    "published_at": "2026-12-25T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The bakery queue that grows before the bread leaves the oven"
   },
   "bakery-queue-peak-hours-arrival-simulation-staffing": {
@@ -46773,15 +46770,12 @@
   },
   "bus-depot-wash-water-oil-separation-alkaline-degreasers": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/bus-depot-wash-water-oil-separation-alkaline-degreasers/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/bus-depot-wash-water-oil-separation-alkaline-degreasers/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/bus-depot-wash-water-oil-separation-alkaline-degreasers/"
-   ],
+   "errors": [],
    "fingerprint": "7a0e34409edd0ac6",
    "published_at": "2026-12-25T20:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bus depot wash water oil separation alkaline degreasers and safe discharge chemistry"
   },
   "bus-driver-announcements-and-the-naming-of-stops-for-new-residents": {
@@ -46979,15 +46973,12 @@
   },
   "bus-passenger-survey-handed-only-seated-riders": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/bus-passenger-survey-handed-only-seated-riders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/bus-passenger-survey-handed-only-seated-riders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/bus-passenger-survey-handed-only-seated-riders/"
-   ],
+   "errors": [],
    "fingerprint": "817fec25224c86bd",
    "published_at": "2026-12-25T20:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A bus passenger survey handed only to riders who found a seat"
   },
   "bus-passengers-giving-up-seats-under-unwritten-rules-of-priority": {
@@ -47044,15 +47035,12 @@
   },
   "bus-seat-reservation-program-seat-map-adjacent-family-blocks": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/bus-seat-reservation-program-seat-map-adjacent-family-blocks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/bus-seat-reservation-program-seat-map-adjacent-family-blocks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/bus-seat-reservation-program-seat-map-adjacent-family-blocks/"
-   ],
+   "errors": [],
    "fingerprint": "03164db552033aba",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Reserving bus seats with a seat map program and adjacent block searches for travelling families"
   },
   "bus-shelter-bench-depth-legroom-and-timetable-panel-reading-distance": {
@@ -54790,15 +54778,12 @@
   },
   "cattle-market-pens-truck-queues-town-centre-land": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cattle-market-pens-truck-queues-town-centre-land/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cattle-market-pens-truck-queues-town-centre-land/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cattle-market-pens-truck-queues-town-centre-land/"
-   ],
+   "errors": [],
    "fingerprint": "c97bddf301f641fd",
    "published_at": "2026-12-25T20:43:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cattle market pens truck queues and the shrinking land of a market town centre"
   },
   "cattle-ranching-amazon-pasture-degradation": {
@@ -64112,15 +64097,12 @@
   },
   "classroom-attendance-program-late-thresholds-absence-streaks": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-attendance-program-late-thresholds-absence-streaks/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-attendance-program-late-thresholds-absence-streaks/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-attendance-program-late-thresholds-absence-streaks/"
-   ],
+   "errors": [],
    "fingerprint": "49ce8fa962f81fc1",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A classroom attendance program with late arrival thresholds absence streaks and teacher review flags"
   },
   "classroom-desk-clusters-walkway-widths-and-board-viewing-angles": {
@@ -65492,15 +65474,12 @@
   },
   "clinic-waiting-times-hour-frequency-tables-tail": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/clinic-waiting-times-hour-frequency-tables-tail/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/clinic-waiting-times-hour-frequency-tables-tail/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/clinic-waiting-times-hour-frequency-tables-tail/"
-   ],
+   "errors": [],
    "fingerprint": "c587c5a7936133e9",
    "published_at": "2026-12-25T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Clinic waiting times by hour in frequency tables that hide the tail"
   },
   "clinical-alcohol-thermometer-fever": {
@@ -84186,15 +84165,12 @@
   },
   "dartboard-sector-areas-doubles-trebles-checkout-arithmetic-aiming": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/dartboard-sector-areas-doubles-trebles-checkout-arithmetic-aiming/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/dartboard-sector-areas-doubles-trebles-checkout-arithmetic-aiming/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/dartboard-sector-areas-doubles-trebles-checkout-arithmetic-aiming/"
-   ],
+   "errors": [],
    "fingerprint": "2477dadee7ed1208",
    "published_at": "2026-12-25T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dartboard sector areas, doubles, trebles and checkout arithmetic in aiming decisions"
   },
   "dartmoor-granite-tors-and-blanket-bog-near-princetown": {
@@ -87130,15 +87106,12 @@
   },
   "delivery-receipt-signature-damaged-goods-proof-claims": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/delivery-receipt-signature-damaged-goods-proof-claims/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/delivery-receipt-signature-damaged-goods-proof-claims/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/delivery-receipt-signature-damaged-goods-proof-claims/"
-   ],
+   "errors": [],
    "fingerprint": "939aeb5200241dc1",
    "published_at": "2026-12-25T20:48:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "What a delivery receipt signature proves when goods arrive damaged or incomplete"
   },
   "delivery-rider-chat-messages-and-the-shortcuts-that-reach-the-right-door": {
@@ -96599,15 +96572,12 @@
   },
   "duplicate-contacts-program-normalization-scoring-review-queue": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-contacts-program-normalization-scoring-review-queue/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-contacts-program-normalization-scoring-review-queue/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-contacts-program-normalization-scoring-review-queue/"
-   ],
+   "errors": [],
    "fingerprint": "a7a462f731883ec5",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Finding duplicate contacts in a phone list program with name normalization scoring and a review queue"
   },
   "duplicate-edition-merging-authority-control-subject-headings-cataloguing-library-game-design": {
@@ -118977,15 +118947,12 @@
   },
   "foam-insulated-outdoor-hot-water-pipe-heat-loss-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/foam-insulated-outdoor-hot-water-pipe-heat-loss-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/foam-insulated-outdoor-hot-water-pipe-heat-loss-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/foam-insulated-outdoor-hot-water-pipe-heat-loss-game/"
-   ],
+   "errors": [],
    "fingerprint": "a8f47eb396cb54ad",
    "published_at": "2026-12-25T20:49:39Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Pipe That Cools in the Wind: A Foam Insulation Game of Hot Water, Heat Loss, and Diminishing Returns"
   },
   "foam-insulated-outdoor-pipe-hot-water-loss-review": {
@@ -119296,15 +119263,12 @@
   },
   "folding-chairs-community-hall-aisles-stay-clear": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/folding-chairs-community-hall-aisles-stay-clear/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/folding-chairs-community-hall-aisles-stay-clear/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/folding-chairs-community-hall-aisles-stay-clear/"
-   ],
+   "errors": [],
    "fingerprint": "104f00ad0e3f7d40",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Folding chairs in a community hall and aisles that must stay clear"
   },
   "folding-dumpling-wrappers-around-a-cabbage-filling": {
@@ -160174,15 +160138,12 @@
   },
   "kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses/"
-   ],
+   "errors": [],
    "fingerprint": "82399301a72c972b",
    "published_at": "2026-12-25T20:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Kitchen porters invisible work restaurant hierarchy low wages and night buses home"
   },
   "kitchen-pressure-cooker-whistle-timing-and-altitude-adjustments-for-beans": {
@@ -170072,15 +170033,12 @@
   },
   "loading-dock-door-assignment-program-truck-arrival-windows": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/loading-dock-door-assignment-program-truck-arrival-windows/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/loading-dock-door-assignment-program-truck-arrival-windows/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/loading-dock-door-assignment-program-truck-arrival-windows/"
-   ],
+   "errors": [],
    "fingerprint": "b58a8446d0fa9a7a",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A loading dock door assignment program for truck arrival windows and crew limits"
   },
   "loading-screen-threshold-waiting-tips-world-building-playable-spaces": {
@@ -171740,15 +171698,12 @@
   },
   "lost-property-flowchart-matching-umbrellas-owners-description": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/lost-property-flowchart-matching-umbrellas-owners-description/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/lost-property-flowchart-matching-umbrellas-owners-description/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/lost-property-flowchart-matching-umbrellas-owners-description/"
-   ],
+   "errors": [],
    "fingerprint": "0d5a5dfc4e317686",
    "published_at": "2026-12-25T20:49:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A lost property flowchart matching umbrellas to owners by description"
   },
   "lost-property-log-at-public-baths-and-reunion-rates-by-item-type": {
@@ -177168,15 +177123,12 @@
   },
   "market-fruit-choices-weekly-baskets-association-rules": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/market-fruit-choices-weekly-baskets-association-rules/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/market-fruit-choices-weekly-baskets-association-rules/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/market-fruit-choices-weekly-baskets-association-rules/"
-   ],
+   "errors": [],
    "fingerprint": "a5bd3747bde8ac50",
    "published_at": "2026-12-25T20:45:37Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Which Fruits Travel Together: Market Choices, Weekly Baskets and Association Rules Without False Causes"
   },
   "market-fruit-choices-weekly-baskets-frequency-mathematics-review": {
@@ -206614,15 +206566,12 @@
   },
   "park-bench-occupancy-timed-rounds-person-hours-sampling": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/park-bench-occupancy-timed-rounds-person-hours-sampling/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/park-bench-occupancy-timed-rounds-person-hours-sampling/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/park-bench-occupancy-timed-rounds-person-hours-sampling/"
-   ],
+   "errors": [],
    "fingerprint": "ebf4c69bcde952fc",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Counting occupied park benches in timed rounds and estimating afternoon person hours from samples"
   },
   "park-benches-elderly-sitters-daily-claims-familiar-territory": {
@@ -220091,15 +220040,12 @@
   },
   "portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety/"
-   ],
+   "errors": [],
    "fingerprint": "44aca557e4a53a53",
    "published_at": "2026-12-25T20:47:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Portuguese warnings on gas cylinder delivery receipts imperatives abbreviations and safety"
   },
   "portuguese-windmill-sail-setting-note-names-reef-point-brake-rope-grain-hopper": {
@@ -221630,15 +221576,12 @@
   },
   "prepaid-bus-card-single-fares-expiry-break-even-trips": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/prepaid-bus-card-single-fares-expiry-break-even-trips/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/prepaid-bus-card-single-fares-expiry-break-even-trips/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/prepaid-bus-card-single-fares-expiry-break-even-trips/"
-   ],
+   "errors": [],
    "fingerprint": "3ac0b1bda041e09c",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A prepaid bus card against single fares and a monthly pass with expiry dates and break even trips"
   },
   "prepaid-electricity-meter-energy-poverty-sociology-review": {
@@ -242418,15 +242361,12 @@
   },
   "round-tablecloth-rectangular-fabric-bolt-width-corner-waste": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/round-tablecloth-rectangular-fabric-bolt-width-corner-waste/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/round-tablecloth-rectangular-fabric-bolt-width-corner-waste/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/round-tablecloth-rectangular-fabric-bolt-width-corner-waste/"
-   ],
+   "errors": [],
    "fingerprint": "d2c24c8d5a4d685a",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cutting a round tablecloth from rectangular fabric with bolt width limits hem allowance and corner waste"
   },
   "roundabout-entry-capacity-circulating-flow-deflection-safety": {
@@ -245313,15 +245253,12 @@
   },
   "salmon-tokens-queue-dam-gate-opens-round-three": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/salmon-tokens-queue-dam-gate-opens-round-three/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/salmon-tokens-queue-dam-gate-opens-round-three/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/salmon-tokens-queue-dam-gate-opens-round-three/"
-   ],
+   "errors": [],
    "fingerprint": "9dd3c1cb3728f21c",
    "published_at": "2026-12-25T20:46:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salmon tokens queue at a dam gate that opens one round in three"
   },
   "salmonella-enterica-foodborne-typhoid-serovars": {
@@ -249767,15 +249704,12 @@
   },
   "schoolyard-flagpole-shadow-lengthening-afternoon-sun-angle-rate": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/schoolyard-flagpole-shadow-lengthening-afternoon-sun-angle-rate/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/schoolyard-flagpole-shadow-lengthening-afternoon-sun-angle-rate/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/schoolyard-flagpole-shadow-lengthening-afternoon-sun-angle-rate/"
-   ],
+   "errors": [],
    "fingerprint": "d2b616a79afee359",
    "published_at": "2026-12-25T20:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A schoolyard flagpole shadow lengthening through the afternoon and the rising rate as the sun angle falls"
   },
   "schoolyard-trees-midday-heat-and-shaded-play-in-dense-neighbourhoods": {
@@ -261090,15 +261024,12 @@
   },
   "smart-meter-overnight-tariff-load-shifting-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/smart-meter-overnight-tariff-load-shifting-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/smart-meter-overnight-tariff-load-shifting-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/smart-meter-overnight-tariff-load-shifting-game/"
-   ],
+   "errors": [],
    "fingerprint": "ba6fcc9ad11a6303",
    "published_at": "2026-12-25T20:45:54Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Meter That Watches the Night: A Smart Meter Game of Overnight Tariffs, Shifted Loads, and the Rebound Peak"
   },
   "smart-speaker-kitchen-guest-consent-philosophy-review": {
@@ -272700,15 +272631,12 @@
   },
   "student-commute-times-bus-bicycle-walking-robust-summaries": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/student-commute-times-bus-bicycle-walking-robust-summaries/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/student-commute-times-bus-bicycle-walking-robust-summaries/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/student-commute-times-bus-bicycle-walking-robust-summaries/"
-   ],
+   "errors": [],
    "fingerprint": "aa4d40edcf37a896",
    "published_at": "2026-12-25T20:42:18Z",
-   "status": "fail",
+   "status": "pass",
    "title": "How Long Is the Journey to School: Bus, Bicycle and Walking Times Summarised Without Hiding the Tail"
   },
   "student-council-poll-sample-turnout-bandwagon-audit-game": {
@@ -303392,15 +303320,12 @@
   },
   "weighbridge-tickets-tare-gross-net-load-rounding-errors-fair-payment": {
    "central_url": "https://andradepsa.github.io/dragonfly-mathematics/articles/weighbridge-tickets-tare-gross-net-load-rounding-errors-fair-payment/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T21:46:45Z",
    "discipline": "Dragonfly Mathematics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-mathematics/articles/weighbridge-tickets-tare-gross-net-load-rounding-errors-fair-payment/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-mathematics/articles/weighbridge-tickets-tare-gross-net-load-rounding-errors-fair-payment/"
-   ],
+   "errors": [],
    "fingerprint": "6fdc923a801a0bd8",
    "published_at": "2026-12-25T20:44:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Weighbridge tickets tare gross and net loads rounding errors and fair payment"
   },
   "weighing-harvest-baskets-in-school-gardens-with-ratio-and-unit-conversion": {

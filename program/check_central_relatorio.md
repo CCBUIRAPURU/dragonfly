@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 18:36:32 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 18:46:45 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 18:36:32 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21931
+- restantes: 21906
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21931
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21906
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS funeral-insurance-sellers-doorstep-poor-neighbourhoods-monthly-payments
-- titulo: Funeral insurance sellers at the doorstep of poor neighbourhoods and monthly payments
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/funeral-insurance-sellers-doorstep-poor-neighbourhoods-monthly-payments/
-- erro: nenhum
-
-### PASS players-trade-rain-tokens-before-dry-round-farming-game
-- titulo: Players trade rain tokens before the dry round in a farming game
+### PASS foam-insulated-outdoor-hot-water-pipe-heat-loss-game
+- titulo: The Pipe That Cools in the Wind: A Foam Insulation Game of Hot Water, Heat Loss, and Diminishing Returns
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/players-trade-rain-tokens-before-dry-round-farming-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/foam-insulated-outdoor-hot-water-pipe-heat-loss-game/
 - erro: nenhum
 
-### PASS centre-pivot-irrigation-tokens-drain-a-neighbouring-river-in-drought-rounds
-- titulo: Centre pivot irrigation tokens drain a neighbouring river in drought rounds
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/centre-pivot-irrigation-tokens-drain-a-neighbouring-river-in-drought-rounds/
+### PASS bus-depot-wash-water-oil-separation-alkaline-degreasers
+- titulo: Bus depot wash water oil separation alkaline degreasers and safe discharge chemistry
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/bus-depot-wash-water-oil-separation-alkaline-degreasers/
 - erro: nenhum
 
-### PASS fishing-net-mesh-diamonds-hanging-ratio-floats-sinkers-selectivity
-- titulo: Fishing net mesh diamonds, hanging ratio, floats and sinkers in selective fishing
-- disciplina: Dragonfly Mathematics
-- url: https://andradepsa.github.io/dragonfly-mathematics/articles/fishing-net-mesh-diamonds-hanging-ratio-floats-sinkers-selectivity/
-- erro: nenhum
-
-### PASS mobile-antenna-neighbouring-building-received-power-apartment
-- titulo: The Antenna on the Neighbouring Building: Received Power in the Apartment, Antenna Patterns and Software That Refuses to Guess
+### PASS lost-property-flowchart-matching-umbrellas-owners-description
+- titulo: A lost property flowchart matching umbrellas to owners by description
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/mobile-antenna-neighbouring-building-received-power-apartment/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/lost-property-flowchart-matching-umbrellas-owners-description/
 - erro: nenhum
 
-### PASS strawberry-irradiation-dose-mould-flavour-radura-game
-- titulo: One Kilogray for the Strawberries: A Cooperative Game of Mould, Dose Uniformity, and Flavour Kept
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/strawberry-irradiation-dose-mould-flavour-radura-game/
-- erro: nenhum
-
-### PASS an-elderly-woman-without-documents-claims-her-benefit-after-a-legal-aid-drive
-- titulo: An elderly woman without documents claims her benefit after a legal aid drive
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/an-elderly-woman-without-documents-claims-her-benefit-after-a-legal-aid-drive/
-- erro: nenhum
-
-### PASS exotic-pasture-grass-tiles-invade-native-cerrado-hexes-each-round
-- titulo: Exotic pasture grass tiles invade native cerrado hexes each round
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/exotic-pasture-grass-tiles-invade-native-cerrado-hexes-each-round/
-- erro: nenhum
-
-### PASS pharmacies-same-busy-corner-missing-periphery-spatial-access
-- titulo: Why Pharmacies Cluster on the Same Busy Corner and Vanish from the Periphery: Spatial Access Software That Can Defend Its Map
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/pharmacies-same-busy-corner-missing-periphery-spatial-access/
-- erro: nenhum
-
-### PASS broken-wrist-x-ray-companion-lead-apron-scatter-distance-game
-- titulo: The Apron Beside the Broken Wrist: A Cooperative X-Ray Game of Scatter, Distance, and the Lead Shield
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/broken-wrist-x-ray-companion-lead-apron-scatter-distance-game/
-- erro: nenhum
-
-### PASS firefly-lanterns-flash-species-code-luciferin
-- titulo: Firefly lanterns flash a species code written in luciferin chemistry
-- disciplina: Dragonfly Biology
-- url: https://andradepsa.github.io/dragonfly-biology/articles/firefly-lanterns-flash-species-code-luciferin/
-- erro: nenhum
-
-### PASS bus-journey-account-time-place-markers-anchor-stitch-shift-arrive
-- titulo: At Dawn, Past the Market, By Noon: Time and Place in a Bus Journey
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bus-journey-account-time-place-markers-anchor-stitch-shift-arrive/
-- erro: nenhum
-
-### PASS school-cooks-test-bean-soup-improved-attendance-new-bus-route
-- titulo: School cooks test whether bean soup improved attendance or a new bus route did
-- disciplina: Dragonfly Philosophy
-- url: https://andradepsa.github.io/dragonfly-philosophy/articles/school-cooks-test-bean-soup-improved-attendance-new-bus-route/
-- erro: nenhum
-
-### PASS puppet-theatre-program-cues-lighting-changes-scene-cards
-- titulo: Puppet theatre program cues lighting changes from scene cards
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/puppet-theatre-program-cues-lighting-changes-scene-cards/
-- erro: nenhum
-
-### PASS braille-embosser-program-page-breaks-contracted-text-volumes
-- titulo: A braille embosser program that paginates contracted text into readable volumes
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/braille-embosser-program-page-breaks-contracted-text-volumes/
-- erro: nenhum
-
-### PASS cyclist-heart-rate-neighbourhood-hill-wrist-sensor-cadence-lock
-- titulo: The Cyclist Heart Rate on the Neighbourhood Hill: Wrist Sensors, Cadence Lock and Signal Quality Software
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/cyclist-heart-rate-neighbourhood-hill-wrist-sensor-cadence-lock/
-- erro: nenhum
-
-### PASS carrot-cake-recipe-pronouns-name-carry-transform-taste
-- titulo: Beat Them, Pour It, Taste the Cake: Pronouns in a Carrot Cake Recipe
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/carrot-cake-recipe-pronouns-name-carry-transform-taste/
-- erro: nenhum
-
-### PASS headline-question-mark-turns-claim-into-rumour
-- titulo: A headline question mark that quietly turns a claim into a rumour
+### PASS delivery-receipt-signature-damaged-goods-proof-claims
+- titulo: What a delivery receipt signature proves when goods arrive damaged or incomplete
 - disciplina: Dragonfly General Knowledge
-- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/headline-question-mark-turns-claim-into-rumour/
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/delivery-receipt-signature-damaged-goods-proof-claims/
 - erro: nenhum
 
-### PASS family-photo-backup-before-changing-old-phone
-- titulo: Backing up family photos before changing an old phone for a new one
+### PASS clinic-waiting-times-hour-frequency-tables-tail
+- titulo: Clinic waiting times by hour in frequency tables that hide the tail
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/clinic-waiting-times-hour-frequency-tables-tail/
+- erro: nenhum
+
+### PASS dartboard-sector-areas-doubles-trebles-checkout-arithmetic-aiming
+- titulo: Dartboard sector areas, doubles, trebles and checkout arithmetic in aiming decisions
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/dartboard-sector-areas-doubles-trebles-checkout-arithmetic-aiming/
+- erro: nenhum
+
+### PASS portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety
+- titulo: Portuguese warnings on gas cylinder delivery receipts imperatives abbreviations and safety
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/portuguese-warnings-gas-cylinder-delivery-receipts-imperatives-safety/
+- erro: nenhum
+
+### PASS bakery-queue-grows-before-bread-leaves-oven
+- titulo: The bakery queue that grows before the bread leaves the oven
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/bakery-queue-grows-before-bread-leaves-oven/
+- erro: nenhum
+
+### PASS kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses
+- titulo: Kitchen porters invisible work restaurant hierarchy low wages and night buses home
+- disciplina: Dragonfly Sociology
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses/
+- erro: nenhum
+
+### PASS salmon-tokens-queue-dam-gate-opens-round-three
+- titulo: Salmon tokens queue at a dam gate that opens one round in three
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/salmon-tokens-queue-dam-gate-opens-round-three/
+- erro: nenhum
+
+### PASS smart-meter-overnight-tariff-load-shifting-game
+- titulo: The Meter That Watches the Night: A Smart Meter Game of Overnight Tariffs, Shifted Loads, and the Rebound Peak
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/smart-meter-overnight-tariff-load-shifting-game/
+- erro: nenhum
+
+### PASS market-fruit-choices-weekly-baskets-association-rules
+- titulo: Which Fruits Travel Together: Market Choices, Weekly Baskets and Association Rules Without False Causes
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/family-photo-backup-before-changing-old-phone/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/market-fruit-choices-weekly-baskets-association-rules/
 - erro: nenhum
 
-### PASS bicycle-inner-tube-tutorial-reference-chain-anchor-refer-verify-release
-- titulo: Hold the Valve, Pass the Lever: Reference Chains in a Bicycle Inner-Tube Tutorial
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/bicycle-inner-tube-tutorial-reference-chain-anchor-refer-verify-release/
+### PASS park-bench-occupancy-timed-rounds-person-hours-sampling
+- titulo: Counting occupied park benches in timed rounds and estimating afternoon person hours from samples
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/park-bench-occupancy-timed-rounds-person-hours-sampling/
 - erro: nenhum
 
-### PASS refuse-truck-hydraulic-compaction-force-waste-density
-- titulo: Hydraulic compaction force inside a refuse truck body and waste density physics
-- disciplina: Dragonfly Physics
-- url: https://andradepsa.github.io/dragonfly-physics/articles/refuse-truck-hydraulic-compaction-force-waste-density/
+### PASS prepaid-bus-card-single-fares-expiry-break-even-trips
+- titulo: A prepaid bus card against single fares and a monthly pass with expiry dates and break even trips
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/prepaid-bus-card-single-fares-expiry-break-even-trips/
 - erro: nenhum
 
-### PASS missing-closing-parenthesis-stopping-school-program-runs
-- titulo: A missing closing parenthesis stopping a school program before it runs
+### PASS round-tablecloth-rectangular-fabric-bolt-width-corner-waste
+- titulo: Cutting a round tablecloth from rectangular fabric with bolt width limits hem allowance and corner waste
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/round-tablecloth-rectangular-fabric-bolt-width-corner-waste/
+- erro: nenhum
+
+### PASS schoolyard-flagpole-shadow-lengthening-afternoon-sun-angle-rate
+- titulo: A schoolyard flagpole shadow lengthening through the afternoon and the rising rate as the sun angle falls
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/schoolyard-flagpole-shadow-lengthening-afternoon-sun-angle-rate/
+- erro: nenhum
+
+### PASS folding-chairs-community-hall-aisles-stay-clear
+- titulo: Folding chairs in a community hall and aisles that must stay clear
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/folding-chairs-community-hall-aisles-stay-clear/
+- erro: nenhum
+
+### PASS bus-seat-reservation-program-seat-map-adjacent-family-blocks
+- titulo: Reserving bus seats with a seat map program and adjacent block searches for travelling families
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/missing-closing-parenthesis-stopping-school-program-runs/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bus-seat-reservation-program-seat-map-adjacent-family-blocks/
 - erro: nenhum
 
-### PASS bakery-queue-peak-hours-arrival-simulation-staffing
-- titulo: When the Bakery Queue Peaks: Arrival Timestamps, Queueing Models and Staffing Without Guesswork
+### PASS classroom-attendance-program-late-thresholds-absence-streaks
+- titulo: A classroom attendance program with late arrival thresholds absence streaks and teacher review flags
 - disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/bakery-queue-peak-hours-arrival-simulation-staffing/
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-attendance-program-late-thresholds-absence-streaks/
 - erro: nenhum
 
-### PASS billposters-hoardings-city-walls-advertising-rules-history
-- titulo: Billposters hoardings and the battle for city walls in the age of posters
-- disciplina: Dragonfly History
-- url: https://andradepsa.github.io/dragonfly-history/articles/billposters-hoardings-city-walls-advertising-rules-history/
+### PASS duplicate-contacts-program-normalization-scoring-review-queue
+- titulo: Finding duplicate contacts in a phone list program with name normalization scoring and a review queue
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/duplicate-contacts-program-normalization-scoring-review-queue/
 - erro: nenhum
 
-### PASS a-derived-fable-races-a-tortoise-courier-through-avenue-traffic-at-rush-hour
-- titulo: A derived fable races a tortoise courier through avenue traffic at rush hour
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/a-derived-fable-races-a-tortoise-courier-through-avenue-traffic-at-rush-hour/
+### PASS loading-dock-door-assignment-program-truck-arrival-windows
+- titulo: A loading dock door assignment program for truck arrival windows and crew limits
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/loading-dock-door-assignment-program-truck-arrival-windows/
+- erro: nenhum
+
+### PASS weighbridge-tickets-tare-gross-net-load-rounding-errors-fair-payment
+- titulo: Weighbridge tickets tare gross and net loads rounding errors and fair payment
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/weighbridge-tickets-tare-gross-net-load-rounding-errors-fair-payment/
+- erro: nenhum
+
+### PASS bus-passenger-survey-handed-only-seated-riders
+- titulo: A bus passenger survey handed only to riders who found a seat
+- disciplina: Dragonfly Mathematics
+- url: https://andradepsa.github.io/dragonfly-mathematics/articles/bus-passenger-survey-handed-only-seated-riders/
+- erro: nenhum
+
+### PASS cattle-market-pens-truck-queues-town-centre-land
+- titulo: Cattle market pens truck queues and the shrinking land of a market town centre
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/cattle-market-pens-truck-queues-town-centre-land/
+- erro: nenhum
+
+### PASS student-commute-times-bus-bicycle-walking-robust-summaries
+- titulo: How Long Is the Journey to School: Bus, Bicycle and Walking Times Summarised Without Hiding the Tail
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/student-commute-times-bus-bicycle-walking-robust-summaries/
 - erro: nenhum

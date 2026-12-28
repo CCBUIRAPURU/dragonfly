@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24512,
   "checked_total": 24472,
-  "failed": 22788,
-  "passed": 1684,
+  "failed": 22763,
+  "passed": 1709,
   "remaining_never_checked": 40,
-  "updated_at": "2026-12-28T14:37:42Z"
+  "updated_at": "2026-12-28T15:13:55Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -1379,15 +1379,12 @@
   },
   "a-freezer-door-resisting-opening-seconds-after-it-closes": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-freezer-door-resisting-opening-seconds-after-it-closes/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-freezer-door-resisting-opening-seconds-after-it-closes/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-freezer-door-resisting-opening-seconds-after-it-closes/"
-   ],
+   "errors": [],
    "fingerprint": "d249be52b845c1e6",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A freezer door resisting opening seconds after it closes"
   },
   "a-fresco-restorer-deciding-how-much-faded-paint-to-repaint": {
@@ -1584,15 +1581,12 @@
   },
   "a-guitar-string-harmonic-touched-lightly-at-its-midpoint": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-guitar-string-harmonic-touched-lightly-at-its-midpoint/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-guitar-string-harmonic-touched-lightly-at-its-midpoint/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-guitar-string-harmonic-touched-lightly-at-its-midpoint/"
-   ],
+   "errors": [],
    "fingerprint": "a2d30acb0a6e6abb",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A guitar string harmonic touched lightly at its midpoint"
   },
   "a-haibun-cycle-along-a-salt-marsh-coast-path": {
@@ -1942,15 +1936,12 @@
   },
   "a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-librarian-refusing-to-reveal-who-borrowed-a-controversial-novel/"
-   ],
+   "errors": [],
    "fingerprint": "24050d7b1c65113c",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A librarian refusing to reveal who borrowed a controversial novel"
   },
   "a-library-book-return-box-collects-anonymous-notes-about-unfinished-novels": {
@@ -2144,15 +2135,12 @@
   },
   "a-mayor-apologising-for-a-predecessor-decision-she-opposed": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/a-mayor-apologising-for-a-predecessor-decision-she-opposed/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/a-mayor-apologising-for-a-predecessor-decision-she-opposed/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/a-mayor-apologising-for-a-predecessor-decision-she-opposed/"
-   ],
+   "errors": [],
    "fingerprint": "3cf236c1bcdf7d8a",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A mayor apologising for a predecessor decision she opposed"
   },
   "a-mayor-signing-a-pardon-for-a-childhood-companion": {
@@ -2911,15 +2899,12 @@
   },
   "a-prism-splitting-sunlight-across-a-classroom-wall": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-prism-splitting-sunlight-across-a-classroom-wall/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-prism-splitting-sunlight-across-a-classroom-wall/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-prism-splitting-sunlight-across-a-classroom-wall/"
-   ],
+   "errors": [],
    "fingerprint": "fe2683df47d8ff77",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A prism splitting sunlight across a classroom wall"
   },
   "a-prisoner-sharing-water-with-the-informer-who-betrayed-him": {
@@ -4228,15 +4213,12 @@
   },
   "a-water-droplet-beading-on-a-freshly-waxed-car-bonnet": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-water-droplet-beading-on-a-freshly-waxed-car-bonnet/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-physics/articles/a-water-droplet-beading-on-a-freshly-waxed-car-bonnet/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-physics/articles/a-water-droplet-beading-on-a-freshly-waxed-car-bonnet/"
-   ],
+   "errors": [],
    "fingerprint": "86df3d6dc0e8869a",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A water droplet beading on a freshly waxed car bonnet"
   },
   "a-weather-balloon-rising-twice-a-day-and-the-instruments-that-fall-back-to-earth": {
@@ -15754,15 +15736,12 @@
   },
   "ancient-greek-athletes-scraping-olive-oil-from-skin-with-bronze-strigils": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/ancient-greek-athletes-scraping-olive-oil-from-skin-with-bronze-strigils/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/ancient-greek-athletes-scraping-olive-oil-from-skin-with-bronze-strigils/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/ancient-greek-athletes-scraping-olive-oil-from-skin-with-bronze-strigils/"
-   ],
+   "errors": [],
    "fingerprint": "5004acaa5edd1102",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ancient Greek athletes scraping olive oil from skin with bronze strigils"
   },
   "ancient-greek-theatre-masks-and-chorus-training-in-classical-athens": {
@@ -51368,15 +51347,12 @@
   },
   "candle-flame-shrinking-and-dying-under-an-upturned-glass-jar": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/candle-flame-shrinking-and-dying-under-an-upturned-glass-jar/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/candle-flame-shrinking-and-dying-under-an-upturned-glass-jar/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/candle-flame-shrinking-and-dying-under-an-upturned-glass-jar/"
-   ],
+   "errors": [],
    "fingerprint": "de1fa6cd494289fc",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Candle flame shrinking and dying under an upturned glass jar"
   },
   "candle-makers-wax-light-devotion-brazil-1800-1950": {
@@ -78278,15 +78254,12 @@
   },
   "cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/cork-oak-bark-harvesters-strip-trunks-in-a-dry-mediterranean-woodland/"
-   ],
+   "errors": [],
    "fingerprint": "bbb42b9e9dcb52f1",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Cork oak bark harvesters strip trunks in a dry Mediterranean woodland"
   },
   "cornelio-penna-menina-morta-slavery-house": {
@@ -96780,15 +96753,12 @@
   },
   "dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table/"
-   ],
+   "errors": [],
    "fingerprint": "72a0c6c905558fcb",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dry ice fog spilling over a punch bowl across a party table"
   },
   "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue": {
@@ -97379,15 +97349,12 @@
   },
   "dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/dune-slack-ponds-refill-after-winter-rain-behind-a-shifting-sand-ridge/"
-   ],
+   "errors": [],
    "fingerprint": "89b56e6e3f0f7485",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Dune slack ponds refill after winter rain behind a shifting sand ridge"
   },
   "dune-slack-wetlands-between-parabolic-dunes-at-merthyr-mawr": {
@@ -118029,15 +117996,12 @@
   },
   "firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/firefly-flashes-synchronise-across-dark-river-meadows-at-summer-dusk/"
-   ],
+   "errors": [],
    "fingerprint": "d85c92f82971c5c0",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Firefly flashes synchronise across dark river meadows at summer dusk"
   },
   "firefly-lanterns-flash-species-code-luciferin": {
@@ -125420,15 +125384,12 @@
   },
   "fungal-networks-trade-nutrients-beneath-old-forest-floor-litter": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/fungal-networks-trade-nutrients-beneath-old-forest-floor-litter/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/fungal-networks-trade-nutrients-beneath-old-forest-floor-litter/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/fungal-networks-trade-nutrients-beneath-old-forest-floor-litter/"
-   ],
+   "errors": [],
    "fingerprint": "332810343685379b",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Fungal networks trade nutrients beneath old forest floor litter"
   },
   "fungi-decomposition-mycorrhizae-networks-and-forests": {
@@ -170121,15 +170082,12 @@
   },
   "limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/limestone-pavement-clints-and-grikes-shelter-rare-plants-above-a-dale/"
-   ],
+   "errors": [],
    "fingerprint": "44f612cb34656631",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Limestone pavement clints and grikes shelter rare plants above a dale"
   },
   "limestone-pavement-grike-widening-clint-lowering-soil-cover-geography": {
@@ -191475,15 +191433,12 @@
   },
   "museum-audio-guides-pause-paintings-teach-english-listening": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/museum-audio-guides-pause-paintings-teach-english-listening/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/museum-audio-guides-pause-paintings-teach-english-listening/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/museum-audio-guides-pause-paintings-teach-english-listening/"
-   ],
+   "errors": [],
    "fingerprint": "57751b36cbaec4e0",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Museum audio guides pause before paintings to teach English listening"
   },
   "museum-boat-replaced-planks-identity-philosophy-review": {
@@ -196659,15 +196614,12 @@
   },
   "night-market-stall-signs-teach-english-prepositions-delivery-riders": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/night-market-stall-signs-teach-english-prepositions-delivery-riders/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/night-market-stall-signs-teach-english-prepositions-delivery-riders/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/night-market-stall-signs-teach-english-prepositions-delivery-riders/"
-   ],
+   "errors": [],
    "fingerprint": "77dff67737391362",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night market stall signs teach English prepositions to delivery riders"
   },
   "night-market-stall-takings-by-hour-and-the-shape-of-a-skewed-evening": {
@@ -200954,15 +200906,12 @@
   },
   "oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain/"
-   ],
+   "errors": [],
    "fingerprint": "060bde38dfccf83d",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oil droplets beading on a waxed car bonnet after light rain"
   },
   "oil-droplets-spreading-on-soup-and-joining-into-larger-lenses": {
@@ -225997,15 +225946,12 @@
   },
   "proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/proglacial-lake-sediments-record-meltwater-pulses-below-a-retreating-glacier/"
-   ],
+   "errors": [],
    "fingerprint": "0ac04aa1eac31fda",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Proglacial lake sediments record meltwater pulses below a retreating glacier"
   },
   "program-slicing-for-legacy-payroll-rule-audits-in-public-agencies": {
@@ -235687,15 +235633,12 @@
   },
   "referee-whistle-cards-teach-english-modal-verbs-youth-football": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/referee-whistle-cards-teach-english-modal-verbs-youth-football/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/referee-whistle-cards-teach-english-modal-verbs-youth-football/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/referee-whistle-cards-teach-english-modal-verbs-youth-football/"
-   ],
+   "errors": [],
    "fingerprint": "d562f794c4119cbd",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Referee whistle cards teach English modal verbs during youth football"
   },
   "referees-video-review-and-the-feeling-of-fairness-technology-in-weekend-sport": {
@@ -243728,15 +243671,12 @@
   },
   "roman-fullers-treading-woollen-cloth-in-urine-vats-at-a-laundry": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/roman-fullers-treading-woollen-cloth-in-urine-vats-at-a-laundry/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/roman-fullers-treading-woollen-cloth-in-urine-vats-at-a-laundry/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/roman-fullers-treading-woollen-cloth-in-urine-vats-at-a-laundry/"
-   ],
+   "errors": [],
    "fingerprint": "6e980fbd1c0e0eed",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Roman fullers treading woollen cloth in urine vats at a laundry"
   },
   "roman-index-prohibited-books-censorship-print-1559-1664": {
@@ -247822,15 +247762,12 @@
   },
   "salt-crust-forming-on-a-clay-pot-left-filled-with-seawater": {
    "central_url": "https://andradepsa.github.io/dragonfly-chemistry/articles/salt-crust-forming-on-a-clay-pot-left-filled-with-seawater/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Chemistry",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-chemistry/articles/salt-crust-forming-on-a-clay-pot-left-filled-with-seawater/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-chemistry/articles/salt-crust-forming-on-a-clay-pot-left-filled-with-seawater/"
-   ],
+   "errors": [],
    "fingerprint": "f87c4ba0c97e232b",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Salt crust forming on a clay pot left filled with seawater"
   },
   "salt-crystallisation-spalling-sandstone-walls-near-coasts": {
@@ -253713,15 +253650,12 @@
   },
   "seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/seagrass-meadows-shelter-young-fish-beneath-shifting-tidal-currents/"
-   ],
+   "errors": [],
    "fingerprint": "58c38ae5fea1bc69",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Seagrass meadows shelter young fish beneath shifting tidal currents"
   },
   "seagrass-meadows-wasting-disease-nutrient-loading": {
@@ -260617,15 +260551,12 @@
   },
   "signalmen-exchanging-single-line-tokens-with-drivers-on-a-rural-railway": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/signalmen-exchanging-single-line-tokens-with-drivers-on-a-rural-railway/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/signalmen-exchanging-single-line-tokens-with-drivers-on-a-rural-railway/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/signalmen-exchanging-single-line-tokens-with-drivers-on-a-rural-railway/"
-   ],
+   "errors": [],
    "fingerprint": "559c5c074a101d11",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Signalmen exchanging single line tokens with drivers on a rural railway"
   },
   "signed-distance-text-rendering-crisp-labels-on-a-transit-map-display": {
@@ -280600,15 +280531,12 @@
   },
   "tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts": {
    "central_url": "https://andradepsa.github.io/dragonfly-biology/articles/tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly Biology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-biology/articles/tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-biology/articles/tardigrades-survive-drying-inside-rooftop-moss-and-lichen-crusts/"
-   ],
+   "errors": [],
    "fingerprint": "c236374e5a3996a4",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Tardigrades survive drying inside rooftop moss and lichen crusts"
   },
   "target-acquisition-time-on-a-tractor-touchscreen-used-with-work-gloves": {
@@ -301056,15 +300984,12 @@
   },
   "viking-traders-weighing-cut-silver-pieces-on-folding-balance-scales": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/viking-traders-weighing-cut-silver-pieces-on-folding-balance-scales/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T15:13:55Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/viking-traders-weighing-cut-silver-pieces-on-folding-balance-scales/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/viking-traders-weighing-cut-silver-pieces-on-folding-balance-scales/"
-   ],
+   "errors": [],
    "fingerprint": "21987d4f8c97529e",
    "published_at": "2026-12-26T10:45:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Viking traders weighing cut silver pieces on folding balance scales"
   },
   "village-band-instruments-and-the-fundraising-concerts-that-bought-brass": {

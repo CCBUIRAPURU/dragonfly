@@ -1,55 +1,13 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35327,
-  "papers": 24383
+  "codigos": 35331,
+  "papers": 24395
  },
- "erros": {
-  "8e12260d7640ce4e": {
-   "primeiro": "2026-12-27",
-   "regra": "paginas-abrem",
-   "top": 21,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "b87e00b5cd1ae46c": {
-   "primeiro": "2026-12-27",
-   "regra": "paper-completo",
-   "top": 12,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "cc10a8cc80d7c297": {
-   "primeiro": "2026-12-27",
-   "regra": "compilou-juntos",
-   "top": 13,
-   "ultimo_relatorio": "2026-12-27"
-  },
-  "e4bbb665ac701311": {
-   "primeiro": "2026-12-27",
-   "regra": "nucleos-padrao",
-   "top": 21,
-   "ultimo_relatorio": "2026-12-27"
-  }
- },
- "impressao": "5b02c8f1c440b523129920716265fd8b80de7023a05749c73e69366010ae11d2",
- "impressao_anterior": "ff1d7f45e340444de47d51b307bebc2e44cc0ae0081e738eac72f6882c693a6a",
- "quarentena": {
-  "09ab55e007f2f7c1": {
-   "regra": "pages-fecha",
-   "top": 12
-  },
-  "2e9da659ce458f6a": {
-   "regra": "headers-cache-curto",
-   "top": 26
-  },
-  "827c3a9f225f4b0b": {
-   "regra": "pages-fecha-build",
-   "top": 30
-  },
-  "879afbef82a27bf7": {
-   "regra": "doi-caminho-separado",
-   "top": 3
-  }
- },
+ "erros": {},
+ "impressao": "5b56d241b3f9aa5e8fa69f3c11e6c86bd67b977ddaea019b61bf90c7850999fd",
+ "impressao_anterior": "5b02c8f1c440b523129920716265fd8b80de7023a05749c73e69366010ae11d2",
+ "quarentena": {},
  "resumo": {
   "1": [
    true,
@@ -68,13 +26,13 @@
   ],
   "12": [
    true,
-   null,
-   false
+   true,
+   true
   ],
   "13": [
    true,
    true,
-   false
+   true
   ],
   "14": [
    true,
@@ -117,9 +75,9 @@
    true
   ],
   "21": [
-   false,
    true,
-   false
+   true,
+   true
   ],
   "22": [
    true,
@@ -142,7 +100,7 @@
    true
   ],
   "26": [
-   null,
+   true,
    true,
    true
   ],
@@ -164,12 +122,12 @@
   "3": [
    true,
    true,
-   null
+   true
   ],
   "30": [
    true,
    true,
-   null
+   true
   ],
   "31": [
    true,

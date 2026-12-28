@@ -2,10 +2,10 @@
  "_summary": {
   "catalog_total": 24566,
   "checked_total": 24472,
-  "failed": 22113,
-  "passed": 2359,
+  "failed": 22088,
+  "passed": 2384,
   "remaining_never_checked": 94,
-  "updated_at": "2026-12-28T19:36:44Z"
+  "updated_at": "2026-12-28T19:40:50Z"
  },
  "papers": {
   "1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate": {
@@ -28760,15 +28760,12 @@
   },
   "bakery-owner-free-bread-shelf-refuses-photograph-recipients": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/bakery-owner-free-bread-shelf-refuses-photograph-recipients/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/bakery-owner-free-bread-shelf-refuses-photograph-recipients/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/bakery-owner-free-bread-shelf-refuses-photograph-recipients/"
-   ],
+   "errors": [],
    "fingerprint": "bb27516db3b2d4fc",
    "published_at": "2026-12-25T23:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Bakery owner keeps a free bread shelf and refuses to photograph recipients"
   },
   "bakery-price-board-quadro-padaria-portuguese": {
@@ -71258,15 +71255,12 @@
   },
   "community-radio-station-closed-criticising-mayor-claims-defend-town-alone": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/community-radio-station-closed-criticising-mayor-claims-defend-town-alone/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/community-radio-station-closed-criticising-mayor-claims-defend-town-alone/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/community-radio-station-closed-criticising-mayor-claims-defend-town-alone/"
-   ],
+   "errors": [],
    "fingerprint": "d4593410543a5f89",
    "published_at": "2026-12-25T23:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A community radio station is closed after criticising a mayor who claims to defend the town alone"
   },
   "community-radio-streaming-servers-and-the-listeners-dropped-at-peak-moments": {
@@ -94021,15 +94015,12 @@
   },
   "domestic-workers-negotiate-paid-rest-days-through-neighbourhood-savings-circles": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/domestic-workers-negotiate-paid-rest-days-through-neighbourhood-savings-circles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/domestic-workers-negotiate-paid-rest-days-through-neighbourhood-savings-circles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/domestic-workers-negotiate-paid-rest-days-through-neighbourhood-savings-circles/"
-   ],
+   "errors": [],
    "fingerprint": "94d9bedf5db4961f",
    "published_at": "2026-12-25T23:18:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Domestic workers negotiate paid rest days through neighbourhood savings circles"
   },
   "domestic-workers-swap-remittance-advice-at-a-sunday-picnic-under-fig-trees": {
@@ -115462,15 +115453,12 @@
   },
   "ferry-passengers-reserve-benches-with-bags-while-buying-tickets-ashore": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/ferry-passengers-reserve-benches-with-bags-while-buying-tickets-ashore/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/ferry-passengers-reserve-benches-with-bags-while-buying-tickets-ashore/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/ferry-passengers-reserve-benches-with-bags-while-buying-tickets-ashore/"
-   ],
+   "errors": [],
    "fingerprint": "3da330f28ff099c5",
    "published_at": "2026-12-25T23:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Ferry passengers reserve benches with bags while buying tickets ashore"
   },
   "ferry-queue-ropes-redraw-riverbank-border-dry-season": {
@@ -118579,15 +118567,12 @@
   },
   "flood-headline-portuguese-verb-water-entering-houses": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/flood-headline-portuguese-verb-water-entering-houses/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/flood-headline-portuguese-verb-water-entering-houses/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/flood-headline-portuguese-verb-water-entering-houses/"
-   ],
+   "errors": [],
    "fingerprint": "343b634867a8889c",
    "published_at": "2026-12-25T23:12:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A flood headline in Portuguese choosing a verb for water entering houses"
   },
   "flood-headline-verb-choice-water-invades-homes-portuguese-review": {
@@ -132531,15 +132516,12 @@
   },
   "graduation-class-fund-monthly-reserve-no-yield-account-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/graduation-class-fund-monthly-reserve-no-yield-account-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/graduation-class-fund-monthly-reserve-no-yield-account-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/graduation-class-fund-monthly-reserve-no-yield-account-game/"
-   ],
+   "errors": [],
    "fingerprint": "e0d41b8518208610",
    "published_at": "2026-12-25T23:07:21Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Twelve Student-Months of Margin: A Cooperative Game of a Graduation Class Fund in a No-Yield Account"
   },
   "graduation-fund-assurance-contract-sponsor-match-threshold-game": {
@@ -173053,15 +173035,12 @@
   },
   "lungfish-cocoon-tokens-survive-dry-season-rounds-buried-in-mud-tiles": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/lungfish-cocoon-tokens-survive-dry-season-rounds-buried-in-mud-tiles/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/lungfish-cocoon-tokens-survive-dry-season-rounds-buried-in-mud-tiles/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/lungfish-cocoon-tokens-survive-dry-season-rounds-buried-in-mud-tiles/"
-   ],
+   "errors": [],
    "fingerprint": "422b440f1bf594ce",
    "published_at": "2026-12-25T23:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Lungfish cocoon tokens survive dry season rounds buried in mud tiles"
   },
   "lungfish-dry-mud-aestivation-cocoon-review": {
@@ -177778,15 +177757,12 @@
   },
   "market-inspectors-stamp-brass-weights-before-annual-fair-opens": {
    "central_url": "https://andradepsa.github.io/dragonfly-history/articles/market-inspectors-stamp-brass-weights-before-annual-fair-opens/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly History",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-history/articles/market-inspectors-stamp-brass-weights-before-annual-fair-opens/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-history/articles/market-inspectors-stamp-brass-weights-before-annual-fair-opens/"
-   ],
+   "errors": [],
    "fingerprint": "3c7b345e89521f25",
    "published_at": "2026-12-25T23:09:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Market inspectors stamp brass weights before the annual fair opens"
   },
   "market-inspectors-test-scales-with-a-certified-kilogram-weight-weekly": {
@@ -184211,15 +184187,12 @@
   },
   "migrant-seamstresses-challenge-factory-rule-banning-language-lunch": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/migrant-seamstresses-challenge-factory-rule-banning-language-lunch/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/migrant-seamstresses-challenge-factory-rule-banning-language-lunch/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/migrant-seamstresses-challenge-factory-rule-banning-language-lunch/"
-   ],
+   "errors": [],
    "fingerprint": "b8b158e407b25b42",
    "published_at": "2026-12-25T23:08:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Migrant seamstresses challenge a factory rule banning their language at lunch"
   },
   "migrant-shopkeepers-extending-notebook-credit-to-regular-customers": {
@@ -187410,15 +187383,12 @@
   },
   "monthly-rain-chart-scale-exaggerates-two-weeks-axis-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/monthly-rain-chart-scale-exaggerates-two-weeks-axis-refusal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/monthly-rain-chart-scale-exaggerates-two-weeks-axis-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/monthly-rain-chart-scale-exaggerates-two-weeks-axis-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "f279e4d7e8f7f648",
    "published_at": "2026-12-25T23:16:05Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Monthly Rain Chart Whose Scale Exaggerates Two Weeks: Bar Heights, Lie Factors and the Axis Refusal"
   },
   "monthly-rainfall-graph-scale-two-weeks-mathematics-review": {
@@ -193234,15 +193204,12 @@
   },
   "neighbourhood-mutual-aid-rebuilding-neighbour-house-after-fire-clear-carry-build-keep": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-mutual-aid-rebuilding-neighbour-house-after-fire-clear-carry-build-keep/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-mutual-aid-rebuilding-neighbour-house-after-fire-clear-carry-build-keep/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/neighbourhood-mutual-aid-rebuilding-neighbour-house-after-fire-clear-carry-build-keep/"
-   ],
+   "errors": [],
    "fingerprint": "ebd44f1c39b614e5",
    "published_at": "2026-12-25T23:17:03Z",
-   "status": "fail",
+   "status": "pass",
    "title": "After the Fire, the Street Rebuilds: A Neighbour House and Mutual Aid"
   },
   "neighbourhood-mutual-aid-rebuilding-neighbour-house-philosophy-review": {
@@ -195223,15 +195190,12 @@
   },
   "night-cleaners-ride-shared-employer-buses-between-industrial-estates": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/night-cleaners-ride-shared-employer-buses-between-industrial-estates/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/night-cleaners-ride-shared-employer-buses-between-industrial-estates/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/night-cleaners-ride-shared-employer-buses-between-industrial-estates/"
-   ],
+   "errors": [],
    "fingerprint": "4e0b776de7d8121a",
    "published_at": "2026-12-25T23:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Night cleaners ride shared employer buses between distant industrial estates"
   },
   "night-feeds-promotion-motherhood-workplace": {
@@ -204521,15 +204485,12 @@
   },
   "oyster-lease-poles-mark-mudflat-plots-vanish-high-tide": {
    "central_url": "https://andradepsa.github.io/dragonfly-geography/articles/oyster-lease-poles-mark-mudflat-plots-vanish-high-tide/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Geography",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-geography/articles/oyster-lease-poles-mark-mudflat-plots-vanish-high-tide/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-geography/articles/oyster-lease-poles-mark-mudflat-plots-vanish-high-tide/"
-   ],
+   "errors": [],
    "fingerprint": "655d3366d732885d",
    "published_at": "2026-12-25T23:16:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Oyster lease poles mark mudflat plots that vanish at high tide"
   },
   "oyster-rack-leases-and-tidal-mud-banks-in-the-arcachon-basin": {
@@ -229900,15 +229861,12 @@
   },
   "radio-hosts-read-rainfall-percentages-without-naming-the-forecast-area": {
    "central_url": "https://andradepsa.github.io/dragonfly-general-knowledge/articles/radio-hosts-read-rainfall-percentages-without-naming-the-forecast-area/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly General Knowledge",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-general-knowledge/articles/radio-hosts-read-rainfall-percentages-without-naming-the-forecast-area/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-general-knowledge/articles/radio-hosts-read-rainfall-percentages-without-naming-the-forecast-area/"
-   ],
+   "errors": [],
    "fingerprint": "a4929953912939ae",
    "published_at": "2026-12-25T23:14:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Radio hosts read rainfall percentages without naming the forecast area"
   },
   "radio-phone-in-callers-renaming-village-football-pitch": {
@@ -249224,15 +249182,12 @@
   },
   "school-debate-portuguese-mandatory-uniform-students-arguments": {
    "central_url": "https://andradepsa.github.io/dragonfly-portuguese/articles/school-debate-portuguese-mandatory-uniform-students-arguments/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Portuguese",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-portuguese/articles/school-debate-portuguese-mandatory-uniform-students-arguments/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-portuguese/articles/school-debate-portuguese-mandatory-uniform-students-arguments/"
-   ],
+   "errors": [],
    "fingerprint": "f7b4733925b3b645",
    "published_at": "2026-12-25T23:11:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A school debate in Portuguese about mandatory uniforms and student arguments"
   },
   "school-dinner-ladies-serving-lines-and-the-knowledge-of-child-appetites": {
@@ -249635,15 +249590,12 @@
   },
   "school-janitor-tests-courtyard-shade-water-breaks-afternoon-fainting": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/school-janitor-tests-courtyard-shade-water-breaks-afternoon-fainting/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/school-janitor-tests-courtyard-shade-water-breaks-afternoon-fainting/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/school-janitor-tests-courtyard-shade-water-breaks-afternoon-fainting/"
-   ],
+   "errors": [],
    "fingerprint": "a7c28f96d39480a3",
    "published_at": "2026-12-25T23:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "School janitor tests whether courtyard shade or water breaks reduce afternoon fainting"
   },
   "school-lab-report-passive-voice-evidence-portuguese": {
@@ -254710,15 +254662,12 @@
   },
   "seniors-club-excursion-passengers-buses-vans-simultaneous-equations-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/seniors-club-excursion-passengers-buses-vans-simultaneous-equations-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/seniors-club-excursion-passengers-buses-vans-simultaneous-equations-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/seniors-club-excursion-passengers-buses-vans-simultaneous-equations-game/"
-   ],
+   "errors": [],
    "fingerprint": "98ac9cfec21a3a57",
    "published_at": "2026-12-25T23:11:50Z",
-   "status": "fail",
+   "status": "pass",
    "title": "One Swap of Margin: A Cooperative Game of Buses, Vans and Seniors Club Excursion Passengers"
   },
   "sennett-craftsman-material-consciousness-cooperation-public-life": {
@@ -255935,15 +255884,12 @@
   },
   "sewer-coverage-maps-leave-northern-towns-pale-while-southern-cities-darken": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/sewer-coverage-maps-leave-northern-towns-pale-while-southern-cities-darken/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/sewer-coverage-maps-leave-northern-towns-pale-while-southern-cities-darken/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/sewer-coverage-maps-leave-northern-towns-pale-while-southern-cities-darken/"
-   ],
+   "errors": [],
    "fingerprint": "30b007295efde4a2",
    "published_at": "2026-12-25T23:05:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Sewer coverage maps leave northern towns pale while southern cities darken"
   },
   "sewer-inspectors-manhole-flushing-crews-brazil-1889-1960": {
@@ -258154,15 +258100,12 @@
   },
   "shopping-mall-calls-itself-village-green-benches-require-purchase": {
    "central_url": "https://andradepsa.github.io/dragonfly-philosophy/articles/shopping-mall-calls-itself-village-green-benches-require-purchase/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Philosophy",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-philosophy/articles/shopping-mall-calls-itself-village-green-benches-require-purchase/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-philosophy/articles/shopping-mall-calls-itself-village-green-benches-require-purchase/"
-   ],
+   "errors": [],
    "fingerprint": "4c0fe2fc5dde2673",
    "published_at": "2026-12-25T23:07:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Shopping mall calls itself a village green while benches require a purchase"
   },
   "shopping-security-follows-black-teenager-expensive-clothing-store-philosophy-review": {
@@ -263111,15 +263054,12 @@
   },
   "social-network-transport-poll-no-age-neighbourhood-weighting-refusal": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/social-network-transport-poll-no-age-neighbourhood-weighting-refusal/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-computer-science/articles/social-network-transport-poll-no-age-neighbourhood-weighting-refusal/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-computer-science/articles/social-network-transport-poll-no-age-neighbourhood-weighting-refusal/"
-   ],
+   "errors": [],
    "fingerprint": "3e4186415dca09f9",
    "published_at": "2026-12-25T23:12:31Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A Social-Network Transport Poll Without Age or Neighbourhood: Counted Votes and the Weighting Refusal"
   },
   "social-partner-dance-class-rotation-consent-touch-belonging-sociology": {
@@ -273844,15 +273784,12 @@
   },
   "study-hours-grade-correlation-causation-confounder-game": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/study-hours-grade-correlation-causation-confounder-game/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/study-hours-grade-correlation-causation-confounder-game/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/study-hours-grade-correlation-causation-confounder-game/"
-   ],
+   "errors": [],
    "fingerprint": "079896fe6bf1f2fd",
    "published_at": "2026-12-25T23:15:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Three Points Apart, Cause Unproven: A Cooperative Game of Study Hours, Grades and Confounders"
   },
   "study-hours-grades-correlation-causation-review": {
@@ -288294,15 +288231,12 @@
   },
   "tourism-campaign-english-beach-without-workers-who-clean-it": {
    "central_url": "https://andradepsa.github.io/dragonfly-english/articles/tourism-campaign-english-beach-without-workers-who-clean-it/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly English",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-english/articles/tourism-campaign-english-beach-without-workers-who-clean-it/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-english/articles/tourism-campaign-english-beach-without-workers-who-clean-it/"
-   ],
+   "errors": [],
    "fingerprint": "8bd18a81743978ca",
    "published_at": "2026-12-25T23:06:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "An English tourism campaign showing a clean beach without the workers who maintain it"
   },
   "tourism-campaigns-invisible-workers-english-media-review": {
@@ -296951,15 +296885,12 @@
   },
   "valve-radio-working-family-living-room-1955-tune-gather-listen-remember": {
    "central_url": "https://andradepsa.github.io/dragonfly-literature/articles/valve-radio-working-family-living-room-1955-tune-gather-listen-remember/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Literature",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-literature/articles/valve-radio-working-family-living-room-1955-tune-gather-listen-remember/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-literature/articles/valve-radio-working-family-living-room-1955-tune-gather-listen-remember/"
-   ],
+   "errors": [],
    "fingerprint": "d56c56e36bf91e89",
    "published_at": "2026-12-25T23:11:33Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Valve Radio in the Living Room: A Working Family at Home, 1955"
   },
   "vampire-bat-draculin-anticoagulant-prolonging-blood-flow-from-small-wounds": {
@@ -305099,15 +305030,12 @@
   },
   "whale-hip-bone-tokens-remain-after-hind-leg-pieces-leave-the-board": {
    "central_url": "https://andradepsa.github.io/dragonfly-game/articles/whale-hip-bone-tokens-remain-after-hind-leg-pieces-leave-the-board/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Game",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-game/articles/whale-hip-bone-tokens-remain-after-hind-leg-pieces-leave-the-board/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-game/articles/whale-hip-bone-tokens-remain-after-hind-leg-pieces-leave-the-board/"
-   ],
+   "errors": [],
    "fingerprint": "46a6f396372fccb1",
    "published_at": "2026-12-25T23:20:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Whale hip bone tokens remain after hind leg pieces leave the board"
   },
   "whale-hip-bone-vestigial-hind-limb-evolution-review": {
@@ -305398,15 +305326,12 @@
   },
   "wheelchair-users-map-broken-lifts-at-metro-stations-for-fellow-commuters": {
    "central_url": "https://andradepsa.github.io/dragonfly-sociology/articles/wheelchair-users-map-broken-lifts-at-metro-stations-for-fellow-commuters/",
-   "checked_at": "2026-12-28T12:00:31Z",
+   "checked_at": "2026-12-28T19:40:50Z",
    "discipline": "Dragonfly Sociology",
-   "errors": [
-    "paper JSON missing on central HTTP 429 at https://andradepsa.github.io/dragonfly-sociology/articles/wheelchair-users-map-broken-lifts-at-metro-stations-for-fellow-commuters/article.json (missing article.json on the discipline page)",
-    "discipline page HTTP 429  at https://andradepsa.github.io/dragonfly-sociology/articles/wheelchair-users-map-broken-lifts-at-metro-stations-for-fellow-commuters/"
-   ],
+   "errors": [],
    "fingerprint": "c6c12f33eefd733b",
    "published_at": "2026-12-25T23:10:00Z",
-   "status": "fail",
+   "status": "pass",
    "title": "Wheelchair users map broken lifts at metro stations for fellow commuters"
   },
   "wheelchair-using-librarian-maps-staff-doors-blocking-own-workplace": {

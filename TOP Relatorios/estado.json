@@ -1,8 +1,8 @@
 {
  "3": "88246407742ecaf9",
  "contadores": {
-  "codigos": 35379,
-  "papers": 24443
+  "codigos": 35381,
+  "papers": 24445
  },
  "erros": {
   "85ceb98cbec27f3b": {
@@ -10,18 +10,6 @@
    "regra": "indice-completo",
    "top": 35,
    "ultimo_relatorio": "2026-12-27"
-  },
-  "b87e00b5cd1ae46c": {
-   "primeiro": "2026-12-28",
-   "regra": "paper-completo",
-   "top": 12,
-   "ultimo_relatorio": "2026-12-28"
-  },
-  "cc10a8cc80d7c297": {
-   "primeiro": "2026-12-28",
-   "regra": "compilou-juntos",
-   "top": 13,
-   "ultimo_relatorio": "2026-12-28"
   },
   "e3bb7cbc260caf4b": {
    "primeiro": "2026-12-28",
@@ -36,46 +24,9 @@
    "ultimo_relatorio": "2026-12-28"
   }
  },
- "impressao": "0a636b4a67aaec74dba9ffa7a1a3d58adbb0734c3378d76dabee341cdd66c41d",
- "impressao_anterior": "1c8d03280c2041b78f2c54e39ba53738c48167b9ed30b100c14ddc5d6957a5bc",
- "quarentena": {
-  "291317d4ac7098ae": {
-   "regra": "impressao-digital",
-   "top": 8
-  },
-  "2a640502f28528c4": {
-   "regra": "codigo-propria-pagina",
-   "top": 19
-  },
-  "3c8e49d19f841614": {
-   "regra": "codigo-conhecido-resolve",
-   "top": 4
-  },
-  "68e55d52e67d1927": {
-   "regra": "total-codigos-andando",
-   "top": 4
-  },
-  "7c1d6d21c33544c0": {
-   "regra": "codigo-errado-nao-acha",
-   "top": 16
-  },
-  "82b8bccc2a067835": {
-   "regra": "home-unica-aviso",
-   "top": 34
-  },
-  "879afbef82a27bf7": {
-   "regra": "doi-caminho-separado",
-   "top": 3
-  },
-  "b8804720a11f6676": {
-   "regra": "codigo-certo-acha",
-   "top": 16
-  },
-  "cf48635ef9f39b2d": {
-   "regra": "copia-mapa-bate",
-   "top": 8
-  }
- },
+ "impressao": "6eecfdc331bf081da744345582dbd7e24feb2bfaa0ccbb1434d8d30157018272",
+ "impressao_anterior": "0a636b4a67aaec74dba9ffa7a1a3d58adbb0734c3378d76dabee341cdd66c41d",
+ "quarentena": {},
  "resumo": {
   "1": [
    true,
@@ -95,12 +46,12 @@
   "12": [
    true,
    true,
-   false
+   true
   ],
   "13": [
    true,
    true,
-   false
+   true
   ],
   "14": [
    true,
@@ -113,8 +64,8 @@
    true
   ],
   "16": [
-   null,
-   null,
+   true,
+   true,
    true
   ],
   "17": [
@@ -130,7 +81,7 @@
   "19": [
    true,
    true,
-   null
+   true
   ],
   "2": [
    true,
@@ -190,7 +141,7 @@
   "3": [
    true,
    true,
-   null
+   true
   ],
   "30": [
    true,
@@ -213,7 +164,7 @@
    true
   ],
   "34": [
-   null,
+   true,
    true,
    true
   ],
@@ -223,9 +174,9 @@
    false
   ],
   "4": [
-   null,
    true,
-   null
+   true,
+   true
   ],
   "5": [
    true,
@@ -244,8 +195,8 @@
   ],
   "8": [
    true,
-   null,
-   null
+   true,
+   true
   ],
   "9": [
    true,

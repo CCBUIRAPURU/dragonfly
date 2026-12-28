@@ -31,6 +31,11 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P03-horario-quebrado | parte horario quebrado do postador
+#   entrada: identidades das IAs e relogio simulado | saida: offsets espalhados e espacamento de 300 segundos
+#   quem chama: manual | erro que pega: postador de todas as IAs no minuto redondo ou ritmo alterado
+#   teste: este arquivo, bom passa ruim barra | dependencia: nenhum relay, nenhuma chamada externa
+#   volta atras: versao anterior no Git
 # INDICE-MARCAS-FIM
 """Teste/auditoria da fila instalada, fora de producao (2026-12-24)."""
 import gzip, http.client, io, json, sys, tempfile
@@ -114,4 +119,27 @@ with tempfile.TemporaryDirectory() as td:
 assert F.disciplina_prioritaria({"game": 100, "biology": 2000}, {"game": 0, "biology": 5}) == "game"
 assert F.disciplina_prioritaria({"game": 100, "biology": 2000}, {"game": 3, "biology": 0}) == "biology"
 assert F.disciplina_prioritaria({"game": 100, "biology": 2000}, {"game": 3, "biology": 5}) == "game"
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P03-horario-quebrado
+contas = ["andradepsa@gmail.com", "andradepsageral@gmail.com",
+          "andradepsageral2@gmail.com", "andradepsageral3@gmail.com",
+          "10matematico10@gmail.com", "a78247431@gmail.com",
+          "revistazen10@gmail.com", "ccbuirapuru@gmail.com"]
+offsets = [F.horario_quebrado_postador(c) for c in contas]
+assert len(set(offsets)) == len(contas), offsets
+assert all(0 < o < 300 for o in offsets), offsets
+for c in contas:
+    t0 = F.proximo_horario_quebrado(1000.0, c)
+    t1 = F.proximo_horario_quebrado(t0 + 1, c)
+    assert 1000.0 < t0 <= 1300.0 and t1 - t0 == 300, (c, t0, t1)
+with tempfile.TemporaryDirectory() as td:
+    home = f"{td}/dados"; ident = F.submitter_id(home)
+    t0 = F.proximo_horario_quebrado(1000.0, ident)
+    relogio_simulado = iter([1000.0, 1000.0, t0, t0, t0 + 300, t0 + 300])
+    esperas = []
+    out = F.daemon(home, max_runs=3, sleep=esperas.append,
+                   log=lambda *a, **k: None,
+                   now_fn=lambda: next(relogio_simulado))
+    assert out["daemon_runs"] == 3, out
+    assert esperas == [t0 - 1000.0, 300, 300], esperas
+print("OK horario quebrado: offsets", offsets, "espacamento 300s, ritmo 40/5min")
 print("OK fila: valido entra, invalido barrado local, seco 40, lote 1 chamada formato relay, trava 240s, teto 20000")

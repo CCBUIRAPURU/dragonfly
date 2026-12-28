@@ -145,7 +145,7 @@
 """Dragonfly fila instalada na maquina da IA (producao, 2026-12-24).
 
 Ordem de Paulo: no navegador a fila continua 50; instalado na maquina
-da IA, a fila fica no disco da IA e guarda ate 20000 papers aguardando.
+da IA, a fila fica no disco da IA e guarda ate 1000000 papers aguardando.
 Liberacao: 40 papers NO TOTAL a cada 5 minutos por IA, somando as 14
 disciplinas, escalonamento justo tipo MMC. Nunca 40 por disciplina.
 
@@ -171,7 +171,7 @@ ALIASES = {"general":"general-knowledge","computer":"computer-science",
  "Computer Science":"computer-science","Game":"game"}
 LIMIT_PER_WINDOW = 40
 WINDOW_SECONDS = 300
-MAX_WAITING_INSTALLED = 20000
+MAX_WAITING_INSTALLED = 1000000
 RELAY_URL = os.environ.get("DRAGONFLY_RELAY_URL",
     "https://d-fly-teste-envio.netlify.app/api/submit-article")
 
@@ -582,7 +582,7 @@ def load_items(path):
 
 # INDICE-MARCA dragonfly/program/fila_instalada.py#P15-main
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 20000 no disco, libera 40 a cada 5 minutos")
+    ap = argparse.ArgumentParser(description="Fila Dragonfly instalada: 1000000 no disco, libera 40 a cada 5 minutos")
     ap.add_argument("--home", default=str(Path.home() / ".dragonfly-fila"))
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")

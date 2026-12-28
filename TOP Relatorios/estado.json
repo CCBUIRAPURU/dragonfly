@@ -5,28 +5,20 @@
   "papers": 24279
  },
  "erros": {
-  "019d4a6158f6d86b": {
-   "primeiro": "2026-12-27",
-   "regra": "indice-completo",
-   "top": 35,
-   "ultimo_relatorio": "2026-12-27"
-  },
   "0b93ea4010e1042e": {
    "primeiro": "2026-12-27",
    "regra": "nenhum-mudo",
    "top": 20,
    "ultimo_relatorio": "2026-12-27"
-  },
-  "a405fc1d7c4bdda7": {
-   "primeiro": "2026-12-27",
-   "regra": "programas-com-indice",
-   "top": 35,
-   "ultimo_relatorio": "2026-12-27"
   }
  },
- "impressao": "26f09bd924b6eb22edbf3f2a3cd1d3faa77211bb771ec10f3e1252112688eba8",
- "impressao_anterior": "4946144ab3bfa1151b30c016c97255f5ae595d55cb945b8d00427ebeefb0584d",
+ "impressao": "be0227b4d02edb601f5b90e22f6798e7f81df12566629e7fdfb1f9de68e440f1",
+ "impressao_anterior": "26f09bd924b6eb22edbf3f2a3cd1d3faa77211bb771ec10f3e1252112688eba8",
  "quarentena": {
+  "09ab55e007f2f7c1": {
+   "regra": "pages-fecha",
+   "top": 12
+  },
   "09c6d2a12f9e343e": {
    "regra": "nucleos-conteudo",
    "top": 21
@@ -38,6 +30,10 @@
   "510b6cb43b5f6d1c": {
    "regra": "auditor-mudo",
    "top": 21
+  },
+  "827c3a9f225f4b0b": {
+   "regra": "pages-fecha-build",
+   "top": 30
   },
   "861981a03a16915a": {
    "regra": "paginas-abrem",
@@ -62,10 +58,6 @@
   "cc3736706a7208ed": {
    "regra": "generica-barra",
    "top": 17
-  },
-  "e59e8dbd273ff4e2": {
-   "regra": "vigia-volume-rodada",
-   "top": 9
   }
  },
  "resumo": {
@@ -86,7 +78,7 @@
   ],
   "12": [
    true,
-   true,
+   null,
    true
   ],
   "13": [
@@ -187,7 +179,7 @@
   "30": [
    true,
    true,
-   true
+   null
   ],
   "31": [
    true,
@@ -210,9 +202,9 @@
    true
   ],
   "35": [
-   false,
    true,
-   false
+   true,
+   true
   ],
   "4": [
    true,
@@ -242,7 +234,7 @@
   "9": [
    true,
    true,
-   null
+   true
   ]
  },
  "versao": "2026-12-27-0922-auditoria-administrador-34"

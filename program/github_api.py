@@ -4,14 +4,14 @@
 # Programa: program/github_api.py | base TOP 12 | Auditor confere pelo TOP
 # Resumo: chamadas a API do GitHub com cuidado de limite.
 # Partes e funcoes, linha exata:
-#   repo_for linha 0062
-#   token_from_env linha 0073
-#   api linha 0076
-#   no_token linha 0090
-#   submit linha 0099
-#   dispatch linha 0131
-#   status linha 0144
-#   main linha 0155
+#   repo_for linha 0122
+#   token_from_env linha 0134
+#   api linha 0138
+#   no_token linha 0153
+#   submit linha 0163
+#   dispatch linha 0196
+#   status linha 0210
+#   main linha 0222
 # Entrada: pedidos dos programas.
 # Saida: resposta da API.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

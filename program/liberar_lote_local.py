@@ -4,8 +4,8 @@
 # Programa: program/liberar_lote_local.py | TOP 10 fila da maquina | Auditor confere pelo TOP
 # Resumo: libera lote local para a fila.
 # Partes e funcoes, linha exata:
-#   conferir linha 0031
-#   main linha 0040
+#   conferir linha 0055
+#   main linha 0065
 # Entrada: papers locais.
 # Saida: lote na fila.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

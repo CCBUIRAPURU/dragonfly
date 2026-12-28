@@ -8,7 +8,7 @@
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/.github/workflows/corretor-pagina-top18.yml#P02-job-corrigir | parte job-corrigir | linha 0060
+# INDICE-MARCA dragonfly/.github/workflows/corretor-pagina-top18.yml#P02-job-corrigir | parte job-corrigir | linha 0077
 #   entrada: paginas velhas DOI cortado | saida: pagina corrigida | quem chama: agendamento GitHub
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

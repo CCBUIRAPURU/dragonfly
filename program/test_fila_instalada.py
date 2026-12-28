@@ -4,8 +4,8 @@
 # Programa: program/test_fila_instalada.py | teste TOP 10 | Auditor confere pelo TOP
 # Resumo: teste da fila instalada.
 # Partes e funcoes, linha exata:
-#   paper linha 0024
-#   Resp linha 0039
+#   paper linha 0047
+#   Resp linha 0063
 # Entrada: fila de teste.
 # Saida: passou ou falhou.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -19,19 +19,19 @@
 # AUX 81 | dragonfly/program/test_fila_instalada.py | teste TOP 10 | estado: teste
 # Resumo: teste da fila instalada
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P01-paper | parte paper | linha 0042
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P01-paper | parte paper | linha 0047
 #   entrada: caso falso | saida: passa ou falha | quem chama: manual
 #   erro que pega: divergencia desta parte contra o esperado do teste TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P02-resp | parte Resp | linha 0058
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P02-resp | parte Resp | linha 0063
 #   entrada: caso falso | saida: passa ou falha | quem chama: manual
 #   erro que pega: divergencia desta parte contra o esperado do teste TOP 10, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P03-horario-quebrado | parte horario quebrado do postador
+# INDICE-MARCA dragonfly/program/test_fila_instalada.py#P03-horario-quebrado | parte horario quebrado do postador | linha 0123
 #   entrada: identidades das IAs e relogio simulado | saida: offsets espalhados e espacamento de 300 segundos
 #   quem chama: manual | erro que pega: postador de todas as IAs no minuto redondo ou ritmo alterado
 #   teste: este arquivo, bom passa ruim barra | dependencia: nenhum relay, nenhuma chamada externa

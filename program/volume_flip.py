@@ -4,19 +4,19 @@
 # Programa: program/volume_flip.py | TOP 9 volume 1 GB | Auditor confere pelo TOP
 # Resumo: cria pasta nova e vira volume ao bater 1 GB.
 # Partes e funcoes, linha exata:
-#   entries linha 0068
-#   vol_num linha 0074
-#   flip linha 0079
-#   token linha 0104
-#   api linha 0110
-#   get_file linha 0128
-#   put_file linha 0135
-#   plan_files linha 0156
-#   ensure_repo linha 0200
-#   update_projects linha 0248
-#   real_sizes linha 0282
-#   test linha 0293
-#   main linha 0321
+#   entries linha 0158
+#   vol_num linha 0165
+#   flip linha 0171
+#   token linha 0197
+#   api linha 0204
+#   get_file linha 0223
+#   put_file linha 0231
+#   plan_files linha 0253
+#   ensure_repo linha 0298
+#   update_projects linha 0347
+#   real_sizes linha 0382
+#   test linha 0394
+#   main linha 0423
 # Entrada: volumes.json e tamanho.
 # Saida: pasta nova ativa.
 # Quem chama: volume-check.yml.

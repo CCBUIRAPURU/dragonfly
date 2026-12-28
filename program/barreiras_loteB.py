@@ -1,5 +1,76 @@
 # INDICE dragonfly/program/barreiras_loteB.py AUX 118 TOP 17
 # P01-verificar verificar(item, registro) lista vazia aprova, erro barra
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 America/Sao_Paulo)
+# AUX 118 | dragonfly/program/barreiras_loteB.py | TOP 17 | estado: usado
+# Resumo: indice de marcas conferido pelo Auditor 35
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P01-vazio | parte _vazio | linha 0087
+#   entrada: dados da parte _vazio | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P02-norm | parte _norm | linha 0092
+#   entrada: dados da parte _norm | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P01-verificar | parte verificar | linha 0226
+#   entrada: dados da parte verificar | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P02-busca | parte buscar_texto | linha 0280
+#   entrada: dados da parte buscar_texto | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P03-relacionados | parte relacionados | linha 0293
+#   entrada: dados da parte relacionados | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P04-bibtex | parte bibtex | linha 0307
+#   entrada: dados da parte bibtex | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P05-ris | parte ris | linha 0314
+#   entrada: dados da parte ris | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P06-checksum-ok | parte checksum_ok | linha 0319
+#   entrada: dados da parte checksum_ok | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P07-calibracao | parte calibracao | linha 0325
+#   entrada: dados da parte calibracao | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P08-margem-erro | parte margem_erro | linha 0334
+#   entrada: dados da parte margem_erro | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P09-cobertura-temas | parte cobertura_temas | linha 0345
+#   entrada: dados da parte cobertura_temas | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 # P02-busca buscar_texto, relacionados, bibtex, ris, checksum_ok, calibracao, margem_erro, cobertura_temas
 # Barreiras lote B, lacunas 108 a 290 (subconjunto de 60), 2026-12-27.
 # Quem fez: andradepsageral2@gmail.com. Sem Cloudflare, sem parar producao.
@@ -12,10 +83,12 @@ import re
 import unicodedata
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P01-vazio
 def _vazio(v):
     return v is None or v == "" or v == [] or v == {} or v is False
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P02-norm
 def _norm(s):
     s = unicodedata.normalize("NFKD", str(s).lower())
     return "".join(c for c in s if not unicodedata.combining(c))
@@ -149,6 +222,7 @@ CAUSAL = ["proves that", "causes", "caused by", "therefore all", "prova que", "c
 DESENHO_FRACO = ["observacional", "correlacional", "estudo de caso", "revisao narrativa"]
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P01-verificar
 def verificar(item, reg):
     """Lista de erros. Vazia aprova. Fail closed em item desconhecido."""
     if item not in SPEC:
@@ -202,6 +276,7 @@ SINONIMOS = {"funcao": ["function"], "function": ["funcao"], "numero": ["number"
              "number": ["numero"], "geometria": ["geometry"], "geometry": ["geometria"]}
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P02-busca
 def buscar_texto(papers, termo, limite=10):
     """Item 138: busca no texto inteiro, sinonimo PT EN, relevancia, 10 por vez."""
     termos = [_norm(termo)] + SINONIMOS.get(_norm(termo), [])
@@ -214,6 +289,7 @@ def buscar_texto(papers, termo, limite=10):
     return [s for _, s in sorted(achados, reverse=True)[:limite]]
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P03-relacionados
 def relacionados(paper, papers, limite=5):
     """Item 139: relacionados por palavra-chave comum, sem o proprio paper."""
     chaves = {_norm(k) for k in paper.get("keywords", [])}
@@ -227,21 +303,25 @@ def relacionados(paper, papers, limite=5):
     return [s for _, s in sorted(cand, reverse=True)[:limite]]
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P04-bibtex
 def bibtex(paper):
     """Item 122: BibTeX com codigo Dragonfly."""
     return ("@article{%s,\n  title = {%s},\n  journal = {Dragonfly Journal},\n"
             "  note = {Identifier %s}\n}" % (paper["slug"], paper["title"], paper["code"]))
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P05-ris
 def ris(paper):
     return "TY  - JOUR\nTI  - %s\nJO  - Dragonfly Journal\nID  - %s\nER  - " % (paper["title"], paper["code"])
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P06-checksum-ok
 def checksum_ok(conteudo_bytes, esperado_hex):
     """Item 123: checksum confere ou barra."""
     return hashlib.sha256(conteudo_bytes).hexdigest() == esperado_hex
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P07-calibracao
 def calibracao(rotulados):
     """Item 144: falso positivo e falso negativo contra conjunto ouro.
     rotulados: lista de (aprovado_pelo_verificador, bom_de_verdade)."""
@@ -250,6 +330,7 @@ def calibracao(rotulados):
     return {"n": len(rotulados), "falso_positivo": fp, "falso_negativo": fn}
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P08-margem-erro
 def margem_erro(n_amostra, populacao=None):
     """Item 145: margem de erro 95% para proporcao, com correcao finita."""
     if n_amostra <= 0:
@@ -260,6 +341,7 @@ def margem_erro(n_amostra, populacao=None):
     return round(m, 4)
 
 
+# INDICE-MARCA dragonfly/program/barreiras_loteB.py#P09-cobertura-temas
 def cobertura_temas(catalogo, papers_por_tema):
     """Item 146: buraco tematico e saturacao a partir do mapa."""
     buracos = [t for t in catalogo if papers_por_tema.get(t, 0) == 0]

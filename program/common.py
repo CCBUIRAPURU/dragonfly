@@ -3,29 +3,29 @@
 # Programa: program/common.py | TOP 2 base comum | Auditor confere pelo TOP
 # Resumo: constantes, padrao, menu, codigo e funcoes comuns de todos.
 # Partes e funcoes, linha exata:
-#   norm linha 0052
-#   word_count linha 0055
-#   parse_published_at linha 0060
-#   published_iso linha 0072
-#   published_long linha 0075
-#   published_citation_date linha 0080
-#   minify_html linha 0085
-#   minify_js linha 0099
-#   slugify linha 0105
-#   sentences linha 0107
-#   shingles linha 0109
-#   sim linha 0111
-#   cited_numbers linha 0113
-#   expected_sections linha 0121
-#   recognized_source linha 0128
-#   bare_code linha 0142
-#   display_code linha 0147
-#   validate_code linha 0161
-#   mint_code linha 0164
-#   mint_codes linha 0170
-#   bind_code linha 0176
-#   resolve_code linha 0184
-#   site_nav linha 0194
+#   norm linha 0196
+#   word_count linha 0200
+#   parse_published_at linha 0206
+#   published_iso linha 0219
+#   published_long linha 0223
+#   published_citation_date linha 0229
+#   minify_html linha 0235
+#   minify_js linha 0250
+#   slugify linha 0257
+#   sentences linha 0260
+#   shingles linha 0263
+#   sim linha 0266
+#   cited_numbers linha 0269
+#   expected_sections linha 0278
+#   recognized_source linha 0286
+#   bare_code linha 0301
+#   display_code linha 0307
+#   validate_code linha 0322
+#   mint_code linha 0326
+#   mint_codes linha 0333
+#   bind_code linha 0340
+#   resolve_code linha 0349
+#   site_nav linha 0360
 # Entrada: configuracao do repo.
 # Saida: funcoes importadas pelos outros programas.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

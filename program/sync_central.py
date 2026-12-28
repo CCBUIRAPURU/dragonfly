@@ -4,13 +4,13 @@
 # Programa: program/sync_central.py | TOP 5 e 14 indexador e sincronizador | Auditor confere pelo TOP
 # Resumo: indexa papers novos e sincroniza codigos na central.
 # Partes e funcoes, linha exata:
-#   load linha 0039
-#   write linha 0042
-#   fetch linha 0045
-#   listing linha 0049
-#   light linha 0057
-#   article linha 0089
-#   fix_links linha 0194
+#   load linha 0088
+#   write linha 0092
+#   fetch linha 0096
+#   listing linha 0101
+#   light linha 0110
+#   article linha 0143
+#   fix_links linha 0256
 # Entrada: repos disciplinas.
 # Saida: articles-index e mapas.
 # Quem chama: sync-central.yml, check-central.yml.
@@ -24,43 +24,43 @@
 # AUX 80 | dragonfly/program/sync_central.py | TOP 5 e 14 | estado: usado
 # Resumo: indexa papers novos e sincroniza codigos
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/sync_central.py#P01-load | parte load | linha 0087
+# INDICE-MARCA dragonfly/program/sync_central.py#P01-load | parte load | linha 0088
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P02-write | parte write | linha 0091
+# INDICE-MARCA dragonfly/program/sync_central.py#P02-write | parte write | linha 0092
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P03-fetch | parte fetch | linha 0095
+# INDICE-MARCA dragonfly/program/sync_central.py#P03-fetch | parte fetch | linha 0096
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P04-listing | parte listing | linha 0100
+# INDICE-MARCA dragonfly/program/sync_central.py#P04-listing | parte listing | linha 0101
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P05-light | parte light | linha 0109
+# INDICE-MARCA dragonfly/program/sync_central.py#P05-light | parte light | linha 0110
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P06-article | parte article | linha 0142
+# INDICE-MARCA dragonfly/program/sync_central.py#P06-article | parte article | linha 0143
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/sync_central.py#P07-fix-links | parte fix_links | linha 0255
+# INDICE-MARCA dragonfly/program/sync_central.py#P07-fix-links | parte fix_links | linha 0256
 #   entrada: papers disciplinas | saida: indice e mapas centrais | quem chama: sync-central.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 5 e 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

@@ -4,8 +4,8 @@
 # Programa: program/esteno.py | fora da linha, pausado | Auditor confere pelo TOP
 # Resumo: estenotipia economia de token, pausada e guardada.
 # Partes e funcoes, linha exata:
-#   expandir linha 0035
-#   medir linha 0052
+#   expandir linha 0059
+#   medir linha 0077
 # Entrada: texto repetido.
 # Saida: texto curto.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

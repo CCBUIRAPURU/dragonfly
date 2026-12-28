@@ -4,9 +4,9 @@
 # Programa: program/regenerar_top2.py | TOP 2 e 18 regenerador | Auditor confere pelo TOP
 # Resumo: regenera paginas no padrao TOP 2 e corrige DOI.
 # Partes e funcoes, linha exata:
-#   fix_doi_links linha 0035
-#   transform linha 0043
-#   check linha 0124
+#   fix_doi_links linha 0066
+#   transform linha 0075
+#   check linha 0159
 # Entrada: paginas velhas.
 # Saida: pagina regenerada.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -20,25 +20,25 @@
 # AUX 78 | dragonfly/program/regenerar_top2.py | TOP 2 e 18 | estado: pontual
 # Resumo: regenera paginas padrao TOP 2 e DOI
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/regenerar_top2.py#P01-fix-doi-links | parte fix_doi_links | linha 0065
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P01-fix-doi-links | parte fix_doi_links | linha 0066
 #   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/regenerar_top2.py#P02-transform | parte transform | linha 0074
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P02-transform | parte transform | linha 0075
 #   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/regenerar_top2.py#P03-check | parte check | linha 0156
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P03-check | parte check | linha 0159
 #   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/regenerar_top2.py#P04-main | parte main | linha 0183
+# INDICE-MARCA dragonfly/program/regenerar_top2.py#P04-main | parte main | linha 0186
 #   entrada: paginas velhas | saida: pagina nova padrao | quem chama: manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2 e 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

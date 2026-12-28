@@ -4,9 +4,9 @@
 # Programa: program/verify_publication.py | TOP 3 verificador | Auditor confere pelo TOP
 # Resumo: verifica publicacao ponta a ponta.
 # Partes e funcoes, linha exata:
-#   ref_text linha 0025
-#   pdf_page_count linha 0036
-#   verify linha 0064
+#   ref_text linha 0049
+#   pdf_page_count linha 0061
+#   verify linha 0090
 # Entrada: paper publicado.
 # Saida: pagina, PDF, LaTeX e codigo conferidos.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

@@ -4,12 +4,12 @@
 # Programa: program/refunil_publicados.py | TOP 18 reenvio desativado | Auditor confere pelo TOP
 # Resumo: reenvio de publicados, desativado, nao religar sem ordem.
 # Partes e funcoes, linha exata:
-#   similarity_errors linha 0053
-#   fetch linha 0078
-#   aviso_html linha 0082
-#   artefatos_erros linha 0095
-#   aplicar_local linha 0116
-#   main linha 0195
+#   similarity_errors linha 0102
+#   fetch linha 0128
+#   aviso_html linha 0133
+#   artefatos_erros linha 0147
+#   aplicar_local linha 0169
+#   main linha 0249
 # Entrada: papers publicados.
 # Saida: historico H1 H2 H3.
 # Quem chama: refunil-publicados.yml.
@@ -23,43 +23,43 @@
 # AUX 76 | dragonfly/program/refunil_publicados.py | reenvio desativado | estado: desativado, nao religar sem ordem
 # Resumo: reenvio publicados lote 1000 anti-loop
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P01-similarity-errors | parte similarity_errors | linha 0101
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P01-similarity-errors | parte similarity_errors | linha 0102
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P02-fetch | parte fetch | linha 0127
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P02-fetch | parte fetch | linha 0128
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P03-aviso-html | parte aviso_html | linha 0132
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P03-aviso-html | parte aviso_html | linha 0133
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P04-artefatos-erros | parte artefatos_erros | linha 0146
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P04-artefatos-erros | parte artefatos_erros | linha 0147
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P05-aplicar-local | parte aplicar_local | linha 0168
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P05-aplicar-local | parte aplicar_local | linha 0169
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P06-main | parte main | linha 0248
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P06-main | parte main | linha 0249
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/refunil_publicados.py#P07-main | parte main | linha 0403
+# INDICE-MARCA dragonfly/program/refunil_publicados.py#P07-main | parte main | linha 0404
 #   entrada: papers publicados | saida: historico H1 H2 H3 | quem chama: refunil-publicados.yml manual
 #   erro que pega: divergencia desta parte contra o esperado do reenvio desativado, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

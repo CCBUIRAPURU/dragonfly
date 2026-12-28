@@ -4,12 +4,12 @@
 # Programa: program/forward_inbox.py | TOP 9 e 12 virada e publicador | Auditor confere pelo TOP
 # Resumo: encaminha inbox para pasta ativa de 1 GB.
 # Partes e funcoes, linha exata:
-#   out linha 0046
-#   fetch_volumes linha 0054
-#   api linha 0069
-#   forward_file linha 0084
-#   decide linha 0107
-#   main linha 0120
+#   out linha 0095
+#   fetch_volumes linha 0104
+#   api linha 0120
+#   forward_file linha 0136
+#   decide linha 0160
+#   main linha 0174
 # Entrada: article-inbox.
 # Saida: paper na pasta ativa.
 # Quem chama: publish-articles.yml.
@@ -23,43 +23,43 @@
 # AUX 57 | dragonfly/program/forward_inbox.py | TOP 9 e 12 | estado: usado
 # Resumo: encaminha inbox para pasta ativa 1 GB
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P01-out | parte out | linha 0094
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P01-out | parte out | linha 0095
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P02-fetch-volumes | parte fetch_volumes | linha 0103
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P02-fetch-volumes | parte fetch_volumes | linha 0104
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P03-api | parte api | linha 0119
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P03-api | parte api | linha 0120
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P04-forward-file | parte forward_file | linha 0135
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P04-forward-file | parte forward_file | linha 0136
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P05-decide | parte decide | linha 0159
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P05-decide | parte decide | linha 0160
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P06-main | parte main | linha 0173
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P06-main | parte main | linha 0174
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/forward_inbox.py#P07-main | parte main | linha 0211
+# INDICE-MARCA dragonfly/program/forward_inbox.py#P07-main | parte main | linha 0212
 #   entrada: inbox pasta cheia | saida: inbox pasta ativa | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 9 e 12, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

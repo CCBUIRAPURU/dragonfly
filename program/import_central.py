@@ -4,8 +4,8 @@
 # Programa: program/import_central.py | TOP 5 e 14 importador | Auditor confere pelo TOP
 # Resumo: importa papers das disciplinas para a central.
 # Partes e funcoes, linha exata:
-#   get linha 0021
-#   main linha 0027
+#   get linha 0045
+#   main linha 0052
 # Entrada: repos disciplinas.
 # Saida: indice central.
 # Quem chama: check-central.yml.

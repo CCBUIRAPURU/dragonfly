@@ -2,7 +2,7 @@
 # AUX 117 | dragonfly/program/testar_barreiras_lacunas_lote3.py | TOP donos lote 3 | estado: usado, correcao lacunas 2026-12-27 10:57
 # Resumo: teste dois sentidos lote 3
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/testar_barreiras_lacunas_lote3.py#P01-prova | parte prova | linha 0019
+# INDICE-MARCA dragonfly/program/testar_barreiras_lacunas_lote3.py#P01-prova | parte prova | linha 0020
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha

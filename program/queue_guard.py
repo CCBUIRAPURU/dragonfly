@@ -4,16 +4,16 @@
 # Programa: program/queue_guard.py | TOP 7 e 10 fila | Auditor confere pelo TOP
 # Resumo: vigia fila, reprovado e duplicado.
 # Partes e funcoes, linha exata:
-#   norm linha 0038
-#   similar linha 0041
-#   fetch linha 0046
-#   titles linha 0048
-#   check_similar linha 0056
-#   dedupe linha 0060
-#   rejected linha 0068
-#   sync_check linha 0077
-#   cleanup linha 0089
-#   main linha 0095
+#   norm linha 0110
+#   similar linha 0114
+#   fetch linha 0120
+#   titles linha 0123
+#   check_similar linha 0132
+#   dedupe linha 0137
+#   rejected linha 0146
+#   sync_check linha 0156
+#   cleanup linha 0169
+#   main linha 0176
 # Entrada: fila local e Git.
 # Saida: fila limpa ou aviso.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

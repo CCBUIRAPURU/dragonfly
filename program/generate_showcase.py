@@ -4,17 +4,17 @@
 # Programa: program/generate_showcase.py | TOP 15, 22 e 32 vitrine | Auditor confere pelo TOP
 # Resumo: gera home, stats, sitemap, feed, OAI e robots.
 # Partes e funcoes, linha exata:
-#   _long_date linha 0100
-#   _extend12 linha 0154
-#   _light linha 0228
-#   head_extra_for linha 0261
-#   _sb_old_enough linha 0544
-#   _md_inline linha 0634
-#   _md_to_html linha 0651
-#   _page_url linha 0769
-#   _page_href linha 0771
-#   _pagination linha 0775
-#   _write_sitemap linha 0950
+#   _long_date linha 0173
+#   _extend12 linha 0228
+#   _light linha 0303
+#   head_extra_for linha 0337
+#   _sb_old_enough linha 0621
+#   _md_inline linha 0712
+#   _md_to_html linha 0730
+#   _page_url linha 0849
+#   _page_href linha 0852
+#   _pagination linha 0857
+#   _write_sitemap linha 1033
 # Entrada: indice central.
 # Saida: paginas da vitrine e SEO.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -28,67 +28,67 @@
 # AUX 61 | dragonfly/program/generate_showcase.py | TOP 15, 22 e 32 | estado: usado
 # Resumo: gera home, stats, sitemap, feed, OAI, robots
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P01-long-date | parte _long_date | linha 0172
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P01-long-date | parte _long_date | linha 0173
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P02-extend12 | parte _extend12 | linha 0227
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P02-extend12 | parte _extend12 | linha 0228
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P03-light | parte _light | linha 0302
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P03-light | parte _light | linha 0303
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P04-head-extra-for | parte head_extra_for | linha 0336
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P04-head-extra-for | parte head_extra_for | linha 0337
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P05-sb-old-enough | parte _sb_old_enough | linha 0620
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P05-sb-old-enough | parte _sb_old_enough | linha 0621
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P06-md-inline | parte _md_inline | linha 0711
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P06-md-inline | parte _md_inline | linha 0712
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P07-md-to-html | parte _md_to_html | linha 0729
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P07-md-to-html | parte _md_to_html | linha 0730
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P08-page-url | parte _page_url | linha 0848
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P08-page-url | parte _page_url | linha 0849
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P09-page-href | parte _page_href | linha 0851
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P09-page-href | parte _page_href | linha 0852
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P10-pagination | parte _pagination | linha 0856
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P10-pagination | parte _pagination | linha 0857
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_showcase.py#P11-write-sitemap | parte _write_sitemap | linha 1032
+# INDICE-MARCA dragonfly/program/generate_showcase.py#P11-write-sitemap | parte _write_sitemap | linha 1033
 #   entrada: indice de papers | saida: paginas centrais | quem chama: publish_batch e sync
 #   erro que pega: divergencia desta parte contra o esperado do TOP 15, 22 e 32, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

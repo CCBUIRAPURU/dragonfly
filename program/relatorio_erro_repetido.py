@@ -2,10 +2,16 @@
 # AUX 111 | dragonfly/program/relatorio_erro_repetido.py | TOP 20 e Auditor 20 | estado: usado, correcao lacunas 2026-12-27 10:57
 # Resumo: erro repetido com idade prazo e escalacao
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos | parte anotar_repetidos | linha 0016
+# INDICE-MARCA dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos | parte anotar_repetidos | linha 0024
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/relatorio_erro_repetido.py#P02-main | parte main | linha 0041
+#   entrada: dados da parte main | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 # INDICE-MARCAS-FIM
@@ -31,6 +37,7 @@ def anotar_repetidos(erros, estado, agora=None):
             nivel="ESCALADO para central e andradepsa" if idade>=PRAZO_HORAS else "em prazo"
             linhas.append(f"ERRO REPETIDO Auditor{top}/{regra}: idade {idade:.0f}h, {nivel}: {prova}")
     return linhas
+# INDICE-MARCA dragonfly/program/relatorio_erro_repetido.py#P02-main
 if __name__=="__main__":
     from datetime import timedelta
     t0=datetime(2026,12,27,tzinfo=timezone.utc); estado={}

@@ -4,13 +4,13 @@
 # Programa: program/central_codes.py | TOP 4 e 23 codigos | Auditor confere pelo TOP
 # Resumo: registra codigo identificador das atividades e papers na central.
 # Partes e funcoes, linha exata:
-#   url_paper linha 0045
-#   codigo linha 0052
-#   eh_atividade linha 0058
-#   atividades linha 0061
-#   papers linha 0067
-#   cadastrar linha 0085
-#   main linha 0107
+#   url_paper linha 0099
+#   codigo linha 0107
+#   eh_atividade linha 0114
+#   atividades linha 0118
+#   papers linha 0125
+#   cadastrar linha 0144
+#   main linha 0167
 # Entrada: artigos e atividades.
 # Saida: mapa de codigos atualizado.
 # Quem chama: central-codes.yml.

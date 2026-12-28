@@ -4,11 +4,11 @@
 # Programa: program/pre_test_article.py | TOP 17 qualidade | Auditor confere pelo TOP
 # Resumo: pre-teste do paper antes de publicar.
 # Partes e funcoes, linha exata:
-#   _fp_hash linha 0033
-#   fingerprint linha 0034
-#   normalize_fingerprint linha 0040
-#   validate linha 0047
-#   correction_report linha 0194
+#   _fp_hash linha 0076
+#   fingerprint linha 0078
+#   normalize_fingerprint linha 0085
+#   validate linha 0093
+#   correction_report linha 0242
 # Entrada: article.json.
 # Saida: aprovado ou erro exato.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -22,37 +22,37 @@
 # AUX 70 | dragonfly/program/pre_test_article.py | TOP 17 | estado: usado
 # Resumo: pre-teste do paper antes de publicar
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/pre_test_article.py#P01-fp-hash | parte _fp_hash | linha 0075
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P01-fp-hash | parte _fp_hash | linha 0076
 #   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/pre_test_article.py#P02-fingerprint | parte fingerprint | linha 0077
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P02-fingerprint | parte fingerprint | linha 0078
 #   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/pre_test_article.py#P03-normalize-fingerprint | parte normalize_fingerprint | linha 0084
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P03-normalize-fingerprint | parte normalize_fingerprint | linha 0085
 #   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/pre_test_article.py#P04-validate | parte validate | linha 0092
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P04-validate | parte validate | linha 0093
 #   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/pre_test_article.py#P05-correction-report | parte correction_report | linha 0240
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P05-correction-report | parte correction_report | linha 0242
 #   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/pre_test_article.py#P06-main | parte main | linha 0266
+# INDICE-MARCA dragonfly/program/pre_test_article.py#P06-main | parte main | linha 0268
 #   entrada: paper JSON | saida: aprovado ou erro exato | quem chama: publish_batch e refunil
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

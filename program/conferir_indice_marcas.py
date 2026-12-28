@@ -3,49 +3,49 @@
 # AUX 102 | dragonfly/program/conferir_indice_marcas.py | TOP 35 | estado: usado
 # Resumo: conferencia automatica indice contra codigo, marca unica
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P01-partes-py | parte partes_py | linha 0067
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P01-partes-py | parte partes_py | linha 0069
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P02-partes-js | parte partes_js | linha 0079
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P02-partes-js | parte partes_js | linha 0081
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P03-partes-yml | parte partes_yml | linha 0090
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P03-partes-yml | parte partes_yml | linha 0092
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P04-conferir-texto | parte conferir_texto | linha 0100
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P04-conferir-texto | parte conferir_texto | linha 0102
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P05-arquivos | parte arquivos | linha 0138
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P05-arquivos | parte arquivos | linha 0140
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P06-conferir-repo | parte conferir_repo | linha 0146
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P06-conferir-repo | parte conferir_repo | linha 0148
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P07-self-test | parte self_test | linha 0158
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P07-self-test | parte self_test | linha 0160
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P08-main | parte main | linha 0172
+# INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P08-main | parte main | linha 0174
 #   entrada: programas do repo | saida: erros com prova ou ok | quem chama: Auditor 35 e manual
 #   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
@@ -59,6 +59,8 @@
 # SEGURO e vendor. Sem chamar Cloudflare, cota de 100 mil intacta.
 import ast, os, re, sys
 EXT = (".py", ".js", ".mjs", ".yml", ".yaml", ".sql", ".toml", ".txt")
+# Texto e configuracao nao sao programa, sem indice de marcas (alarme falso llms.txt, 2026-12-27).
+EXCECOES_CONFIG = {"llms.txt", "robots.txt", "netlify.toml", "wrangler.toml"}
 MARCA = re.compile(r"^\s*(?:#|//|--)\s*INDICE-MARCA\s+(\S+/\S+#P\d+-[a-z0-9-]+)")
 INI = re.compile(r"^\s*(?:#|//|--)\s*INDICE-MARCAS-INICIO\b")
 FIM = re.compile(r"^\s*(?:#|//|--)\s*INDICE-MARCAS-FIM\b")
@@ -139,7 +141,7 @@ def arquivos(raiz):
     for base, dirs, nomes in os.walk(raiz):
         dirs[:] = [d for d in dirs if d not in (".git", "vendor", "__pycache__") and "PORTO SEGURO" not in d]
         for nome in sorted(nomes):
-            if nome.endswith(EXT) and nome != "github_direct.py":
+            if nome.endswith(EXT) and nome != "github_direct.py" and nome not in EXCECOES_CONFIG:
                 yield os.path.join(base, nome)
 
 # INDICE-MARCA dragonfly/program/conferir_indice_marcas.py#P06-conferir-repo

@@ -2,427 +2,427 @@
 # AUX 116 | dragonfly/program/barreiras_lacunas_lote3.py | TOP donos das lacunas 305 a 457 | estado: usado, correcao lacunas 2026-12-27 10:57
 # Resumo: barreiras provadas lote 3
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P01-norm | parte norm | linha 0439
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P01-norm | parte norm | linha 0441
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P02-cascata | parte cascata | linha 0446
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P02-cascata | parte cascata | linha 0448
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P03-checklist-entrada | parte checklist_entrada | linha 0454
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P03-checklist-entrada | parte checklist_entrada | linha 0456
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P04-competencia | parte competencia | linha 0462
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P04-competencia | parte competencia | linha 0464
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P05-rampa | parte rampa | linha 0468
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P05-rampa | parte rampa | linha 0470
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P06-transferencia | parte transferencia | linha 0473
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P06-transferencia | parte transferencia | linha 0475
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P07-matriz | parte matriz | linha 0481
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P07-matriz | parte matriz | linha 0483
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P08-treino | parte treino | linha 0490
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P08-treino | parte treino | linha 0492
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P09-mudanca-regra | parte mudanca_regra | linha 0496
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P09-mudanca-regra | parte mudanca_regra | linha 0498
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P10-silencio | parte silencio | linha 0502
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P10-silencio | parte silencio | linha 0504
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P11-separacao | parte separacao | linha 0509
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P11-separacao | parte separacao | linha 0511
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P12-glossario | parte glossario | linha 0517
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P12-glossario | parte glossario | linha 0519
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P13-numeracao-unica | parte numeracao_unica | linha 0520
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P13-numeracao-unica | parte numeracao_unica | linha 0522
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P14-disciplina-errada | parte disciplina_errada | linha 0528
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P14-disciplina-errada | parte disciplina_errada | linha 0530
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P15-reserva | parte Reserva | linha 0538
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P15-reserva | parte Reserva | linha 0540
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P16-pareto | parte pareto | linha 0550
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P16-pareto | parte pareto | linha 0552
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P17-ciclo | parte ciclo | linha 0556
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P17-ciclo | parte ciclo | linha 0558
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P18-deriva | parte deriva | linha 0561
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P18-deriva | parte deriva | linha 0563
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P19-publicar-atomico | parte publicar_atomico | linha 0568
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P19-publicar-atomico | parte publicar_atomico | linha 0570
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P20-orfaos | parte orfaos | linha 0578
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P20-orfaos | parte orfaos | linha 0580
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P21-placeholder | parte placeholder | linha 0586
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P21-placeholder | parte placeholder | linha 0588
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P22-log-latex | parte log_latex | linha 0592
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P22-log-latex | parte log_latex | linha 0594
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P23-nome-download | parte nome_download | linha 0602
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P23-nome-download | parte nome_download | linha 0604
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P24-conferir-codigo | parte conferir_codigo | linha 0607
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P24-conferir-codigo | parte conferir_codigo | linha 0609
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P25-slug-ok | parte slug_ok | linha 0616
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P25-slug-ok | parte slug_ok | linha 0618
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P26-estatuto | parte estatuto | linha 0626
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P26-estatuto | parte estatuto | linha 0628
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P27-relato-estatistico | parte relato_estatistico | linha 0634
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P27-relato-estatistico | parte relato_estatistico | linha 0636
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P28-diretriz | parte diretriz | linha 0641
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P28-diretriz | parte diretriz | linha 0643
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P29-registro-previo | parte registro_previo | linha 0647
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P29-registro-previo | parte registro_previo | linha 0649
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P30-vazamento-ml | parte vazamento_ml | linha 0653
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P30-vazamento-ml | parte vazamento_ml | linha 0655
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P31-id-entidade | parte id_entidade | linha 0663
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P31-id-entidade | parte id_entidade | linha 0665
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P32-segredo | parte segredo | linha 0670
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P32-segredo | parte segredo | linha 0672
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P33-citacao-direta | parte citacao_direta | linha 0675
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P33-citacao-direta | parte citacao_direta | linha 0677
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P34-fonte-fraca | parte fonte_fraca | linha 0684
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P34-fonte-fraca | parte fonte_fraca | linha 0686
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P35-novidade | parte novidade | linha 0691
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P35-novidade | parte novidade | linha 0693
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P36-estudo-duplicado | parte estudo_duplicado | linha 0698
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P36-estudo-duplicado | parte estudo_duplicado | linha 0700
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P37-licenca | parte licenca | linha 0709
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P37-licenca | parte licenca | linha 0711
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P38-citacao-completa | parte citacao_completa | linha 0715
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P38-citacao-completa | parte citacao_completa | linha 0717
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P39-trocar-nome | parte trocar_nome | linha 0724
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P39-trocar-nome | parte trocar_nome | linha 0726
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P40-recibo-rejeitado | parte recibo_rejeitado | linha 0731
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P40-recibo-rejeitado | parte recibo_rejeitado | linha 0733
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P41-temas-sem-resultado | parte temas_sem_resultado | linha 0738
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P41-temas-sem-resultado | parte temas_sem_resultado | linha 0740
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P42-buscar-bncc | parte buscar_bncc | linha 0743
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P42-buscar-bncc | parte buscar_bncc | linha 0745
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P43-divulgacao | parte divulgacao | linha 0750
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P43-divulgacao | parte divulgacao | linha 0752
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P44-formato-leve | parte formato_leve | linha 0757
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P44-formato-leve | parte formato_leve | linha 0759
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P45-offline-ok | parte offline_ok | linha 0763
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P45-offline-ok | parte offline_ok | linha 0765
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P46-reuso | parte reuso | linha 0768
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P46-reuso | parte reuso | linha 0770
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P47-molde-submissao | parte molde_submissao | linha 0774
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P47-molde-submissao | parte molde_submissao | linha 0776
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P48-terminologia | parte terminologia | linha 0779
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P48-terminologia | parte terminologia | linha 0781
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P49-grafico | parte grafico | linha 0790
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P49-grafico | parte grafico | linha 0792
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P50-medida | parte medida | linha 0800
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P50-medida | parte medida | linha 0802
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P51-triagem | parte triagem | linha 0808
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P51-triagem | parte triagem | linha 0810
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P52-imprimivel | parte imprimivel | linha 0816
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P52-imprimivel | parte imprimivel | linha 0818
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P53-fonte-permissao | parte fonte_permissao | linha 0823
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P53-fonte-permissao | parte fonte_permissao | linha 0825
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P54-fazer-pdf | parte fazer_pdf | linha 0828
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P54-fazer-pdf | parte fazer_pdf | linha 0830
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P55-textos-pdf | parte textos_pdf | linha 0859
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P55-textos-pdf | parte textos_pdf | linha 0861
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P56-conferir-pdf | parte conferir_pdf | linha 0866
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P56-conferir-pdf | parte conferir_pdf | linha 0868
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P57-metadado-pdf | parte metadado_pdf | linha 0876
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P57-metadado-pdf | parte metadado_pdf | linha 0878
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P58-com-rodape | parte com_rodape | linha 0882
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P58-com-rodape | parte com_rodape | linha 0884
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P59-anonimizar | parte anonimizar | linha 0887
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P59-anonimizar | parte anonimizar | linha 0889
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P60-trava | parte Trava | linha 0892
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P60-trava | parte Trava | linha 0894
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P61-job | parte Job | linha 0903
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P61-job | parte Job | linha 0905
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P62-filamortos | parte FilaMortos | linha 0912
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P62-filamortos | parte FilaMortos | linha 0914
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P63-checksum-fila | parte checksum_fila | linha 0921
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P63-checksum-fila | parte checksum_fila | linha 0923
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P64-conferir-fila | parte conferir_fila | linha 0925
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P64-conferir-fila | parte conferir_fila | linha 0927
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P65-protocolo | parte protocolo | linha 0930
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P65-protocolo | parte protocolo | linha 0932
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P66-ordem-fila | parte ordem_fila | linha 0936
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P66-ordem-fila | parte ordem_fila | linha 0938
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P67-interruptor | parte Interruptor | linha 0943
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P67-interruptor | parte Interruptor | linha 0945
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P68-canario | parte canario | linha 0951
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P68-canario | parte canario | linha 0953
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P69-reserva-token | parte reserva_token | linha 0956
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P69-reserva-token | parte reserva_token | linha 0958
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P70-mesclar-offline | parte mesclar_offline | linha 0963
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P70-mesclar-offline | parte mesclar_offline | linha 0965
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P71-sla-pergunta | parte sla_pergunta | linha 0976
+# INDICE-MARCA dragonfly/program/barreiras_lacunas_lote3.py#P71-sla-pergunta | parte sla_pergunta | linha 0978
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha

@@ -4,12 +4,12 @@
 # Programa: program/audit.py | TOP 31 programa velho | Auditor confere pelo TOP
 # Resumo: auditoria antiga, conferir se ainda usa antes de mexer.
 # Partes e funcoes, linha exata:
-#   check linha 0033
-#   skip linha 0036
-#   h linha 0038
-#   pcheck linha 0055
-#   _listing_ok linha 0131
-#   _seo_ok linha 0205
+#   check linha 0075
+#   skip linha 0079
+#   h linha 0082
+#   pcheck linha 0100
+#   _listing_ok linha 0177
+#   _seo_ok linha 0252
 # Entrada: arquivos do repo.
 # Saida: relatorio de auditoria antiga.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

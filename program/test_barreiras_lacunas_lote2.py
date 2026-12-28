@@ -2,10 +2,16 @@
 # AUX 115 | dragonfly/program/test_barreiras_lacunas_lote2.py | TOP donos lote 2 | estado: usado, correcao lacunas 2026-12-27 10:57
 # Resumo: teste dois sentidos lote 2
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/test_barreiras_lacunas_lote2.py#P01-t | parte T | linha 0016
+# INDICE-MARCA dragonfly/program/test_barreiras_lacunas_lote2.py#P01-t | parte T | linha 0023
 #   entrada: dado do dono nomeado | saida: correcao ou lista de erros | quem chama: workflow testes-linha ou dono
 #   erro que pega: caso ruim da lacuna, com prova, nunca silencio
 #   teste: caso bom passa e caso ruim barra na rodada testes-linha
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/test_barreiras_lacunas_lote2.py#P02-main | parte main | linha 0189
+#   entrada: dados da parte main | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 # INDICE-MARCAS-FIM
@@ -179,4 +185,5 @@ class T(unittest.TestCase):
   ok={"remendo":"x","correcao_definitiva":"y","dono":"TOP 31","retirar_ate":date(2027,2,1)}
   self.assertEqual(c.provisoria_valida(ok,HOJE),[])
   self.assertTrue(c.provisoria_valida({**ok,"retirar_ate":date(2026,1,1)},HOJE))
+# INDICE-MARCA dragonfly/program/test_barreiras_lacunas_lote2.py#P02-main
 if __name__=="__main__": unittest.main(verbosity=2)

@@ -4,9 +4,9 @@
 # Programa: program/paper_template.py | TOP 1 e 2 molde do paper | Auditor confere pelo TOP
 # Resumo: molde e formato padrao do paper.
 # Partes e funcoes, linha exata:
-#   canonical_url linha 0051
-#   build_template linha 0054
-#   write_template linha 0066
+#   canonical_url linha 0081
+#   build_template linha 0085
+#   write_template linha 0098
 # Entrada: tema e disciplina.
 # Saida: paper no formato.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

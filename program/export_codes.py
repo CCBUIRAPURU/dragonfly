@@ -4,8 +4,8 @@
 # Programa: program/export_codes.py | TOP 8 backup de codigos | Auditor confere pelo TOP
 # Resumo: exporta copia de seguranca dos codigos.
 # Partes e funcoes, linha exata:
-#   load linha 0037
-#   main linha 0048
+#   load linha 0061
+#   main linha 0073
 # Entrada: mapas de codigos.
 # Saida: url-registry.json.
 # Quem chama: backup-codes.yml.

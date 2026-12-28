@@ -4,8 +4,8 @@
 # Programa: program/instalar_fila.py | TOP 10 fila da maquina | Auditor confere pelo TOP
 # Resumo: instala a fila na maquina da IA.
 # Partes e funcoes, linha exata:
-#   ligar_servico linha 0033
-#   main linha 0076
+#   ligar_servico linha 0057
+#   main linha 0101
 # Entrada: pacote da fila.
 # Saida: fila instalada.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

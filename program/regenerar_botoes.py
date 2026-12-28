@@ -4,7 +4,7 @@
 # Programa: program/regenerar_botoes.py | TOP 18 corretor | Auditor confere pelo TOP
 # Resumo: regenera botoes PDF e LaTeX diretos.
 # Partes e funcoes, linha exata:
-#   fix_doi_links linha 0023
+#   fix_doi_links linha 0035
 # Entrada: paginas publicadas.
 # Saida: botao direto.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

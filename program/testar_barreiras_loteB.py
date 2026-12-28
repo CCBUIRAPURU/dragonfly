@@ -1,5 +1,16 @@
 # INDICE dragonfly/program/testar_barreiras_loteB.py AUX 119 TOP 17
 # P01-prova caso bom passa e caso ruim barra, 60 itens
+# INDICE-MARCAS-INICIO (Paulo, 2026-12-27 America/Sao_Paulo)
+# AUX 119 | dragonfly/program/testar_barreiras_loteB.py | TOP 17 | estado: usado
+# Resumo: indice de marcas conferido pelo Auditor 35
+# Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
+# INDICE-MARCA dragonfly/program/testar_barreiras_loteB.py#P01-prova | parte registro_bom | linha 0036
+#   entrada: dados da parte registro_bom | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCAS-FIM
 # Teste lote B: caso bom passa, caso ruim barra, item a item. 2026-12-27.
 import copy
 import json
@@ -21,6 +32,7 @@ BOM = {
 }
 
 
+# INDICE-MARCA dragonfly/program/testar_barreiras_loteB.py#P01-prova
 def registro_bom(item):
     reg = {}
     for campo in SPEC[item][2]:

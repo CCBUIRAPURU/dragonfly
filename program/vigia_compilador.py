@@ -4,11 +4,11 @@
 # Programa: program/vigia_compilador.py | TOP 6 vigia do compilador | Auditor confere pelo TOP
 # Resumo: vigia rodada de publicacao e avisa erro exato.
 # Partes e funcoes, linha exata:
-#   get linha 0051
-#   central_paused linha 0057
-#   queue_size linha 0065
-#   last_publish linha 0073
-#   main linha 0081
+#   get linha 0093
+#   central_paused linha 0100
+#   queue_size linha 0109
+#   last_publish linha 0118
+#   main linha 0127
 # Entrada: rodadas GitHub.
 # Saida: aviso de erro ou silencio.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

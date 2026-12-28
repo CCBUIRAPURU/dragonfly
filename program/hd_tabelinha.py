@@ -4,13 +4,13 @@
 # Programa: program/hd_tabelinha.py | TOP 22 estatisticas e HD | Auditor confere pelo TOP
 # Resumo: tabelinha HD central e 14 disciplinas, limite 1 GB.
 # Partes e funcoes, linha exata:
-#   status linha 0067
-#   row linha 0077
-#   fetch_size_kb linha 0092
-#   collect linha 0102
-#   table linha 0112
-#   self_test linha 0128
-#   main linha 0140
+#   status linha 0121
+#   row linha 0132
+#   fetch_size_kb linha 0148
+#   collect linha 0159
+#   table linha 0170
+#   self_test linha 0187
+#   main linha 0200
 # Entrada: tamanho dos repos pela API GitHub.
 # Saida: tabela HD e pagina hd.
 # Quem chama: manual ou pagina HD, conferir antes de apagar.

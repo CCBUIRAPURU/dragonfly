@@ -4,14 +4,14 @@
 # Programa: program/tests.py | teste geral | Auditor confere pelo TOP
 # Resumo: testes do projeto Dragonfly.
 # Partes e funcoes, linha exata:
-#   check linha 0029
-#   skip linha 0031
-#   lcheck linha 0041
-#   pcheck linha 0044
-#   _find_latex linha 0047
-#   _mini_pdf linha 0243
-#   _listing_formula linha 0394
-#   _seo_ok linha 0428
+#   check linha 0083
+#   skip linha 0086
+#   lcheck linha 0097
+#   pcheck linha 0101
+#   _find_latex linha 0105
+#   _mini_pdf linha 0302
+#   _listing_formula linha 0454
+#   _seo_ok linha 0489
 # Entrada: casos de teste.
 # Saida: passou ou falhou.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

@@ -4,11 +4,11 @@
 # Programa: program/publish_batch.py | TOP 12 e 13 publicador e compilador | Auditor confere pelo TOP
 # Resumo: publica lote da inbox, compila PDF e LaTeX.
 # Partes e funcoes, linha exata:
-#   _prepared linha 0045
-#   _index linha 0052
-#   similarity_errors linha 0058
-#   _write_json linha 0085
-#   main linha 0089
+#   _prepared linha 0087
+#   _index linha 0095
+#   similarity_errors linha 0102
+#   _write_json linha 0130
+#   main linha 0135
 # Entrada: article-inbox.
 # Saida: paper publicado e relatorio.
 # Quem chama: publish-articles.yml.

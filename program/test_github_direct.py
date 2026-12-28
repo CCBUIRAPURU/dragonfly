@@ -3,9 +3,9 @@
 # Programa: program/test_github_direct.py | teste PORTO SEGURO | Auditor confere pelo TOP
 # Resumo: teste do envio com login, nao mexer no original.
 # Partes e funcoes, linha exata:
-#   Resp linha 0066
-#   fake_open linha 0074
-#   fake_open2 linha 0085
+#   Resp linha 0090
+#   fake_open linha 0099
+#   fake_open2 linha 0111
 # Entrada: envio de teste.
 # Saida: passou ou falhou.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

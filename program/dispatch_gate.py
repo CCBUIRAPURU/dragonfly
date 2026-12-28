@@ -4,10 +4,10 @@
 # Programa: program/dispatch_gate.py | TOP 14 trava anti-rajada | Auditor confere pelo TOP
 # Resumo: trava sincronizacao para nao disparar em rajada.
 # Partes e funcoes, linha exata:
-#   parse_time linha 0046
-#   decide linha 0050
-#   api linha 0062
-#   main linha 0081
+#   parse_time linha 0083
+#   decide linha 0088
+#   api linha 0101
+#   main linha 0121
 # Entrada: pedido de sincronizacao.
 # Saida: libera ou segura disparo.
 # Quem chama: publish-articles.yml.
@@ -21,31 +21,31 @@
 # AUX 51 | dragonfly/program/dispatch_gate.py | TOP 14 | estado: usado
 # Resumo: trava anti-rajada do sync, 5 minutos
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/dispatch_gate.py#P01-parse-time | parte parse_time | linha 0082
+# INDICE-MARCA dragonfly/program/dispatch_gate.py#P01-parse-time | parte parse_time | linha 0083
 #   entrada: pedido de dispatch | saida: libera ou segura | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/dispatch_gate.py#P02-decide | parte decide | linha 0087
+# INDICE-MARCA dragonfly/program/dispatch_gate.py#P02-decide | parte decide | linha 0088
 #   entrada: pedido de dispatch | saida: libera ou segura | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/dispatch_gate.py#P03-api | parte api | linha 0100
+# INDICE-MARCA dragonfly/program/dispatch_gate.py#P03-api | parte api | linha 0101
 #   entrada: pedido de dispatch | saida: libera ou segura | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/dispatch_gate.py#P04-main | parte main | linha 0120
+# INDICE-MARCA dragonfly/program/dispatch_gate.py#P04-main | parte main | linha 0121
 #   entrada: pedido de dispatch | saida: libera ou segura | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/dispatch_gate.py#P05-main | parte main | linha 0152
+# INDICE-MARCA dragonfly/program/dispatch_gate.py#P05-main | parte main | linha 0153
 #   entrada: pedido de dispatch | saida: libera ou segura | quem chama: publish-articles.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 14, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

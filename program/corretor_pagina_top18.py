@@ -4,9 +4,9 @@
 # Programa: program/corretor_pagina_top18.py | TOP 18 corretor de pagina | Auditor confere pelo TOP
 # Resumo: corrige pagina velha regenerando no padrao certo.
 # Partes e funcoes, linha exata:
-#   fix_doi_links linha 0034
-#   guard linha 0040
-#   main linha 0049
+#   fix_doi_links linha 0074
+#   guard linha 0095
+#   main linha 0111
 # Entrada: paginas publicadas.
 # Saida: pagina corrigida.
 # Quem chama: corretor-pagina-top18.yml.
@@ -20,27 +20,33 @@
 # AUX 50 | dragonfly/program/corretor_pagina_top18.py | TOP 18 | estado: usado
 # Resumo: corrige pagina velha regenerando
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links | parte fix_doi_links | linha 0064
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links | parte fix_doi_links | linha 0074
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard | parte guard | linha 0079
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P02-guard | parte guard | linha 0095
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main | parte main | linha 0091
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P03-main | parte main | linha 0111
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P04-main | parte main | linha 0125
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P04-main | parte main | linha 0145
 #   entrada: pagina DOI cortado | saida: pagina corrigida | quem chama: corretor-pagina-top18.yml
 #   erro que pega: divergencia desta parte contra o esperado do TOP 18, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P05-inject-link-fix | parte inject_link_fix | linha 0089
+#   entrada: dados da parte inject_link_fix | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
@@ -79,6 +85,7 @@ def fix_doi_links(s, slug=""):
                           "https://andradepsa.github.io/" + m.group(1) + "/articles/" + slug + "/")
     return s
 
+# INDICE-MARCA dragonfly/program/corretor_pagina_top18.py#P05-inject-link-fix
 def inject_link_fix(s):
     if 'Dragonfly link fix' in s or '</body>' not in s:
         return s

@@ -4,22 +4,22 @@
 # Programa: program/generate_article.py | TOP 2 gerador da pagina | Auditor confere pelo TOP
 # Resumo: gera pagina padrao unica do paper, PDF e LaTeX.
 # Partes e funcoes, linha exata:
-#   esc linha 0061
-#   article_base linha 0062
-#   meta_description linha 0073
-#   _min_css linha 0078
-#   _ref_html linha 0084
-#   clean_doi linha 0097
-#   doi_tex_url linha 0102
-#   tex_esc linha 0106
-#   tex_body linha 0115
-#   find_latex linha 0124
-#   compile_pdf linha 0134
-#   build_tex linha 0160
-#   _sec_id linha 0378
-#   _para_html linha 0382
-#   _floats_html linha 0404
-#   generate linha 0425
+#   esc linha 0164
+#   article_base linha 0166
+#   meta_description linha 0178
+#   _min_css linha 0184
+#   _ref_html linha 0191
+#   clean_doi linha 0205
+#   doi_tex_url linha 0211
+#   tex_esc linha 0216
+#   tex_body linha 0226
+#   find_latex linha 0236
+#   compile_pdf linha 0247
+#   build_tex linha 0274
+#   _sec_id linha 0493
+#   _para_html linha 0498
+#   _floats_html linha 0521
+#   generate linha 0543
 # Entrada: article.json.
 # Saida: index.html, article.pdf, article.tex.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -42,97 +42,97 @@
 # AUX 59 | dragonfly/program/generate_article.py | TOP 2 | estado: usado, producao
 # Resumo: gera pagina padrao unica, PDF e LaTeX
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/generate_article.py#P01-esc | parte esc | linha 0163
+# INDICE-MARCA dragonfly/program/generate_article.py#P01-esc | parte esc | linha 0164
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P02-article-base | parte article_base | linha 0165
+# INDICE-MARCA dragonfly/program/generate_article.py#P02-article-base | parte article_base | linha 0166
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P03-meta-description | parte meta_description | linha 0177
+# INDICE-MARCA dragonfly/program/generate_article.py#P03-meta-description | parte meta_description | linha 0178
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P04-min-css | parte _min_css | linha 0183
+# INDICE-MARCA dragonfly/program/generate_article.py#P04-min-css | parte _min_css | linha 0184
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P05-ref-html | parte _ref_html | linha 0190
+# INDICE-MARCA dragonfly/program/generate_article.py#P05-ref-html | parte _ref_html | linha 0191
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P06-clean-doi | parte clean_doi | linha 0204
+# INDICE-MARCA dragonfly/program/generate_article.py#P06-clean-doi | parte clean_doi | linha 0205
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P07-doi-tex-url | parte doi_tex_url | linha 0210
+# INDICE-MARCA dragonfly/program/generate_article.py#P07-doi-tex-url | parte doi_tex_url | linha 0211
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P08-tex-esc | parte tex_esc | linha 0215
+# INDICE-MARCA dragonfly/program/generate_article.py#P08-tex-esc | parte tex_esc | linha 0216
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P09-tex-body | parte tex_body | linha 0225
+# INDICE-MARCA dragonfly/program/generate_article.py#P09-tex-body | parte tex_body | linha 0226
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P10-find-latex | parte find_latex | linha 0235
+# INDICE-MARCA dragonfly/program/generate_article.py#P10-find-latex | parte find_latex | linha 0236
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P11-compile-pdf | parte compile_pdf | linha 0246
+# INDICE-MARCA dragonfly/program/generate_article.py#P11-compile-pdf | parte compile_pdf | linha 0247
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P12-build-tex | parte build_tex | linha 0273
+# INDICE-MARCA dragonfly/program/generate_article.py#P12-build-tex | parte build_tex | linha 0274
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P13-sec-id | parte _sec_id | linha 0492
+# INDICE-MARCA dragonfly/program/generate_article.py#P13-sec-id | parte _sec_id | linha 0493
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P14-para-html | parte _para_html | linha 0497
+# INDICE-MARCA dragonfly/program/generate_article.py#P14-para-html | parte _para_html | linha 0498
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P15-floats-html | parte _floats_html | linha 0520
+# INDICE-MARCA dragonfly/program/generate_article.py#P15-floats-html | parte _floats_html | linha 0521
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/generate_article.py#P16-generate | parte generate | linha 0542
+# INDICE-MARCA dragonfly/program/generate_article.py#P16-generate | parte generate | linha 0543
 #   entrada: article.json | saida: index.html, article.pdf, article.tex | quem chama: publish_batch
 #   erro que pega: divergencia desta parte contra o esperado do TOP 2, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP

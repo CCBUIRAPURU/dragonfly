@@ -4,12 +4,12 @@
 # Programa: program/garantir_nojekyll.py | TOP 12 publicador | Auditor confere pelo TOP
 # Resumo: garante .nojekyll nas pastas para pagina nao dar 404.
 # Partes e funcoes, linha exata:
-#   request linha 0069
-#   has_nojekyll linha 0085
-#   create_nojekyll linha 0091
-#   run linha 0103
-#   self_test linha 0126
-#   main linha 0151
+#   request linha 0117
+#   has_nojekyll linha 0134
+#   create_nojekyll linha 0141
+#   run linha 0154
+#   self_test linha 0178
+#   main linha 0204
 # Entrada: repos das disciplinas e central.
 # Saida: .nojekyll presente.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.

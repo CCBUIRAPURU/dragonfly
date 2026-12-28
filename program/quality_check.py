@@ -4,9 +4,9 @@
 # Programa: program/quality_check.py | TOP 17 qualidade | Auditor confere pelo TOP
 # Resumo: verificador de qualidade, referencia, tema e molde.
 # Partes e funcoes, linha exata:
-#   quality_report linha 0050
-#   correction_block linha 0442
-#   format_report linha 0465
+#   quality_report linha 0378
+#   correction_block linha 0779
+#   format_report linha 0806
 # Entrada: article.json.
 # Saida: aprovado ou barrado com motivo.
 # Quem chama: manual ou importado por outro programa, conferir antes de apagar.
@@ -20,40 +20,76 @@
 # AUX 72 | dragonfly/program/quality_check.py | TOP 17 | estado: usado
 # Resumo: qualidade, referencia, tema e molde
 # Buscar a marca leva do indice direto a parte e da parte ao indice. Parte nova numero novo no fim, nunca trocar.
-# INDICE-MARCA dragonfly/program/quality_check.py#P01-quality-report | parte quality_report | linha 0080
+# INDICE-MARCA dragonfly/program/quality_check.py#P01-quality-report | parte quality_report | linha 0378
 #   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/quality_check.py#P02-correction-block | parte correction_block | linha 0473
+# INDICE-MARCA dragonfly/program/quality_check.py#P02-correction-block | parte correction_block | linha 0779
 #   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/quality_check.py#P03-format-report | parte format_report | linha 0497
+# INDICE-MARCA dragonfly/program/quality_check.py#P03-format-report | parte format_report | linha 0806
 #   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/quality_check.py#P04-main | parte main | linha 0515
+# INDICE-MARCA dragonfly/program/quality_check.py#P04-main | parte main | linha 0824
 #   entrada: paper JSON | saida: nota e erros | quem chama: pre_test_article
 #   erro que pega: divergencia desta parte contra o esperado do TOP 17, com prova, nunca silencio
 #   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/quality_check.py#P05-reference-topic-counts | parte reference_topic_counts | linha 0080
+# INDICE-MARCA dragonfly/program/quality_check.py#P05-reference-topic-counts | parte reference_topic_counts | linha 0236
 #   entrada: paper JSON | saida: contagem tema sinonimo sigla base generica | quem chama: quality_report TOP 17 e TOP 18
 #   erro que pega: referencia generica repetida sem relacao, sem alarme falso de base sinonimo e sigla
 #   teste: bom passa ruim barra e amostra real recontada, nada excluir em massa
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
-# INDICE-MARCA dragonfly/program/quality_check.py#P06-writing-score | parte writing_score | linha 0242
+# INDICE-MARCA dragonfly/program/quality_check.py#P06-writing-score | parte writing_score | linha 0306
 #   entrada: paper JSON | saida: nota escrita 0-100 faixa penalidades contagens, separada das referencias | quem chama: quality_report TOP 17
 #   erro que pega: frase sem sentido, gramatica quebrada, repeticao molde, deriva, vagueza, estrutura
 #   teste: --teste-escrita bom passa ruim barra; todos 24142 pontuados 2026-12-27
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P07-stem-words | parte _stem_words | linha 0227
+#   entrada: dados da parte _stem_words | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P08-initials | parte _initials | linha 0231
+#   entrada: dados da parte _initials | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P09-w-words | parte _w_words | linha 0300
+#   entrada: dados da parte _w_words | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P10-w-content | parte _w_content | linha 0302
+#   entrada: dados da parte _w_content | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P11-w-sentences | parte _w_sentences | linha 0304
+#   entrada: dados da parte _w_sentences | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
+#   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
+#   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
+# INDICE-MARCA dragonfly/program/quality_check.py#P12-writing-teste | parte _writing_teste | linha 0359
+#   entrada: dados da parte _writing_teste | saida: resultado da parte | quem chama: programa dono e Auditor do TOP 35
+#   erro que pega: divergencia desta parte contra o esperado do TOP 35, com prova, nunca silencio
+#   teste: conferir_indice_marcas.py bom passa ruim barra e rodada do Auditor do TOP
 #   dependencia: arquivo pronto no GitHub | proibicao: nao chamar Cloudflare vazio teste ou codigo por codigo, cota 100 mil
 #   volta atras: versao anterior no Git, sem apagar relatorio, producao sem parar
 # INDICE-MARCAS-FIM
@@ -94,7 +130,6 @@ CRITERION_MIN = CFG.get("quality_criterion_min_fraction", 0.8)
 STOP = set("the a an and or of to in for on with as by is are be this that from it its at".split())
 
 
-# INDICE-MARCA dragonfly/program/quality_check.py#P05-reference-topic-counts
 # Referencia no tema (Paulo 2026-12-27, ajuste apos amostra de 42):
 # conta tema, sinonimo, sigla e base da disciplina ate 2; generica
 # repetida conhecida sem casamento nao conta e, em metade ou mais
@@ -188,13 +223,16 @@ _GENERIC_REPEATED = [
     "research methods in education", "educational research", "how to write a thesis",
 ]
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P07-stem-words
 def _stem_words(t):
     return {w[:6] for w in norm(t) if len(w) >= 4 and w not in STOP and w not in _GENERIC_WORDS}
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P08-initials
 def _initials(t):
     skip = {"the", "of", "and", "a", "an", "de", "do", "da", "e", "in", "on", "for", "to"}
     return "".join(w[0] for w in norm(t) if w not in skip)
 
+# INDICE-MARCA dragonfly/program/quality_check.py#P05-reference-topic-counts
 def reference_topic_counts(a):
     """Conta referencias no tema: tema, sinonimo, sigla, base ate 2,
     generica repetida sem casamento. Retorna dict com indices 1-based."""
@@ -246,7 +284,6 @@ def reference_topic_counts(a):
             "topic_words": topic}
 
 
-# INDICE-MARCA dragonfly/program/quality_check.py#P06-writing-score
 # Nota de escrita separada das referencias (Paulo 2026-12-27 17:15).
 # Documento recursivo primeiro, codigo depois, amostra 70, todos
 # 24.142 pontuados: boa 16.249, mista 7.819, ruim 74. Faixas boa
@@ -259,9 +296,13 @@ _W_NONSENSE=re.compile(r"\((?:while|where|alongside|see also|with)\b[^)]{0,140}?
 _W_BROKEN=[re.compile(x,re.I) for x in [r"\bthe the\b",r"\bis a during\b",r"\b(?:is|are|was|were) a (?:during|between|within|without|under|over)\b",r"\(\s*\)",r"\s[,.;:!?]{2,}"]]
 _W_MOLD=["the objective is to explain","this article asks what","rather than inferred from a proxy","subject to the stated boundary conditions","numbers alone cannot settle it","in conclusion, this article has shown","further research is needed","plays a crucial role","in today's world","it is important to note","separates explanation from mere description","hiding in plain sight","evidence can settle","rather than an excuse for vague","where rival accounts begin to strain","the shift itself becomes data","a pattern hiding","for the careful reader","stage by stage","in the laboratory notebook"]
 _W_WORD=re.compile(r"[a-z][a-z'-]{1,}")
+# INDICE-MARCA dragonfly/program/quality_check.py#P09-w-words
 def _w_words(t): return _W_WORD.findall(str(t).lower())
+# INDICE-MARCA dragonfly/program/quality_check.py#P10-w-content
 def _w_content(t): return {w for w in _w_words(t) if len(w)>3 and w not in _W_STOP}
+# INDICE-MARCA dragonfly/program/quality_check.py#P11-w-sentences
 def _w_sentences(t): return [x.strip() for x in re.split(r"(?<=[.!?])\s+",str(t)) if len(x.strip())>20]
+# INDICE-MARCA dragonfly/program/quality_check.py#P06-writing-score
 def writing_score(a):
     """Nota de escrita 0-100 separada das referencias."""
     if not isinstance(a,dict): a={}
@@ -314,6 +355,7 @@ def writing_score(a):
     total=max(0.0,100.0-sum(pen.values()))
     return {"nota":round(total,1),"faixa":"boa" if total>=75 else "mista" if total>=55 else "ruim",
             "penalidades":{k:round(v,1) for k,v in pen.items() if v>0.05},"contagens":counts}
+# INDICE-MARCA dragonfly/program/quality_check.py#P12-writing-teste
 def _writing_teste():
     import random, copy
     rng=random.Random(42); vocab=["w"+chr(97+i//26)+chr(97+i%26)+"x" for i in range(400)]; secs=[]

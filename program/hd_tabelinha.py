@@ -98,7 +98,8 @@ import urllib.request
 OWNER = "andradepsa"
 LIMIT_BYTES = 1_000_000_000  # 1 GB, limite de volume Dragonfly
 REPOS = [
-    ("Central", "dragonfly"),
+    ("Central (ativo)", "dragonfly-2"),
+    ("Central (virado, nao apagar)", "dragonfly"),
     ("Mathematics", "dragonfly-mathematics"),
     ("Portuguese", "dragonfly-portuguese"),
     ("English", "dragonfly-english"),
@@ -186,13 +187,14 @@ def table(rows):
 # INDICE-MARCA dragonfly/program/hd_tabelinha.py#P06-self-test
 def self_test():
     fake = {repo: 500_000 for _, repo in REPOS}  # ~51,2% cada
+    fake["dragonfly-2"]=0
     fake["dragonfly-game"] = 1_000_000          # 102,4% estourado
     rows, errors = collect(None, fetch=lambda repo, token: fake[repo])
-    assert not errors and len(rows) == 15, (rows, errors)
-    assert rows[0]["pct"] == 51.2 and rows[0]["status"] == "OK", rows[0]
+    assert not errors and len(rows) == 16, (rows, errors)
+    assert rows[0]["pct"] == 0.0 and rows[1]["pct"] == 51.2 and rows[0]["status"] == "OK", rows[0]
     assert rows[-1]["pct"] == 102.4 and "ESTOURADO" in rows[-1]["status"], rows[-1]
     assert "Total central+14" in table(rows)
-    print("self-test OK: 15 repos, % e estados conferidos")
+    print("self-test OK: 16 repos, % e estados conferidos")
     return 0
 
 

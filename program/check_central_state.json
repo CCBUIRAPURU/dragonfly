@@ -1,11 +1,11 @@
 {
  "_summary": {
-  "catalog_total": 24268,
+  "catalog_total": 24270,
   "checked_total": 23983,
-  "failed": 22509,
-  "passed": 1474,
-  "remaining_never_checked": 285,
-  "updated_at": "2026-12-27T23:54:43Z"
+  "failed": 22507,
+  "passed": 1476,
+  "remaining_never_checked": 287,
+  "updated_at": "2026-12-28T00:14:00Z"
  },
  "papers": {
   "17776-jon-bois-web-narrative-scroll-football": {
@@ -241,14 +241,12 @@
   },
   "a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in": {
    "central_url": "https://andradepsa.github.io/dragonfly-physics/articles/a-bicycle-coasting-farther-downhill-when-the-rider-tucks-both-elbows-in/",
-   "checked_at": "2026-12-27T23:54:43Z",
+   "checked_at": "2026-12-28T00:14:00Z",
    "discipline": "Dragonfly Physics",
-   "errors": [
-    "raw/unrendered formula marker: raw LaTeX command"
-   ],
+   "errors": [],
    "fingerprint": "811e87d754b1978f",
    "published_at": "2026-12-26T16:02:25Z",
-   "status": "fail",
+   "status": "pass",
    "title": "A bicycle coasting farther downhill when the rider tucks both elbows in"
   },
   "a-blacksmith-making-a-lock-for-a-door-meant-to-keep-out-a-son": {
@@ -187492,14 +187490,12 @@
   },
   "multiplication-table-loop-printing-rows-badge-audit": {
    "central_url": "https://andradepsa.github.io/dragonfly-computer-science/articles/multiplication-table-loop-printing-rows-badge-audit/",
-   "checked_at": "2026-12-27T23:54:43Z",
+   "checked_at": "2026-12-28T00:14:00Z",
    "discipline": "Dragonfly Computer Science",
-   "errors": [
-    "leaked placeholder: >undefined<"
-   ],
+   "errors": [],
    "fingerprint": "7c4f50ef1d61b24d",
    "published_at": "2026-12-26T12:28:24Z",
-   "status": "fail",
+   "status": "pass",
    "title": "The Loop That Printed the Whole Multiplication Table: Auditing Rows, Bounds, and Products Behind a Classroom Badge"
   },
   "multiplicative-weights-and-expert-advice-aggregation-under-adversarial-losses": {

@@ -1,6 +1,6 @@
 # Relatorio de erros - check_central v2
 
-Data/hora: 2026-12-28 20:06:37 -03 (America/Sao_Paulo)
+Data/hora: 2026-12-28 20:11:27 -03 (America/Sao_Paulo)
 
 ## Entrada
 - central: https://andradepsa.github.io/fly
@@ -14,160 +14,160 @@ Data/hora: 2026-12-28 20:06:37 -03 (America/Sao_Paulo)
 - conferidas: 25
 - passaram: 25
 - falharam: 0
-- restantes: 21602
+- restantes: 21577
 
 ## Prova
-- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21602
+- resultado: RESULT: 25/25 passed, 0 failed, remaining needing check: 21577
 - arquivos: program/check_central_relatorio.json + program/check_central_relatorio.md
 - estado: program/check_central_state.json
 
 ## Erro exato por pagina
-### PASS phone-not-charging-english-tech-support-diagnostic-chat
-- titulo: It Will Not Charge: An English Tech-Support Conversation as a Diagnostic Interface
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/phone-not-charging-english-tech-support-diagnostic-chat/
-- erro: nenhum
-
-### PASS affectionate-nickname-friends-insult-stranger-mouth
-- titulo: The Same Name, Another Mouth: How an Affectionate Nickname Among Friends Becomes an Insult from a Stranger
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/affectionate-nickname-friends-insult-stranger-mouth/
-- erro: nenhum
-
-### PASS football-boot-sizes-frequency-table-ordering-game
-- titulo: Forty-Eight Pairs of Boots: A Frequency-Table Game About Shoe Sizes, the Average Player Who Does Not Exist, and Ordering for a Championship
+### PASS cash-machine-balance-password-withdrawal-game
+- titulo: No Cash Before the Checks: An ATM Game About Passwords, Balances, and Release Decisions
 - disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/football-boot-sizes-frequency-table-ordering-game/
+- url: https://andradepsa.github.io/dragonfly-game/articles/cash-machine-balance-password-withdrawal-game/
 - erro: nenhum
 
-### PASS commented-playlist-city-songs-urban-poems-sequence
-- titulo: A City You Can Press Play On: The Commented Playlist Linking Songs About the City to Urban Poems
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/commented-playlist-city-songs-urban-poems-sequence/
-- erro: nenhum
-
-### PASS national-park-trail-signage-symbols-english-warnings
-- titulo: Symbols at the Fork: Trail Signage, English Warnings, and Wayfinding in a National Park
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/national-park-trail-signage-symbols-english-warnings/
-- erro: nenhum
-
-### PASS neighborhood-fanzine-short-stories-residents-writing-place
-- titulo: Stapled Streets: A Neighborhood Fanzine of Short Stories Written by Its Own Residents
-- disciplina: Dragonfly Literature
-- url: https://andradepsa.github.io/dragonfly-literature/articles/neighborhood-fanzine-short-stories-residents-writing-place/
-- erro: nenhum
-
-### PASS rural-school-cistern-roof-rainwater-sizing-game
-- titulo: How Big Should the Cistern Be? A Rural School Game of Roof Rain, Storage, and the Dry Season
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rural-school-cistern-roof-rainwater-sizing-game/
-- erro: nenhum
-
-### PASS weather-app-weekend-rain-charts-probability-uncertainty
-- titulo: Reading the Weekend Rain Chart: Probability, Uncertainty, and Design in a Weather App
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/weather-app-weekend-rain-charts-probability-uncertainty/
-- erro: nenhum
-
-### PASS bakery-electricity-bill-gas-oven-three-months-game
-- titulo: The Bakery Electricity Bill After the Gas Oven: A Three-Month Management Game of Percentages and Variation
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/bakery-electricity-bill-gas-oven-three-months-game/
-- erro: nenhum
-
-### PASS online-game-chat-emojis-abbreviations-english-phrases
-- titulo: Reading the Lobby: Emojis, Abbreviations, and English Phrases in Online Game Chat
-- disciplina: Dragonfly Computer Science
-- url: https://andradepsa.github.io/dragonfly-computer-science/articles/online-game-chat-emojis-abbreviations-english-phrases/
-- erro: nenhum
-
-### PASS new-refrigerator-cash-discount-installment-notebook-game
-- titulo: Cash Discount or the Store Notebook: A Refrigerator Game of Percentages, Instalments, and Household Decisions
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/new-refrigerator-cash-discount-installment-notebook-game/
-- erro: nenhum
-
-### PASS beach-erosion-nourishment-beach-resort-management-game-design
-- titulo: Sand is a budget: beach erosion, nourishment cycles and storm risk in beach resort management game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/beach-erosion-nourishment-beach-resort-management-game-design/
-- erro: nenhum
-
-### PASS crevasse-route-safety-glacier-station-game-design
-- titulo: Flags over hidden ice: crevasse route safety in glacier research station management game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/crevasse-route-safety-glacier-station-game-design/
-- erro: nenhum
-
-### PASS illegal-logging-patrol-allocation-ranger-forest-conservation-game-design
-- titulo: Patrolling the blind spots: illegal logging patrol allocation in a ranger forest conservation game
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/illegal-logging-patrol-allocation-ranger-forest-conservation-game-design/
-- erro: nenhum
-
-### PASS oasis-market-price-dynamics-desert-caravan-game-design
-- titulo: Water, salt and spread: oasis market price dynamics in desert caravan trading game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/oasis-market-price-dynamics-desert-caravan-game-design/
-- erro: nenhum
-
-### PASS rescue-readiness-drills-cave-exploration-game-design
-- titulo: Rehearsing for the worst day: rescue readiness drills in cave exploration game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/rescue-readiness-drills-cave-exploration-game-design/
-- erro: nenhum
-
-### PASS sandstorm-navigation-risk-desert-caravan-game-design
-- titulo: Reading the brown sky: sandstorm navigation risk in desert caravan trading game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/sandstorm-navigation-risk-desert-caravan-game-design/
-- erro: nenhum
-
-### PASS speleothem-protection-visitor-caps-cave-exploration-game-design
-- titulo: Touch nothing, breathe slowly: speleothem protection and visitor caps in cave exploration game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/speleothem-protection-visitor-caps-cave-exploration-game-design/
-- erro: nenhum
-
-### PASS oil-spill-boom-deployment-ocean-cleanup-game-design
-- titulo: Holding the line against the tide: oil spill boom deployment in ocean cleanup game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/oil-spill-boom-deployment-ocean-cleanup-game-design/
-- erro: nenhum
-
-### PASS seasonal-water-level-draft-limits-river-transport-game-design
-- titulo: Seasonal water level and draft limits in river transport and ferry management game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/seasonal-water-level-draft-limits-river-transport-game-design/
-- erro: nenhum
-
-### PASS whale-shipping-lane-slowdowns-ocean-cleanup-game-design
-- titulo: Slow water, living whales: shipping-lane slowdowns and prevention ledgers in ocean cleanup game design
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/whale-shipping-lane-slowdowns-ocean-cleanup-game-design/
-- erro: nenhum
-
-### PASS migrant-night-market-vendors-shared-prayer-room-rota
-- titulo: Migrant night market vendors and the shared prayer room rota
-- disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/migrant-night-market-vendors-shared-prayer-room-rota/
-- erro: nenhum
-
-### PASS school-theatre-box-office-linear-equations-game
-- titulo: The Box Office Ledger: A School Theatre Game of Adult Tickets, Child Tickets, and Simultaneous Equations
-- disciplina: Dragonfly Game
-- url: https://andradepsa.github.io/dragonfly-game/articles/school-theatre-box-office-linear-equations-game/
-- erro: nenhum
-
-### PASS museum-labels-english-clay-pot-visitors-skip
-- titulo: Museum labels in English for a clay pot and what visitors skip
+### PASS allergen-warnings-english-food-truck-menu-reading-order
+- titulo: Allergen warnings on an English food truck menu and the order customers read them
 - disciplina: Dragonfly English
-- url: https://andradepsa.github.io/dragonfly-english/articles/museum-labels-english-clay-pot-visitors-skip/
+- url: https://andradepsa.github.io/dragonfly-english/articles/allergen-warnings-english-food-truck-menu-reading-order/
 - erro: nenhum
 
-### PASS supermarket-loyalty-app-birthday-coupons-weekly-shopping
-- titulo: Supermarket loyalty applications and birthday coupons in weekly shopping habits
+### PASS canteen-queue-flowchart-first-served-game
+- titulo: Who Is Served First? A Canteen Queue Flowchart Game About Fair Waiting
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/canteen-queue-flowchart-first-served-game/
+- erro: nenhum
+
+### PASS heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty
+- titulo: A heart doctor on a television panel judging vaccine evidence outside his specialty
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/heart-doctor-television-panel-judges-vaccine-evidence-outside-specialty/
+- erro: nenhum
+
+### PASS worn-coin-portrait-nobody-recognises-market-stall-change
+- titulo: A worn coin whose portrait nobody recognises, passed as change at a market stall
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/worn-coin-portrait-nobody-recognises-market-stall-change/
+- erro: nenhum
+
+### PASS classroom-wiki-edit-history-every-change-remembered
+- titulo: Every Change Remembered: The Edit History as the Memory of a Class Wiki
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/classroom-wiki-edit-history-every-change-remembered/
+- erro: nenhum
+
+### PASS binary-search-ordered-shelf-library-book-hunt-game
+- titulo: The Middle Book Wins: Binary Search as a Library Shelf Hunt Game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/binary-search-ordered-shelf-library-book-hunt-game/
+- erro: nenhum
+
+### PASS two-point-three-point-baskets-simultaneous-equations-shot-choice
+- titulo: Two Points or Three: Simultaneous Equations Hidden Inside Every Basketball Shot Choice
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/two-point-three-point-baskets-simultaneous-equations-shot-choice/
+- erro: nenhum
+
+### PASS screenshot-rumour-outlives-correction-context-stripping
+- titulo: The Screenshot That Outlives the Correction: Context Stripping in Family Groups
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/screenshot-rumour-outlives-correction-context-stripping/
+- erro: nenhum
+
+### PASS ballots-sealed-seven-days-delayed-second-readings-literary-judgement
+- titulo: Ballots Sealed for Seven Days: How Delayed Second Readings Change Literary Judgement
+- disciplina: Dragonfly Literature
+- url: https://andradepsa.github.io/dragonfly-literature/articles/ballots-sealed-seven-days-delayed-second-readings-literary-judgement/
+- erro: nenhum
+
+### PASS bakery-queue-tickets-called-by-number-polite-address-portuguese
+- titulo: Bakery queue tickets called by number and polite address in Portuguese
+- disciplina: Dragonfly Portuguese
+- url: https://andradepsa.github.io/dragonfly-portuguese/articles/bakery-queue-tickets-called-by-number-polite-address-portuguese/
+- erro: nenhum
+
+### PASS dented-tin-lunch-pails-women-weavers-cotton-mill-town-meal-breaks
+- titulo: Dented tin lunch pails and the meal breaks of women weavers in a cotton mill town
+- disciplina: Dragonfly History
+- url: https://andradepsa.github.io/dragonfly-history/articles/dented-tin-lunch-pails-women-weavers-cotton-mill-town-meal-breaks/
+- erro: nenhum
+
+### PASS merge-the-meadow-cooperative-editing-game-conflicting-map-changes
+- titulo: Merge the Meadow: A Cooperative Editing Game of Conflicting Map Changes
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/merge-the-meadow-cooperative-editing-game-conflicting-map-changes/
+- erro: nenhum
+
+### PASS bespoke-client-retention-wardrobe-tailor-atelier-management-game-design
+- titulo: The remembered wardrobe: client retention, repeat commissions and referrals in a tailor atelier management game
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/bespoke-client-retention-wardrobe-tailor-atelier-management-game-design/
+- erro: nenhum
+
+### PASS class-capacity-booking-waitlist-fitness-studio-management-game-design
+- titulo: Full mats, empty places: class capacity, booking windows, waitlists and no-shows in fitness studio management game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/class-capacity-booking-waitlist-fitness-studio-management-game-design/
+- erro: nenhum
+
+### PASS concessions-pricing-queue-combo-inventory-cinema-management-game-design
+- titulo: Popcorn, patience and perishable stock: concessions pricing, queues, combos and inventory in cinema management game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/concessions-pricing-queue-combo-inventory-cinema-management-game-design/
+- erro: nenhum
+
+### PASS fermentation-temperature-yeast-pitching-tank-scheduling-brewery-management-game-design
+- titulo: Warm speed, cold patience: fermentation temperature, yeast pitching, diacetyl rest and tank scheduling in brewery management game design
+- disciplina: Dragonfly Game
+- url: https://andradepsa.github.io/dragonfly-game/articles/fermentation-temperature-yeast-pitching-tank-scheduling-brewery-management-game-design/
+- erro: nenhum
+
+### PASS counting-quoted-sources-english-heat-wave-news-role-audit
+- titulo: Counting who gets quoted in English heat wave news: a source role audit for readers
+- disciplina: Dragonfly English
+- url: https://andradepsa.github.io/dragonfly-english/articles/counting-quoted-sources-english-heat-wave-news-role-audit/
+- erro: nenhum
+
+### PASS vertical-exaggeration-trail-profiles-slope-readers-see
+- titulo: Vertical exaggeration in trail profiles and the slope readers think they see
+- disciplina: Dragonfly Geography
+- url: https://andradepsa.github.io/dragonfly-geography/articles/vertical-exaggeration-trail-profiles-slope-readers-see/
+- erro: nenhum
+
+### PASS women-waiting-unlit-bus-stops-night-shifts-lighting-audits
+- titulo: Women waiting at unlit bus stops after night shifts and lighting audits
 - disciplina: Dragonfly Sociology
-- url: https://andradepsa.github.io/dragonfly-sociology/articles/supermarket-loyalty-app-birthday-coupons-weekly-shopping/
+- url: https://andradepsa.github.io/dragonfly-sociology/articles/women-waiting-unlit-bus-stops-night-shifts-lighting-audits/
+- erro: nenhum
+
+### PASS lag-between-dust-pulse-and-bloom-soluble-iron-mixed-layer-chlorophyll
+- titulo: The lag between a dust pulse and a bloom: soluble iron, mixed layers and delayed chlorophyll
+- disciplina: Dragonfly Biology
+- url: https://andradepsa.github.io/dragonfly-biology/articles/lag-between-dust-pulse-and-bloom-soluble-iron-mixed-layer-chlorophyll/
+- erro: nenhum
+
+### PASS kerosene-clear-water-jug-winter-kitchen-stove-storage
+- titulo: Kerosene decanted into a clear water jug beside a winter kitchen stove
+- disciplina: Dragonfly Chemistry
+- url: https://andradepsa.github.io/dragonfly-chemistry/articles/kerosene-clear-water-jug-winter-kitchen-stove-storage/
+- erro: nenhum
+
+### PASS when-three-sources-are-really-one-independence-checks-newsroom-allegation
+- titulo: When three sources are really one: independence checks before a newsroom publishes an allegation
+- disciplina: Dragonfly Philosophy
+- url: https://andradepsa.github.io/dragonfly-philosophy/articles/when-three-sources-are-really-one-independence-checks-newsroom-allegation/
+- erro: nenhum
+
+### PASS reading-forty-percent-rain-forecast-promise-single-street
+- titulo: Reading a forty percent rain forecast as a promise for a single street
+- disciplina: Dragonfly General Knowledge
+- url: https://andradepsa.github.io/dragonfly-general-knowledge/articles/reading-forty-percent-rain-forecast-promise-single-street/
+- erro: nenhum
+
+### PASS run-length-encoding-scanned-attendance-sheet-loops-counters-edge-cases
+- titulo: Run-length encoding a scanned attendance sheet with loops counters and edge cases
+- disciplina: Dragonfly Computer Science
+- url: https://andradepsa.github.io/dragonfly-computer-science/articles/run-length-encoding-scanned-attendance-sheet-loops-counters-edge-cases/
 - erro: nenhum
